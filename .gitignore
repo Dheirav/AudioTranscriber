@@ -1,0 +1,62 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Virtual environment
+venv/
+env/
+ENV/
+.venv/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Input files
+input/*.txt
+input/*.wav
+
+# Output files
+output/*.txt
+output/*.wav
+
+# Temporary audio files
+output/audio.wav
+output/audio_norm.wav
+output/audio_processed.wav
+
+# Whisper model cache
+*.pt
+*.bin
+
+# System files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# CUDA installers (large files)
+*.run
+cuda-keyring*.deb
