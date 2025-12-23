@@ -1,14 +1,16 @@
 # 🎙️ Audio Transcriber
 
-A powerful audio/video transcription tool powered by OpenAI's Whisper AI. Supports both CLI and a modern Streamlit web interface.
+A powerful audio/video transcription tool powered by OpenAI's Whisper AI. Supports file transcription and **real-time live transcription** with both CLI and modern Streamlit web interfaces.
 
 ![Python](https://img.shields.io/badge/Python-3.10+-blue.svg)
 ![Whisper](https://img.shields.io/badge/Whisper-faster--whisper-green.svg)
+![CUDA](https://img.shields.io/badge/CUDA-Supported-brightgreen.svg)
 ![License](https://img.shields.io/badge/License-MIT-yellow.svg)
 
 ## ✨ Features
 
 - 🎬 **Video & Audio Support** - MP4, MKV, MOV, AVI, WebM, WAV, MP3, FLAC, AAC, OGG, M4A
+- 🎤 **Real-Time Transcription** - Live transcription with ~2-3 second delay
 - 🧠 **Multiple Whisper Models** - From tiny (fastest) to large-v3 (most accurate)
 - 🎮 **GPU Acceleration** - CUDA support for fast transcription
 - 🖥️ **Hardware Auto-Detection** - Automatically recommends optimal settings
@@ -16,22 +18,50 @@ A powerful audio/video transcription tool powered by OpenAI's Whisper AI. Suppor
 - 🌐 **Web UI** - Beautiful Streamlit interface with progress tracking
 - ⌨️ **CLI** - Full command-line support for automation
 
+---
+
+## 📋 Table of Contents
+
+1. [Requirements](#-requirements)
+2. [Installation](#-installation)
+3. [GPU Setup (CUDA)](#-gpu-setup-cuda)
+4. [Real-Time Audio Setup](#-real-time-audio-setup-linux)
+5. [Usage](#-usage)
+6. [Model Comparison](#-model-comparison)
+7. [Project Structure](#-project-structure)
+8. [Troubleshooting](#-troubleshooting)
+
+---
+
 ## 📋 Requirements
 
-- Python 3.10+
-- FFmpeg (for audio extraction)
-- NVIDIA GPU + CUDA (optional, for acceleration)
+### System Requirements
+
+| Component | Minimum | Recommended |
+|-----------|---------|-------------|
+| **Python** | 3.10+ | 3.11+ |
+| **RAM** | 4GB | 8GB+ |
+| **GPU VRAM** | 1GB (tiny model) | 4GB+ (small/medium) |
+| **Storage** | 2GB | 5GB (for larger models) |
+
+### Software Dependencies
+
+- **FFmpeg** - For audio extraction from video files
+- **PortAudio** - For real-time audio capture (Linux)
+- **PulseAudio/PipeWire** - For system audio routing (Linux)
+
+---
 
 ## 🚀 Installation
 
-### 1. Clone the repository
+### Step 1: Clone the Repository
 
 ```bash
 git clone https://github.com/yourusername/AudioTranscriber.git
 cd AudioTranscriber
 ```
 
-### 2. Create virtual environment
+### Step 2: Create Virtual Environment
 
 ```bash
 python -m venv venv
@@ -40,107 +70,351 @@ source venv/bin/activate  # Linux/Mac
 venv\Scripts\activate     # Windows
 ```
 
-### 3. Install dependencies
+### Step 3: Install Python Dependencies
 
 ```bash
 pip install -r requirements.txt
 ```
 
-### 4. Install FFmpeg (if not already installed)
+### Step 4: Install System Dependencies
 
+#### Ubuntu/Debian
 ```bash
-# Ubuntu/Debian
+# FFmpeg for audio/video processing
 sudo apt install ffmpeg
 
-# macOS
-brew install ffmpeg
+# PortAudio for real-time audio capture
+sudo apt install libportaudio2 portaudio19-dev
 
-# Windows - Download from https://ffmpeg.org/download.html
+# PulseAudio tools for audio routing
+sudo apt install pulseaudio-utils pavucontrol
 ```
 
-### 5. (Optional) GPU Setup for CUDA acceleration
+#### macOS
+```bash
+brew install ffmpeg portaudio
+```
+
+#### Windows
+- Download FFmpeg from https://ffmpeg.org/download.html
+- Add to PATH
+
+### Step 5: Verify Installation
 
 ```bash
-# Install CUDA libraries via pip
+# Check FFmpeg
+ffmpeg -version
+
+# Check Python packages
+python -c "import faster_whisper; import sounddevice; print('All packages installed!')"
+```
+
+---
+
+## 🎮 GPU Setup (CUDA)
+
+GPU acceleration significantly speeds up transcription (5-10x faster than CPU).
+
+### Option A: Install CUDA Libraries via pip (Recommended)
+
+```bash
+# Install CUDA/cuDNN libraries
 pip install nvidia-cublas-cu12 nvidia-cudnn-cu12
 ```
 
-## 📖 Usage
-
-### Web UI (Recommended)
+Then use the `run.sh` script which automatically sets up the library path:
 
 ```bash
+./run.sh live  # or any other command
+```
+
+### Option B: Manual Library Path Setup
+
+If not using `run.sh`, set the library path before running:
+
+```bash
+export LD_LIBRARY_PATH=$(python -c "import nvidia.cublas.lib, nvidia.cudnn.lib; print(nvidia.cublas.lib.__path__[0] + ':' + nvidia.cudnn.lib.__path__[0])")
+```
+
+Add to `~/.bashrc` for persistence:
+
+```bash
+echo 'export LD_LIBRARY_PATH=$(python -c "import nvidia.cublas.lib, nvidia.cudnn.lib; print(nvidia.cublas.lib.__path__[0] + '\'':'\'' + nvidia.cudnn.lib.__path__[0])" 2>/dev/null):$LD_LIBRARY_PATH' >> ~/.bashrc
+```
+
+### Option C: System-Wide CUDA Installation
+
+For system-wide CUDA (useful for other CUDA applications):
+
+```bash
+# Download CUDA 12.4 runfile
+wget https://developer.download.nvidia.com/compute/cuda/12.4.0/local_installers/cuda_12.4.0_550.54.14_linux.run
+
+# Install (skip driver if already installed)
+sudo sh cuda_12.4.0_550.54.14_linux.run --toolkit --silent
+
+# Add to PATH
+echo 'export PATH=/usr/local/cuda-12.4/bin:$PATH' >> ~/.bashrc
+echo 'export LD_LIBRARY_PATH=/usr/local/cuda-12.4/lib64:$LD_LIBRARY_PATH' >> ~/.bashrc
+source ~/.bashrc
+```
+
+### Verify GPU Setup
+
+```bash
+# Check NVIDIA driver
+nvidia-smi
+
+# Check CUDA
+nvcc --version
+
+# Test in Python
+python -c "from faster_whisper import WhisperModel; m = WhisperModel('tiny', device='cuda'); print('CUDA working!')"
+```
+
+---
+
+## 🎤 Real-Time Audio Setup (Linux)
+
+To capture system audio (from videos, music, etc.) for real-time transcription, you need to set up audio routing.
+
+### Step 1: Create Virtual Audio Sink
+
+```bash
+# Create a virtual sink for capturing audio
+pactl load-module module-null-sink sink_name=VirtualSink sink_properties=device.description="Virtual_Audio_Sink"
+```
+
+### Step 2: Set Up Audio Routing
+
+**Option A: Capture Only (no audio output)**
+```bash
+pactl set-default-sink VirtualSink
+pactl set-default-source VirtualSink.monitor
+```
+
+**Option B: Capture AND Hear Audio (Recommended)**
+```bash
+# Create combined sink that outputs to both speakers and virtual sink
+pactl load-module module-combine-sink sink_name=CombinedSink slaves=<YOUR_ACTUAL_SINK>,VirtualSink sink_properties=device.description="Combined_Output"
+
+# Find your actual sink name
+pactl list short sinks
+
+# Set combined sink as default
+pactl set-default-sink CombinedSink
+pactl set-default-source VirtualSink.monitor
+```
+
+### Step 3: Make Audio Setup Persistent
+
+Create a script to set up audio on boot:
+
+```bash
+# Create setup script
+cat > ~/setup_audio_capture.sh << 'EOF'
+#!/bin/bash
+pactl load-module module-null-sink sink_name=VirtualSink sink_properties=device.description="Virtual_Audio_Sink"
+pactl load-module module-combine-sink sink_name=CombinedSink slaves=@DEFAULT_SINK@,VirtualSink sink_properties=device.description="Combined_Output"
+pactl set-default-sink CombinedSink
+pactl set-default-source VirtualSink.monitor
+echo "Audio capture setup complete!"
+EOF
+
+chmod +x ~/setup_audio_capture.sh
+```
+
+Run before using real-time transcription:
+```bash
+~/setup_audio_capture.sh
+```
+
+### Audio Flow Diagram
+
+```
+┌─────────────────────────────────────────────────────────────────┐
+│                       AUDIO ROUTING                             │
+├─────────────────────────────────────────────────────────────────┤
+│                                                                 │
+│  Browser/Video Player                                           │
+│         │                                                       │
+│         ▼                                                       │
+│  ┌─────────────────┐                                            │
+│  │  CombinedSink   │                                            │
+│  └────────┬────────┘                                            │
+│           │                                                     │
+│     ┌─────┴─────┐                                               │
+│     │           │                                               │
+│     ▼           ▼                                               │
+│ ┌───────┐  ┌─────────────┐                                      │
+│ │Speakers│  │ VirtualSink │                                      │
+│ │(hear) │  └──────┬──────┘                                      │
+│ └───────┘         │                                             │
+│                   ▼                                             │
+│          ┌───────────────────┐                                  │
+│          │ VirtualSink.monitor│                                  │
+│          └─────────┬─────────┘                                  │
+│                    │                                            │
+│                    ▼                                            │
+│          ┌───────────────────┐                                  │
+│          │   Transcriber     │──▶ Live Text Output              │
+│          └───────────────────┘                                  │
+│                                                                 │
+└─────────────────────────────────────────────────────────────────┘
+```
+
+---
+
+## 📖 Usage
+
+### Using the Launcher Script (Recommended)
+
+```bash
+# Make executable (first time only)
+chmod +x run.sh
+
+# Show help
+./run.sh
+
+# File transcription - Web UI
+./run.sh ui
+
+# Real-time transcription - Web UI
+./run.sh live
+
+# Real-time transcription - CLI
+./run.sh realtime -m tiny
+
+# File transcription - CLI
+./run.sh cli input/video.mp4
+```
+
+### File Transcription
+
+#### Web UI
+```bash
+./run.sh ui
+# or
 streamlit run app_ui.py
 ```
 
-Opens a browser at `http://localhost:8501` with:
+Features:
 - Drag & drop file upload
+- Select from input/ folder
 - Model selection with descriptions
-- Hardware auto-detection
+- Hardware auto-detection & recommendations
 - Real-time progress tracking
 - Download transcript button
 
-### Command Line
-
-#### Interactive mode (with menus)
-
+#### CLI
 ```bash
-python main.py
+# Interactive mode (with menus)
+./run.sh cli
+
+# Auto-detect hardware
+./run.sh cli -a
+
+# Specify options
+./run.sh cli -m small input/video.mp4
+
+# Fast mode (less accurate but faster)
+./run.sh cli -m tiny -f input/audio.mp3
+
+# Force CPU
+./run.sh cli --cpu input/file.wav
 ```
 
-#### Auto-detect hardware and use optimal settings
+### Real-Time Transcription
 
+#### Web UI
 ```bash
-python main.py -a
+./run.sh live
+# or
+streamlit run app_live.py
 ```
 
-#### Specify options directly
+Features:
+- Audio device selection
+- Model selection (tiny/base recommended for speed)
+- Start/Stop controls
+- Live transcript display
+- Download transcript
 
+#### CLI
 ```bash
-# Fast transcription with tiny model
-python main.py -m tiny -f input/video.mp4
+# Default (tiny model, CUDA)
+./run.sh realtime
 
-# Best quality with large model
-python main.py -m large-v3 input/lecture.mp4
+# List audio devices
+./run.sh realtime --list-devices
 
-# Force CPU mode
-python main.py --cpu input/audio.wav
+# Specific model
+./run.sh realtime -m base
+
+# CPU mode
+./run.sh realtime -m tiny --cpu
+
+# Specific audio device
+./run.sh realtime -m tiny -d 0
 ```
 
 ### CLI Options
 
 | Option | Description |
 |--------|-------------|
-| `-m, --model` | Model size: `tiny`, `base`, `small`, `medium`, `large-v2`, `large-v3` |
-| `-f, --fast` | Fast mode (greedy decoding, less accurate) |
+| `-m, --model` | Model: `tiny`, `base`, `small`, `medium`, `large-v2`, `large-v3` |
+| `-f, --fast` | Fast mode (greedy decoding) |
 | `--cpu` | Force CPU mode |
-| `-a, --auto` | Auto-detect hardware and use optimal settings |
+| `-a, --auto` | Auto-detect hardware settings |
 | `-i, --interactive` | Force interactive menus |
+| `-d, --device` | Audio device index (real-time only) |
+| `--list-devices` | List audio devices (real-time only) |
+
+---
+
+## 🧠 Model Comparison
+
+| Model | Speed | Accuracy | VRAM | Latency* | Best For |
+|-------|-------|----------|------|----------|----------|
+| `tiny` | ⚡⚡⚡⚡⚡ | ⭐ | ~1GB | ~1-2s | Real-time, testing |
+| `base` | ⚡⚡⚡⚡ | ⭐⭐ | ~1GB | ~2-3s | Real-time, fast drafts |
+| `small` | ⚡⚡⚡ | ⭐⭐⭐ | ~2GB | ~3-5s | **Balanced (default)** |
+| `medium` | ⚡⚡ | ⭐⭐⭐⭐ | ~5GB | ~5-8s | Good quality |
+| `large-v2` | ⚡ | ⭐⭐⭐⭐⭐ | ~10GB | ~10s+ | High accuracy |
+| `large-v3` | ⚡ | ⭐⭐⭐⭐⭐ | ~10GB | ~10s+ | **Best accuracy** |
+
+*Latency for real-time transcription with 3-second chunks on GPU
+
+### Recommendations
+
+- **Real-time transcription**: Use `tiny` or `base` for minimal delay
+- **File transcription**: Use `small` for balance, `large-v3` for best quality
+- **Low VRAM (<4GB)**: Stick to `tiny` or `base`
+- **CPU mode**: Use `tiny` with fast mode for acceptable speed
+
+---
 
 ## 📁 Project Structure
 
 ```
 AudioTranscriber/
-├── main.py              # CLI entry point
-├── app_ui.py            # Streamlit web interface
-├── transcriber.py       # Whisper model handling
-├── audio_utils.py       # FFmpeg audio processing
-├── hardware_utils.py    # Hardware detection & recommendations
-├── requirements.txt     # Python dependencies
-├── input/               # Place input files here
-└── output/              # Transcripts saved here
+├── run.sh                  # 🚀 Main launcher script
+├── main.py                 # CLI entry point (file transcription)
+├── app_ui.py               # Streamlit UI (file transcription)
+├── app_live.py             # Streamlit UI (real-time transcription)
+├── realtime_transcriber.py # Real-time transcription engine
+├── transcriber.py          # Whisper model handling
+├── audio_utils.py          # FFmpeg audio processing
+├── hardware_utils.py       # Hardware detection & recommendations
+├── requirements.txt        # Python dependencies
+├── .gitignore              # Git ignore rules
+├── README.md               # This file
+├── input/                  # Place input files here
+├── output/                 # Transcripts saved here
+└── venv/                   # Virtual environment (not in git)
 ```
 
-## 🧠 Model Comparison
-
-| Model | Speed | Accuracy | VRAM | Best For |
-|-------|-------|----------|------|----------|
-| `tiny` | ⚡⚡⚡⚡⚡ | ⭐ | ~1GB | Quick drafts, testing |
-| `base` | ⚡⚡⚡⚡ | ⭐⭐ | ~1GB | Fast transcription |
-| `small` | ⚡⚡⚡ | ⭐⭐⭐ | ~2GB | **Balanced (default)** |
-| `medium` | ⚡⚡ | ⭐⭐⭐⭐ | ~5GB | Good quality |
-| `large-v2` | ⚡ | ⭐⭐⭐⭐⭐ | ~10GB | High accuracy |
-| `large-v3` | ⚡ | ⭐⭐⭐⭐⭐ | ~10GB | **Best accuracy** |
+---
 
 ## 📄 Output Format
 
@@ -152,44 +426,110 @@ Transcripts are saved with timestamps:
 [5.20 - 8.34] Let's get started with the basics.
 ```
 
+---
+
 ## 🔧 Troubleshooting
 
-### CUDA/cuDNN errors
+### CUDA/cuDNN Errors
 
-If you see errors about `libcudnn_ops.so`:
+**Error:** `Unable to load any of {libcudnn_ops.so.9.1.0, ...}`
 
+**Solution:**
 ```bash
 # Option 1: Use CPU mode
-python main.py --cpu
+./run.sh realtime --cpu
 
-# Option 2: Install CUDA libraries via pip
+# Option 2: Install CUDA libraries and use run.sh
 pip install nvidia-cublas-cu12 nvidia-cudnn-cu12
+./run.sh live  # run.sh sets up library path automatically
 ```
 
-### FFmpeg not found
+### No Audio Devices Found
 
+**Error:** `sounddevice not installed` or no devices listed
+
+**Solution:**
 ```bash
-# Check if installed
-ffmpeg -version
+# Install sounddevice and PortAudio
+pip install sounddevice
+sudo apt install libportaudio2  # Linux
+```
 
-# Install if missing
-sudo apt install ffmpeg  # Ubuntu/Debian
+### Real-Time Transcription Not Capturing Audio
+
+**Problem:** Transcription runs but no text appears
+
+**Solution:**
+1. Check audio routing:
+   ```bash
+   pactl list short sources
+   # Should show VirtualSink.monitor
+   ```
+
+2. Verify default source:
+   ```bash
+   pactl get-default-source
+   # Should be VirtualSink.monitor
+   ```
+
+3. Play audio and check levels:
+   ```bash
+   # Install pavucontrol for visual monitoring
+   sudo apt install pavucontrol
+   pavucontrol
+   ```
+
+### FFmpeg Not Found
+
+**Solution:**
+```bash
+# Ubuntu/Debian
+sudo apt install ffmpeg
+
+# Verify
+ffmpeg -version
 ```
 
 ### Out of VRAM
 
-Use a smaller model:
+**Error:** CUDA out of memory
 
+**Solution:**
 ```bash
-python main.py -m tiny -f  # Smallest and fastest
+# Use smaller model
+./run.sh cli -m tiny -f input/video.mp4
+
+# Or use CPU
+./run.sh cli --cpu input/video.mp4
 ```
+
+### Streamlit Port Already in Use
+
+**Error:** Port 8501 is already in use
+
+**Solution:**
+```bash
+# Use different port
+streamlit run app_ui.py --server.port 8502
+```
+
+---
 
 ## 📝 License
 
 MIT License - feel free to use and modify.
 
+---
+
 ## 🙏 Acknowledgments
 
-- [faster-whisper](https://github.com/guillaumekln/faster-whisper) - Fast Whisper implementation
+- [faster-whisper](https://github.com/guillaumekln/faster-whisper) - Fast Whisper implementation using CTranslate2
 - [OpenAI Whisper](https://github.com/openai/whisper) - Original Whisper model
 - [Streamlit](https://streamlit.io/) - Web UI framework
+- [sounddevice](https://python-sounddevice.readthedocs.io/) - Audio capture library
+
+---
+
+## 🤝 Contributing
+
+Contributions are welcome! Please feel free to submit a Pull Request.

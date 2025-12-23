@@ -1,13 +1,45 @@
-# Audio Transcriber Dependencies
+# ============================================
+# Audio Transcriber - Python Dependencies
+# ============================================
+# Install with: pip install -r requirements.txt
+# ============================================
 
-# Core
-faster-whisper>=1.0.0
-ffmpeg-python>=0.2.0
-tqdm>=4.65.0
+# -----------------------------
+# Core - Transcription Engine
+# -----------------------------
+faster-whisper>=1.0.0       # Whisper implementation using CTranslate2 (fast inference)
+ffmpeg-python>=0.2.0        # FFmpeg wrapper for audio/video processing
+tqdm>=4.65.0                # Progress bars for CLI
 
-# UI
-streamlit>=1.29.0
+# -----------------------------
+# Web UI - Streamlit Interface
+# -----------------------------
+streamlit>=1.29.0           # Web UI framework
 
-# GPU support (optional, install if using CUDA)
-# nvidia-cublas-cu12
-# nvidia-cudnn-cu12
+# -----------------------------
+# Real-Time Audio Capture
+# -----------------------------
+sounddevice>=0.4.6          # Cross-platform audio I/O
+numpy>=1.24.0               # Audio array processing
+
+# -----------------------------
+# GPU Acceleration (Optional)
+# -----------------------------
+# Uncomment to install CUDA support:
+# pip install nvidia-cublas-cu12 nvidia-cudnn-cu12
+#
+# Or install separately:
+# nvidia-cublas-cu12>=12.1.0
+# nvidia-cudnn-cu12>=9.1.0
+
+# -----------------------------
+# System Dependencies (install separately)
+# -----------------------------
+# Ubuntu/Debian:
+#   sudo apt install ffmpeg libportaudio2 portaudio19-dev pulseaudio-utils
+#
+# macOS:
+#   brew install ffmpeg portaudio
+#
+# Windows:
+#   Download FFmpeg from https://ffmpeg.org/download.html
