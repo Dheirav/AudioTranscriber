@@ -33,18 +33,12 @@ ENV/
 *.swo
 *~
 
-# Input files
-input/*.txt
-input/*.wav
-
-# Output files
-output/*.txt
-output/*.wav
-
-# Temporary audio files
-output/audio.wav
-output/audio_norm.wav
-output/audio_processed.wav
+# Media and transcripts: ignore everything in input/ and output/ so a
+# dropped-in mp4 is never picked up by `git add .`, but keep the folders.
+input/*
+!input/.gitkeep
+output/*
+!output/.gitkeep
 
 # Whisper model cache
 *.pt

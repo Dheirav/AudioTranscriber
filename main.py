@@ -1,7 +1,7 @@
 import argparse
 from pathlib import Path
-from audio_utils import extract_and_normalize_audio
-from transcriber import load_model, transcribe_audio, segments_to_text
+from audio_utils import prepared_audio
+from transcriber import FORMATTERS, cuda_available, load_model, transcribe_audio
 from hardware_utils import recommend_settings, print_hardware_summary, print_recommendation
 
 
@@ -19,7 +19,10 @@ def list_media_files(input_dir="input"):
     video_exts = {".mp4", ".mkv", ".mov", ".avi", ".webm", ".flv", ".wmv"}
     audio_exts = {".wav", ".mp3", ".flac", ".aac", ".ogg", ".m4a", ".wma"}
     all_exts = video_exts | audio_exts
-    
+
+    # input/ is not guaranteed to exist on a fresh clone.
+    if not Path(input_dir).is_dir():
+        return []
     media_files = [
         f for f in Path(input_dir).iterdir()
         if f.suffix.lower() in all_exts
@@ -113,6 +116,10 @@ def parse_args():
                         help="Force interactive mode (show all menus)")
     parser.add_argument("-a", "--auto", action="store_true",
                         help="Auto-detect hardware and use optimal settings")
+    parser.add_argument("-l", "--language", default=None,
+                        help="Language code, e.g. en (default: detect)")
+    parser.add_argument("--format", default="txt", choices=sorted(FORMATTERS),
+                        help="Output format (default: txt)")
     parser.add_argument("file", nargs="?", help="Input file (optional, will prompt if not given)")
     return parser.parse_args()
 
@@ -153,8 +160,11 @@ def main():
         rec = recommend_settings()
         print_recommendation(rec)
         
-        # Ask for confirmation
-        confirm = input("\nUse recommended settings? [Y/n]: ").strip().lower()
+        # -a on the command line means accept, so it can be scripted; only
+        # ask when we got here through the interactive menu.
+        confirm = ""
+        if not args.auto:
+            confirm = input("\nUse recommended settings? [Y/n]: ").strip().lower()
         if confirm in ("", "y", "yes"):
             model_size = rec["model"]
             device = rec["device"]
@@ -186,7 +196,7 @@ def main():
         elif interactive:
             device, compute_type = choose_device()
         else:
-            device, compute_type = "cuda", "float16"
+            device, compute_type = ("cuda", "float16") if cuda_available() else ("cpu", "int8")
     
     # Summary
     print("\n" + "-" * 50)
@@ -196,21 +206,22 @@ def main():
     print(f"  Device: {device.upper()}")
     print("-" * 50 + "\n")
 
-    print("Processing audio...")
-    audio = extract_and_normalize_audio(media)
-
     print("Loading model...")
     model = load_model(model_size, device, compute_type)
 
-    segments = transcribe_audio(model, audio, fast_mode=fast_mode)
+    print("Processing audio...")
+    with prepared_audio(media) as audio:
+        segments, info = transcribe_audio(
+            model, audio, fast_mode=fast_mode, language=args.language
+        )
+    print(f"Language: {info.language} ({info.language_probability:.0%})")
 
     print("Saving transcript...")
-    text = segments_to_text(segments)
+    text = FORMATTERS[args.format](segments)
 
-    out_file = Path("output") / f"{media.stem}.txt"
+    out_file = Path("output") / f"{media.stem}.{args.format}"
     out_file.parent.mkdir(parents=True, exist_ok=True)
-    with open(out_file, "w") as f:
-        f.write(text)
+    out_file.write_text(text + "\n")
 
     print(f"\n✓ Done. Transcript saved to {out_file}")
 

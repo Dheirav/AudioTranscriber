@@ -5,7 +5,16 @@ import os
 
 
 def get_gpu_info():
-    """Get NVIDIA GPU info (name, VRAM in GB)."""
+    """Get NVIDIA GPU info (name, VRAM in GB).
+
+    "available" also requires CTranslate2 to see the device. nvidia-smi alone
+    only proves the driver is there, and recommending CUDA on a machine whose
+    CUDA runtime does not load just moves the crash to model load.
+    """
+    from transcriber import cuda_available
+
+    if not cuda_available():
+        return {"name": None, "vram_gb": 0, "available": False}
     try:
         result = subprocess.run(
             ["nvidia-smi", "--query-gpu=name,memory.total", "--format=csv,noheader,nounits"],
@@ -16,7 +25,7 @@ def get_gpu_info():
             name, vram_mb = line.split(", ")
             vram_gb = int(vram_mb) / 1024
             return {"name": name.strip(), "vram_gb": round(vram_gb, 1), "available": True}
-    except (FileNotFoundError, subprocess.TimeoutExpired, Exception):
+    except (OSError, subprocess.TimeoutExpired, ValueError):
         pass
     return {"name": None, "vram_gb": 0, "available": False}
 
@@ -95,7 +104,7 @@ def recommend_settings():
             fast_mode = True
             reasons.append(f"GPU has limited VRAM ({vram}GB) - using tiny model")
     else:
-        reasons.append("No NVIDIA GPU detected - using CPU")
+        reasons.append("No usable CUDA GPU detected - using CPU")
         
         # CPU-based recommendations
         if ram >= 16 and cpu["cores"] >= 8:
