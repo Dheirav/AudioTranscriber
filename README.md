@@ -10,7 +10,7 @@ A powerful audio/video transcription tool powered by OpenAI's Whisper AI. Suppor
 ## ✨ Features
 
 - 🎬 **Video & Audio Support** - MP4, MKV, MOV, AVI, WebM, WAV, MP3, FLAC, AAC, OGG, M4A
-- 🎤 **Real-Time Transcription** - Live transcription with ~2-3 second delay
+- 🎤 **Real-Time Transcription** - Live transcription that emits text when the speaker pauses (latency not yet measured)
 - 🧠 **Multiple Whisper Models** - From tiny (fastest) to large-v3 (most accurate)
 - 🎮 **GPU Acceleration** - CUDA support for fast transcription
 - 🖥️ **Hardware Auto-Detection** - Automatically recommends optimal settings
@@ -57,7 +57,7 @@ A powerful audio/video transcription tool powered by OpenAI's Whisper AI. Suppor
 ### Step 1: Clone the Repository
 
 ```bash
-git clone https://github.com/yourusername/AudioTranscriber.git
+git clone https://github.com/Dheirav/AudioTranscriber.git
 cd AudioTranscriber
 ```
 
@@ -74,6 +74,8 @@ venv\Scripts\activate     # Windows
 
 ```bash
 pip install -r requirements.txt
+# or, for the exact versions this was last tested with:
+pip install -r requirements.lock
 ```
 
 ### Step 4: Install System Dependencies
@@ -285,8 +287,14 @@ chmod +x run.sh
 # Real-time transcription - CLI
 ./run.sh realtime -m tiny
 
+# System audio (auto-picks a PulseAudio monitor, saves to output/ on exit)
+./run.sh system -l en
+
 # File transcription - CLI
 ./run.sh cli input/video.mp4
+
+# Tests
+./run.sh test
 ```
 
 ### File Transcription
@@ -342,8 +350,11 @@ Features:
 
 #### CLI
 ```bash
-# Default (tiny model, CUDA)
+# Default (tiny model, CUDA if it works, otherwise CPU)
 ./run.sh realtime
+
+# System audio via PulseAudio, English, save transcript
+./run.sh realtime --parec --source VirtualSink.monitor -l en -o output/live.txt
 
 # List audio devices
 ./run.sh realtime --list-devices
@@ -367,7 +378,12 @@ Features:
 | `--cpu` | Force CPU mode |
 | `-a, --auto` | Auto-detect hardware settings |
 | `-i, --interactive` | Force interactive menus |
+| `-l, --language` | Language code such as `en` (default: auto-detect) |
+| `--format` | File output: `txt`, `srt` or `vtt` (file CLI only) |
 | `-d, --device` | Audio device index (real-time only) |
+| `--max-chunk` | Longest continuous speech buffered before transcribing, seconds (real-time only, default 6) |
+| `--parec`, `--source` | Capture a PulseAudio source such as `VirtualSink.monitor` (real-time only) |
+| `-o, --output` | Save the live transcript on exit (real-time only) |
 | `--list-devices` | List audio devices (real-time only) |
 
 ---
@@ -383,7 +399,7 @@ Features:
 | `large-v2` | ⚡ | ⭐⭐⭐⭐⭐ | ~10GB | ~10s+ | High accuracy |
 | `large-v3` | ⚡ | ⭐⭐⭐⭐⭐ | ~10GB | ~10s+ | **Best accuracy** |
 
-*Latency for real-time transcription with 3-second chunks on GPU
+*Latency, speed and accuracy figures here are rough expectations, not measurements. See `EXTERNAL_BENCHMARK.md` for the plan to measure them. The VRAM figures are from the original OpenAI Whisper; faster-whisper at float16 needs less.
 
 ### Recommendations
 
@@ -402,8 +418,13 @@ AudioTranscriber/
 ├── main.py                 # CLI entry point (file transcription)
 ├── app_ui.py               # Streamlit UI (file transcription)
 ├── app_live.py             # Streamlit UI (real-time transcription)
-├── realtime_transcriber.py # Real-time transcription engine
-├── transcriber.py          # Whisper model handling
+├── realtime_transcriber.py # Real-time engine + CLI (shared by every live front end)
+├── chunker.py              # Splits a live stream into utterances at pauses
+├── audio_sources.py        # Capture backends: sounddevice, PulseAudio parec
+├── transcribe_system.py    # Linux system-audio front end
+├── windows_transcriber.py  # Windows front end (Stereo Mix style devices)
+├── transcriber.py          # Whisper model loading, file transcription, txt/srt/vtt
+├── tests/                  # pytest suite (./run.sh test)
 ├── audio_utils.py          # FFmpeg audio processing
 ├── hardware_utils.py       # Hardware detection & recommendations
 ├── requirements.txt        # Python dependencies
@@ -523,7 +544,7 @@ MIT License - feel free to use and modify.
 
 ## 🙏 Acknowledgments
 
-- [faster-whisper](https://github.com/guillaumekln/faster-whisper) - Fast Whisper implementation using CTranslate2
+- [faster-whisper](https://github.com/SYSTRAN/faster-whisper) - Fast Whisper implementation using CTranslate2
 - [OpenAI Whisper](https://github.com/openai/whisper) - Original Whisper model
 - [Streamlit](https://streamlit.io/) - Web UI framework
 - [sounddevice](https://python-sounddevice.readthedocs.io/) - Audio capture library
