@@ -1,0 +1,10 @@
+{
+ "written": "2026-09-28, after choosing on dev and before scoring any test question with the reranker gate",
+ "rule": "maximise gold-step recall (within 60 s) on dev subject to at most 1 in 8 never-discussed questions answered (<= 5 of 42)",
+ "primary": {"reader": "r4", "reranker": "BAAI/bge-reranker-v2-m3", "gate": "answer only if the best reranker logit over the project's candidate windows is >= -5.0",
+             "dev": {"step_recall_near": 0.621, "complete_traces": "4/12", "invented": "2/42"}},
+ "reference": [
+   {"reader": "r5", "gate": -5.0, "dev": {"step_recall_near": 0.448, "invented": "0/42"}},
+   {"reader": "r4", "gate": null, "dev": {"step_recall_near": 0.621, "invented": "31/42"}}
+ ]
+}

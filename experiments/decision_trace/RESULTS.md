@@ -234,3 +234,56 @@ case for the next step, a trained cross-encoder reranker as the evidence gate, w
 to separate relevant from irrelevant evidence far better. That needs a model download and was not
 done in this round. The status field is now computed in code but remains unmeasured, because the
 gold has no status labels.
+
+## Round 3: a cross-encoder reranker as the evidence gate
+
+Added later on 28 September 2026. `rerank.py` scores the 40 best fused candidate windows per
+meeting for every question with `BAAI/bge-reranker-v2-m3` (568M parameters, about 1.1 GB of GPU
+memory in half precision, 120 passages in 1.5 s on the laptop). It was checked against the model
+card's own example first (logits -8.19 and 5.27, matching). Raw logits are kept, because a sigmoid
+squashes conversational passages to about zero. The gate answers only if the best reranker score
+over the project's candidates reaches a threshold; otherwise the answer is "not discussed". Because
+the gate only decides whether to answer, it was applied to the existing r4 and r5 answers without
+rerunning the language model.
+
+### Separation
+
+| | Dev | Test |
+|---|---|---|
+| Reranker, real vs never-discussed questions (AUC) | 0.996 | 0.992 |
+| Embedding similarity, same (AUC) | 0.935 | not computed |
+
+On dev the best reranker score of every real question fell between -4.71 and -0.31, and of every
+never-discussed question between -8.96 and -4.61. As a passage picker the reranker was mixed: gold
+passages reached the top 3 more often (0.45 against 0.34) but the top 15 no more often, so the
+existing 15-passage selection was kept and the reranker is used only as the gate.
+
+### Choice on dev, then test once
+
+Same rule as round 2. On dev, r4 with the gate anywhere from -5.5 to -4.8 kept every step it had
+found (0.62) with 2 to 4 of 42 invented; -5.0 was recorded as the choice in
+`results/query/test/preregistered_rerank.json` before test was scored.
+
+| Test, qwen2.5:7b | Steps found (60 s) | Exact line | Complete traces | Lookups answered | Invented, never-discussed |
+|---|---|---|---|---|---|
+| r4, no gate | 0.70 | 0.50 | 10/21 | 11/11 | 42/48 |
+| **r4 + reranker gate -5.0 (primary)** | **0.70** | **0.50** | **10/21** | **11/11** | **2/48** |
+| r5 + reranker gate -5.0 | 0.50 | 0.14 | 5/21 | 10/11 | 1/48 |
+
+On test no real question fell below the gate (0 of 32) and 2 of 48 never-discussed questions
+passed it.
+
+### What this shows
+
+The trained reranker removes the trade-off round 2 could not escape. The same 7B reader keeps all
+of its recall, 70 percent of steps and 10 of 21 complete traces, while invented answers to
+never-discussed topics fall from 42 of 48 to 2 of 48. This matches the literature's
+recommendation that the absolute relevance score of a cross-encoder, not embedding similarity or
+the reader's own judgement, is what should decide whether there is anything to answer from.
+
+What it does not fix: within a real trace the reader still misses about 30 percent of steps and
+about two thirds of its events are not on a gold step (some real but absent from AMI's incomplete
+gold, some noise). Those are the next targets, through a claim checker, better passage selection
+and a larger reader. The gate was chosen on dev and tested once on 80 questions from four teams,
+all from the same AMI remote-control scenario, so it should be re-checked on real meetings before
+anyone relies on the threshold.
