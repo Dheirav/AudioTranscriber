@@ -287,3 +287,26 @@ gold, some noise). Those are the next targets, through a claim checker, better p
 and a larger reader. The gate was chosen on dev and tested once on 80 questions from four teams,
 all from the same AMI remote-control scenario, so it should be re-checked on real meetings before
 anyone relies on the threshold.
+
+## Run-to-run variation
+
+The reranker gate was then built into `query.py` (`--gate -5.0`): the reranker scores every
+question first and is unloaded before the reader runs, because sharing the 8 GB GPU pushed the 7B
+reader 19 percent onto the CPU and doubled its time per question. On dev, 40 of 54 questions were
+answered "not discussed" without calling the reader, and the 14 that passed took about 30 s each.
+
+Rerunning dev this way exposed something that affects every comparison above: the reader's output
+is not reproducible. With temperature 0, a fixed seed and the same passages, only 1 of the 14
+passed questions produced identical events to the earlier r4 run; the rest were similar in
+substance but worded differently, and occasionally different in content (one run says the team
+moved from a battery to the hand dynamo, the other to kinetic energy). GPU arithmetic is not
+bit-for-bit repeatable, and a small early difference changes the rest of the generation. Gate
+scores differed only in the third decimal, which changed no decision.
+
+The effect on the score is material: the same configuration found 0.62 of dev steps once and 0.69
+the second time, with invented answers at 2 of 42 both times. So differences of this size between
+reader versions in the tables above are within run-to-run noise. The large effects (15 against 3
+passages per meeting, and the gate taking invented answers from 42 to 2 of 48 on test) are far
+outside it; the smaller ones, such as r4 against r5 on recall, need several repeated runs per
+configuration before they can be trusted. Future comparisons should report the mean and spread of
+at least three runs.

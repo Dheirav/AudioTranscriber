@@ -186,6 +186,35 @@ shows ordering errors that retrieval cannot fix.
 models much worse at finding answers ([LongMemEval, ICLR 2025](https://arxiv.org/abs/2410.10813)),
 so retrieval followed by a focused read is the right shape.
 
+### What the experiments have shown so far
+
+Measured on 28 September 2026 on the AMI meeting corpus with a 7B reader on the development
+laptop (details in `experiments/decision_trace/RESULTS.md` and `LITERATURE.md`). These change the
+design above in four places.
+
+1. **An evidence gate comes before the reader, and it must be a trained cross-encoder.** Without
+   one, the reader invented an answer for 42 of 48 questions about topics never discussed, each
+   with a real but unrelated quote attached. Embedding similarity could not separate real from
+   never-discussed questions well enough, and the reader's own yes/no judgement discarded real
+   events. A cross-encoder reranker (bge-reranker-v2-m3, about 1.1 GB of GPU memory) separated them
+   almost perfectly, and with its threshold chosen on development data it cut invented answers to 2
+   of 48 on held-out questions with no loss of recall: 70 percent of steps found, 10 of 21 traces
+   complete. Step 8 above ("say when nothing was found") is therefore enforced by the gate, before
+   the reader sees anything, not by asking the reader.
+2. **Code locates quotes, it does not trust the model's line numbers.** The reader's quotes are
+   usually verbatim while its line references are often off by a line or two; finding the quote in
+   the transcript and citing where it actually is recovered most events a strict check had
+   discarded.
+3. **A third of reported events are not supported by their own evidence.** Hand-labelling 76
+   events found 25 whose statement did not follow from the cited lines, mostly "the team agreed"
+   where one person had only proposed it, plus wrong speakers and wrong details. This confirms the
+   verify step is needed. A small trained claim checker (MiniCheck) is the next thing to measure;
+   the smaller HHEM checker could not be loaded with the current software.
+4. **The reader is not reproducible run to run,** even at temperature 0 with a fixed seed, and the
+   same configuration scored 0.62 and 0.69 on the same questions. Evaluations must report the mean
+   and spread of several runs, and an audit that replays a trace cannot expect identical wording,
+   only the same cited evidence, which is one more reason citations are the unit of trust.
+
 ## 7. Retention
 
 **Promote or expire.** The durable record is the approved decision or minutes plus the transcript

@@ -445,11 +445,14 @@ def main():
     ap.add_argument("--model", default="qwen2.5:7b")
     ap.add_argument("--num-ctx", type=int, default=8192)
     ap.add_argument("--reader", choices=["r4", "r5"], default=READER_VERSION)
+    ap.add_argument("--gate", type=float, default=None,
+                    help="answer only if the best reranker score reaches this (chosen on dev: -5.0)")
     args = ap.parse_args()
     READER_VERSION = args.reader
     run.MODEL, run.NUM_CTX = args.model, args.num_ctx
 
-    tag = f"{args.model.replace(':', '_')}.{READER_VERSION}"
+    tag = f"{args.model.replace(':', '_')}.{READER_VERSION}" + (f".gate{args.gate}" if args.gate is not None else "")
+    gate_scores = {}
     out_dir = HERE / "results" / "query" / args.split
     (out_dir / "traces").mkdir(parents=True, exist_ok=True)
     cache_dir = HERE / "results" / "query" / "index"
@@ -467,13 +470,40 @@ def main():
 
     results = {}
     cached = lambda tid: out_dir / "traces" / f"{tid}.{tag}.json"
+    if args.gate is not None:
+        # Score every question with the reranker first, then free the GPU before the language
+        # model runs: sharing the 8 GB card pushed the 7B model partly onto the CPU and doubled
+        # the time per question.
+        import torch
+        import rerank  # imported here because rerank imports this module
+        reranker = rerank.Reranker()
+        for tid, series, kind, question, _ in todo:
+            if cached(tid).exists():
+                continue
+            cands = rerank.fused_candidates(indexes[series], question)
+            texts = [indexes[series].windows[i]["text"] for ids in cands.values() for i in ids]
+            gate_scores[tid] = round(max(reranker.score(question, texts)), 4)
+        del reranker
+        torch.cuda.empty_cache()
+        # Ollama keeps a model loaded with whatever CPU/GPU split it got at load time, so unload it
+        # now; the first question then reloads it with the reranker's memory already free.
+        body = json.dumps({"model": run.MODEL, "keep_alive": 0}).encode()
+        urllib.request.urlopen(urllib.request.Request(f"{OLLAMA}/api/generate", body,
+                                                      {"Content-Type": "application/json"}), timeout=60).read()
     progress.begin("trace", done=sum(cached(t[0]).exists() for t in todo))
     for tid, series, kind, question, _ in todo:
         if cached(tid).exists():
             results[tid] = json.loads(cached(tid).read_text())
             continue
         t0 = time.time()
-        r = (trace_r5 if READER_VERSION == "r5" else trace)(indexes[series], question)
+        # Evidence gate: a cross-encoder decides whether anything in the project is about the
+        # question before the language model sees a single passage.
+        gate_score = gate_scores.get(tid)
+        if gate_score is not None and gate_score < args.gate:
+            r = {"events": [], "dropped": 0, "retrieved_acts": [], "not_found": True, "gated": True}
+        else:
+            r = (trace_r5 if READER_VERSION == "r5" else trace)(indexes[series], question)
+        r["gate_score"] = gate_score
         r.update(question=question, series=series, seconds=round(time.time() - t0, 1))
         cached(tid).write_text(json.dumps(r, indent=1))
         results[tid] = r

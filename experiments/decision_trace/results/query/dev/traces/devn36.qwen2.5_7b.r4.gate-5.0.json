@@ -1,0 +1,11 @@
+{
+ "events": [],
+ "dropped": 0,
+ "retrieved_acts": [],
+ "not_found": true,
+ "gated": true,
+ "gate_score": -8.9609,
+ "question": "How were parental controls decided?",
+ "series": "TS3006",
+ "seconds": 0.0
+}
