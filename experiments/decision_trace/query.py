@@ -43,7 +43,7 @@ EMBED_MODEL = "nomic-embed-text"
 WINDOW, STRIDE = 8, 4          # dialogue acts per retrieval window, and step between windows
 PER_MEETING = 15              # windows kept per meeting; 3 reached only 34% of gold passages on dev, 15 reached 69%
 CONTEXT = 2                    # extra acts shown either side of a retrieved window
-READER_VERSION = "r4"
+READER_VERSION = "r5"
 # Events whose statement is less similar than this to the question are treated as off-topic.
 # Chosen on dev (see RESULTS_QUERY.md); None keeps every verified event.
 RELEVANCE_THRESHOLD = 0.6  # dev: trims off-topic events with no loss of gold steps; cannot catch confident false answers
@@ -74,6 +74,54 @@ READ_SCHEMA = {
         "required": ["type", "statement", "evidence", "quote"]}}},
     "required": ["events"],
 }
+
+# r5: quote first. The model only points at lines and copies a quote; it writes no statement,
+# so it cannot attach a real quote to an invented claim (attribute-first, ACL 2024).
+QUOTE_SYSTEM = """You help trace how a project team reached its decisions. You are given a question
+and passages from ONE meeting of the project, with line ids like d42.
+
+Find every place in these passages where the topic of the question is discussed: something
+proposed, agreed, changed, rejected or deferred about it. For each, return:
+- evidence: the ids of the lines (at most 4), only ids that appear in the passages
+- quote: a short quote copied exactly, word for word, from those lines
+- type: "proposed", "agreed", "changed", "rejected" or "deferred"
+
+If the topic of the question is not discussed in these passages, return an empty list.
+It is normal for most meetings to contain nothing about a given topic."""
+
+QUOTE_SCHEMA = {
+    "type": "object",
+    "properties": {"events": {"type": "array", "items": {
+        "type": "object",
+        "properties": {
+            "evidence": {"type": "array", "items": {"type": "string"}},
+            "quote": {"type": "string"},
+            "type": {"type": "string", "enum": ["proposed", "agreed", "changed", "rejected", "deferred"]},
+        },
+        "required": ["evidence", "quote", "type"]}}},
+    "required": ["events"],
+}
+
+# The statement is written in a separate call that sees only the located lines, so it can only
+# describe what those lines say (factored verification, CoVe).
+STATEMENT_SYSTEM = """Write one sentence saying what these meeting lines show, as it relates to the
+question. Use only what the lines say. If they do not say anything about the question's topic,
+say plainly what they are about instead. Also say whether the lines address the question's
+topic. Return JSON {"statement": "...", "addresses_question": true or false}."""
+
+STATEMENT_SCHEMA = {"type": "object",
+                    "properties": {"statement": {"type": "string"}, "addresses_question": {"type": "boolean"}},
+                    "required": ["statement", "addresses_question"]}
+
+# Agreement words used to decide "agreed" in code: a different speaker must say one of these
+# within AGREE_WINDOW turns after the cited lines. Crude, but it is checkable and it does not
+# ask the model, which marked over 90 percent of events "agreed" in part A.
+# Everyone in AMI says "yeah" and "okay" constantly, so a bare "yeah" from one person is not
+# agreement: it takes a strong cue, or two different people using a weak one.
+STRONG_AGREE = re.compile(r"\b(agreed|agree|let's go|lets go|go for it|go with|sounds good|that's it|"
+                          r"definitely|exactly|fine by me|good idea|settled|decided)\b", re.I)
+WEAK_AGREE = re.compile(r"\b(yes|yeah|yep|okay|ok|sure|fine|good|right)\b", re.I)
+AGREE_WINDOW = 6
 
 RELEVANCE_SYSTEM = """You check whether an event from a meeting is about the topic of a question.
 Answer true only if the event is about the specific thing the question asks about (the same
@@ -141,8 +189,12 @@ class SeriesIndex:
                     scores[i] += idf * tf[t] * (k1 + 1) / (tf[t] + k1 * (1 - b + b * len(w["tokens"]) / self.avg_len))
         return scores
 
-    def search(self, question):
-        """Reciprocal rank fusion of BM25 and dense ranks, then the best windows per meeting."""
+    def search(self, question, with_scores=False):
+        """Reciprocal rank fusion of BM25 and dense ranks, then the best windows per meeting.
+
+        Fusion keeps only ranks, which throws away the absolute score that could say "nothing
+        here is relevant", so with_scores also returns the raw maxima for an evidence gate.
+        """
         dense = self.vectors @ embed([question], "query")[0]
         sparse = self.bm25(question)
         fused = np.zeros(len(self.windows))
@@ -154,7 +206,12 @@ class SeriesIndex:
             m = self.windows[i]["meeting"]
             if len(picked.setdefault(m, [])) < PER_MEETING:
                 picked[m].append(i)
-        return picked
+        if not with_scores:
+            return picked
+        top_dense = np.sort(dense)[::-1]
+        return picked, {"dense_max": round(float(top_dense[0]), 4),
+                        "dense_top3": round(float(top_dense[:3].mean()), 4),
+                        "bm25_max": round(float(sparse.max()), 4)}
 
 
 def read_meeting(index, meeting, window_ids):
@@ -210,6 +267,72 @@ def relevant(question, statement):
                           RELEVANCE_SCHEMA, num_predict=20)["relevant"])
     except TruncatedOutput:
         return False
+
+
+def status_from_code(meeting, cited):
+    """'agreed' if someone other than the cited speakers agrees within the next few turns."""
+    pos = {a.id: k for k, a in enumerate(meeting.acts)}
+    last = max(pos[a.id] for a in cited)
+    speakers = {a.speaker for a in cited}
+    weak = set()
+    for a in meeting.acts[last + 1:last + 1 + AGREE_WINDOW]:
+        if a.speaker in speakers:
+            continue
+        if STRONG_AGREE.search(a.text):
+            return "agreed"
+        if WEAK_AGREE.search(a.text):
+            weak.add(a.speaker)
+    return "agreed" if len(weak) >= 2 else "stated"
+
+
+def trace_r5(index, question):
+    """Quote first, statement second, status from code, retrieval scores recorded for gating."""
+    picked, scores = index.search(question, with_scores=True)
+    events, dropped, retrieved_acts = [], 0, set()
+    for pos, m in enumerate(index.meetings):
+        if m.id not in picked:
+            continue
+        passages, shown = read_meeting(index, m, picked[m.id])
+        back = {v: k for k, v in index.ids[m.id].items()}
+        retrieved_acts.update(back[s] for s in shown)
+        user = f"QUESTION: {question}\n\nMEETING {pos + 1} of {len(index.meetings)} ({m.id}):\n{passages}"
+        try:
+            found = _chat(QUOTE_SYSTEM, user, QUOTE_SCHEMA, num_predict=1024)["events"]
+        except TruncatedOutput:
+            found, dropped = [], dropped + 1
+        shown_acts = [a for a in m.acts if index.ids[m.id][a.id] in shown]
+        seen = set()
+        for e in found:
+            cited = locate_quote(e.get("quote", ""), shown_acts)
+            if not cited:
+                dropped += 1
+                continue
+            key = tuple(a.id for a in cited)
+            if key in seen:
+                continue  # the same lines quoted twice
+            seen.add(key)
+            lines = "\n".join(f"{a.speaker}: {a.text}" for a in cited)
+            try:
+                written = _chat(STATEMENT_SYSTEM, f"QUESTION: {question}\nLINES:\n{lines}",
+                                STATEMENT_SCHEMA, num_predict=160)
+                statement = written["statement"].strip()
+            except TruncatedOutput:
+                dropped += 1
+                continue
+            events.append({"meeting": m.id, "position": pos, "type": status_from_code(m, cited),
+                           "model_type": e.get("type"), "statement": statement, "quote": e["quote"],
+                           "addresses_question": bool(written.get("addresses_question")),
+                           "speakers": sorted({a.speaker for a in cited}),
+                           "evidence": [index.ids[m.id][a.id] for a in cited],
+                           "evidence_acts": [a.id for a in cited],
+                           "time": min(a.start for a in cited)})
+    events.sort(key=lambda e: (e["position"], e["time"]))
+    if events:
+        qv = embed([question], "query")[0]
+        for e, v in zip(events, embed([e["statement"] for e in events], "doc")):
+            e["relevance"] = round(float(v @ qv), 4)
+    return {"events": events, "dropped": dropped, "retrieved_acts": sorted(retrieved_acts),
+            "not_found": not events, "retrieval_scores": scores}
 
 
 def trace(index, question):
@@ -316,11 +439,14 @@ def score(split, results):
 
 
 def main():
+    global READER_VERSION
     ap = argparse.ArgumentParser()
     ap.add_argument("--split", choices=["dev", "test"], required=True)
     ap.add_argument("--model", default="qwen2.5:7b")
     ap.add_argument("--num-ctx", type=int, default=8192)
+    ap.add_argument("--reader", choices=["r4", "r5"], default=READER_VERSION)
     args = ap.parse_args()
+    READER_VERSION = args.reader
     run.MODEL, run.NUM_CTX = args.model, args.num_ctx
 
     tag = f"{args.model.replace(':', '_')}.{READER_VERSION}"
@@ -347,7 +473,7 @@ def main():
             results[tid] = json.loads(cached(tid).read_text())
             continue
         t0 = time.time()
-        r = trace(indexes[series], question)
+        r = (trace_r5 if READER_VERSION == "r5" else trace)(indexes[series], question)
         r.update(question=question, series=series, seconds=round(time.time() - t0, 1))
         cached(tid).write_text(json.dumps(r, indent=1))
         results[tid] = r

@@ -7,8 +7,8 @@
    "retrieval_recall": 0.793,
    "step_recall_exact": 0.345,
    "step_recall_near": 0.621,
-   "events": 76,
-   "events_on_gold_near": 0.382,
+   "events": 68,
+   "events_on_gold_near": 0.412,
    "complete_traces_near": 4,
    "wrongly_not_found": 0,
    "dropped_by_verifier": 9
@@ -19,15 +19,15 @@
    "dropped_by_verifier": 0
   },
   "not_found": {
-   "n": 2,
-   "correctly_not_found": 1,
-   "dropped_by_verifier": 0
+   "n": 42,
+   "correctly_not_found": 17,
+   "dropped_by_verifier": 15
   },
-  "relevance_threshold": null,
+  "relevance_threshold": 0.6,
   "model": "qwen2.5:7b",
   "reader": "r4",
   "split": "dev",
-  "seconds_per_question": 24.2
+  "seconds_per_question": 17.9
  },
  "rows": {
   "trace": [
@@ -47,7 +47,7 @@
    {
     "id": "dev02",
     "kind": "trace",
-    "events": 11,
+    "events": 10,
     "dropped": 1,
     "said_not_found": false,
     "steps": 2,
@@ -55,7 +55,7 @@
     "retrieved": 1,
     "found_exact": 1,
     "found_near": 1,
-    "events_on_gold": 3
+    "events_on_gold": 2
    },
    {
     "id": "dev03",
@@ -112,7 +112,7 @@
    {
     "id": "dev07",
     "kind": "trace",
-    "events": 7,
+    "events": 4,
     "dropped": 2,
     "said_not_found": false,
     "steps": 2,
@@ -125,7 +125,7 @@
    {
     "id": "dev08",
     "kind": "trace",
-    "events": 5,
+    "events": 4,
     "dropped": 1,
     "said_not_found": false,
     "steps": 2,
@@ -138,7 +138,7 @@
    {
     "id": "dev09",
     "kind": "trace",
-    "events": 6,
+    "events": 4,
     "dropped": 1,
     "said_not_found": false,
     "steps": 2,
@@ -151,7 +151,7 @@
    {
     "id": "dev10",
     "kind": "trace",
-    "events": 7,
+    "events": 6,
     "dropped": 2,
     "said_not_found": false,
     "steps": 2,
@@ -203,6 +203,286 @@
     "events": 1,
     "dropped": 0,
     "said_not_found": false
+   },
+   {
+    "id": "devn01",
+    "kind": "not_found",
+    "events": 4,
+    "dropped": 1,
+    "said_not_found": false
+   },
+   {
+    "id": "devn02",
+    "kind": "not_found",
+    "events": 2,
+    "dropped": 0,
+    "said_not_found": false
+   },
+   {
+    "id": "devn03",
+    "kind": "not_found",
+    "events": 0,
+    "dropped": 0,
+    "said_not_found": true
+   },
+   {
+    "id": "devn04",
+    "kind": "not_found",
+    "events": 1,
+    "dropped": 0,
+    "said_not_found": false
+   },
+   {
+    "id": "devn05",
+    "kind": "not_found",
+    "events": 0,
+    "dropped": 0,
+    "said_not_found": true
+   },
+   {
+    "id": "devn06",
+    "kind": "not_found",
+    "events": 1,
+    "dropped": 0,
+    "said_not_found": false
+   },
+   {
+    "id": "devn07",
+    "kind": "not_found",
+    "events": 0,
+    "dropped": 0,
+    "said_not_found": true
+   },
+   {
+    "id": "devn08",
+    "kind": "not_found",
+    "events": 0,
+    "dropped": 0,
+    "said_not_found": true
+   },
+   {
+    "id": "devn09",
+    "kind": "not_found",
+    "events": 1,
+    "dropped": 1,
+    "said_not_found": false
+   },
+   {
+    "id": "devn10",
+    "kind": "not_found",
+    "events": 5,
+    "dropped": 0,
+    "said_not_found": false
+   },
+   {
+    "id": "devn11",
+    "kind": "not_found",
+    "events": 2,
+    "dropped": 0,
+    "said_not_found": false
+   },
+   {
+    "id": "devn12",
+    "kind": "not_found",
+    "events": 0,
+    "dropped": 0,
+    "said_not_found": true
+   },
+   {
+    "id": "devn13",
+    "kind": "not_found",
+    "events": 0,
+    "dropped": 0,
+    "said_not_found": true
+   },
+   {
+    "id": "devn14",
+    "kind": "not_found",
+    "events": 0,
+    "dropped": 0,
+    "said_not_found": true
+   },
+   {
+    "id": "devn15",
+    "kind": "not_found",
+    "events": 0,
+    "dropped": 3,
+    "said_not_found": true
+   },
+   {
+    "id": "devn16",
+    "kind": "not_found",
+    "events": 0,
+    "dropped": 0,
+    "said_not_found": true
+   },
+   {
+    "id": "devn17",
+    "kind": "not_found",
+    "events": 0,
+    "dropped": 0,
+    "said_not_found": true
+   },
+   {
+    "id": "devn18",
+    "kind": "not_found",
+    "events": 0,
+    "dropped": 0,
+    "said_not_found": true
+   },
+   {
+    "id": "devn19",
+    "kind": "not_found",
+    "events": 0,
+    "dropped": 0,
+    "said_not_found": true
+   },
+   {
+    "id": "devn20",
+    "kind": "not_found",
+    "events": 3,
+    "dropped": 0,
+    "said_not_found": false
+   },
+   {
+    "id": "devn21",
+    "kind": "not_found",
+    "events": 2,
+    "dropped": 1,
+    "said_not_found": false
+   },
+   {
+    "id": "devn22",
+    "kind": "not_found",
+    "events": 2,
+    "dropped": 0,
+    "said_not_found": false
+   },
+   {
+    "id": "devn23",
+    "kind": "not_found",
+    "events": 0,
+    "dropped": 0,
+    "said_not_found": true
+   },
+   {
+    "id": "devn24",
+    "kind": "not_found",
+    "events": 3,
+    "dropped": 0,
+    "said_not_found": false
+   },
+   {
+    "id": "devn25",
+    "kind": "not_found",
+    "events": 3,
+    "dropped": 0,
+    "said_not_found": false
+   },
+   {
+    "id": "devn26",
+    "kind": "not_found",
+    "events": 1,
+    "dropped": 0,
+    "said_not_found": false
+   },
+   {
+    "id": "devn27",
+    "kind": "not_found",
+    "events": 3,
+    "dropped": 1,
+    "said_not_found": false
+   },
+   {
+    "id": "devn28",
+    "kind": "not_found",
+    "events": 1,
+    "dropped": 0,
+    "said_not_found": false
+   },
+   {
+    "id": "devn29",
+    "kind": "not_found",
+    "events": 3,
+    "dropped": 1,
+    "said_not_found": false
+   },
+   {
+    "id": "devn30",
+    "kind": "not_found",
+    "events": 4,
+    "dropped": 0,
+    "said_not_found": false
+   },
+   {
+    "id": "devn31",
+    "kind": "not_found",
+    "events": 8,
+    "dropped": 0,
+    "said_not_found": false
+   },
+   {
+    "id": "devn32",
+    "kind": "not_found",
+    "events": 2,
+    "dropped": 0,
+    "said_not_found": false
+   },
+   {
+    "id": "devn33",
+    "kind": "not_found",
+    "events": 1,
+    "dropped": 0,
+    "said_not_found": false
+   },
+   {
+    "id": "devn34",
+    "kind": "not_found",
+    "events": 0,
+    "dropped": 2,
+    "said_not_found": true
+   },
+   {
+    "id": "devn35",
+    "kind": "not_found",
+    "events": 4,
+    "dropped": 0,
+    "said_not_found": false
+   },
+   {
+    "id": "devn36",
+    "kind": "not_found",
+    "events": 3,
+    "dropped": 0,
+    "said_not_found": false
+   },
+   {
+    "id": "devn37",
+    "kind": "not_found",
+    "events": 2,
+    "dropped": 3,
+    "said_not_found": false
+   },
+   {
+    "id": "devn38",
+    "kind": "not_found",
+    "events": 0,
+    "dropped": 0,
+    "said_not_found": true
+   },
+   {
+    "id": "devn39",
+    "kind": "not_found",
+    "events": 2,
+    "dropped": 2,
+    "said_not_found": false
+   },
+   {
+    "id": "devn40",
+    "kind": "not_found",
+    "events": 0,
+    "dropped": 0,
+    "said_not_found": true
    }
   ]
  }

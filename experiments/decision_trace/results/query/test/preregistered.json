@@ -1,0 +1,10 @@
+{
+ "written": "2026-09-28, before any r5 test run or any test run on the new negatives",
+ "rule": "maximise gold-step recall (within 60 s) on dev subject to at most 1 in 8 never-discussed questions answered (<= 5 of 42)",
+ "primary": {"reader": "r5", "gate_dense_max": 0.70, "relevance_threshold": null, "addresses_question_filter": false,
+             "dev": {"step_recall_near": 0.276, "complete_traces": "1/12", "invented": "1/42"}},
+ "reference": [
+   {"reader": "r4", "relevance_threshold": null, "dev": {"step_recall_near": 0.621, "invented": "31/42"}},
+   {"reader": "r5", "gate_dense_max": null, "dev": {"step_recall_near": 0.448, "invented": "17/42"}}
+ ]
+}

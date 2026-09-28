@@ -120,3 +120,59 @@ TRACES = {
         ("t40", "TS3007", "not_found", "How was Braille labelling of the buttons decided?", []),
     ],
 }
+
+
+# Extra never-discussed questions, added 2026-09-28 so abstention can actually be measured
+# (8 test and 2 dev questions cannot show a difference). Each topic has zero matches for its
+# pattern across all four meetings of that series; the counts are recorded in
+# results/query/negative_topic_counts.json. Near-topic subjects come first in the preference
+# order, because distractor research finds related-but-absent topics the hardest to reject.
+# Cross-series questions were not used: every AMI team designs the same remote, so a topic from
+# one team is usually discussed by the others too.
+_NEGATIVE_QUESTIONS = {
+    "touchscreen": "How did the team decide on the touchscreen?",
+    "backlight": "How was the backlit keypad decided?",
+    "wood": "How was the wooden casing decided?",
+    "microphone": "Where was it decided to place the microphone?",
+    "usb": "How was USB charging decided?",
+    "vibration": "How was the vibration alert decided?",
+    "keyring": "How was the keyring attachment decided?",
+    "lanyard": "How was the wrist strap decided?",
+    "leather": "How was the leather casing decided?",
+    "games": "What games were decided for the remote?",
+    "parental": "How were parental controls decided?",
+    "subtitles": "What was decided about the subtitles button?",
+    "sleep_timer": "How was the sleep timer decided?",
+    "smartphone_app": "How was the companion smartphone app decided?",
+    "glow_dark": "How was the glow-in-the-dark finish decided?",
+    "fingerprint": "How was the fingerprint sensor decided?",
+    "radio_freq": "How was the radio-frequency signal decided?",
+    "gps": "How was GPS tracking decided?",
+    "wifi": "How was Wi-Fi connectivity decided?",
+    "bluetooth": "How was Bluetooth support decided?",
+    "warranty": "What warranty period was decided?",
+    "braille": "How was Braille labelling of the buttons decided?",
+    "recycling": "How was recycling of the remote decided?",
+    "accessibility_elderly": "How were features for elderly users decided?",
+    "left_handed": "How was the left-handed version decided?",
+}
+_ALREADY = {"ES2011": {"warranty"}, "TS3006": {"bluetooth"}, "ES2004": {"warranty", "bluetooth"},
+            "IS1009": {"gps", "bluetooth"}, "TS3003": {"recycling", "games"},
+            "TS3007": {"warranty", "braille"}}
+
+
+def _extra_negatives(split, series_list, prefix):
+    import json
+    from pathlib import Path
+    counts = json.loads((Path(__file__).parent / "results/query/negative_topic_counts.json").read_text())["counts"]
+    out, n = [], 0
+    for s in series_list:
+        picked = [t for t in _NEGATIVE_QUESTIONS if counts[s].get(t) == 0 and t not in _ALREADY.get(s, set())][:10]
+        for t in picked:
+            n += 1
+            out.append((f"{prefix}n{n:02d}", s, "not_found", _NEGATIVE_QUESTIONS[t], []))
+    return out
+
+
+TRACES["dev"] += _extra_negatives("dev", ["ES2011", "IS1008", "TS3004", "TS3006"], "dev")
+TRACES["test"] += _extra_negatives("test", ["ES2004", "IS1009", "TS3003", "TS3007"], "t")

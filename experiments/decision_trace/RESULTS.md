@@ -176,3 +176,61 @@ answer look cited. `LITERATURE.md` reviews how this is handled elsewhere; the sh
 it is mostly fixed by pipeline design (an evidence gate, fewer reranked passages, quote-first
 generation, a trained claim checker) rather than by model size. Eight never-discussed questions are
 too few to measure a difference, so the next dev round needs many more.
+
+## Round 2: more never-discussed questions, quote-first reading, a search-score gate
+
+Added later on 28 September 2026. Eight never-discussed test questions could not measure
+abstention, so 80 more were added (10 per team), each with zero keyword matches across all four of
+that team's meetings (`results/query/negative_topic_counts.json`). Dev now has 42 and test 48.
+Asking one team's questions of another team was rejected as a shortcut, because every AMI team
+designs the same remote and discusses the same topics.
+
+Reader r5 (from `LITERATURE.md`): the model returns only line ids, a verbatim quote and a rough
+type; code locates the quote; a separate call writes the statement seeing only those lines; status
+("agreed" or "stated") and speakers come from code; the best search scores are recorded so an
+evidence gate can be set on dev.
+
+### Dev, choosing the configuration
+
+The rule, fixed before looking: maximise steps found while inventing at most 1 answer in 8
+never-discussed questions (5 of 42).
+
+| Dev, qwen2.5:7b | Steps found (60 s) | Complete traces | Invented, never-discussed |
+|---|---|---|---|
+| r4, no filter | 0.62 | 4/12 | 31/42 |
+| r5, no filter | 0.45 | 2/12 | 17/42 |
+| r5, writer's "addresses the question" flag | 0.07 | 0/12 | 1/42 |
+| **r5, search-score gate 0.70** | 0.28 | 1/12 | 1/42 |
+
+The writer's own flag rejected nearly everything, the same 7B self-judging failure seen twice
+before. The gate on the best dense-search score was the only setting that met the rule, and it
+cost most of the recall, because the best scores of real and never-discussed questions overlap
+(medians 0.74 and 0.64, but never-discussed questions reach 0.75).
+
+### Test, run once with configurations recorded in advance
+
+`results/query/test/preregistered.json` was written before these runs.
+
+| Test, qwen2.5:7b | Steps found (60 s) | Exact line | Complete traces | Lookups answered | Invented, never-discussed |
+|---|---|---|---|---|---|
+| r4, no filter | 0.70 | 0.50 | 10/21 | 11/11 | 42/48 |
+| r5, no filter | 0.50 | 0.14 | 5/21 | 10/11 | 34/48 |
+| **r5, gate 0.70 (primary)** | 0.36 | 0.10 | 4/21 | 9/11 | 4/48 |
+
+### What this shows
+
+With enough never-discussed questions to measure it, the earlier reader invents an answer for 88
+percent of topics that were never discussed, far worse than the 6 of 8 the small sample suggested.
+Quote-first reading lowers that to 71 percent but also finds fewer real steps and lands on the
+exact line much less often, which suggests the relocated quotes are shorter spans that miss the
+gold lines. The search-score gate brings invented answers down to 8 percent, which meets the rule,
+but only by also refusing most real questions: about a third of steps are found and 4 of 21 traces
+are complete.
+
+So with a 7B model and plain embedding scores there is no setting that is both safe and useful:
+the configuration that rarely invents answers misses two thirds of what happened. This is the
+trade-off the literature predicts when relevance is judged by embedding similarity, and it is the
+case for the next step, a trained cross-encoder reranker as the evidence gate, which is reported
+to separate relevant from irrelevant evidence far better. That needs a model download and was not
+done in this round. The status field is now computed in code but remains unmeasured, because the
+gold has no status labels.
