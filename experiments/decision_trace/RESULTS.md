@@ -310,3 +310,37 @@ passages per meeting, and the gate taking invented answers from 42 to 2 of 48 on
 outside it; the smaller ones, such as r4 against r5 on recall, need several repeated runs per
 configuration before they can be trusted. Future comparisons should report the mean and spread of
 at least three runs.
+
+## Checking whether events are supported: MiniCheck
+
+To measure a claim checker, 76 dev events from the r4 reader were hand-labelled for support only:
+does the statement follow from the cited lines plus three turns either side, which is exactly what
+the checker sees (`support_labels.dev.json`, labelled by Claude, not a human). 51 were supported and
+25 were not; the unsupported ones were mostly "the team agreed" where one person had only proposed
+it, plus wrong speakers and wrong details.
+
+`checker.py` runs MiniCheck-Flan-T5-Large with the input format and scoring taken from MiniCheck's
+own inference code. It passed a sanity check (0.946 for a supported claim, 0.005 and 0.007 for two
+unsupported ones) and scored the 76 events in 2 s using 1.46 GB of GPU memory. Loading it peaked at
+4.0 GB of RAM, more than expected, because its weights ship only in the older PyTorch format. The
+smaller HHEM checker could not be tested: its custom model code does not load with transformers 5.
+
+| MiniCheck threshold | Supported events kept | Unsupported events dropped | Balanced accuracy |
+|---|---|---|---|
+| 0.1 | 0.49 | 0.76 | 0.63 |
+| 0.3 | 0.39 | 0.88 | 0.64 |
+| 0.5 | 0.35 | 0.88 | 0.62 |
+
+AUC 0.68. That is well below the roughly 77 percent balanced accuracy reported for this checker on
+meeting summaries, and it is too strict to use as a filter here: to remove most unsupported events
+it also throws away about 60 percent of the supported ones. The likely reasons are that our
+evidence is disfluent speech split into short turns ("yeah", "uh", half sentences) rather than
+written text, and that agreement is spread across speakers, which the literature on dialogue
+consistency (TofuEval) says makes these checkers raise false alarms. The labels are one annotator's
+and only 76 events, so the numbers are indicative.
+
+At this accuracy the checker is better used as a flag than a filter: show a "low support" marker on
+an event for the person reviewing the trace, rather than deleting it. Ways to make it a usable
+filter, not tried yet: giving it more surrounding turns, cleaning disfluencies before checking,
+checking the claim against the lines that actually contain agreement, or a larger checker
+(Bespoke-MiniCheck-7B, whose licence is non-commercial).

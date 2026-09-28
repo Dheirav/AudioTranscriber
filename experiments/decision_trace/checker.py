@@ -24,7 +24,8 @@ class Checker:
         self.device = device if torch.cuda.is_available() else "cpu"
         self.tok = AutoTokenizer.from_pretrained(MODEL)
         dtype = torch.bfloat16 if self.device == "cuda" else torch.float32
-        self.model = AutoModelForSeq2SeqLM.from_pretrained(MODEL, dtype=dtype).to(self.device).eval()
+        # device_map loads the weights straight onto the GPU, which keeps peak RAM low.
+        self.model = AutoModelForSeq2SeqLM.from_pretrained(MODEL, dtype=dtype, device_map=self.device).eval()
 
     @torch.no_grad()
     def support(self, pairs, batch=8):
