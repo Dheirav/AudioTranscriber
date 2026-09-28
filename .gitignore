@@ -54,3 +54,10 @@ Thumbs.db
 # CUDA installers (large files)
 *.run
 cuda-keyring*.deb
+
+# Benchmark data (re-downloadable) and in-progress state
+benchmarks/data/
+benchmarks/results/progress.json
+benchmarks/results/*.tmp
+# Per-utterance benchmark output is large (about 480 KB per run); summary.json is kept
+benchmarks/results/*.jsonl

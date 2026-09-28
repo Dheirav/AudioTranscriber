@@ -390,16 +390,26 @@ Features:
 
 ## 🧠 Model Comparison
 
-| Model | Speed | Accuracy | VRAM | Latency* | Best For |
-|-------|-------|----------|------|----------|----------|
-| `tiny` | ⚡⚡⚡⚡⚡ | ⭐ | ~1GB | ~1-2s | Real-time, testing |
-| `base` | ⚡⚡⚡⚡ | ⭐⭐ | ~1GB | ~2-3s | Real-time, fast drafts |
-| `small` | ⚡⚡⚡ | ⭐⭐⭐ | ~2GB | ~3-5s | **Balanced (default)** |
-| `medium` | ⚡⚡ | ⭐⭐⭐⭐ | ~5GB | ~5-8s | Good quality |
-| `large-v2` | ⚡ | ⭐⭐⭐⭐⭐ | ~10GB | ~10s+ | High accuracy |
-| `large-v3` | ⚡ | ⭐⭐⭐⭐⭐ | ~10GB | ~10s+ | **Best accuracy** |
+Measured on LibriSpeech `test-clean` (2,620 utterances, 5.4 hours) through this repo's own
+file pipeline, on an RTX 4060 Laptop GPU at float16, beam size 5, language `en`. Full method
+and caveats: [`benchmarks/RESULTS.md`](benchmarks/RESULTS.md).
 
-*Latency, speed and accuracy figures here are rough expectations, not measurements. See `EXTERNAL_BENCHMARK.md` for the plan to measure them. The VRAM figures are from the original OpenAI Whisper; faster-whisper at float16 needs less.
+| Model | WER | Speed* | Peak VRAM | Best For |
+|-------|-----|--------|-----------|----------|
+| `tiny` | 6.6% | 20x real time | ~0.4 to 0.6 GB | Real-time, testing |
+| `base` | 4.7% | 17x | ~0.4 to 0.5 GB | Real-time, fast drafts |
+| `small` | 3.1% | 15x | ~0.8 to 1.1 GB | **Balanced (default)** |
+| `medium` | 2.6% | 10x | ~2.2 to 2.6 GB | Good quality |
+| `large-v2` | not measured | | | |
+| `large-v3` | 2.4% | 7x | ~5.1 GB | **Best accuracy** |
+
+Real-time path (pause-based chunking, greedy decoding): `tiny` 10.5% WER, `base` 7.3% WER.
+
+*Speed is for 2,620 short clips transcribed one after another, where a fixed cost of about
+0.2 s per clip dominates. Long files will run faster than this.
+
+WER uses Whisper's `EnglishTextNormalizer` on both reference and hypothesis, with
+faster-whisper 1.2.1 and CTranslate2 4.6.2.
 
 ### Recommendations
 

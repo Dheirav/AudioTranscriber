@@ -32,6 +32,7 @@ if [ $# -eq 0 ]; then
     echo "  system    - Transcribe system audio (PulseAudio monitor, auto-detected)"
     echo "  cli       - File transcription CLI"
     echo "  test      - Run the test suite"
+    echo "  bench     - LibriSpeech WER benchmark (watch: ./tools/bench_progress.sh --watch)"
     echo ""
     echo "Examples:"
     echo "  ./run.sh ui"
@@ -64,6 +65,10 @@ case "$1" in
     cli)
         shift
         "$PY" main.py "$@"
+        ;;
+    bench)
+        shift
+        "$PY" benchmarks/librispeech.py "$@"
         ;;
     test)
         shift

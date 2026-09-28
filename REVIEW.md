@@ -15,9 +15,14 @@ also checked end to end through parec on a temporary null sink.
 
 **Not done:**
 
-- The LibriSpeech benchmark (step 5), including the with/without `loudnorm` comparison in
-  2.4. It is a 346 MB download and a long run.
-- 2.6 VRAM thresholds. These need peak VRAM measured per model rather than another guess.
+- Step 5 is now done: see `benchmarks/RESULTS.md`. `loudnorm` made no measurable difference on
+  LibriSpeech, but that data is already well levelled, so 2.4 is not settled for quiet or
+  uneven recordings. Peak VRAM is now measured (large-v3 about 5.1 GB), so the 2.6 thresholds
+  can be corrected; that change has not been made yet.
+- Running an entry point with `venv/bin/python` directly aborts on cuDNN on this machine,
+  because only `run.sh` sets `LD_LIBRARY_PATH`. The CPU fallback in `load_model` cannot catch
+  it, since the abort happens at the first inference inside the native library. Preloading
+  the pip cuDNN/cuBLAS libraries in `transcriber.py` would fix it; not done.
 - True WASAPI loopback (2.2) and the silent overwrite of existing transcripts (1.6).
 - Latency of the new real-time engine is unmeasured. Text now arrives when the speaker
   pauses, or after `--max-chunk` (6 s by default) of unbroken speech. That can be later than
