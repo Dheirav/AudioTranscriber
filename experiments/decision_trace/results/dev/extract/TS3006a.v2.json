@@ -1,0 +1,113 @@
+{
+ "meeting": "TS3006a",
+ "decisions": [
+  {
+   "statement": "The product will be a remote control.",
+   "status": "proposed",
+   "evidence": [
+    "d316",
+    "d489"
+   ],
+   "id": "TS3006a.1",
+   "evidence_acts": [
+    "TS3006a.A.dialog-act.vkaraisk.135",
+    "TS3006a.A.dialog-act.vkaraisk.201"
+   ],
+   "time": "10:26"
+  },
+  {
+   "statement": "The target users are early adopters and future users of new technology.",
+   "status": "agreed",
+   "evidence": [
+    "d429",
+    "d430"
+   ],
+   "id": "TS3006a.2",
+   "evidence_acts": [
+    "TS3006a.D.dialog-act.vkaraisk.122",
+    "TS3006a.D.dialog-act.vkaraisk.123"
+   ],
+   "time": "14:40"
+  },
+  {
+   "statement": "The product will be user-friendly with normal-sized buttons, a small unit that can be taken anywhere in the house, and a good zapping range.",
+   "status": "agreed",
+   "evidence": [
+    "d451",
+    "d463",
+    "d468"
+   ],
+   "id": "TS3006a.3",
+   "evidence_acts": [
+    "TS3006a.B.dialog-act.vkaraisk.71",
+    "TS3006a.B.dialog-act.vkaraisk.80",
+    "TS3006a.B.dialog-act.vkaraisk.82"
+   ],
+   "time": "15:07"
+  },
+  {
+   "statement": "The product will use batteries to supply energy and buttons to activate or deactivate certain functions.",
+   "status": "agreed",
+   "evidence": [
+    "d371",
+    "d374"
+   ],
+   "id": "TS3006a.4",
+   "evidence_acts": [
+    "TS3006a.A.dialog-act.vkaraisk.161",
+    "TS3006a.C.dialog-act.vkaraisk.94"
+   ],
+   "time": "12:27"
+  },
+  {
+   "statement": "The product will be sold at 25 Euros with a production cost of half the selling price, aiming to reach sales of 50 million Euros.",
+   "status": "agreed",
+   "evidence": [
+    "d310",
+    "d313",
+    "d314"
+   ],
+   "id": "TS3006a.5",
+   "evidence_acts": [
+    "TS3006a.A.dialog-act.vkaraisk.130",
+    "TS3006a.A.dialog-act.vkaraisk.133",
+    "TS3006a.C.dialog-act.vkaraisk.73"
+   ],
+   "time": "10:01"
+  },
+  {
+   "statement": "The project will proceed in three phases.",
+   "status": "agreed",
+   "evidence": [
+    "d516",
+    "d518",
+    "d520",
+    "d521",
+    "d563",
+    "d564",
+    "d579",
+    "d605",
+    "d612",
+    "d613"
+   ],
+   "id": "TS3006a.6",
+   "evidence_acts": [
+    "TS3006a.A.dialog-act.vkaraisk.209",
+    "TS3006a.B.dialog-act.vkaraisk.91",
+    "TS3006a.D.dialog-act.vkaraisk.146",
+    "TS3006a.D.dialog-act.vkaraisk.147",
+    "TS3006a.B.dialog-act.vkaraisk.97",
+    "TS3006a.D.dialog-act.vkaraisk.158",
+    "TS3006a.C.dialog-act.vkaraisk.127",
+    "TS3006a.A.dialog-act.vkaraisk.242",
+    "TS3006a.A.dialog-act.vkaraisk.247",
+    "TS3006a.B.dialog-act.vkaraisk.100"
+   ],
+   "time": "17:10"
+  }
+ ],
+ "dropped_unsupported": 1,
+ "raw_count": 9,
+ "split_retries": 0,
+ "seconds": 30.8
+}

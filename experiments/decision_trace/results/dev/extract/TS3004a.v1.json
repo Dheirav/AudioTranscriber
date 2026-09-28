@@ -1,0 +1,24 @@
+{
+ "meeting": "TS3004a",
+ "decisions": [
+  {
+   "statement": "We are going to make a remote control.",
+   "status": "agreed",
+   "evidence": [
+    "d46",
+    "d51",
+    "d53"
+   ],
+   "id": "TS3004a.1",
+   "evidence_acts": [
+    "TS3004a.A.dialog-act.vkaraisk.17",
+    "TS3004a.D.dialog-act.vkaraisk.15",
+    "TS3004a.C.dialog-act.vkaraisk.13"
+   ],
+   "time": "01:46"
+  }
+ ],
+ "dropped_unsupported": 0,
+ "raw_count": 1,
+ "seconds": 8.4
+}

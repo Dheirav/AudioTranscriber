@@ -1,0 +1,201 @@
+{
+ "meeting": "TS3004c",
+ "decisions": [
+  {
+   "statement": "The chip-on-print is the regular one.",
+   "status": "agreed",
+   "evidence": [
+    "d93",
+    "d106",
+    "d838",
+    "d841"
+   ],
+   "id": "TS3004c.1",
+   "evidence_acts": [
+    "TS3004c.D.dialog-act.vkaraisk.29",
+    "TS3004c.D.dialog-act.vkaraisk.38",
+    "TS3004c.A.dialog-act.vkaraisk.198",
+    "TS3004c.A.dialog-act.vkaraisk.199"
+   ],
+   "time": "04:58"
+  },
+  {
+   "statement": "The remote control will be made from transparent material and possibly different fronts with the Real Reaction logo.",
+   "status": "agreed",
+   "evidence": [
+    "d168",
+    "d175",
+    "d510",
+    "d518",
+    "d548",
+    "d572",
+    "d603",
+    "d1220",
+    "d1245"
+   ],
+   "id": "TS3004c.2",
+   "evidence_acts": [
+    "TS3004c.D.dialog-act.vkaraisk.68",
+    "TS3004c.D.dialog-act.vkaraisk.75",
+    "TS3004c.C.dialog-act.vkaraisk.116",
+    "TS3004c.C.dialog-act.vkaraisk.120",
+    "TS3004c.D.dialog-act.vkaraisk.114",
+    "TS3004c.C.dialog-act.vkaraisk.138",
+    "TS3004c.B.dialog-act.vkaraisk.218",
+    "TS3004c.B.dialog-act.vkaraisk.394",
+    "TS3004c.B.dialog-act.vkaraisk.405"
+   ],
+   "time": "07:40"
+  },
+  {
+   "statement": "The remote control will use an advanced chip.",
+   "status": "agreed",
+   "evidence": [
+    "d203",
+    "d229",
+    "d253",
+    "d278",
+    "d307",
+    "d345",
+    "d362",
+    "d381",
+    "d439",
+    "d462",
+    "d485",
+    "d498",
+    "d850",
+    "d869",
+    "d1026",
+    "d1039",
+    "d1042",
+    "d1087",
+    "d1096",
+    "d1105"
+   ],
+   "id": "TS3004c.3",
+   "evidence_acts": [
+    "TS3004c.B.dialog-act.vkaraisk.45",
+    "TS3004c.D.dialog-act.vkaraisk.98",
+    "TS3004c.C.dialog-act.vkaraisk.33",
+    "TS3004c.B.dialog-act.vkaraisk.77",
+    "TS3004c.B.dialog-act.vkaraisk.99",
+    "TS3004c.C.dialog-act.vkaraisk.51",
+    "TS3004c.A.dialog-act.vkaraisk.83",
+    "TS3004c.B.dialog-act.vkaraisk.136",
+    "TS3004c.C.dialog-act.vkaraisk.84",
+    "TS3004c.A.dialog-act.vkaraisk.94",
+    "TS3004c.C.dialog-act.vkaraisk.105",
+    "TS3004c.A.dialog-act.vkaraisk.106",
+    "TS3004c.B.dialog-act.vkaraisk.276",
+    "TS3004c.C.dialog-act.vkaraisk.262",
+    "TS3004c.A.dialog-act.vkaraisk.284",
+    "TS3004c.B.dialog-act.vkaraisk.332",
+    "TS3004c.C.dialog-act.vkaraisk.298",
+    "TS3004c.C.dialog-act.vkaraisk.310",
+    "TS3004c.B.dialog-act.vkaraisk.351",
+    "TS3004c.A.dialog-act.vkaraisk.302"
+   ],
+   "time": "08:48"
+  },
+  {
+   "statement": "The design should be more modern, similar to iPod and mobile phones.",
+   "status": "agreed",
+   "evidence": [
+    "d280",
+    "d291",
+    "d706",
+    "d710",
+    "d742",
+    "d748",
+    "d836",
+    "d840"
+   ],
+   "id": "TS3004c.4",
+   "evidence_acts": [
+    "TS3004c.A.dialog-act.vkaraisk.63",
+    "TS3004c.C.dialog-act.vkaraisk.43",
+    "TS3004c.B.dialog-act.vkaraisk.247",
+    "TS3004c.A.dialog-act.vkaraisk.158",
+    "TS3004c.D.dialog-act.vkaraisk.138",
+    "TS3004c.B.dialog-act.vkaraisk.252",
+    "TS3004c.B.dialog-act.vkaraisk.273",
+    "TS3004c.B.dialog-act.vkaraisk.275"
+   ],
+   "time": "11:10"
+  },
+  {
+   "statement": "The target group is young and trendy, with a preference for soft materials.",
+   "status": "agreed",
+   "evidence": [
+    "d120",
+    "d147"
+   ],
+   "id": "TS3004c.5",
+   "evidence_acts": [
+    "TS3004c.A.dialog-act.vkaraisk.42",
+    "TS3004c.D.dialog-act.vkaraisk.61"
+   ],
+   "time": "06:10"
+  },
+  {
+   "statement": "The top buttons will include switch channels, while other buttons will be placed at the bottom.",
+   "status": "agreed",
+   "evidence": [
+    "d407",
+    "d415"
+   ],
+   "id": "TS3004c.6",
+   "evidence_acts": [
+    "TS3004c.B.dialog-act.vkaraisk.152",
+    "TS3004c.B.dialog-act.vkaraisk.159"
+   ],
+   "time": "15:07"
+  },
+  {
+   "statement": "The remote control will use normal infrared LED for the front light and back light LEDs.",
+   "status": "agreed",
+   "evidence": [
+    "d593",
+    "d601"
+   ],
+   "id": "TS3004c.7",
+   "evidence_acts": [
+    "TS3004c.C.dialog-act.vkaraisk.148",
+    "TS3004c.C.dialog-act.vkaraisk.153"
+   ],
+   "time": "20:35"
+  },
+  {
+   "statement": "The channel switch buttons should be placed on top of each other, with the up button above and the down button below.",
+   "status": "agreed",
+   "evidence": [
+    "d947",
+    "d953"
+   ],
+   "id": "TS3004c.8",
+   "evidence_acts": [
+    "TS3004c.A.dialog-act.vkaraisk.256",
+    "TS3004c.C.dialog-act.vkaraisk.279"
+   ],
+   "time": "29:24"
+  },
+  {
+   "statement": "The product will not include speech recognition.",
+   "status": "agreed",
+   "evidence": [
+    "d1279",
+    "d1366"
+   ],
+   "id": "TS3004c.9",
+   "evidence_acts": [
+    "TS3004c.A.dialog-act.vkaraisk.353",
+    "TS3004c.D.dialog-act.vkaraisk.221"
+   ],
+   "time": "38:44"
+  }
+ ],
+ "dropped_unsupported": 0,
+ "raw_count": 26,
+ "split_retries": 0,
+ "seconds": 73.8
+}

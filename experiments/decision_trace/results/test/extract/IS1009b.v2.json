@@ -1,0 +1,117 @@
+{
+ "meeting": "IS1009b",
+ "decisions": [
+  {
+   "statement": "The product will have different shapes.",
+   "status": "agreed",
+   "evidence": [
+    "d247",
+    "d268",
+    "d273",
+    "d291",
+    "d335"
+   ],
+   "id": "IS1009b.1",
+   "evidence_acts": [
+    "IS1009b.C.dialog-act.dharshi.86",
+    "IS1009b.A.dialog-act.dharshi.59",
+    "IS1009b.D.dialog-act.dharshi.116",
+    "IS1009b.C.dialog-act.dharshi.105",
+    "IS1009b.C.dialog-act.dharshi.124"
+   ],
+   "time": "14:14"
+  },
+  {
+   "statement": "The product will have buttons with multiple operations per button, such as changing channels and volume.",
+   "status": "agreed",
+   "evidence": [
+    "d290",
+    "d314",
+    "d328",
+    "d336",
+    "d368",
+    "d374",
+    "d391",
+    "d402",
+    "d450",
+    "d453",
+    "d469",
+    "d472"
+   ],
+   "id": "IS1009b.2",
+   "evidence_acts": [
+    "IS1009b.C.dialog-act.dharshi.104",
+    "IS1009b.B.dialog-act.dharshi.21",
+    "IS1009b.D.dialog-act.dharshi.132",
+    "IS1009b.B.dialog-act.dharshi.24",
+    "IS1009b.D.dialog-act.dharshi.144",
+    "IS1009b.C.dialog-act.dharshi.141",
+    "IS1009b.A.dialog-act.dharshi.81",
+    "IS1009b.D.dialog-act.dharshi.150",
+    "IS1009b.B.dialog-act.dharshi.51",
+    "IS1009b.D.dialog-act.dharshi.161",
+    "IS1009b.A.dialog-act.dharshi.108",
+    "IS1009b.A.dialog-act.dharshi.109"
+   ],
+   "time": "15:25"
+  },
+  {
+   "statement": "The product will display a clock.",
+   "status": "agreed",
+   "evidence": [
+    "d337",
+    "d342",
+    "d350",
+    "d355",
+    "d466",
+    "d471",
+    "d478",
+    "d480"
+   ],
+   "id": "IS1009b.3",
+   "evidence_acts": [
+    "IS1009b.C.dialog-act.dharshi.125",
+    "IS1009b.B.dialog-act.dharshi.25",
+    "IS1009b.A.dialog-act.dharshi.76",
+    "IS1009b.C.dialog-act.dharshi.131",
+    "IS1009b.B.dialog-act.dharshi.60",
+    "IS1009b.C.dialog-act.dharshi.160",
+    "IS1009b.B.dialog-act.dharshi.67",
+    "IS1009b.C.dialog-act.dharshi.162"
+   ],
+   "time": "16:48"
+  },
+  {
+   "statement": "The target group is basically everybody with a TV.",
+   "status": "agreed",
+   "evidence": [
+    "d567",
+    "d669"
+   ],
+   "id": "IS1009b.4",
+   "evidence_acts": [
+    "IS1009b.A.dialog-act.dharshi.149",
+    "IS1009b.D.dialog-act.dharshi.206"
+   ],
+   "time": "29:15"
+  },
+  {
+   "statement": "If money permits, features can be addressed for some subgroups within the target group.",
+   "status": "agreed",
+   "evidence": [
+    "d664",
+    "d672"
+   ],
+   "id": "IS1009b.5",
+   "evidence_acts": [
+    "IS1009b.A.dialog-act.dharshi.185",
+    "IS1009b.A.dialog-act.dharshi.188"
+   ],
+   "time": "33:14"
+  }
+ ],
+ "dropped_unsupported": 3,
+ "raw_count": 8,
+ "split_retries": 0,
+ "seconds": 38.7
+}

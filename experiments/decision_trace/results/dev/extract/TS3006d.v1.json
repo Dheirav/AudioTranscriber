@@ -1,0 +1,201 @@
+{
+ "meeting": "TS3006d",
+ "decisions": [
+  {
+   "statement": "use a normal battery instead of a hand dynamo",
+   "status": "agreed",
+   "evidence": [
+    "d42",
+    "d47",
+    "d53",
+    "d69",
+    "d74"
+   ],
+   "id": "TS3006d.1",
+   "evidence_acts": [
+    "TS3006d.D.dialog-act.dharshi.9",
+    "TS3006d.B.dialog-act.dharshi.11",
+    "TS3006d.D.dialog-act.dharshi.13",
+    "TS3006d.C.dialog-act.dharshi.12",
+    "TS3006d.D.dialog-act.dharshi.18"
+   ],
+   "time": "01:34"
+  },
+  {
+   "statement": "drop the special colour of the buttons",
+   "status": "agreed",
+   "evidence": [
+    "d27",
+    "d28",
+    "d30",
+    "d31",
+    "d55",
+    "d65",
+    "d70",
+    "d72",
+    "d73",
+    "d75",
+    "d90"
+   ],
+   "id": "TS3006d.2",
+   "evidence_acts": [
+    "TS3006d.A.dialog-act.dharshi.15",
+    "TS3006d.B.dialog-act.dharshi.7",
+    "TS3006d.C.dialog-act.dharshi.4",
+    "TS3006d.A.dialog-act.dharshi.17",
+    "TS3006d.A.dialog-act.dharshi.29",
+    "TS3006d.C.dialog-act.dharshi.10",
+    "TS3006d.A.dialog-act.dharshi.34",
+    "TS3006d.D.dialog-act.dharshi.17",
+    "TS3006d.A.dialog-act.dharshi.35",
+    "TS3006d.C.dialog-act.dharshi.13",
+    "TS3006d.A.dialog-act.dharshi.43"
+   ],
+   "time": "01:11"
+  },
+  {
+   "statement": "use a single curved shape with a top view that is still curved but from the side it's flat",
+   "status": "agreed",
+   "evidence": [
+    "d57",
+    "d61",
+    "d62",
+    "d63",
+    "d64"
+   ],
+   "id": "TS3006d.3",
+   "evidence_acts": [
+    "TS3006d.C.dialog-act.dharshi.8",
+    "TS3006d.D.dialog-act.dharshi.15",
+    "TS3006d.C.dialog-act.dharshi.9",
+    "TS3006d.D.dialog-act.dharshi.16",
+    "TS3006d.A.dialog-act.dharshi.31"
+   ],
+   "time": "02:03"
+  },
+  {
+   "statement": "drop the speech recognition feature",
+   "status": "agreed",
+   "evidence": [
+    "d169",
+    "d184",
+    "d186",
+    "d190",
+    "d203",
+    "d207"
+   ],
+   "id": "TS3006d.4",
+   "evidence_acts": [
+    "TS3006d.C.dialog-act.dharshi.41",
+    "TS3006d.D.dialog-act.dharshi.53",
+    "TS3006d.A.dialog-act.dharshi.74",
+    "TS3006d.B.dialog-act.dharshi.30",
+    "TS3006d.D.dialog-act.dharshi.60",
+    "TS3006d.D.dialog-act.dharshi.61"
+   ],
+   "time": "05:27"
+  },
+  {
+   "statement": "keep five basic buttons: channel up and down, volume left right, power button",
+   "status": "agreed",
+   "evidence": [
+    "d245",
+    "d246",
+    "d248",
+    "d251",
+    "d253",
+    "d269"
+   ],
+   "id": "TS3006d.5",
+   "evidence_acts": [
+    "TS3006d.A.dialog-act.dharshi.98",
+    "TS3006d.D.dialog-act.dharshi.76",
+    "TS3006d.D.dialog-act.dharshi.77",
+    "TS3006d.D.dialog-act.dharshi.79",
+    "TS3006d.D.dialog-act.dharshi.81",
+    "TS3006d.D.dialog-act.dharshi.93"
+   ],
+   "time": "07:37"
+  },
+  {
+   "statement": "The group decided to use a hand dynamo as the power source.",
+   "status": "agreed",
+   "evidence": [
+    "d369",
+    "d402",
+    "d417",
+    "d453",
+    "d476",
+    "d489",
+    "d496",
+    "d500",
+    "d503",
+    "d505"
+   ],
+   "id": "TS3006d.6",
+   "evidence_acts": [
+    "TS3006d.A.dialog-act.dharshi.143",
+    "TS3006d.D.dialog-act.dharshi.137",
+    "TS3006d.A.dialog-act.dharshi.162",
+    "TS3006d.D.dialog-act.dharshi.153",
+    "TS3006d.C.dialog-act.dharshi.100",
+    "TS3006d.D.dialog-act.dharshi.167",
+    "TS3006d.D.dialog-act.dharshi.170",
+    "TS3006d.D.dialog-act.dharshi.173",
+    "TS3006d.D.dialog-act.dharshi.175",
+    "TS3006d.B.dialog-act.dharshi.85"
+   ],
+   "time": "11:32"
+  },
+  {
+   "statement": "Evaluate the design on a seven-point scale based on user requirements, marketing research trends, and company strategy.",
+   "status": "agreed",
+   "evidence": [
+    "d578",
+    "d607",
+    "d618",
+    "d620",
+    "d621",
+    "d641",
+    "d649",
+    "d653",
+    "d1079",
+    "d1126",
+    "d1127",
+    "d1128",
+    "d1130",
+    "d1132",
+    "d1136",
+    "d1138",
+    "d1140",
+    "d1145"
+   ],
+   "id": "TS3006d.7",
+   "evidence_acts": [
+    "TS3006d.D.dialog-act.dharshi.203",
+    "TS3006d.D.dialog-act.dharshi.222",
+    "TS3006d.D.dialog-act.dharshi.228",
+    "TS3006d.D.dialog-act.dharshi.229",
+    "TS3006d.D.dialog-act.dharshi.230",
+    "TS3006d.D.dialog-act.dharshi.239",
+    "TS3006d.D.dialog-act.dharshi.244",
+    "TS3006d.D.dialog-act.dharshi.247",
+    "TS3006d.C.dialog-act.dharshi.234",
+    "TS3006d.A.dialog-act.dharshi.341",
+    "TS3006d.A.dialog-act.dharshi.342",
+    "TS3006d.A.dialog-act.dharshi.343",
+    "TS3006d.A.dialog-act.dharshi.345",
+    "TS3006d.B.dialog-act.dharshi.176",
+    "TS3006d.D.dialog-act.dharshi.450",
+    "TS3006d.A.dialog-act.dharshi.347",
+    "TS3006d.B.dialog-act.dharshi.177",
+    "TS3006d.B.dialog-act.dharshi.179"
+   ],
+   "time": "17:32"
+  }
+ ],
+ "dropped_unsupported": 0,
+ "raw_count": 15,
+ "split_retries": 0,
+ "seconds": 59.9
+}

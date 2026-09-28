@@ -1,0 +1,78 @@
+{
+ "meeting": "TS3004b",
+ "decisions": [
+  {
+   "statement": "The product will be a TV remote control only.",
+   "status": "agreed",
+   "evidence": [
+    "d96",
+    "d102",
+    "d147"
+   ],
+   "id": "TS3004b.1",
+   "evidence_acts": [
+    "TS3004b.A.dialog-act.vkaraisk.66",
+    "TS3004b.A.dialog-act.vkaraisk.72",
+    "TS3004b.D.dialog-act.vkaraisk.36"
+   ],
+   "time": "03:11"
+  },
+  {
+   "statement": "The remote control should have good zap buttons and be easy to use for older people.",
+   "status": "agreed",
+   "evidence": [
+    "d153",
+    "d168",
+    "d170",
+    "d265",
+    "d267",
+    "d270"
+   ],
+   "id": "TS3004b.2",
+   "evidence_acts": [
+    "TS3004b.D.dialog-act.vkaraisk.42",
+    "TS3004b.D.dialog-act.vkaraisk.51",
+    "TS3004b.D.dialog-act.vkaraisk.52",
+    "TS3004b.D.dialog-act.vkaraisk.112",
+    "TS3004b.B.dialog-act.vkaraisk.31",
+    "TS3004b.B.dialog-act.vkaraisk.34"
+   ],
+   "time": "06:02"
+  },
+  {
+   "statement": "The remote control will prioritize the ten most used functions on top.",
+   "status": "agreed",
+   "evidence": [
+    "d169",
+    "d172",
+    "d173"
+   ],
+   "id": "TS3004b.3",
+   "evidence_acts": [
+    "TS3004b.A.dialog-act.vkaraisk.95",
+    "TS3004b.D.dialog-act.vkaraisk.53",
+    "TS3004b.D.dialog-act.vkaraisk.54"
+   ],
+   "time": "06:28"
+  },
+  {
+   "statement": "A home station for recharging batteries and finding the remote control will be included.",
+   "status": "agreed",
+   "evidence": [
+    "d180",
+    "d181",
+    "d182"
+   ],
+   "id": "TS3004b.4",
+   "evidence_acts": [
+    "TS3004b.B.dialog-act.vkaraisk.20",
+    "TS3004b.D.dialog-act.vkaraisk.60",
+    "TS3004b.D.dialog-act.vkaraisk.61"
+   ],
+   "time": "06:58"
+  }
+ ],
+ "dropped_unsupported": 0,
+ "raw_count": 5,
+ "seconds": 27.6
+}

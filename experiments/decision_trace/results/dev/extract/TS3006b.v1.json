@@ -1,0 +1,201 @@
+{
+ "meeting": "TS3006b",
+ "decisions": [
+  {
+   "statement": "The group will build speech recognition and an LCD screen into the new remote control.",
+   "status": "agreed",
+   "evidence": [
+    "d187",
+    "d209",
+    "d212"
+   ],
+   "id": "TS3006b.1",
+   "evidence_acts": [
+    "TS3006b.D.dialog-act.dharshi.78",
+    "TS3006b.D.dialog-act.dharshi.91",
+    "TS3006b.D.dialog-act.dharshi.94"
+   ],
+   "time": "06:44"
+  },
+  {
+   "statement": "The group decided to make the remote control fashionable while balancing functionality.",
+   "status": "agreed",
+   "evidence": [
+    "d376",
+    "d377",
+    "d378",
+    "d482",
+    "d485",
+    "d486"
+   ],
+   "id": "TS3006b.2",
+   "evidence_acts": [
+    "TS3006b.A.dialog-act.dharshi.103",
+    "TS3006b.B.dialog-act.dharshi.88",
+    "TS3006b.D.dialog-act.dharshi.148",
+    "TS3006b.A.dialog-act.dharshi.146",
+    "TS3006b.D.dialog-act.dharshi.174",
+    "TS3006b.B.dialog-act.dharshi.98"
+   ],
+   "time": "12:22"
+  },
+  {
+   "statement": "Extra advanced options will be integrated into an on-screen display rather than directly on the remote control itself.",
+   "status": "agreed",
+   "evidence": [
+    "d503",
+    "d504",
+    "d508",
+    "d512",
+    "d735",
+    "d748",
+    "d750",
+    "d752",
+    "d756"
+   ],
+   "id": "TS3006b.3",
+   "evidence_acts": [
+    "TS3006b.A.dialog-act.dharshi.152",
+    "TS3006b.C.dialog-act.dharshi.107",
+    "TS3006b.B.dialog-act.dharshi.103",
+    "TS3006b.B.dialog-act.dharshi.105",
+    "TS3006b.C.dialog-act.dharshi.139",
+    "TS3006b.C.dialog-act.dharshi.142",
+    "TS3006b.C.dialog-act.dharshi.143",
+    "TS3006b.A.dialog-act.dharshi.233",
+    "TS3006b.D.dialog-act.dharshi.289"
+   ],
+   "time": "17:33"
+  },
+  {
+   "statement": "The remote control should have a screen on top.",
+   "status": "agreed",
+   "evidence": [
+    "d540",
+    "d541",
+    "d542",
+    "d543",
+    "d546",
+    "d639",
+    "d640",
+    "d641",
+    "d642",
+    "d672",
+    "d673",
+    "d675",
+    "d676",
+    "d679",
+    "d683",
+    "d685",
+    "d688",
+    "d690",
+    "d694"
+   ],
+   "id": "TS3006b.4",
+   "evidence_acts": [
+    "TS3006b.B.dialog-act.dharshi.107",
+    "TS3006b.B.dialog-act.dharshi.108",
+    "TS3006b.D.dialog-act.dharshi.195",
+    "TS3006b.A.dialog-act.dharshi.168",
+    "TS3006b.D.dialog-act.dharshi.196",
+    "TS3006b.A.dialog-act.dharshi.201",
+    "TS3006b.D.dialog-act.dharshi.241",
+    "TS3006b.D.dialog-act.dharshi.242",
+    "TS3006b.D.dialog-act.dharshi.243",
+    "TS3006b.C.dialog-act.dharshi.125",
+    "TS3006b.D.dialog-act.dharshi.256",
+    "TS3006b.B.dialog-act.dharshi.127",
+    "TS3006b.D.dialog-act.dharshi.257",
+    "TS3006b.D.dialog-act.dharshi.259",
+    "TS3006b.C.dialog-act.dharshi.127",
+    "TS3006b.A.dialog-act.dharshi.212",
+    "TS3006b.B.dialog-act.dharshi.130",
+    "TS3006b.C.dialog-act.dharshi.129",
+    "TS3006b.A.dialog-act.dharshi.215"
+   ],
+   "time": "18:42"
+  },
+  {
+   "statement": "The group will have two menus: a button menu for direct use and an LCD options menu that requires software interaction.",
+   "status": "agreed",
+   "evidence": [
+    "d812",
+    "d834",
+    "d857"
+   ],
+   "id": "TS3006b.5",
+   "evidence_acts": [
+    "TS3006b.C.dialog-act.dharshi.158",
+    "TS3006b.D.dialog-act.dharshi.317",
+    "TS3006b.A.dialog-act.dharshi.278"
+   ],
+   "time": "26:35"
+  },
+  {
+   "statement": "Swap channels is the name for moving a programmed channel to a different position on the remote control.",
+   "status": "agreed",
+   "evidence": [
+    "d869",
+    "d871"
+   ],
+   "id": "TS3006b.6",
+   "evidence_acts": [
+    "TS3006b.D.dialog-act.dharshi.333",
+    "TS3006b.A.dialog-act.dharshi.286"
+   ],
+   "time": "28:51"
+  },
+  {
+   "statement": "The group will use four navigation buttons, with one okay button and one back button.",
+   "status": "agreed",
+   "evidence": [
+    "d1059",
+    "d1126",
+    "d1137"
+   ],
+   "id": "TS3006b.7",
+   "evidence_acts": [
+    "TS3006b.D.dialog-act.dharshi.400",
+    "TS3006b.A.dialog-act.dharshi.371",
+    "TS3006b.A.dialog-act.dharshi.376"
+   ],
+   "time": "34:31"
+  },
+  {
+   "statement": "The menu button should be used to activate the screen in the LCD screen, while the navigation buttons will be used for scrolling and other functions.",
+   "status": "agreed",
+   "evidence": [
+    "d1058",
+    "d1062",
+    "d1113"
+   ],
+   "id": "TS3006b.8",
+   "evidence_acts": [
+    "TS3006b.B.dialog-act.dharshi.187",
+    "TS3006b.C.dialog-act.dharshi.191",
+    "TS3006b.A.dialog-act.dharshi.368"
+   ],
+   "time": "34:30"
+  },
+  {
+   "statement": "LED lights under the buttons should light up to indicate which buttons are active.",
+   "status": "agreed",
+   "evidence": [
+    "d1091",
+    "d1095",
+    "d1102"
+   ],
+   "id": "TS3006b.9",
+   "evidence_acts": [
+    "TS3006b.D.dialog-act.dharshi.410",
+    "TS3006b.B.dialog-act.dharshi.197",
+    "TS3006b.C.dialog-act.dharshi.195"
+   ],
+   "time": "35:28"
+  }
+ ],
+ "dropped_unsupported": 2,
+ "raw_count": 14,
+ "split_retries": 0,
+ "seconds": 68.7
+}

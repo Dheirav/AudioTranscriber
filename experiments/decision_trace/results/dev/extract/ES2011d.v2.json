@@ -1,0 +1,97 @@
+{
+ "meeting": "ES2011d",
+ "decisions": [
+  {
+   "statement": "The remote control will have a squishy spongy rubbery feel base that can be changed to different colors and fruit designs.",
+   "status": "agreed",
+   "evidence": [
+    "d21",
+    "d29",
+    "d37",
+    "d439",
+    "d440",
+    "d441",
+    "d442"
+   ],
+   "id": "ES2011d.1",
+   "evidence_acts": [
+    "ES2011d.B.dialog-act.dharshi.7",
+    "ES2011d.B.dialog-act.dharshi.11",
+    "ES2011d.B.dialog-act.dharshi.21",
+    "ES2011d.A.dialog-act.dharshi.152",
+    "ES2011d.D.dialog-act.dharshi.152",
+    "ES2011d.D.dialog-act.dharshi.153",
+    "ES2011d.A.dialog-act.dharshi.153"
+   ],
+   "time": "02:28"
+  },
+  {
+   "statement": "The battery case needs to fit into the remote control design.",
+   "status": "agreed",
+   "evidence": [
+    "d46",
+    "d58",
+    "d501",
+    "d502",
+    "d503",
+    "d504",
+    "d512",
+    "d517",
+    "d518",
+    "d520"
+   ],
+   "id": "ES2011d.2",
+   "evidence_acts": [
+    "ES2011d.C.dialog-act.dharshi.8",
+    "ES2011d.A.dialog-act.dharshi.23",
+    "ES2011d.B.dialog-act.dharshi.111",
+    "ES2011d.B.dialog-act.dharshi.112",
+    "ES2011d.B.dialog-act.dharshi.113",
+    "ES2011d.D.dialog-act.dharshi.163",
+    "ES2011d.A.dialog-act.dharshi.183",
+    "ES2011d.D.dialog-act.dharshi.164",
+    "ES2011d.A.dialog-act.dharshi.185",
+    "ES2011d.D.dialog-act.dharshi.166"
+   ],
+   "time": "03:33"
+  },
+  {
+   "statement": "The production costs are $11.90, which is less than $12.50, indicating a higher profit margin.",
+   "status": "agreed",
+   "evidence": [
+    "d97",
+    "d98",
+    "d124",
+    "d130",
+    "d156"
+   ],
+   "id": "ES2011d.3",
+   "evidence_acts": [
+    "ES2011d.A.dialog-act.dharshi.52",
+    "ES2011d.A.dialog-act.dharshi.53",
+    "ES2011d.D.dialog-act.dharshi.17",
+    "ES2011d.D.dialog-act.dharshi.23",
+    "ES2011d.D.dialog-act.dharshi.39"
+   ],
+   "time": "05:53"
+  },
+  {
+   "statement": "The remote control will be round.",
+   "status": "agreed",
+   "evidence": [
+    "d490",
+    "d523"
+   ],
+   "id": "ES2011d.4",
+   "evidence_acts": [
+    "ES2011d.C.dialog-act.dharshi.104",
+    "ES2011d.C.dialog-act.dharshi.109"
+   ],
+   "time": "21:51"
+  }
+ ],
+ "dropped_unsupported": 0,
+ "raw_count": 8,
+ "split_retries": 0,
+ "seconds": 33.0
+}

@@ -1,0 +1,389 @@
+{
+ "meeting": "ES2004d",
+ "decisions": [
+  {
+   "statement": "We will use a kinetic charger.",
+   "status": "agreed",
+   "evidence": [
+    "d15",
+    "d16",
+    "d19",
+    "d20",
+    "d21",
+    "d22",
+    "d23",
+    "d24",
+    "d25"
+   ],
+   "id": "ES2004d.1",
+   "evidence_acts": [
+    "ES2004d.B.dialog-act.vkaraisk.9",
+    "ES2004d.A.dialog-act.vkaraisk.5",
+    "ES2004d.B.dialog-act.vkaraisk.12",
+    "ES2004d.B.dialog-act.vkaraisk.13",
+    "ES2004d.B.dialog-act.vkaraisk.14",
+    "ES2004d.B.dialog-act.vkaraisk.15",
+    "ES2004d.B.dialog-act.vkaraisk.16",
+    "ES2004d.B.dialog-act.vkaraisk.17",
+    "ES2004d.B.dialog-act.vkaraisk.18"
+   ],
+   "time": "00:37"
+  },
+  {
+   "statement": "The case material will be soft, rubbery, changeable.",
+   "status": "agreed",
+   "evidence": [
+    "d20",
+    "d21",
+    "d22",
+    "d23",
+    "d24",
+    "d25",
+    "d75",
+    "d76",
+    "d77",
+    "d78",
+    "d79",
+    "d80",
+    "d572",
+    "d580",
+    "d631",
+    "d649"
+   ],
+   "id": "ES2004d.2",
+   "evidence_acts": [
+    "ES2004d.B.dialog-act.vkaraisk.13",
+    "ES2004d.B.dialog-act.vkaraisk.14",
+    "ES2004d.B.dialog-act.vkaraisk.15",
+    "ES2004d.B.dialog-act.vkaraisk.16",
+    "ES2004d.B.dialog-act.vkaraisk.17",
+    "ES2004d.B.dialog-act.vkaraisk.18",
+    "ES2004d.B.dialog-act.vkaraisk.34",
+    "ES2004d.C.dialog-act.vkaraisk.20",
+    "ES2004d.C.dialog-act.vkaraisk.21",
+    "ES2004d.C.dialog-act.vkaraisk.22",
+    "ES2004d.C.dialog-act.vkaraisk.23",
+    "ES2004d.A.dialog-act.vkaraisk.24",
+    "ES2004d.C.dialog-act.vkaraisk.166",
+    "ES2004d.B.dialog-act.vkaraisk.137",
+    "ES2004d.B.dialog-act.vkaraisk.156",
+    "ES2004d.D.dialog-act.vkaraisk.214"
+   ],
+   "time": "00:51"
+  },
+  {
+   "statement": "The remote control will have bright, funky designs inspired by fruit, keeping with the hip kind of feel.",
+   "status": "agreed",
+   "evidence": [
+    "d22",
+    "d23",
+    "d24",
+    "d25"
+   ],
+   "id": "ES2004d.3",
+   "evidence_acts": [
+    "ES2004d.B.dialog-act.vkaraisk.15",
+    "ES2004d.B.dialog-act.vkaraisk.16",
+    "ES2004d.B.dialog-act.vkaraisk.17",
+    "ES2004d.B.dialog-act.vkaraisk.18"
+   ],
+   "time": "01:01"
+  },
+  {
+   "statement": "The prototype presentation will be given by William.",
+   "status": "proposed",
+   "evidence": [
+    "d30",
+    "d31",
+    "d32",
+    "d33",
+    "d34",
+    "d35"
+   ],
+   "id": "ES2004d.4",
+   "evidence_acts": [
+    "ES2004d.C.dialog-act.vkaraisk.2",
+    "ES2004d.A.dialog-act.vkaraisk.7",
+    "ES2004d.A.dialog-act.vkaraisk.8",
+    "ES2004d.C.dialog-act.vkaraisk.3",
+    "ES2004d.C.dialog-act.vkaraisk.4",
+    "ES2004d.A.dialog-act.vkaraisk.9"
+   ],
+   "time": "01:34"
+  },
+  {
+   "statement": "The remote control will have a plastic body with a standard color, either white or light blue.",
+   "status": "agreed",
+   "evidence": [
+    "d67",
+    "d68",
+    "d69",
+    "d70",
+    "d71",
+    "d72"
+   ],
+   "id": "ES2004d.5",
+   "evidence_acts": [
+    "ES2004d.C.dialog-act.vkaraisk.15",
+    "ES2004d.A.dialog-act.vkaraisk.21",
+    "ES2004d.A.dialog-act.vkaraisk.22",
+    "ES2004d.C.dialog-act.vkaraisk.16",
+    "ES2004d.B.dialog-act.vkaraisk.33",
+    "ES2004d.C.dialog-act.vkaraisk.17"
+   ],
+   "time": "02:32"
+  },
+  {
+   "statement": "The top LCD screen will be inset into the top of the remote control.",
+   "status": "agreed",
+   "evidence": [
+    "d81",
+    "d82",
+    "d83",
+    "d84",
+    "d85",
+    "d86",
+    "d109",
+    "d110",
+    "d111",
+    "d112",
+    "d113",
+    "d114",
+    "d145",
+    "d146",
+    "d147",
+    "d148",
+    "d149",
+    "d341",
+    "d365",
+    "d407",
+    "d420"
+   ],
+   "id": "ES2004d.6",
+   "evidence_acts": [
+    "ES2004d.A.dialog-act.vkaraisk.25",
+    "ES2004d.A.dialog-act.vkaraisk.26",
+    "ES2004d.B.dialog-act.vkaraisk.35",
+    "ES2004d.C.dialog-act.vkaraisk.25",
+    "ES2004d.A.dialog-act.vkaraisk.27",
+    "ES2004d.C.dialog-act.vkaraisk.24",
+    "ES2004d.A.dialog-act.vkaraisk.31",
+    "ES2004d.B.dialog-act.vkaraisk.41",
+    "ES2004d.A.dialog-act.vkaraisk.32",
+    "ES2004d.B.dialog-act.vkaraisk.42",
+    "ES2004d.C.dialog-act.vkaraisk.41",
+    "ES2004d.C.dialog-act.vkaraisk.42",
+    "ES2004d.C.dialog-act.vkaraisk.61",
+    "ES2004d.A.dialog-act.vkaraisk.36",
+    "ES2004d.C.dialog-act.vkaraisk.62",
+    "ES2004d.B.dialog-act.vkaraisk.52",
+    "ES2004d.A.dialog-act.vkaraisk.38",
+    "ES2004d.D.dialog-act.vkaraisk.133",
+    "ES2004d.C.dialog-act.vkaraisk.96",
+    "ES2004d.B.dialog-act.vkaraisk.88",
+    "ES2004d.D.dialog-act.vkaraisk.150"
+   ],
+   "time": "03:24"
+  },
+  {
+   "statement": "The remote control will have a logo on the top, either bezzled or engraved.",
+   "status": "agreed",
+   "evidence": [
+    "d150",
+    "d151",
+    "d152",
+    "d153",
+    "d154",
+    "d155",
+    "d190",
+    "d191",
+    "d192",
+    "d193",
+    "d194",
+    "d195",
+    "d203",
+    "d204",
+    "d205",
+    "d206",
+    "d207",
+    "d208",
+    "d268",
+    "d347",
+    "d435",
+    "d451",
+    "d782",
+    "d805",
+    "d818",
+    "d823",
+    "d826"
+   ],
+   "id": "ES2004d.7",
+   "evidence_acts": [
+    "ES2004d.C.dialog-act.vkaraisk.63",
+    "ES2004d.A.dialog-act.vkaraisk.39",
+    "ES2004d.B.dialog-act.vkaraisk.53",
+    "ES2004d.C.dialog-act.vkaraisk.64",
+    "ES2004d.A.dialog-act.vkaraisk.40",
+    "ES2004d.B.dialog-act.vkaraisk.54",
+    "ES2004d.D.dialog-act.vkaraisk.19",
+    "ES2004d.D.dialog-act.vkaraisk.20",
+    "ES2004d.A.dialog-act.vkaraisk.49",
+    "ES2004d.D.dialog-act.vkaraisk.21",
+    "ES2004d.D.dialog-act.vkaraisk.22",
+    "ES2004d.D.dialog-act.vkaraisk.23",
+    "ES2004d.D.dialog-act.vkaraisk.31",
+    "ES2004d.D.dialog-act.vkaraisk.32",
+    "ES2004d.D.dialog-act.vkaraisk.33",
+    "ES2004d.D.dialog-act.vkaraisk.34",
+    "ES2004d.C.dialog-act.vkaraisk.68",
+    "ES2004d.A.dialog-act.vkaraisk.50",
+    "ES2004d.D.dialog-act.vkaraisk.72",
+    "ES2004d.C.dialog-act.vkaraisk.90",
+    "ES2004d.C.dialog-act.vkaraisk.116",
+    "ES2004d.D.dialog-act.vkaraisk.167",
+    "ES2004d.C.dialog-act.vkaraisk.228",
+    "ES2004d.B.dialog-act.vkaraisk.206",
+    "ES2004d.B.dialog-act.vkaraisk.213",
+    "ES2004d.C.dialog-act.vkaraisk.235",
+    "ES2004d.B.dialog-act.vkaraisk.215"
+   ],
+   "time": "06:20"
+  },
+  {
+   "statement": "The remote control will use infrared for transmission.",
+   "status": "agreed",
+   "evidence": [
+    "d126",
+    "d127",
+    "d128",
+    "d129",
+    "d130",
+    "d131"
+   ],
+   "id": "ES2004d.8",
+   "evidence_acts": [
+    "ES2004d.C.dialog-act.vkaraisk.53",
+    "ES2004d.C.dialog-act.vkaraisk.54",
+    "ES2004d.C.dialog-act.vkaraisk.55",
+    "ES2004d.B.dialog-act.vkaraisk.44",
+    "ES2004d.C.dialog-act.vkaraisk.56",
+    "ES2004d.B.dialog-act.vkaraisk.45"
+   ],
+   "time": "05:16"
+  },
+  {
+   "statement": "The design is easy to locate with a rating of one due to the use of voice recognition.",
+   "status": "agreed",
+   "evidence": [
+    "d450",
+    "d462"
+   ],
+   "id": "ES2004d.9",
+   "evidence_acts": [
+    "ES2004d.D.dialog-act.vkaraisk.166",
+    "ES2004d.D.dialog-act.vkaraisk.173"
+   ],
+   "time": "16:08"
+  },
+  {
+   "statement": "The remote control will use one kinetic cell instead of three.",
+   "status": "agreed",
+   "evidence": [
+    "d527",
+    "d538",
+    "d546",
+    "d598"
+   ],
+   "id": "ES2004d.10",
+   "evidence_acts": [
+    "ES2004d.C.dialog-act.vkaraisk.143",
+    "ES2004d.C.dialog-act.vkaraisk.150",
+    "ES2004d.C.dialog-act.vkaraisk.154",
+    "ES2004d.B.dialog-act.vkaraisk.141"
+   ],
+   "time": "19:22"
+  },
+  {
+   "statement": "The remote control will have one push-button and an L_C_ display.",
+   "status": "agreed",
+   "evidence": [
+    "d633",
+    "d637"
+   ],
+   "id": "ES2004d.11",
+   "evidence_acts": [
+    "ES2004d.C.dialog-act.vkaraisk.179",
+    "ES2004d.A.dialog-act.vkaraisk.121"
+   ],
+   "time": "21:44"
+  },
+  {
+   "statement": "The battery choice was changed from kinetic to standard batteries.",
+   "status": "agreed",
+   "evidence": [
+    "d694",
+    "d721",
+    "d725"
+   ],
+   "id": "ES2004d.12",
+   "evidence_acts": [
+    "ES2004d.D.dialog-act.vkaraisk.229",
+    "ES2004d.C.dialog-act.vkaraisk.209",
+    "ES2004d.C.dialog-act.vkaraisk.210"
+   ],
+   "time": "23:49"
+  },
+  {
+   "statement": "The product will have voice recognition initially for business class customers.",
+   "status": "agreed",
+   "evidence": [
+    "d739",
+    "d768"
+   ],
+   "id": "ES2004d.13",
+   "evidence_acts": [
+    "ES2004d.B.dialog-act.vkaraisk.184",
+    "ES2004d.D.dialog-act.vkaraisk.245"
+   ],
+   "time": "25:00"
+  },
+  {
+   "statement": "The screen will go blank and numbers will be typed into the device to get a final value.",
+   "status": "agreed",
+   "evidence": [
+    "d505",
+    "d510"
+   ],
+   "id": "ES2004d.14",
+   "evidence_acts": [
+    "ES2004d.B.dialog-act.vkaraisk.111",
+    "ES2004d.B.dialog-act.vkaraisk.116"
+   ],
+   "time": "18:32"
+  },
+  {
+   "statement": "Buttons with a combination of LCD and rubber will be used according to the design.",
+   "status": "agreed",
+   "evidence": [
+    "d21",
+    "d22",
+    "d23",
+    "d24",
+    "d25"
+   ],
+   "id": "ES2004d.15",
+   "evidence_acts": [
+    "ES2004d.B.dialog-act.vkaraisk.14",
+    "ES2004d.B.dialog-act.vkaraisk.15",
+    "ES2004d.B.dialog-act.vkaraisk.16",
+    "ES2004d.B.dialog-act.vkaraisk.17",
+    "ES2004d.B.dialog-act.vkaraisk.18"
+   ],
+   "time": "00:56"
+  }
+ ],
+ "dropped_unsupported": 0,
+ "raw_count": 27,
+ "split_retries": 0,
+ "seconds": 96.4
+}

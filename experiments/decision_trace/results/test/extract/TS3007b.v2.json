@@ -1,0 +1,137 @@
+{
+ "meeting": "TS3007b",
+ "decisions": [
+  {
+   "statement": "The remote control will only be used for the television.",
+   "status": "agreed",
+   "evidence": [
+    "d35",
+    "d46"
+   ],
+   "id": "TS3007b.1",
+   "evidence_acts": [
+    "TS3007b.A.dialog-act.vkaraisk.27",
+    "TS3007b.A.dialog-act.vkaraisk.38"
+   ],
+   "time": "01:59"
+  },
+  {
+   "statement": "The remote control will not have a receiver for teletext and similar functions.",
+   "status": "agreed",
+   "evidence": [
+    "d251",
+    "d273"
+   ],
+   "id": "TS3007b.2",
+   "evidence_acts": [
+    "TS3007b.C.dialog-act.vkaraisk.111",
+    "TS3007b.C.dialog-act.vkaraisk.126"
+   ],
+   "time": "15:11"
+  },
+  {
+   "statement": "The remote control should use big, clear buttons with primary functions always accessible.",
+   "status": "agreed",
+   "evidence": [
+    "d428",
+    "d439",
+    "d440",
+    "d456",
+    "d471",
+    "d483",
+    "d492",
+    "d495",
+    "d500",
+    "d586",
+    "d613",
+    "d811",
+    "d829",
+    "d830",
+    "d832",
+    "d847"
+   ],
+   "id": "TS3007b.3",
+   "evidence_acts": [
+    "TS3007b.B.dialog-act.vkaraisk.96",
+    "TS3007b.D.dialog-act.vkaraisk.126",
+    "TS3007b.B.dialog-act.vkaraisk.107",
+    "TS3007b.B.dialog-act.vkaraisk.112",
+    "TS3007b.D.dialog-act.vkaraisk.141",
+    "TS3007b.B.dialog-act.vkaraisk.126",
+    "TS3007b.C.dialog-act.vkaraisk.168",
+    "TS3007b.C.dialog-act.vkaraisk.170",
+    "TS3007b.D.dialog-act.vkaraisk.148",
+    "TS3007b.D.dialog-act.vkaraisk.176",
+    "TS3007b.C.dialog-act.vkaraisk.201",
+    "TS3007b.B.dialog-act.vkaraisk.225",
+    "TS3007b.B.dialog-act.vkaraisk.234",
+    "TS3007b.B.dialog-act.vkaraisk.235",
+    "TS3007b.D.dialog-act.vkaraisk.239",
+    "TS3007b.D.dialog-act.vkaraisk.245"
+   ],
+   "time": "22:56"
+  },
+  {
+   "statement": "The target users are from sixteen to forty-five years old.",
+   "status": "agreed",
+   "evidence": [
+    "d109",
+    "d112"
+   ],
+   "id": "TS3007b.4",
+   "evidence_acts": [
+    "TS3007b.D.dialog-act.vkaraisk.57",
+    "TS3007b.D.dialog-act.vkaraisk.61"
+   ],
+   "time": "07:51"
+  },
+  {
+   "statement": "The remote control will be designed to match the television model, allowing for specific menu options based on the TV type.",
+   "status": "agreed",
+   "evidence": [
+    "d720",
+    "d741"
+   ],
+   "id": "TS3007b.5",
+   "evidence_acts": [
+    "TS3007b.D.dialog-act.vkaraisk.208",
+    "TS3007b.C.dialog-act.vkaraisk.229"
+   ],
+   "time": "34:37"
+  },
+  {
+   "statement": "The remote will have memory to store profiles.",
+   "status": "agreed",
+   "evidence": [
+    "d721",
+    "d739",
+    "d740",
+    "d756",
+    "d801",
+    "d803",
+    "d827",
+    "d828",
+    "d834",
+    "d856"
+   ],
+   "id": "TS3007b.6",
+   "evidence_acts": [
+    "TS3007b.B.dialog-act.vkaraisk.195",
+    "TS3007b.B.dialog-act.vkaraisk.198",
+    "TS3007b.B.dialog-act.vkaraisk.199",
+    "TS3007b.D.dialog-act.vkaraisk.221",
+    "TS3007b.D.dialog-act.vkaraisk.230",
+    "TS3007b.B.dialog-act.vkaraisk.224",
+    "TS3007b.D.dialog-act.vkaraisk.238",
+    "TS3007b.B.dialog-act.vkaraisk.233",
+    "TS3007b.D.dialog-act.vkaraisk.240",
+    "TS3007b.A.dialog-act.vkaraisk.149"
+   ],
+   "time": "34:43"
+  }
+ ],
+ "dropped_unsupported": 1,
+ "raw_count": 10,
+ "split_retries": 0,
+ "seconds": 40.8
+}

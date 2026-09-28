@@ -61,3 +61,10 @@ benchmarks/results/progress.json
 benchmarks/results/*.tmp
 # Per-utterance benchmark output is large (about 480 KB per run); summary.json is kept
 benchmarks/results/*.jsonl
+
+# AMI corpus download (re-downloadable)
+experiments/decision_trace/data/
+experiments/decision_trace/results/*/progress.json
+experiments/decision_trace/results/*/*.tmp
+experiments/decision_trace/results/query/index/
+experiments/decision_trace/results/**/progress.json

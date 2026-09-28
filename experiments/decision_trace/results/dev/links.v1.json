@@ -1,0 +1,218 @@
+{
+ "ES2011": [
+  {
+   "latest": "ES2011b.1",
+   "relation": "new"
+  },
+  {
+   "latest": "ES2011b.2",
+   "relation": "new"
+  },
+  {
+   "latest": "ES2011b.3",
+   "relation": "new"
+  },
+  {
+   "latest": "ES2011b.4",
+   "relation": "new"
+  },
+  {
+   "latest": "ES2011b.5",
+   "relation": "refines",
+   "earlier": "ES2011a.1"
+  },
+  {
+   "latest": "ES2011d.1",
+   "relation": "new",
+   "earlier": ""
+  }
+ ],
+ "IS1008": [
+  {
+   "latest": "IS1008b.1",
+   "relation": "new",
+   "earlier": ""
+  },
+  {
+   "latest": "IS1008c.1",
+   "relation": "new"
+  },
+  {
+   "latest": "IS1008c.2",
+   "relation": "new"
+  },
+  {
+   "latest": "IS1008c.3",
+   "relation": "new"
+  },
+  {
+   "latest": "IS1008d.1",
+   "relation": "new"
+  },
+  {
+   "latest": "IS1008d.2",
+   "relation": "new"
+  },
+  {
+   "latest": "IS1008d.3",
+   "relation": "new"
+  },
+  {
+   "latest": "IS1008d.4",
+   "relation": "new"
+  },
+  {
+   "latest": "IS1008d.5",
+   "relation": "new"
+  }
+ ],
+ "TS3004": [
+  {
+   "latest": "TS3004b.1",
+   "relation": "refines",
+   "earlier": "TS3004a.1"
+  },
+  {
+   "latest": "TS3004b.2",
+   "relation": "new"
+  },
+  {
+   "latest": "TS3004b.3",
+   "relation": "new"
+  },
+  {
+   "latest": "TS3004b.4",
+   "relation": "new"
+  },
+  {
+   "latest": "TS3004c.1",
+   "relation": "new"
+  },
+  {
+   "latest": "TS3004c.2",
+   "relation": "new"
+  },
+  {
+   "latest": "TS3004c.3",
+   "relation": "new"
+  },
+  {
+   "latest": "TS3004c.4",
+   "relation": "new"
+  },
+  {
+   "latest": "TS3004c.5",
+   "relation": "new"
+  },
+  {
+   "latest": "TS3004c.6",
+   "relation": "new"
+  },
+  {
+   "latest": "TS3004c.7",
+   "relation": "same",
+   "earlier": "TS3004b.1"
+  },
+  {
+   "latest": "TS3004d.1",
+   "relation": "reverses",
+   "earlier": "TS3004c.7"
+  }
+ ],
+ "TS3006": [
+  {
+   "latest": "TS3006b.1",
+   "relation": "new"
+  },
+  {
+   "latest": "TS3006b.2",
+   "relation": "new"
+  },
+  {
+   "latest": "TS3006b.3",
+   "relation": "new"
+  },
+  {
+   "latest": "TS3006b.4",
+   "relation": "new"
+  },
+  {
+   "latest": "TS3006b.5",
+   "relation": "new"
+  },
+  {
+   "latest": "TS3006b.6",
+   "relation": "new"
+  },
+  {
+   "latest": "TS3006b.7",
+   "relation": "new"
+  },
+  {
+   "latest": "TS3006b.8",
+   "relation": "new"
+  },
+  {
+   "latest": "TS3006b.9",
+   "relation": "new"
+  },
+  {
+   "latest": "TS3006c.1",
+   "relation": "new"
+  },
+  {
+   "latest": "TS3006c.2",
+   "relation": "new"
+  },
+  {
+   "latest": "TS3006c.3",
+   "relation": "new"
+  },
+  {
+   "latest": "TS3006c.4",
+   "relation": "new"
+  },
+  {
+   "latest": "TS3006c.5",
+   "relation": "new"
+  },
+  {
+   "latest": "TS3006c.6",
+   "relation": "reverses",
+   "earlier": "TS3006b.4"
+  },
+  {
+   "latest": "TS3006d.1",
+   "relation": "new"
+  },
+  {
+   "latest": "TS3006d.2",
+   "relation": "reverses",
+   "earlier": "TS3006c.1"
+  },
+  {
+   "latest": "TS3006d.3",
+   "relation": "refines",
+   "earlier": "TS3006c.1"
+  },
+  {
+   "latest": "TS3006d.4",
+   "relation": "reverses",
+   "earlier": "TS3006b.1"
+  },
+  {
+   "latest": "TS3006d.5",
+   "relation": "refines",
+   "earlier": "TS3006b.2"
+  },
+  {
+   "latest": "TS3006d.6",
+   "relation": "reverses",
+   "earlier": "TS3006b.4"
+  },
+  {
+   "latest": "TS3006d.7",
+   "relation": "new"
+  }
+ ]
+}

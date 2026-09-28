@@ -1,0 +1,169 @@
+{
+ "meeting": "ES2004b",
+ "decisions": [
+  {
+   "statement": "The product will use a universal control for all TV and video equipment.",
+   "status": "agreed",
+   "evidence": [
+    "d17",
+    "d20"
+   ],
+   "id": "ES2004b.1",
+   "evidence_acts": [
+    "ES2004b.B.dialog-act.s9553330.13",
+    "ES2004b.B.dialog-act.s9553330.15"
+   ],
+   "time": "01:32"
+  },
+  {
+   "statement": "The design should be accessible to a wide range of consumers, not limiting anyone.",
+   "status": "agreed",
+   "evidence": [
+    "d19",
+    "d20",
+    "d495",
+    "d506",
+    "d729",
+    "d731",
+    "d735",
+    "d748",
+    "d749",
+    "d756",
+    "d791"
+   ],
+   "id": "ES2004b.2",
+   "evidence_acts": [
+    "ES2004b.B.dialog-act.s9553330.14",
+    "ES2004b.B.dialog-act.s9553330.15",
+    "ES2004b.B.dialog-act.s9553330.127",
+    "ES2004b.D.dialog-act.s9553330.150",
+    "ES2004b.A.dialog-act.s9553330.121",
+    "ES2004b.A.dialog-act.s9553330.122",
+    "ES2004b.B.dialog-act.s9553330.221",
+    "ES2004b.D.dialog-act.s9553330.213",
+    "ES2004b.D.dialog-act.s9553330.214",
+    "ES2004b.D.dialog-act.s9553330.219",
+    "ES2004b.D.dialog-act.s9553330.238"
+   ],
+   "time": "01:41"
+  },
+  {
+   "statement": "The budget will affect the design but not too much to create a dissonance between what is desired and what can be achieved.",
+   "status": "agreed",
+   "evidence": [
+    "d21",
+    "d25",
+    "d26",
+    "d27"
+   ],
+   "id": "ES2004b.3",
+   "evidence_acts": [
+    "ES2004b.B.dialog-act.s9553330.17",
+    "ES2004b.B.dialog-act.s9553330.23",
+    "ES2004b.B.dialog-act.s9553330.24",
+    "ES2004b.B.dialog-act.s9553330.25"
+   ],
+   "time": "02:00"
+  },
+  {
+   "statement": "The remote control will have a flip-open design to reduce its size and make it less daunting for customers.",
+   "status": "proposed",
+   "evidence": [
+    "d25",
+    "d26",
+    "d27"
+   ],
+   "id": "ES2004b.4",
+   "evidence_acts": [
+    "ES2004b.B.dialog-act.s9553330.23",
+    "ES2004b.B.dialog-act.s9553330.24",
+    "ES2004b.B.dialog-act.s9553330.25"
+   ],
+   "time": "02:28"
+  },
+  {
+   "statement": "The remote control will only be for TV and not a combined control.",
+   "status": "agreed",
+   "evidence": [
+    "d283",
+    "d291",
+    "d297",
+    "d528",
+    "d573"
+   ],
+   "id": "ES2004b.5",
+   "evidence_acts": [
+    "ES2004b.B.dialog-act.s9553330.57",
+    "ES2004b.A.dialog-act.s9553330.68",
+    "ES2004b.B.dialog-act.s9553330.66",
+    "ES2004b.B.dialog-act.s9553330.145",
+    "ES2004b.D.dialog-act.s9553330.167"
+   ],
+   "time": "17:31"
+  },
+  {
+   "statement": "The product will include a rechargeable battery and a docking station for recharging.",
+   "status": "agreed",
+   "evidence": [
+    "d680",
+    "d685"
+   ],
+   "id": "ES2004b.6",
+   "evidence_acts": [
+    "ES2004b.B.dialog-act.s9553330.204",
+    "ES2004b.B.dialog-act.s9553330.206"
+   ],
+   "time": "32:07"
+  },
+  {
+   "statement": "The remote control will have big, rubber buttons instead of small ones.",
+   "status": "proposed",
+   "evidence": [
+    "d400",
+    "d406",
+    "d413"
+   ],
+   "id": "ES2004b.7",
+   "evidence_acts": [
+    "ES2004b.B.dialog-act.s9553330.100",
+    "ES2004b.B.dialog-act.s9553330.104",
+    "ES2004b.B.dialog-act.s9553330.108"
+   ],
+   "time": "22:08"
+  },
+  {
+   "statement": "We will consider five to six different designs for the product.",
+   "status": "agreed",
+   "evidence": [
+    "d783",
+    "d784"
+   ],
+   "id": "ES2004b.8",
+   "evidence_acts": [
+    "ES2004b.A.dialog-act.s9553330.135",
+    "ES2004b.B.dialog-act.s9553330.232"
+   ],
+   "time": "36:00"
+  },
+  {
+   "statement": "The remote control will be designed with a rechargeable battery feature.",
+   "status": "proposed",
+   "evidence": [
+    "d817",
+    "d826",
+    "d827"
+   ],
+   "id": "ES2004b.9",
+   "evidence_acts": [
+    "ES2004b.D.dialog-act.s9553330.253",
+    "ES2004b.D.dialog-act.s9553330.256",
+    "ES2004b.D.dialog-act.s9553330.257"
+   ],
+   "time": "37:15"
+  }
+ ],
+ "dropped_unsupported": 0,
+ "raw_count": 15,
+ "split_retries": 0,
+ "seconds": 54.4
+}

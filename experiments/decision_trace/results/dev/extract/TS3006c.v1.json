@@ -1,0 +1,105 @@
+{
+ "meeting": "TS3006c",
+ "decisions": [
+  {
+   "statement": "The remote control will use double curved design.",
+   "status": "agreed",
+   "evidence": [
+    "d486",
+    "d491",
+    "d497",
+    "d502"
+   ],
+   "id": "TS3006c.1",
+   "evidence_acts": [
+    "TS3006c.A.dialog-act.dharshi.131",
+    "TS3006c.A.dialog-act.dharshi.133",
+    "TS3006c.C.dialog-act.dharshi.153",
+    "TS3006c.C.dialog-act.dharshi.154"
+   ],
+   "time": "19:31"
+  },
+  {
+   "statement": "The group will make a presentation on how to evaluate the product.",
+   "status": "agreed",
+   "evidence": [
+    "d976",
+    "d985",
+    "d990",
+    "d1023"
+   ],
+   "id": "TS3006c.2",
+   "evidence_acts": [
+    "TS3006c.D.dialog-act.dharshi.296",
+    "TS3006c.D.dialog-act.dharshi.301",
+    "TS3006c.A.dialog-act.dharshi.283",
+    "TS3006c.C.dialog-act.dharshi.287"
+   ],
+   "time": "33:31"
+  },
+  {
+   "statement": "The interface type supplements will include an arrow to indicate a menu under that menu.",
+   "status": "agreed",
+   "evidence": [
+    "d398",
+    "d401",
+    "d402",
+    "d407"
+   ],
+   "id": "TS3006c.3",
+   "evidence_acts": [
+    "TS3006c.C.dialog-act.dharshi.117",
+    "TS3006c.B.dialog-act.dharshi.89",
+    "TS3006c.D.dialog-act.dharshi.124",
+    "TS3006c.A.dialog-act.dharshi.106"
+   ],
+   "time": "17:04"
+  },
+  {
+   "statement": "C and D will work on the look-and-feel design, including the basic shape of the device.",
+   "status": "agreed",
+   "evidence": [
+    "d1064",
+    "d1078"
+   ],
+   "id": "TS3006c.4",
+   "evidence_acts": [
+    "TS3006c.C.dialog-act.dharshi.302",
+    "TS3006c.A.dialog-act.dharshi.313"
+   ],
+   "time": "35:33"
+  },
+  {
+   "statement": "The group will work on the smartboard for thirty minutes to design something.",
+   "status": "agreed",
+   "evidence": [
+    "d974",
+    "d1028"
+   ],
+   "id": "TS3006c.5",
+   "evidence_acts": [
+    "TS3006c.A.dialog-act.dharshi.275",
+    "TS3006c.B.dialog-act.dharshi.201"
+   ],
+   "time": "33:26"
+  },
+  {
+   "statement": "The group decided not to use a flipping mechanism for the screen and will integrate it into the main body instead.",
+   "status": "agreed",
+   "evidence": [
+    "d1193",
+    "d1226"
+   ],
+   "id": "TS3006c.6",
+   "evidence_acts": [
+    "TS3006c.D.dialog-act.dharshi.348",
+    "TS3006c.C.dialog-act.dharshi.367"
+   ],
+   "time": "39:51"
+  }
+ ],
+ "dropped_unsupported": 0,
+ "raw_count": 7,
+ "split_retries": 0,
+ "seconds": 35.0
+}

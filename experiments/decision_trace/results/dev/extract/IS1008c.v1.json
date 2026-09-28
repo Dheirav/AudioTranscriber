@@ -1,0 +1,54 @@
+{
+ "meeting": "IS1008c",
+ "decisions": [
+  {
+   "statement": "The design will include a wooden case, likely mahogany red.",
+   "status": "agreed",
+   "evidence": [
+    "d413",
+    "d416",
+    "d425"
+   ],
+   "id": "IS1008c.1",
+   "evidence_acts": [
+    "IS1008c.C.dialog-act.s9553330.180",
+    "IS1008c.B.dialog-act.s9553330.136",
+    "IS1008c.C.dialog-act.s9553330.187"
+   ],
+   "time": "22:59"
+  },
+  {
+   "statement": "The buttons will be made of rubber rather than wood.",
+   "status": "agreed",
+   "evidence": [
+    "d422",
+    "d423"
+   ],
+   "id": "IS1008c.2",
+   "evidence_acts": [
+    "IS1008c.C.dialog-act.s9553330.186",
+    "IS1008c.A.dialog-act.s9553330.96"
+   ],
+   "time": "23:31"
+  },
+  {
+   "statement": "A prototype design and model will be created by the end of the next meeting.",
+   "status": "agreed",
+   "evidence": [
+    "d435",
+    "d441",
+    "d446"
+   ],
+   "id": "IS1008c.3",
+   "evidence_acts": [
+    "IS1008c.B.dialog-act.s9553330.141",
+    "IS1008c.A.dialog-act.s9553330.110",
+    "IS1008c.C.dialog-act.s9553330.193"
+   ],
+   "time": "24:02"
+  }
+ ],
+ "dropped_unsupported": 0,
+ "raw_count": 3,
+ "seconds": 13.4
+}

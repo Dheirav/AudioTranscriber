@@ -1,0 +1,117 @@
+{
+ "meeting": "ES2004c",
+ "decisions": [
+  {
+   "statement": "We will use non-rechargeable batteries.",
+   "status": "agreed",
+   "evidence": [
+    "d123",
+    "d147",
+    "d726",
+    "d740",
+    "d758",
+    "d791",
+    "d868"
+   ],
+   "id": "ES2004c.1",
+   "evidence_acts": [
+    "ES2004c.C.dialog-act.dharshi.29",
+    "ES2004c.C.dialog-act.dharshi.41",
+    "ES2004c.D.dialog-act.dharshi.151",
+    "ES2004c.D.dialog-act.dharshi.159",
+    "ES2004c.B.dialog-act.dharshi.194",
+    "ES2004c.B.dialog-act.dharshi.201",
+    "ES2004c.D.dialog-act.dharshi.204"
+   ],
+   "time": "08:13"
+  },
+  {
+   "statement": "The remote control will have kinetic charging capability.",
+   "status": "agreed",
+   "evidence": [
+    "d180",
+    "d212",
+    "d495",
+    "d702"
+   ],
+   "id": "ES2004c.2",
+   "evidence_acts": [
+    "ES2004c.B.dialog-act.dharshi.65",
+    "ES2004c.C.dialog-act.dharshi.68",
+    "ES2004c.D.dialog-act.dharshi.104",
+    "ES2004c.C.dialog-act.dharshi.270"
+   ],
+   "time": "09:55"
+  },
+  {
+   "statement": "the remote control will use standard batteries and not solar charging.",
+   "status": "agreed",
+   "evidence": [
+    "d263",
+    "d281",
+    "d628",
+    "d752",
+    "d759",
+    "d763",
+    "d773",
+    "d807",
+    "d814",
+    "d852",
+    "d868"
+   ],
+   "id": "ES2004c.3",
+   "evidence_acts": [
+    "ES2004c.A.dialog-act.dharshi.31",
+    "ES2004c.C.dialog-act.dharshi.105",
+    "ES2004c.B.dialog-act.dharshi.154",
+    "ES2004c.B.dialog-act.dharshi.191",
+    "ES2004c.C.dialog-act.dharshi.292",
+    "ES2004c.C.dialog-act.dharshi.294",
+    "ES2004c.C.dialog-act.dharshi.296",
+    "ES2004c.D.dialog-act.dharshi.180",
+    "ES2004c.B.dialog-act.dharshi.212",
+    "ES2004c.A.dialog-act.dharshi.158",
+    "ES2004c.D.dialog-act.dharshi.204"
+   ],
+   "time": "12:47"
+  },
+  {
+   "statement": "the case material for the remote control will be plastic, with rubber buttons that are anti-RSI.",
+   "status": "agreed",
+   "evidence": [
+    "d406",
+    "d412",
+    "d419",
+    "d423",
+    "d428",
+    "d430",
+    "d716",
+    "d723",
+    "d790",
+    "d814",
+    "d852",
+    "d868"
+   ],
+   "id": "ES2004c.4",
+   "evidence_acts": [
+    "ES2004c.D.dialog-act.dharshi.82",
+    "ES2004c.C.dialog-act.dharshi.184",
+    "ES2004c.C.dialog-act.dharshi.186",
+    "ES2004c.D.dialog-act.dharshi.88",
+    "ES2004c.B.dialog-act.dharshi.119",
+    "ES2004c.C.dialog-act.dharshi.188",
+    "ES2004c.C.dialog-act.dharshi.279",
+    "ES2004c.A.dialog-act.dharshi.140",
+    "ES2004c.D.dialog-act.dharshi.174",
+    "ES2004c.B.dialog-act.dharshi.212",
+    "ES2004c.A.dialog-act.dharshi.158",
+    "ES2004c.D.dialog-act.dharshi.204"
+   ],
+   "time": "19:14"
+  }
+ ],
+ "dropped_unsupported": 0,
+ "raw_count": 12,
+ "split_retries": 0,
+ "seconds": 43.2
+}

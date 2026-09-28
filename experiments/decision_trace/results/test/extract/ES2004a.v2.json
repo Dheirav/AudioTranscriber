@@ -1,0 +1,81 @@
+{
+ "meeting": "ES2004a",
+ "decisions": [
+  {
+   "statement": "The product will be developed as a remote control.",
+   "status": "agreed",
+   "evidence": [
+    "d32",
+    "d46"
+   ],
+   "id": "ES2004a.1",
+   "evidence_acts": [
+    "ES2004a.B.dialog-act.s9553330.23",
+    "ES2004a.B.dialog-act.s9553330.37"
+   ],
+   "time": "01:57"
+  },
+  {
+   "statement": "The remote control will be designed to be user-friendly for all age groups.",
+   "status": "agreed",
+   "evidence": [
+    "d263",
+    "d270",
+    "d321",
+    "d349",
+    "d380",
+    "d391",
+    "d395",
+    "d407"
+   ],
+   "id": "ES2004a.2",
+   "evidence_acts": [
+    "ES2004a.B.dialog-act.s9553330.114",
+    "ES2004a.B.dialog-act.s9553330.119",
+    "ES2004a.B.dialog-act.s9553330.138",
+    "ES2004a.D.dialog-act.s9553330.116",
+    "ES2004a.D.dialog-act.s9553330.124",
+    "ES2004a.B.dialog-act.s9553330.162",
+    "ES2004a.D.dialog-act.s9553330.133",
+    "ES2004a.D.dialog-act.s9553330.136"
+   ],
+   "time": "10:55"
+  },
+  {
+   "statement": "The selling price of the product is set at twenty-five Euros.",
+   "status": "agreed",
+   "evidence": [
+    "d200",
+    "d215",
+    "d225",
+    "d227"
+   ],
+   "id": "ES2004a.3",
+   "evidence_acts": [
+    "ES2004a.B.dialog-act.s9553330.90",
+    "ES2004a.B.dialog-act.s9553330.95",
+    "ES2004a.C.dialog-act.s9553330.42",
+    "ES2004a.B.dialog-act.s9553330.99"
+   ],
+   "time": "09:25"
+  },
+  {
+   "statement": "The material will be lightweight plastic, easily moulded and produced.",
+   "status": "agreed",
+   "evidence": [
+    "d416",
+    "d428"
+   ],
+   "id": "ES2004a.4",
+   "evidence_acts": [
+    "ES2004a.A.dialog-act.s9553330.69",
+    "ES2004a.C.dialog-act.s9553330.70"
+   ],
+   "time": "16:06"
+  }
+ ],
+ "dropped_unsupported": 0,
+ "raw_count": 7,
+ "split_retries": 0,
+ "seconds": 23.6
+}

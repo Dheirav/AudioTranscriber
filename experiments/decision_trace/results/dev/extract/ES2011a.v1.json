@@ -1,0 +1,42 @@
+{
+ "meeting": "ES2011a",
+ "decisions": [
+  {
+   "statement": "The remote control should be water resistant, strong and furry.",
+   "status": "agreed",
+   "evidence": [
+    "d117",
+    "d118",
+    "d120"
+   ],
+   "id": "ES2011a.1",
+   "evidence_acts": [
+    "ES2011a.A.dialog-act.dharshi.61",
+    "ES2011a.A.dialog-act.dharshi.62",
+    "ES2011a.A.dialog-act.dharshi.63"
+   ],
+   "time": "08:16"
+  },
+  {
+   "statement": "The selling price goal is twenty five Euro and the profit aim is fifty million Euro.",
+   "status": "agreed",
+   "evidence": [
+    "d131",
+    "d132",
+    "d135",
+    "d136"
+   ],
+   "id": "ES2011a.2",
+   "evidence_acts": [
+    "ES2011a.A.dialog-act.dharshi.72",
+    "ES2011a.A.dialog-act.dharshi.73",
+    "ES2011a.C.dialog-act.dharshi.43",
+    "ES2011a.A.dialog-act.dharshi.76"
+   ],
+   "time": "08:50"
+  }
+ ],
+ "dropped_unsupported": 0,
+ "raw_count": 2,
+ "seconds": 10.0
+}

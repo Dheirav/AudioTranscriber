@@ -1,0 +1,67 @@
+{
+ "meeting": "TS3007a",
+ "decisions": [
+  {
+   "statement": "The selling price for the remote will be twenty-five Euro.",
+   "status": "agreed",
+   "evidence": [
+    "d416",
+    "d420"
+   ],
+   "id": "TS3007a.1",
+   "evidence_acts": [
+    "TS3007a.A.dialog-act.vkaraisk.234",
+    "TS3007a.A.dialog-act.vkaraisk.238"
+   ],
+   "time": "16:14"
+  },
+  {
+   "statement": "The production cost may not be more than twenty and a half Euro.",
+   "status": "agreed",
+   "evidence": [
+    "d417",
+    "d420"
+   ],
+   "id": "TS3007a.2",
+   "evidence_acts": [
+    "TS3007a.A.dialog-act.vkaraisk.235",
+    "TS3007a.A.dialog-act.vkaraisk.238"
+   ],
+   "time": "16:19"
+  },
+  {
+   "statement": "The profit they must make with the new remote is fifty million Euro.",
+   "status": "proposed",
+   "evidence": [
+    "d420",
+    "d421"
+   ],
+   "id": "TS3007a.3",
+   "evidence_acts": [
+    "TS3007a.A.dialog-act.vkaraisk.238",
+    "TS3007a.A.dialog-act.vkaraisk.239"
+   ],
+   "time": "16:40"
+  },
+  {
+   "statement": "The product must be multi-purpose.",
+   "status": "agreed",
+   "evidence": [
+    "d488",
+    "d493",
+    "d517"
+   ],
+   "id": "TS3007a.4",
+   "evidence_acts": [
+    "TS3007a.D.dialog-act.vkaraisk.140",
+    "TS3007a.D.dialog-act.vkaraisk.143",
+    "TS3007a.D.dialog-act.vkaraisk.157"
+   ],
+   "time": "19:37"
+  }
+ ],
+ "dropped_unsupported": 0,
+ "raw_count": 4,
+ "split_retries": 0,
+ "seconds": 16.5
+}

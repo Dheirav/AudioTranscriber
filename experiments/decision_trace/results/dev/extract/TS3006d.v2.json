@@ -1,0 +1,265 @@
+{
+ "meeting": "TS3006d",
+ "decisions": [
+  {
+   "statement": "The product will use a normal battery.",
+   "status": "agreed",
+   "evidence": [
+    "d37",
+    "d42",
+    "d417",
+    "d447",
+    "d1188",
+    "d1190"
+   ],
+   "id": "TS3006d.1",
+   "evidence_acts": [
+    "TS3006d.D.dialog-act.dharshi.8",
+    "TS3006d.D.dialog-act.dharshi.9",
+    "TS3006d.A.dialog-act.dharshi.162",
+    "TS3006d.C.dialog-act.dharshi.92",
+    "TS3006d.D.dialog-act.dharshi.465",
+    "TS3006d.B.dialog-act.dharshi.190"
+   ],
+   "time": "01:30"
+  },
+  {
+   "statement": "The shape of the product will be single curved with a top view that is curved but from the side it's flat.",
+   "status": "agreed",
+   "evidence": [
+    "d59",
+    "d61",
+    "d281",
+    "d295",
+    "d307",
+    "d330",
+    "d812",
+    "d837",
+    "d869"
+   ],
+   "id": "TS3006d.2",
+   "evidence_acts": [
+    "TS3006d.D.dialog-act.dharshi.14",
+    "TS3006d.D.dialog-act.dharshi.15",
+    "TS3006d.D.dialog-act.dharshi.101",
+    "TS3006d.D.dialog-act.dharshi.110",
+    "TS3006d.D.dialog-act.dharshi.106",
+    "TS3006d.B.dialog-act.dharshi.57",
+    "TS3006d.D.dialog-act.dharshi.321",
+    "TS3006d.C.dialog-act.dharshi.174",
+    "TS3006d.B.dialog-act.dharshi.134"
+   ],
+   "time": "02:07"
+  },
+  {
+   "statement": "Buttons one through nine will be dropped, and only up and down arrows will be kept.",
+   "status": "agreed",
+   "evidence": [
+    "d72",
+    "d74",
+    "d139",
+    "d140",
+    "d216",
+    "d223"
+   ],
+   "id": "TS3006d.3",
+   "evidence_acts": [
+    "TS3006d.D.dialog-act.dharshi.17",
+    "TS3006d.D.dialog-act.dharshi.18",
+    "TS3006d.B.dialog-act.dharshi.21",
+    "TS3006d.D.dialog-act.dharshi.35",
+    "TS3006d.D.dialog-act.dharshi.65",
+    "TS3006d.A.dialog-act.dharshi.89"
+   ],
+   "time": "02:40"
+  },
+  {
+   "statement": "Speech recognition will be dropped.",
+   "status": "agreed",
+   "evidence": [
+    "d203",
+    "d204",
+    "d766",
+    "d790",
+    "d804"
+   ],
+   "id": "TS3006d.4",
+   "evidence_acts": [
+    "TS3006d.D.dialog-act.dharshi.60",
+    "TS3006d.B.dialog-act.dharshi.34",
+    "TS3006d.D.dialog-act.dharshi.302",
+    "TS3006d.B.dialog-act.dharshi.122",
+    "TS3006d.D.dialog-act.dharshi.319"
+   ],
+   "time": "06:25"
+  },
+  {
+   "statement": "The product will have a display.",
+   "status": "agreed",
+   "evidence": [
+    "d297",
+    "d308",
+    "d364",
+    "d508",
+    "d1322",
+    "d1323",
+    "d1324"
+   ],
+   "id": "TS3006d.5",
+   "evidence_acts": [
+    "TS3006d.D.dialog-act.dharshi.112",
+    "TS3006d.A.dialog-act.dharshi.127",
+    "TS3006d.C.dialog-act.dharshi.68",
+    "TS3006d.A.dialog-act.dharshi.189",
+    "TS3006d.D.dialog-act.dharshi.503",
+    "TS3006d.A.dialog-act.dharshi.384",
+    "TS3006d.A.dialog-act.dharshi.385"
+   ],
+   "time": "09:25"
+  },
+  {
+   "statement": "The remote control will have a scroll-wheel that can be pushed in.",
+   "status": "agreed",
+   "evidence": [
+    "d496",
+    "d498",
+    "d501",
+    "d503",
+    "d512",
+    "d517",
+    "d532",
+    "d733",
+    "d1259",
+    "d1260",
+    "d1261"
+   ],
+   "id": "TS3006d.6",
+   "evidence_acts": [
+    "TS3006d.D.dialog-act.dharshi.170",
+    "TS3006d.D.dialog-act.dharshi.172",
+    "TS3006d.A.dialog-act.dharshi.186",
+    "TS3006d.D.dialog-act.dharshi.175",
+    "TS3006d.D.dialog-act.dharshi.177",
+    "TS3006d.D.dialog-act.dharshi.180",
+    "TS3006d.A.dialog-act.dharshi.200",
+    "TS3006d.C.dialog-act.dharshi.145",
+    "TS3006d.C.dialog-act.dharshi.291",
+    "TS3006d.B.dialog-act.dharshi.214",
+    "TS3006d.D.dialog-act.dharshi.487"
+   ],
+   "time": "14:55"
+  },
+  {
+   "statement": "The remote control will show the relevant and most used functions, with a double-click for menu access.",
+   "status": "agreed",
+   "evidence": [
+    "d681",
+    "d684",
+    "d687",
+    "d690",
+    "d695",
+    "d710",
+    "d729",
+    "d735"
+   ],
+   "id": "TS3006d.7",
+   "evidence_acts": [
+    "TS3006d.A.dialog-act.dharshi.243",
+    "TS3006d.B.dialog-act.dharshi.104",
+    "TS3006d.D.dialog-act.dharshi.267",
+    "TS3006d.A.dialog-act.dharshi.244",
+    "TS3006d.D.dialog-act.dharshi.270",
+    "TS3006d.D.dialog-act.dharshi.279",
+    "TS3006d.B.dialog-act.dharshi.112",
+    "TS3006d.C.dialog-act.dharshi.146"
+   ],
+   "time": "20:41"
+  },
+  {
+   "statement": "The remote control will be evaluated on a seven-point scale based on user requirements, marketing research trends, and company strategy.",
+   "status": "agreed",
+   "evidence": [
+    "d581",
+    "d607",
+    "d629",
+    "d643",
+    "d745",
+    "d813",
+    "d829"
+   ],
+   "id": "TS3006d.8",
+   "evidence_acts": [
+    "TS3006d.D.dialog-act.dharshi.205",
+    "TS3006d.D.dialog-act.dharshi.222",
+    "TS3006d.D.dialog-act.dharshi.234",
+    "TS3006d.D.dialog-act.dharshi.240",
+    "TS3006d.D.dialog-act.dharshi.292",
+    "TS3006d.C.dialog-act.dharshi.165",
+    "TS3006d.A.dialog-act.dharshi.275"
+   ],
+   "time": "17:38"
+  },
+  {
+   "statement": "The corporate logo will be displayed on the remote control.",
+   "status": "agreed",
+   "evidence": [
+    "d840",
+    "d853",
+    "d862",
+    "d874",
+    "d889",
+    "d895",
+    "d917",
+    "d921",
+    "d926"
+   ],
+   "id": "TS3006d.9",
+   "evidence_acts": [
+    "TS3006d.C.dialog-act.dharshi.176",
+    "TS3006d.A.dialog-act.dharshi.283",
+    "TS3006d.C.dialog-act.dharshi.181",
+    "TS3006d.C.dialog-act.dharshi.186",
+    "TS3006d.B.dialog-act.dharshi.139",
+    "TS3006d.A.dialog-act.dharshi.288",
+    "TS3006d.D.dialog-act.dharshi.362",
+    "TS3006d.C.dialog-act.dharshi.199",
+    "TS3006d.D.dialog-act.dharshi.366"
+   ],
+   "time": "24:42"
+  },
+  {
+   "statement": "The scroll button will be horizontal and single.",
+   "status": "agreed",
+   "evidence": [
+    "d1174",
+    "d1203",
+    "d1206"
+   ],
+   "id": "TS3006d.10",
+   "evidence_acts": [
+    "TS3006d.A.dialog-act.dharshi.359",
+    "TS3006d.D.dialog-act.dharshi.471",
+    "TS3006d.C.dialog-act.dharshi.274"
+   ],
+   "time": "33:17"
+  },
+  {
+   "statement": "The product evaluation was agreed upon.",
+   "status": "agreed",
+   "evidence": [
+    "d1109",
+    "d1115"
+   ],
+   "id": "TS3006d.11",
+   "evidence_acts": [
+    "TS3006d.A.dialog-act.dharshi.335",
+    "TS3006d.D.dialog-act.dharshi.444"
+   ],
+   "time": "31:28"
+  }
+ ],
+ "dropped_unsupported": 0,
+ "raw_count": 27,
+ "split_retries": 0,
+ "seconds": 86.2
+}

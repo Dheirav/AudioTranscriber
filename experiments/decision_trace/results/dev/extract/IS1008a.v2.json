@@ -1,0 +1,23 @@
+{
+ "meeting": "IS1008a",
+ "decisions": [
+  {
+   "statement": "The project will start with the remote control for television.",
+   "status": "proposed",
+   "evidence": [
+    "d73",
+    "d84"
+   ],
+   "id": "IS1008a.1",
+   "evidence_acts": [
+    "IS1008a.D.dialog-act.s9553330.26",
+    "IS1008a.A.dialog-act.s9553330.42"
+   ],
+   "time": "04:14"
+  }
+ ],
+ "dropped_unsupported": 1,
+ "raw_count": 1,
+ "split_retries": 0,
+ "seconds": 31.6
+}

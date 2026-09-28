@@ -1,5 +1,6 @@
 """
-Progress for benchmarks/librispeech.py, read from its progress.json.
+Progress for a long job that writes a progress.json (benchmarks/librispeech.py by
+default, or any file given with --file, such as the decision-trace experiment).
 
 ETAs come only from measured rates. The current stage uses its own rate.
 A file/<model>/raw run is predicted from the finished file/<model>/loudnorm
@@ -12,7 +13,10 @@ import sys
 import time
 from pathlib import Path
 
-PROGRESS = Path(__file__).resolve().parent.parent / "benchmarks" / "results" / "progress.json"
+ROOT = Path(__file__).resolve().parent.parent
+PROGRESS = ROOT / "benchmarks" / "results" / "progress.json"
+if "--file" in sys.argv:
+    PROGRESS = (Path.cwd() / sys.argv[sys.argv.index("--file") + 1]).resolve()
 IST_OFFSET = 5.5 * 3600
 
 
@@ -40,12 +44,12 @@ def rate(stage, now):
 
 def report():
     if not PROGRESS.exists():
-        return "No progress file yet: the benchmark has not started."
+        return f"No progress file yet at {PROGRESS}: the job has not started."
     state = json.loads(PROGRESS.read_text())
     now = time.time()
     stages = {s["name"]: s for s in state["stages"]}
 
-    lines = [f"LibriSpeech benchmark  started {ist(state['started'])}, "
+    lines = [f"{PROGRESS.parent.name}  started {ist(state['started'])}, "
              f"elapsed {fmt(now - state['started'])}, "
              f"last update {int(now - state.get('updated', now))}s ago", ""]
     lines.append(f"  {'stage':24} {'status':14} {'done/total':>13} {'rate':>11} {'ETA':>8}")
@@ -81,7 +85,7 @@ def report():
 
     lines.append("")
     if state.get("current") == "complete":
-        lines.append("Complete. Results: benchmarks/results/summary.json")
+        lines.append(f"Complete. Results are next to {PROGRESS}")
     elif unknown:
         lines.append(f"Remaining: at least {fmt(remaining_known)}; "
                      f"{unknown} stage(s) not yet measurable, so no overall ETA.")

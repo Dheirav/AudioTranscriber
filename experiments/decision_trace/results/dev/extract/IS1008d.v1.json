@@ -1,0 +1,90 @@
+{
+ "meeting": "IS1008d",
+ "decisions": [
+  {
+   "statement": "The prototype remote control will have a flip panel with an LCD display, volume and channel controls, and a numeric pad.",
+   "status": "agreed",
+   "evidence": [
+    "d45",
+    "d67",
+    "d109"
+   ],
+   "id": "IS1008d.1",
+   "evidence_acts": [
+    "IS1008d.C.dialog-act.s9553330.20",
+    "IS1008d.C.dialog-act.s9553330.42",
+    "IS1008d.B.dialog-act.s9553330.17"
+   ],
+   "time": "02:31"
+  },
+  {
+   "statement": "The microphone should be placed on the side of the remote control rather than under the flip panel.",
+   "status": "agreed",
+   "evidence": [
+    "d103",
+    "d112",
+    "d115",
+    "d116"
+   ],
+   "id": "IS1008d.2",
+   "evidence_acts": [
+    "IS1008d.D.dialog-act.s9553330.7",
+    "IS1008d.A.dialog-act.s9553330.35",
+    "IS1008d.D.dialog-act.s9553330.9",
+    "IS1008d.A.dialog-act.s9553330.37"
+   ],
+   "time": "05:52"
+  },
+  {
+   "statement": "The budget for the project is under control, and some money can be saved to put into marketing or promotions.",
+   "status": "agreed",
+   "evidence": [
+    "d198",
+    "d204",
+    "d223"
+   ],
+   "id": "IS1008d.3",
+   "evidence_acts": [
+    "IS1008d.D.dialog-act.s9553330.34",
+    "IS1008d.A.dialog-act.s9553330.79",
+    "IS1008d.A.dialog-act.s9553330.88"
+   ],
+   "time": "10:07"
+  },
+  {
+   "statement": "The company will sell through alternative delivery and sales channels such as the internet for promotion and ordering with drop-ship to customers' residences.",
+   "status": "agreed",
+   "evidence": [
+    "d295",
+    "d316"
+   ],
+   "id": "IS1008d.4",
+   "evidence_acts": [
+    "IS1008d.B.dialog-act.s9553330.44",
+    "IS1008d.A.dialog-act.s9553330.109"
+   ],
+   "time": "14:15"
+  },
+  {
+   "statement": "The product evaluation will be conducted in two weeks, followed by market testing before full production launch.",
+   "status": "agreed",
+   "evidence": [
+    "d378",
+    "d403",
+    "d415",
+    "d426"
+   ],
+   "id": "IS1008d.5",
+   "evidence_acts": [
+    "IS1008d.B.dialog-act.s9553330.72",
+    "IS1008d.A.dialog-act.s9553330.140",
+    "IS1008d.A.dialog-act.s9553330.145",
+    "IS1008d.A.dialog-act.s9553330.153"
+   ],
+   "time": "16:59"
+  }
+ ],
+ "dropped_unsupported": 0,
+ "raw_count": 6,
+ "seconds": 24.5
+}

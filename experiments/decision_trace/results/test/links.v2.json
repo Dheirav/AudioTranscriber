@@ -1,0 +1,393 @@
+{
+ "ES2004": [
+  {
+   "latest": "ES2004b.1",
+   "relation": "new"
+  },
+  {
+   "latest": "ES2004b.2",
+   "relation": "same",
+   "earlier": "ES2004a.2"
+  },
+  {
+   "latest": "ES2004b.3",
+   "relation": "new"
+  },
+  {
+   "latest": "ES2004b.5",
+   "relation": "reverses",
+   "earlier": "ES2004a.1"
+  },
+  {
+   "latest": "ES2004b.6",
+   "relation": "new"
+  },
+  {
+   "latest": "ES2004b.8",
+   "relation": "new"
+  },
+  {
+   "latest": "ES2004c.1",
+   "relation": "reverses",
+   "earlier": "ES2004b.6"
+  },
+  {
+   "latest": "ES2004c.2",
+   "relation": "new"
+  },
+  {
+   "latest": "ES2004c.3",
+   "relation": "reverses",
+   "earlier": "ES2004b.6"
+  },
+  {
+   "latest": "ES2004c.4",
+   "relation": "refines",
+   "earlier": "ES2004a.4"
+  },
+  {
+   "latest": "ES2004d.1",
+   "relation": "new",
+   "earlier": null,
+   "note": "invalid earlier id dropped"
+  },
+  {
+   "latest": "ES2004d.2",
+   "relation": "new"
+  },
+  {
+   "latest": "ES2004d.3",
+   "relation": "new"
+  },
+  {
+   "latest": "ES2004d.5",
+   "relation": "new",
+   "earlier": null,
+   "note": "invalid earlier id dropped"
+  },
+  {
+   "latest": "ES2004d.6",
+   "relation": "new"
+  },
+  {
+   "latest": "ES2004d.7",
+   "relation": "new"
+  },
+  {
+   "latest": "ES2004d.8",
+   "relation": "same",
+   "earlier": "ES2004b.1"
+  },
+  {
+   "latest": "ES2004d.9",
+   "relation": "new"
+  },
+  {
+   "latest": "ES2004d.10",
+   "relation": "new",
+   "earlier": null,
+   "note": "invalid earlier id dropped"
+  },
+  {
+   "latest": "ES2004d.11",
+   "relation": "new"
+  },
+  {
+   "latest": "ES2004d.12",
+   "relation": "new",
+   "earlier": null,
+   "note": "invalid earlier id dropped"
+  },
+  {
+   "latest": "ES2004d.13",
+   "relation": "new"
+  },
+  {
+   "latest": "ES2004d.14",
+   "relation": "new"
+  },
+  {
+   "latest": "ES2004d.15",
+   "relation": "refines",
+   "earlier": "ES2004c.4"
+  }
+ ],
+ "IS1009": [
+  {
+   "latest": "IS1009b.1",
+   "relation": "new"
+  },
+  {
+   "latest": "IS1009b.2",
+   "relation": "refines",
+   "earlier": "IS1009a.2"
+  },
+  {
+   "latest": "IS1009b.3",
+   "relation": "new"
+  },
+  {
+   "latest": "IS1009b.4",
+   "relation": "new"
+  },
+  {
+   "latest": "IS1009b.5",
+   "relation": "new"
+  },
+  {
+   "latest": "IS1009c.1",
+   "relation": "refines",
+   "earlier": "IS1009a.2"
+  },
+  {
+   "latest": "IS1009c.3",
+   "relation": "new"
+  },
+  {
+   "latest": "IS1009c.4",
+   "relation": "refines",
+   "earlier": "IS1009b.2"
+  },
+  {
+   "latest": "IS1009d.1",
+   "relation": "same",
+   "earlier": "IS1009c.3"
+  },
+  {
+   "latest": "IS1009d.2",
+   "relation": "new"
+  },
+  {
+   "latest": "IS1009d.3",
+   "relation": "same",
+   "earlier": "IS1009c.1"
+  },
+  {
+   "latest": "IS1009d.4",
+   "relation": "refines",
+   "earlier": "IS1009b.2"
+  },
+  {
+   "latest": "IS1009d.5",
+   "relation": "new",
+   "earlier": null,
+   "note": "invalid earlier id dropped"
+  }
+ ],
+ "TS3003": [
+  {
+   "latest": "TS3003b.1",
+   "relation": "refines",
+   "earlier": "TS3003a.1"
+  },
+  {
+   "latest": "TS3003b.2",
+   "relation": "new"
+  },
+  {
+   "latest": "TS3003b.3",
+   "relation": "new"
+  },
+  {
+   "latest": "TS3003b.4",
+   "relation": "new"
+  },
+  {
+   "latest": "TS3003b.5",
+   "relation": "new"
+  },
+  {
+   "latest": "TS3003c.1",
+   "relation": "new"
+  },
+  {
+   "latest": "TS3003c.2",
+   "relation": "new"
+  },
+  {
+   "latest": "TS3003c.3",
+   "relation": "new"
+  },
+  {
+   "latest": "TS3003d.1",
+   "relation": "refines",
+   "earlier": "TS3003b.2"
+  },
+  {
+   "latest": "TS3003d.2",
+   "relation": "new"
+  },
+  {
+   "latest": "TS3003d.3",
+   "relation": "new"
+  },
+  {
+   "latest": "TS3003d.4",
+   "relation": "refines",
+   "earlier": "TS3003b.3"
+  },
+  {
+   "latest": "TS3003d.5",
+   "relation": "new"
+  },
+  {
+   "latest": "TS3003d.6",
+   "relation": "new"
+  },
+  {
+   "latest": "TS3003d.7",
+   "relation": "refines",
+   "earlier": "TS3003b.2"
+  },
+  {
+   "latest": "TS3003d.8",
+   "relation": "new"
+  },
+  {
+   "latest": "TS3003d.9",
+   "relation": "new"
+  },
+  {
+   "latest": "TS3003d.10",
+   "relation": "new"
+  },
+  {
+   "latest": "TS3003d.11",
+   "relation": "new"
+  },
+  {
+   "latest": "TS3003d.12",
+   "relation": "new"
+  }
+ ],
+ "TS3007": [
+  {
+   "latest": "TS3007b.1",
+   "relation": "reverses",
+   "earlier": "TS3007a.4"
+  },
+  {
+   "latest": "TS3007b.2",
+   "relation": "same",
+   "earlier": "TS3007a.2"
+  },
+  {
+   "latest": "TS3007b.3",
+   "relation": "new"
+  },
+  {
+   "latest": "TS3007b.4",
+   "relation": "new"
+  },
+  {
+   "latest": "TS3007b.5",
+   "relation": "new"
+  },
+  {
+   "latest": "TS3007b.6",
+   "relation": "new"
+  },
+  {
+   "latest": "TS3007c.1",
+   "relation": "new"
+  },
+  {
+   "latest": "TS3007c.2",
+   "relation": "new"
+  },
+  {
+   "latest": "TS3007c.3",
+   "relation": "reverses",
+   "earlier": "TS3007b.4"
+  },
+  {
+   "latest": "TS3007c.4",
+   "relation": "new"
+  },
+  {
+   "latest": "TS3007c.5",
+   "relation": "refines",
+   "earlier": "TS3007b.6"
+  },
+  {
+   "latest": "TS3007c.6",
+   "relation": "new"
+  },
+  {
+   "latest": "TS3007c.7",
+   "relation": "refines",
+   "earlier": "TS3007b.2"
+  },
+  {
+   "latest": "TS3007c.8",
+   "relation": "new"
+  },
+  {
+   "latest": "TS3007c.9",
+   "relation": "reverses",
+   "earlier": "TS3007b.3"
+  },
+  {
+   "latest": "TS3007c.10",
+   "relation": "new"
+  },
+  {
+   "latest": "TS3007d.1",
+   "relation": "new"
+  },
+  {
+   "latest": "TS3007d.2",
+   "relation": "reverses",
+   "earlier": "TS3007c.3"
+  },
+  {
+   "latest": "TS3007d.3",
+   "relation": "new",
+   "earlier": null,
+   "note": "invalid earlier id dropped"
+  },
+  {
+   "latest": "TS3007d.4",
+   "relation": "new"
+  },
+  {
+   "latest": "TS3007d.5",
+   "relation": "reverses",
+   "earlier": "TS3007a.2"
+  },
+  {
+   "latest": "TS3007d.6",
+   "relation": "reverses",
+   "earlier": "TS3007c.1"
+  },
+  {
+   "latest": "TS3007d.7",
+   "relation": "new"
+  },
+  {
+   "latest": "TS3007d.8",
+   "relation": "refines",
+   "earlier": "TS3007b.3"
+  },
+  {
+   "latest": "TS3007d.9",
+   "relation": "reverses",
+   "earlier": "TS3007c.1"
+  },
+  {
+   "latest": "TS3007d.10",
+   "relation": "new"
+  },
+  {
+   "latest": "TS3007d.11",
+   "relation": "refines",
+   "earlier": "TS3007b.3"
+  },
+  {
+   "latest": "TS3007d.12",
+   "relation": "new",
+   "earlier": null,
+   "note": "invalid earlier id dropped"
+  }
+ ]
+}
