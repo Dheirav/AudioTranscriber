@@ -19,10 +19,11 @@ also checked end to end through parec on a temporary null sink.
   LibriSpeech, but that data is already well levelled, so 2.4 is not settled for quiet or
   uneven recordings. Peak VRAM is now measured (large-v3 about 5.1 GB), so the 2.6 thresholds
   can be corrected; that change has not been made yet.
-- Running an entry point with `venv/bin/python` directly aborts on cuDNN on this machine,
-  because only `run.sh` sets `LD_LIBRARY_PATH`. The CPU fallback in `load_model` cannot catch
-  it, since the abort happens at the first inference inside the native library. Preloading
-  the pip cuDNN/cuBLAS libraries in `transcriber.py` would fix it; not done.
+- Fixed on 29 September 2026: running an entry point with `venv/bin/python` directly used to
+  abort on cuDNN, because only `run.sh` set `LD_LIBRARY_PATH`, and the CPU fallback in
+  `load_model` could not catch it. `transcriber.py` now preloads the pip cuBLAS and cuDNN
+  libraries; checked by running GPU transcription with `LD_LIBRARY_PATH` unset, which aborts
+  without the preload and works with it.
 - True WASAPI loopback (2.2) and the silent overwrite of existing transcripts (1.6).
 - Latency of the new real-time engine is unmeasured. Text now arrives when the speaker
   pauses, or after `--max-chunk` (6 s by default) of unbroken speech. That can be later than

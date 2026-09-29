@@ -1,5 +1,38 @@
-from faster_whisper import WhisperModel
-from tqdm import tqdm
+import ctypes
+import glob
+import os
+
+
+def _preload_cuda_libraries():
+    """Load the pip-installed cuBLAS and cuDNN into this process before CTranslate2 needs them.
+
+    CTranslate2 looks for libcudnn_ops.so.9 and friends by name at the first GPU inference. When
+    they come from the nvidia-* pip packages they are not on the loader path, the lookup fails and
+    the process aborts, which no exception handler can catch. run.sh worked around that with
+    LD_LIBRARY_PATH, so anything launched another way crashed. Loading them here, globally, means
+    the later lookup finds them already in the process. Harmless on CPU-only machines.
+    """
+    try:
+        import nvidia.cublas.lib
+        import nvidia.cudnn.lib
+    except ImportError:
+        return
+    dirs = [nvidia.cublas.lib.__path__[0], nvidia.cudnn.lib.__path__[0]]
+    # cuBLAS first, then the cuDNN core library, then its sub-libraries that depend on it.
+    patterns = ["libcublasLt.so.*", "libcublas.so.*", "libcudnn.so.*", "libcudnn_*.so.*"]
+    for pattern in patterns:
+        for d in dirs:
+            for path in sorted(glob.glob(os.path.join(d, pattern))):
+                try:
+                    ctypes.CDLL(path, mode=ctypes.RTLD_GLOBAL)
+                except OSError:
+                    pass  # an optional sub-library that cannot load is not fatal here
+
+
+_preload_cuda_libraries()
+
+from faster_whisper import WhisperModel  # noqa: E402
+from tqdm import tqdm  # noqa: E402
 
 # Keyed on (size, device, compute_type): keying on size alone handed back a
 # CUDA model after the user had switched to CPU.
