@@ -28,6 +28,7 @@ if [ $# -eq 0 ]; then
     echo "Commands:"
     echo "  ui        - Launch file transcription UI (Streamlit)"
     echo "  live      - Launch real-time transcription UI (Streamlit)"
+    echo "  memory    - Meeting-memory demo: ask how decisions were reached (Streamlit)"
     echo "  realtime  - Real-time transcription CLI"
     echo "  system    - Transcribe system audio (PulseAudio monitor, auto-detected)"
     echo "  cli       - File transcription CLI"
@@ -52,6 +53,10 @@ case "$1" in
     live)
         echo "🎤 Starting Real-Time Transcription UI..."
         "$PY" -m streamlit run app_live.py
+        ;;
+    memory)
+        echo "Starting Meeting Memory demo..."
+        "$PY" -m streamlit run meeting_memory_app.py
         ;;
     realtime)
         shift

@@ -158,6 +158,18 @@ class SeriesIndex:
             self.meetings = [load_asr_meeting(m, transcript) for m in meeting_ids([series])]
         else:
             self.meetings = series_meetings(series)
+        cache = cache_dir / (f"{series}.emb.npy" if transcript == "human" else f"{series}.{transcript}.emb.npy")
+        self._build(series, cache)
+
+    @classmethod
+    def from_meetings(cls, name, meetings, cache_path):
+        """An index over any list of meetings (the demo app's projects), not only AMI series."""
+        index = cls.__new__(cls)
+        index.meetings = list(meetings)
+        index._build(name, cache_path)
+        return index
+
+    def _build(self, series, cache):
         self.ids = {m.id: short_id_map(m) for m in self.meetings}
         self.windows = []
         for pos, m in enumerate(self.meetings, start=1):
@@ -172,7 +184,6 @@ class SeriesIndex:
                                      "text": header + " " + body, "tokens": tokens(body)})
                 if start + WINDOW >= len(acts):
                     break
-        cache = cache_dir / (f"{series}.emb.npy" if transcript == "human" else f"{series}.{transcript}.emb.npy")
         if cache.exists():
             self.vectors = np.load(cache)
         else:

@@ -68,3 +68,6 @@ experiments/decision_trace/results/*/progress.json
 experiments/decision_trace/results/*/*.tmp
 experiments/decision_trace/results/query/index/
 experiments/decision_trace/results/**/progress.json
+
+# Meeting-memory demo projects (meeting content, never committed)
+demo_data/
