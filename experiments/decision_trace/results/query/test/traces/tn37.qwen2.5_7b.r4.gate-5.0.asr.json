@@ -1,0 +1,11 @@
+{
+ "events": [],
+ "dropped": 0,
+ "retrieved_acts": [],
+ "not_found": true,
+ "gated": true,
+ "gate_score": -6.8008,
+ "question": "How was the sleep timer decided?",
+ "series": "TS3007",
+ "seconds": 0.0
+}

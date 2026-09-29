@@ -344,3 +344,58 @@ an event for the person reviewing the trace, rather than deleting it. Ways to ma
 filter, not tried yet: giving it more surrounding turns, cleaning disfluencies before checking,
 checking the claim against the lines that actually contain agreement, or a larger checker
 (Bespoke-MiniCheck-7B, whose licence is non-commercial).
+
+## Part B: our own transcription instead of AMI's human transcripts
+
+Run on the night of 28 to 29 September 2026. `asr.py` downloaded each person's headset channel for
+the 32 dev and test meetings from the AMI mirror (which limits each connection to about 0.5 MB/s,
+so 8 downloads ran in parallel) and transcribed them with the repo's own pipeline, faster-whisper
+`small` with VAD, speakers taken from AMI's channel-to-speaker map. All 16 test meetings were
+transcribed. On dev, one file (TS3006c channel 2) returns HTTP 403 from the mirror, so TS3006c and
+TS3006d are missing. The job ran with a RAM guard and a 04:30 IST stop because the machine was
+shared overnight; neither was triggered.
+
+Scoring is by time instead of by line id, because AMI's gold decisions point at lines of the human
+transcript that do not exist in ours: a cited segment that overlaps a gold line in time counts as
+exact, and one starting within 60 s counts as near.
+
+### The transcription
+
+| Whisper `small` on AMI test headsets, scored per speaker against the human transcript | |
+|---|---|
+| Substitutions | 6.5% |
+| Deletions | 7.1% |
+| Insertions | 122.6% |
+| Word error rate | 136% |
+
+On each person's own speech the error is about 14 percent. The insertions are microphone bleed:
+each headset also hears the other people at the table, and Whisper transcribes them, so most things
+said appear in two to four channels, each attributed to a different speaker. This is the bleed
+problem the round-two capture research described as unsolved, measured.
+
+### Tracing on it, test, same configuration (r4 reader, reranker gate at -5.0)
+
+| | Human transcript | Our transcript |
+|---|---|---|
+| Gold passages retrieved | 0.90 | 0.82 |
+| Steps found, within 60 s | 0.70 | 0.66 |
+| Steps found, exact line | 0.50 | 0.42 |
+| Complete traces | 10/21 | 7/21 |
+| Single-decision lookups answered | 11/11 | 11/11 |
+| Invented, never-discussed | 2/48 | 4/48 |
+
+The gate blocked only 1 real question on the new transcripts. Average time per question was 14.5 s.
+
+### What this shows
+
+The pipeline degrades much less than the transcript does. Despite the duplicated bled speech, steps
+found fell from 70 to 66 percent and invented answers stayed low, which suggests the retrieval and
+gate are robust to noisy, repetitive text. Complete traces fell more, from 10 to 7 of 21, and that
+is the one difference clearly larger than the run-to-run noise measured earlier (about 0.07 on step
+recall); the others are single runs and within it.
+
+What it does not show: who said what. Bled speech is attributed to whichever microphone picked it
+up, so any claim about who proposed or agreed to something is unreliable on this transcript, and
+that was not measured. The duplication may also flatter time-based scoring slightly, since the same
+moment appears in several channels. Removing bleed (keeping, for each moment, only the channel where
+the speech is loudest) is the obvious next step and would fix both.

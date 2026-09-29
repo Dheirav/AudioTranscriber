@@ -186,13 +186,22 @@ class Progress:
         self._s(name)["done"] += 1
         self.flush()
 
+    def status(self, name, status):
+        """Show a stage's state, e.g. "loading model" or "waiting RAM"; the reader prints it."""
+        if self._s(name)["status"] != status:
+            self._s(name)["status"] = status
+            self.flush()
+
     def finish(self, name):
         self._s(name).update(status="done", finished=time.time())
         self.flush()
 
     def flush(self):
         self.state["updated"] = time.time()
-        tmp = self.path.with_suffix(".tmp")
+        # One temp file per thread, so concurrent writers (asr.py's download threads) cannot
+        # rename each other's file away mid-write.
+        import threading
+        tmp = self.path.with_suffix(f".{threading.get_ident()}.tmp")
         tmp.write_text(json.dumps(self.state, indent=1))
         tmp.replace(self.path)
 

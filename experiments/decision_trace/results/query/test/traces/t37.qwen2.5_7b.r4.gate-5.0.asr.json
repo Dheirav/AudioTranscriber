@@ -1,0 +1,11 @@
+{
+ "events": [],
+ "dropped": 0,
+ "retrieved_acts": [],
+ "not_found": true,
+ "gated": true,
+ "gate_score": -6.4492,
+ "question": "How was recycling of the remote decided?",
+ "series": "TS3003",
+ "seconds": 0.0
+}

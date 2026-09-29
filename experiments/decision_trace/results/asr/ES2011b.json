@@ -1,0 +1,2683 @@
+[
+{
+"id": "ES2011b.D.asr.0",
+"speaker": "D",
+"start": 5.42,
+"end": 114.78,
+"text": "How do I put this, I'll just put the cable in, is that it, can you see, so what happens"
+},
+{
+"id": "ES2011b.B.asr.0",
+"speaker": "B",
+"start": 5.52,
+"end": 139.62,
+"text": "You may need to, but sometimes you have to do it, it's like a three-set setting cycle,"
+},
+{
+"id": "ES2011b.A.asr.0",
+"speaker": "A",
+"start": 5.58,
+"end": 38.56,
+"text": "Okay, so we'll try to zip through this since we're short on time, welcome everybody."
+},
+{
+"id": "ES2011b.A.asr.1",
+"speaker": "A",
+"start": 38.56,
+"end": 43.09,
+"text": "Hope your sessions went well."
+},
+{
+"id": "ES2011b.A.asr.2",
+"speaker": "A",
+"start": 43.09,
+"end": 45.93,
+"text": "So this is our functional design meeting."
+},
+{
+"id": "ES2011b.C.asr.0",
+"speaker": "C",
+"start": 43.38,
+"end": 158.91,
+"text": "who's that could you just plug it back into hers because she had"
+},
+{
+"id": "ES2011b.A.asr.3",
+"speaker": "A",
+"start": 45.93,
+"end": 55.57,
+"text": "We're going to consider user needs, technical effects, and the working design of our remote"
+},
+{
+"id": "ES2011b.A.asr.4",
+"speaker": "A",
+"start": 55.57,
+"end": 56.57,
+"text": "control."
+},
+{
+"id": "ES2011b.A.asr.5",
+"speaker": "A",
+"start": 57.25,
+"end": 62.33,
+"text": "I've been taking meetings on the minute, minutes on the meetings, and I'll be putting them"
+},
+{
+"id": "ES2011b.A.asr.6",
+"speaker": "A",
+"start": 62.33,
+"end": 65.97,
+"text": "in the shared documents folder so if there's anything you need to refer to, you can find"
+},
+{
+"id": "ES2011b.A.asr.7",
+"speaker": "A",
+"start": 65.97,
+"end": 67.97,
+"text": "them in there."
+},
+{
+"id": "ES2011b.A.asr.8",
+"speaker": "A",
+"start": 67.97,
+"end": 74.31,
+"text": "I'll get the ones up from next time, they're not finished yet."
+},
+{
+"id": "ES2011b.A.asr.9",
+"speaker": "A",
+"start": 74.31,
+"end": 79.27,
+"text": "So can we have updates from everyone from what you've worked on, just kind of a quick"
+},
+{
+"id": "ES2011b.A.asr.10",
+"speaker": "A",
+"start": 79.27,
+"end": 85.66,
+"text": "summary of anything interesting that you'd like to share, or discuss in this, sure."
+},
+{
+"id": "ES2011b.A.asr.11",
+"speaker": "A",
+"start": 90.3,
+"end": 152.2,
+"text": "No, any orders, fine, yeah, so yeah, it takes a few seconds, I think, and then press Function,"
+},
+{
+"id": "ES2011b.D.asr.1",
+"speaker": "D",
+"start": 114.78,
+"end": 173.1,
+"text": "here? Is it in the right thing? Wait, is that it? Here we are. Okay, in order to see what"
+},
+{
+"id": "ES2011b.B.asr.1",
+"speaker": "B",
+"start": 139.62,
+"end": 141.38,
+"text": "so press it a couple times."
+},
+{
+"id": "ES2011b.B.asr.2",
+"speaker": "B",
+"start": 141.38,
+"end": 160.79,
+"text": "Hold down Function and then press F8."
+},
+{
+"id": "ES2011b.A.asr.12",
+"speaker": "A",
+"start": 152.2,
+"end": 170.91,
+"text": "and F8, sit down, okay."
+},
+{
+"id": "ES2011b.B.asr.3",
+"speaker": "B",
+"start": 160.79,
+"end": 165.54,
+"text": "Adjusting."
+},
+{
+"id": "ES2011b.B.asr.4",
+"speaker": "B",
+"start": 165.54,
+"end": 171.91,
+"text": "The cable might be a little loose or something, oh, I got it."
+},
+{
+"id": "ES2011b.A.asr.13",
+"speaker": "A",
+"start": 170.91,
+"end": 187.15,
+"text": "Okay, I thought that's the new community laboratory, because they have it, you know, they have"
+},
+{
+"id": "ES2011b.B.asr.5",
+"speaker": "B",
+"start": 171.91,
+"end": 191.4,
+"text": "I'm just going to say what the functional requirements are actually groups that have the questionnaires were given out."
+},
+{
+"id": "ES2011b.D.asr.2",
+"speaker": "D",
+"start": 173.1,
+"end": 183.18,
+"text": "the functional requirements are to be found, 100 people were tested in the usability laboratory"
+},
+{
+"id": "ES2011b.D.asr.3",
+"speaker": "D",
+"start": 183.18,
+"end": 191.86,
+"text": "through just their habits, their habits were observed and questionnaires were given out."
+},
+{
+"id": "ES2011b.A.asr.14",
+"speaker": "A",
+"start": 187.15,
+"end": 191.15,
+"text": "the things that the questionnaires will give a light."
+},
+{
+"id": "ES2011b.A.asr.15",
+"speaker": "A",
+"start": 191.15,
+"end": 198.66,
+"text": "So the findings, in some cases, match what we were talking about, customers, users don't"
+},
+{
+"id": "ES2011b.B.asr.6",
+"speaker": "B",
+"start": 191.4,
+"end": 197.69,
+"text": "The findings, in some cases, match what we would have thought about."
+},
+{
+"id": "ES2011b.D.asr.4",
+"speaker": "D",
+"start": 191.86,
+"end": 199.62,
+"text": "The findings in some cases matched what we were talking about. Customers and users don't"
+},
+{
+"id": "ES2011b.B.asr.7",
+"speaker": "B",
+"start": 197.69,
+"end": 202.69,
+"text": "Customers, users don't like the way remote controls look."
+},
+{
+"id": "ES2011b.A.asr.16",
+"speaker": "A",
+"start": 198.66,
+"end": 205.66,
+"text": "like the way remote controls look, they don't like the way they feel, they don't think they"
+},
+{
+"id": "ES2011b.D.asr.5",
+"speaker": "D",
+"start": 199.62,
+"end": 205.26,
+"text": "like the way remote controls look. They don't like the way they feel. They don't think they"
+},
+{
+"id": "ES2011b.B.asr.8",
+"speaker": "B",
+"start": 202.69,
+"end": 204.42,
+"text": "They feel."
+},
+{
+"id": "ES2011b.B.asr.9",
+"speaker": "B",
+"start": 204.42,
+"end": 208.38,
+"text": "They don't think they match operating behavior."
+},
+{
+"id": "ES2011b.D.asr.6",
+"speaker": "D",
+"start": 205.26,
+"end": 210.78,
+"text": "match their operating behavior. And an example is what we were talking about, the buttons."
+},
+{
+"id": "ES2011b.A.asr.17",
+"speaker": "A",
+"start": 205.66,
+"end": 210.66,
+"text": "match, they're operating behavior, and an example is what we were talking about, the"
+},
+{
+"id": "ES2011b.B.asr.10",
+"speaker": "B",
+"start": 208.38,
+"end": 236.62,
+"text": "An example is what we've used, 10% of the buttons I've made on this."
+},
+{
+"id": "ES2011b.A.asr.18",
+"speaker": "A",
+"start": 210.66,
+"end": 215.66,
+"text": "buttons, they only use 10% of the buttons, so later on they'll study the buttons the"
+},
+{
+"id": "ES2011b.D.asr.7",
+"speaker": "D",
+"start": 210.78,
+"end": 215.42,
+"text": "They only use 10% of the buttons, so later on there's a study of the buttons that they"
+},
+{
+"id": "ES2011b.D.asr.8",
+"speaker": "D",
+"start": 215.42,
+"end": 222.06,
+"text": "use most and I think we should design according to these buttons. Easy to lose an RSI. I don't"
+},
+{
+"id": "ES2011b.A.asr.19",
+"speaker": "A",
+"start": 215.66,
+"end": 222.66,
+"text": "most, and I think we should design, according to these buttons, easy to use, and RSI, I"
+},
+{
+"id": "ES2011b.D.asr.9",
+"speaker": "D",
+"start": 222.06,
+"end": 228.02,
+"text": "know what RSI means. The person that did the questionnaire obviously did. I don't know the clue."
+},
+{
+"id": "ES2011b.A.asr.20",
+"speaker": "A",
+"start": 222.66,
+"end": 227.7,
+"text": "don't know what RSI means, but I think it's a good questionnaire, obviously, you know,"
+},
+{
+"id": "ES2011b.A.asr.21",
+"speaker": "A",
+"start": 227.7,
+"end": 229.7,
+"text": "they'll do it."
+},
+{
+"id": "ES2011b.D.asr.10",
+"speaker": "D",
+"start": 228.02,
+"end": 238.06,
+"text": "According to the frequency of use and the relevance of each buttons, I have made a list of the"
+},
+{
+"id": "ES2011b.A.asr.22",
+"speaker": "A",
+"start": 229.7,
+"end": 238.7,
+"text": "According to the frequency of use, the relevance of each button, I've made a list of the buttons"
+},
+{
+"id": "ES2011b.B.asr.11",
+"speaker": "B",
+"start": 236.62,
+"end": 241.02,
+"text": "The buttons that we should focus on in order of importance."
+},
+{
+"id": "ES2011b.D.asr.11",
+"speaker": "D",
+"start": 238.66,
+"end": 242.66,
+"text": "buttons that we should focus on in order of importance. The most important buttons are"
+},
+{
+"id": "ES2011b.A.asr.23",
+"speaker": "A",
+"start": 238.7,
+"end": 243.7,
+"text": "that we should focus on in order of importance, so the most important button is the channel"
+},
+{
+"id": "ES2011b.B.asr.12",
+"speaker": "B",
+"start": 241.02,
+"end": 254.59,
+"text": "So the most important button, they're used about 160 times per second, and then people like to zap along."
+},
+{
+"id": "ES2011b.D.asr.12",
+"speaker": "D",
+"start": 242.66,
+"end": 253.12,
+"text": "those to do with channel selection. They're used about 160 times per hour. People like"
+},
+{
+"id": "ES2011b.A.asr.24",
+"speaker": "A",
+"start": 243.7,
+"end": 251.18,
+"text": "selection, they're used about 150 times per hour, and people like to drop a lot of time,"
+},
+{
+"id": "ES2011b.A.asr.25",
+"speaker": "A",
+"start": 251.18,
+"end": 260.18,
+"text": "so this is the order, channel selection, channel text, volume, and power, the other ones are"
+},
+{
+"id": "ES2011b.D.asr.13",
+"speaker": "D",
+"start": 253.12,
+"end": 260.24,
+"text": "to zap a lot apparently. This is the order, channel selection, teletext, volume and power."
+},
+{
+"id": "ES2011b.B.asr.13",
+"speaker": "B",
+"start": 254.59,
+"end": 260.17,
+"text": "So this is the order, the chance selection, tell it to volume and power."
+},
+{
+"id": "ES2011b.B.asr.14",
+"speaker": "B",
+"start": 260.17,
+"end": 267.0,
+"text": "The other ones are the settings, and they use less than 0.8 to 0.5."
+},
+{
+"id": "ES2011b.A.asr.26",
+"speaker": "A",
+"start": 260.18,
+"end": 267.18,
+"text": "the settings, and they're used less than 0.8 to 0.5 times per hour, and this means that"
+},
+{
+"id": "ES2011b.D.asr.14",
+"speaker": "D",
+"start": 260.24,
+"end": 267.36,
+"text": "The other ones are the settings and they're used less than 0.8 to 0.5 times per hour."
+},
+{
+"id": "ES2011b.B.asr.15",
+"speaker": "B",
+"start": 267.0,
+"end": 273.66,
+"text": "And this means that I think you can move for all the settings, and then just one and then three."
+},
+{
+"id": "ES2011b.A.asr.27",
+"speaker": "A",
+"start": 267.18,
+"end": 274.18,
+"text": "I think we can have like a button for all the settings, and then just follow them, you"
+},
+{
+"id": "ES2011b.D.asr.15",
+"speaker": "D",
+"start": 267.4,
+"end": 273.2,
+"text": "This means that I think we could have a button for all the settings and then just one and"
+},
+{
+"id": "ES2011b.D.asr.16",
+"speaker": "D",
+"start": 273.2,
+"end": 280.32,
+"text": "then from there go on to the audio on the screen either on the remote or on the television."
+},
+{
+"id": "ES2011b.B.asr.16",
+"speaker": "B",
+"start": 273.66,
+"end": 282.38,
+"text": "A screen and speech recognition."
+},
+{
+"id": "ES2011b.A.asr.28",
+"speaker": "A",
+"start": 274.18,
+"end": 280.18,
+"text": "know, the audio on the screen, either on the remote or on the television."
+},
+{
+"id": "ES2011b.A.asr.29",
+"speaker": "A",
+"start": 280.18,
+"end": 285.18,
+"text": "About the screen and speech recognition, some people are more willing than others to actually"
+},
+{
+"id": "ES2011b.D.asr.17",
+"speaker": "D",
+"start": 280.32,
+"end": 285.52,
+"text": "About the screen and speech recognition, some people are more willing than others to actually"
+},
+{
+"id": "ES2011b.B.asr.17",
+"speaker": "B",
+"start": 282.38,
+"end": 287.14,
+"text": "Some people are more willing to actually pay for that."
+},
+{
+"id": "ES2011b.A.asr.30",
+"speaker": "A",
+"start": 285.18,
+"end": 292.3,
+"text": "pay for that, and if we look at the market, people from, well, from 15 to 35 year olds,"
+},
+{
+"id": "ES2011b.D.asr.18",
+"speaker": "D",
+"start": 285.52,
+"end": 293.92,
+"text": "pay for that. If we look at the market, people from 15 to 35 year olds, I don't really know"
+},
+{
+"id": "ES2011b.B.asr.18",
+"speaker": "B",
+"start": 287.14,
+"end": 288.14,
+"text": "For the market."
+},
+{
+"id": "ES2011b.B.asr.19",
+"speaker": "B",
+"start": 289.49,
+"end": 303.15,
+"text": "Well, for the things that are 35 years old, 91% or 76% in that age range are willing to pay more."
+},
+{
+"id": "ES2011b.A.asr.31",
+"speaker": "A",
+"start": 292.3,
+"end": 302.3,
+"text": "you know, I don't know how to describe it, 91, 76% of people in that age range are willing"
+},
+{
+"id": "ES2011b.D.asr.19",
+"speaker": "D",
+"start": 294.0,
+"end": 303.52,
+"text": "how to describe this, 91 to 76% of people in that age range are willing to pay more for"
+},
+{
+"id": "ES2011b.A.asr.32",
+"speaker": "A",
+"start": 302.3,
+"end": 310.3,
+"text": "to pay more for this product, while people that are above 35 years old, they're from 35%"
+},
+{
+"id": "ES2011b.B.asr.20",
+"speaker": "B",
+"start": 303.15,
+"end": 311.21,
+"text": "There are about 35 to 5% to 8%."
+},
+{
+"id": "ES2011b.D.asr.20",
+"speaker": "D",
+"start": 303.52,
+"end": 312.0,
+"text": "this sort of product while people that are above 35 years old go from 35% to 8%. People"
+},
+{
+"id": "ES2011b.A.asr.33",
+"speaker": "A",
+"start": 310.3,
+"end": 317.3,
+"text": "to 8%, so people that are 65% younger, wouldn't actually pay for this sort of thing."
+},
+{
+"id": "ES2011b.B.asr.21",
+"speaker": "B",
+"start": 311.21,
+"end": 317.71,
+"text": "So people don't..."
+},
+{
+"id": "ES2011b.D.asr.21",
+"speaker": "D",
+"start": 312.0,
+"end": 320.52,
+"text": "that are 65 for example wouldn't actually pay for this sort of thing. I don't know what"
+},
+{
+"id": "ES2011b.C.asr.1",
+"speaker": "C",
+"start": 314.57,
+"end": 393.84,
+"text": "Okay, so now I need to press f8. What is it? What's a function? Oh function is here"
+},
+{
+"id": "ES2011b.B.asr.22",
+"speaker": "B",
+"start": 317.71,
+"end": 318.71,
+"text": "I don't..."
+},
+{
+"id": "ES2011b.A.asr.34",
+"speaker": "A",
+"start": 318.3,
+"end": 325.3,
+"text": "I don't know what the issue we're making, but I think that the people that actually do"
+},
+{
+"id": "ES2011b.B.asr.23",
+"speaker": "B",
+"start": 318.71,
+"end": 484.64,
+"text": "Things like..."
+},
+{
+"id": "ES2011b.D.asr.22",
+"speaker": "D",
+"start": 320.6,
+"end": 326.88,
+"text": "the decision to be made is, but I think that the people that actually do buy remotes more"
+},
+{
+"id": "ES2011b.A.asr.35",
+"speaker": "A",
+"start": 325.3,
+"end": 333.66,
+"text": "buy the remote are those that do, that do, that do, that do, that do, that do, that do,"
+},
+{
+"id": "ES2011b.D.asr.23",
+"speaker": "D",
+"start": 326.88,
+"end": 335.26,
+"text": "are those teenagers and young professionals. We should discuss this together and that's"
+},
+{
+"id": "ES2011b.A.asr.36",
+"speaker": "A",
+"start": 333.66,
+"end": 337.94,
+"text": "that do, that do, that do, that do, that do, that do."
+},
+{
+"id": "ES2011b.D.asr.24",
+"speaker": "D",
+"start": 335.26,
+"end": 344.6,
+"text": "what I have to say about the matter. Shall I, what do I do? Do I give this to someone else?"
+},
+{
+"id": "ES2011b.A.asr.37",
+"speaker": "A",
+"start": 337.94,
+"end": 382.13,
+"text": "Okay, yeah, just move right on."
+},
+{
+"id": "ES2011b.D.asr.25",
+"speaker": "D",
+"start": 344.6,
+"end": 383.78,
+"text": "Function effort."
+},
+{
+"id": "ES2011b.A.asr.38",
+"speaker": "A",
+"start": 382.13,
+"end": 397.94,
+"text": "Function effect, it's the little blue one, it's the one."
+},
+{
+"id": "ES2011b.A.asr.39",
+"speaker": "A",
+"start": 397.94,
+"end": 407.12,
+"text": "Yeah, it should be, it should be, cool, yeah."
+},
+{
+"id": "ES2011b.C.asr.2",
+"speaker": "C",
+"start": 412.12,
+"end": 415.66,
+"text": "It's my presentation about the"
+},
+{
+"id": "ES2011b.C.asr.3",
+"speaker": "C",
+"start": 416.58,
+"end": 421.35,
+"text": "technical functions design and I basically just tried to focus on"
+},
+{
+"id": "ES2011b.C.asr.4",
+"speaker": "C",
+"start": 422.59,
+"end": 425.1,
+"text": "just what what functions we need and"
+},
+{
+"id": "ES2011b.C.asr.5",
+"speaker": "C",
+"start": 425.7,
+"end": 434.71,
+"text": "How to make that the best function for the user so I sort of like thought about it myself and looked on the internet and"
+},
+{
+"id": "ES2011b.C.asr.6",
+"speaker": "C",
+"start": 435.75,
+"end": 437.75,
+"text": "Okay, so basically I"
+},
+{
+"id": "ES2011b.C.asr.7",
+"speaker": "C",
+"start": 439.54,
+"end": 445.06,
+"text": "Think like it is really important that we sort of get this done in a user-friendly and fashionable way"
+},
+{
+"id": "ES2011b.C.asr.8",
+"speaker": "C",
+"start": 446.14,
+"end": 448.14,
+"text": "So I think things like"
+},
+{
+"id": "ES2011b.C.asr.9",
+"speaker": "C",
+"start": 449.02,
+"end": 455.72,
+"text": "You know keeping buttons together that like close together that are used in the same way"
+},
+{
+"id": "ES2011b.C.asr.10",
+"speaker": "C",
+"start": 457.04,
+"end": 459.97,
+"text": "or"
+},
+{
+"id": "ES2011b.C.asr.11",
+"speaker": "C",
+"start": 460.01,
+"end": 466.33,
+"text": "Maybe that making the same color keeping the number of buttons the least you know to a minimum and"
+},
+{
+"id": "ES2011b.C.asr.12",
+"speaker": "C",
+"start": 467.57,
+"end": 469.41,
+"text": "Also things like is it is it?"
+},
+{
+"id": "ES2011b.C.asr.13",
+"speaker": "C",
+"start": 470.29,
+"end": 473.31,
+"text": "Is it can you can?"
+},
+{
+"id": "ES2011b.C.asr.14",
+"speaker": "C",
+"start": 473.94,
+"end": 477.22,
+"text": "Small enough large enough. I'm not sure we I guess we would need to"
+},
+{
+"id": "ES2011b.C.asr.15",
+"speaker": "C",
+"start": 477.9,
+"end": 483.58,
+"text": "Do some research about I would about what size is appropriate and that sort of thing"
+},
+{
+"id": "ES2011b.C.asr.16",
+"speaker": "C",
+"start": 484.06,
+"end": 489.9,
+"text": "But basically we need to make sure that it turns on and off the TV. Does it have like capacity to change the channels?"
+},
+{
+"id": "ES2011b.B.asr.24",
+"speaker": "B",
+"start": 484.64,
+"end": 508.79,
+"text": "This really needs to make sure that it turns on after it's used to remote control."
+},
+{
+"id": "ES2011b.C.asr.17",
+"speaker": "C",
+"start": 491.18,
+"end": 498.71,
+"text": "Does it do do we need to have like functions for cable or VCR and then is it findable?"
+},
+{
+"id": "ES2011b.C.asr.18",
+"speaker": "C",
+"start": 499.47,
+"end": 500.63,
+"text": "and"
+},
+{
+"id": "ES2011b.C.asr.19",
+"speaker": "C",
+"start": 500.63,
+"end": 504.23,
+"text": "How do we want to do that and I?"
+},
+{
+"id": "ES2011b.C.asr.20",
+"speaker": "C",
+"start": 507.08,
+"end": 509.2,
+"text": "Just thought that these two remotes were pretty boring"
+},
+{
+"id": "ES2011b.B.asr.25",
+"speaker": "B",
+"start": 508.79,
+"end": 526.39,
+"text": "I like the one on the right better, just because it does have fewer buttons."
+},
+{
+"id": "ES2011b.C.asr.21",
+"speaker": "C",
+"start": 509.88,
+"end": 518.73,
+"text": "And I think we can find something that's more fun to look at and use than either of those"
+},
+{
+"id": "ES2011b.C.asr.22",
+"speaker": "C",
+"start": 519.37,
+"end": 525.31,
+"text": "Just I mean I like the one on the right better just because it does have fewer buttons"
+},
+{
+"id": "ES2011b.D.asr.26",
+"speaker": "D",
+"start": 522.7,
+"end": 901.1,
+"text": "Some of you, I look, find the buzzer you mean. Yeah, for sure, yeah. Well, that's for speech"
+},
+{
+"id": "ES2011b.C.asr.23",
+"speaker": "C",
+"start": 525.31,
+"end": 528.91,
+"text": "and but I mean I think we can sort of think about things like"
+},
+{
+"id": "ES2011b.B.asr.26",
+"speaker": "B",
+"start": 526.39,
+"end": 528.39,
+"text": "And I think we can sort of think about the..."
+},
+{
+"id": "ES2011b.C.asr.24",
+"speaker": "C",
+"start": 531.21,
+"end": 537.3,
+"text": "The color and you know size shapes that sort of thing to best fit the user"
+},
+{
+"id": "ES2011b.C.asr.25",
+"speaker": "C",
+"start": 541.1,
+"end": 759.31,
+"text": "Concludes my prestige. Do you know about like? I don't know. You seem like you know about"
+},
+{
+"id": "ES2011b.B.asr.27",
+"speaker": "B",
+"start": 594.96,
+"end": 621.03,
+"text": "Okay, so this is on the working design, which is sort of the mechanical functions of the remote."
+},
+{
+"id": "ES2011b.B.asr.28",
+"speaker": "B",
+"start": 621.03,
+"end": 628.38,
+"text": "And the method I used was to basically look at existing designs and incorporate ideas from our last meeting."
+},
+{
+"id": "ES2011b.B.asr.29",
+"speaker": "B",
+"start": 628.38,
+"end": 633.38,
+"text": "So I think we need two basic functions, which is just the basic remote functions."
+},
+{
+"id": "ES2011b.B.asr.30",
+"speaker": "B",
+"start": 633.38,
+"end": 638.38,
+"text": "The user can input a channel or a volume setting, and it will be output to the TV."
+},
+{
+"id": "ES2011b.B.asr.31",
+"speaker": "B",
+"start": 638.45,
+"end": 643.45,
+"text": "And also we talked about a location function where maybe you could press a button on the TV"
+},
+{
+"id": "ES2011b.B.asr.32",
+"speaker": "B",
+"start": 643.45,
+"end": 650.45,
+"text": "and it would send sort of signal to the remote where it would beep or flash or vibrate or whatever to tell you where the remote is."
+},
+{
+"id": "ES2011b.B.asr.33",
+"speaker": "B",
+"start": 650.45,
+"end": 658.5,
+"text": "So the components we need are an energy source to power the remote input, which would probably be buttons,"
+},
+{
+"id": "ES2011b.B.asr.34",
+"speaker": "B",
+"start": 658.5,
+"end": 663.5,
+"text": "although we just talked about voice recognition, processor to take the information,"
+},
+{
+"id": "ES2011b.B.asr.35",
+"speaker": "B",
+"start": 663.5,
+"end": 665.6,
+"text": "something to transmit it to the TV."
+},
+{
+"id": "ES2011b.B.asr.36",
+"speaker": "B",
+"start": 665.6,
+"end": 670.82,
+"text": "And we also need something on the remote that would receive the location signal"
+},
+{
+"id": "ES2011b.B.asr.37",
+"speaker": "B",
+"start": 670.82,
+"end": 674.82,
+"text": "and have an output, like possibly a beep or a vibration."
+},
+{
+"id": "ES2011b.B.asr.38",
+"speaker": "B",
+"start": 674.82,
+"end": 681.98,
+"text": "And also you need a sender for the location signal, which would probably be a separate thing that we'd have to sell with the remote"
+},
+{
+"id": "ES2011b.B.asr.39",
+"speaker": "B",
+"start": 681.98,
+"end": 686.65,
+"text": "and people could stick it on their TV or stick it on their wall."
+},
+{
+"id": "ES2011b.B.asr.40",
+"speaker": "B",
+"start": 686.65,
+"end": 689.65,
+"text": "And this is just sort of an overview of how the remote works."
+},
+{
+"id": "ES2011b.B.asr.41",
+"speaker": "B",
+"start": 689.65,
+"end": 694.19,
+"text": "Power comes from the battery, goes to the chip,"
+},
+{
+"id": "ES2011b.B.asr.42",
+"speaker": "B",
+"start": 694.19,
+"end": 700.51,
+"text": "and then it is sent from there to an infrared bulb, which would probably be the easiest way to send to the TV."
+},
+{
+"id": "ES2011b.B.asr.43",
+"speaker": "B",
+"start": 700.51,
+"end": 706.51,
+"text": "And then for the location function you would have a sender on the TV, which would output some sort of signal."
+},
+{
+"id": "ES2011b.B.asr.44",
+"speaker": "B",
+"start": 706.51,
+"end": 710.51,
+"text": "We could use IR, but we'd probably want to use radio instead."
+},
+{
+"id": "ES2011b.B.asr.45",
+"speaker": "B",
+"start": 710.51,
+"end": 722.03,
+"text": "That signal would go to a receiver, the chip would process it, and it would be output in the form of a buzzer or a light lighting up."
+},
+{
+"id": "ES2011b.B.asr.46",
+"speaker": "B",
+"start": 722.03,
+"end": 727.03,
+"text": "So my personal preferences for how to build the remote would probably be a battery for the energy source,"
+},
+{
+"id": "ES2011b.B.asr.47",
+"speaker": "B",
+"start": 727.03,
+"end": 729.03,
+"text": "that way you wouldn't have to plug it in."
+},
+{
+"id": "ES2011b.B.asr.48",
+"speaker": "B",
+"start": 729.03,
+"end": 732.48,
+"text": "A button pad for input."
+},
+{
+"id": "ES2011b.B.asr.49",
+"speaker": "B",
+"start": 732.48,
+"end": 736.48,
+"text": "We can purchase a pre-made chip, which will handle all the processing stuff."
+},
+{
+"id": "ES2011b.B.asr.50",
+"speaker": "B",
+"start": 736.48,
+"end": 740.48,
+"text": "IR transmitter to communicate to the TV, that's just sort of standard."
+},
+{
+"id": "ES2011b.B.asr.51",
+"speaker": "B",
+"start": 740.48,
+"end": 742.48,
+"text": "So most TVs have an IR receiver."
+},
+{
+"id": "ES2011b.B.asr.52",
+"speaker": "B",
+"start": 742.48,
+"end": 746.48,
+"text": "Probably a radio receiver to send out the location function and to receive it."
+},
+{
+"id": "ES2011b.A.asr.40",
+"speaker": "A",
+"start": 744.2,
+"end": 771.06,
+"text": "Okay, well, thank you everybody."
+},
+{
+"id": "ES2011b.B.asr.53",
+"speaker": "B",
+"start": 747.48,
+"end": 752.58,
+"text": "And I'd probably say a buzzer for the location function on the remote itself."
+},
+{
+"id": "ES2011b.B.asr.54",
+"speaker": "B",
+"start": 752.58,
+"end": 754.58,
+"text": "So that concludes my presentation."
+},
+{
+"id": "ES2011b.B.asr.55",
+"speaker": "B",
+"start": 754.58,
+"end": 888.75,
+"text": "Yeah, I was an engineer before I came here."
+},
+{
+"id": "ES2011b.C.asr.26",
+"speaker": "C",
+"start": 761.83,
+"end": 763.9,
+"text": "Okay, cool"
+},
+{
+"id": "ES2011b.C.asr.27",
+"speaker": "C",
+"start": 764.34,
+"end": 856.67,
+"text": "like in terms of"
+},
+{
+"id": "ES2011b.A.asr.41",
+"speaker": "A",
+"start": 771.06,
+"end": 778.06,
+"text": "We have, we'll discuss that in a minute, I just want to mention some new project requirements"
+},
+{
+"id": "ES2011b.A.asr.42",
+"speaker": "A",
+"start": 778.06,
+"end": 780.06,
+"text": "that came in."
+},
+{
+"id": "ES2011b.A.asr.43",
+"speaker": "A",
+"start": 780.06,
+"end": 790.06,
+"text": "Teletext is apparently outdated, so due to internet popularity, so that's off the list."
+},
+{
+"id": "ES2011b.A.asr.44",
+"speaker": "A",
+"start": 791.06,
+"end": 796.42,
+"text": "Also, our remote should be used only for television."
+},
+{
+"id": "ES2011b.A.asr.45",
+"speaker": "A",
+"start": 796.42,
+"end": 802.42,
+"text": "No, extra internet, kind of fancy things, just the remote and the television."
+},
+{
+"id": "ES2011b.A.asr.46",
+"speaker": "A",
+"start": 802.42,
+"end": 809.42,
+"text": "And also, we need to incorporate our corporate image onto this."
+},
+{
+"id": "ES2011b.A.asr.47",
+"speaker": "A",
+"start": 809.42,
+"end": 820.89,
+"text": "So, the phrase is we put fashion in electronics, so let's be fashionable, I guess."
+},
+{
+"id": "ES2011b.A.asr.48",
+"speaker": "A",
+"start": 820.89,
+"end": 827.98,
+"text": "If we have something, I mean silver and gold or yellow are our colors, so if we have like a,"
+},
+{
+"id": "ES2011b.A.asr.49",
+"speaker": "A",
+"start": 827.98,
+"end": 834.24,
+"text": "kind of, silver on like you saw, and yellow writing, something like that."
+},
+{
+"id": "ES2011b.A.asr.50",
+"speaker": "A",
+"start": 834.24,
+"end": 843.39,
+"text": "Okay, so we need to make some decisions on the remote control functions."
+},
+{
+"id": "ES2011b.A.asr.51",
+"speaker": "A",
+"start": 843.39,
+"end": 855.39,
+"text": "Do, let's, I guess we should, yeah, make some kind of brainstorming."
+},
+{
+"id": "ES2011b.A.asr.52",
+"speaker": "A",
+"start": 855.39,
+"end": 868.3,
+"text": "Let's see what we can, what, well, probably our target group and how it's going to appeal to our target group"
+},
+{
+"id": "ES2011b.C.asr.28",
+"speaker": "C",
+"start": 856.67,
+"end": 859.51,
+"text": "How it looks or like what it does?"
+},
+{
+"id": "ES2011b.A.asr.53",
+"speaker": "A",
+"start": 868.3,
+"end": 874.3,
+"text": "in, I don't know, the buttons and what it does and that sort of thing, so."
+},
+{
+"id": "ES2011b.C.asr.29",
+"speaker": "C",
+"start": 872.04,
+"end": 874.17,
+"text": "Yeah"
+},
+{
+"id": "ES2011b.A.asr.54",
+"speaker": "A",
+"start": 874.3,
+"end": 900.88,
+"text": "I think that seems to, yeah, yeah, teenagers and young professionals."
+},
+{
+"id": "ES2011b.C.asr.30",
+"speaker": "C",
+"start": 874.49,
+"end": 886.17,
+"text": "So it's our target group then people so do you want to go ahead and design this thing with the finder button?"
+},
+{
+"id": "ES2011b.C.asr.31",
+"speaker": "C",
+"start": 886.65,
+"end": 890.08,
+"text": "so"
+},
+{
+"id": "ES2011b.B.asr.56",
+"speaker": "B",
+"start": 888.75,
+"end": 893.44,
+"text": "It's easy to implement."
+},
+{
+"id": "ES2011b.C.asr.32",
+"speaker": "C",
+"start": 890.08,
+"end": 891.88,
+"text": "Okay, so"
+},
+{
+"id": "ES2011b.C.asr.33",
+"speaker": "C",
+"start": 892.61,
+"end": 899.21,
+"text": "Yeah, yeah, yeah, so then our target age group would be the 19 to 35 range. What was it? Oh"
+},
+{
+"id": "ES2011b.B.asr.57",
+"speaker": "B",
+"start": 893.44,
+"end": 903.41,
+"text": "Locator."
+},
+{
+"id": "ES2011b.A.asr.55",
+"speaker": "A",
+"start": 900.88,
+"end": 917.94,
+"text": "Oh, yeah, yeah."
+},
+{
+"id": "ES2011b.D.asr.27",
+"speaker": "D",
+"start": 901.1,
+"end": 921.27,
+"text": "recognition and screen. That's only for speech recognition on the screen. Yeah, I mean, I just"
+},
+{
+"id": "ES2011b.B.asr.58",
+"speaker": "B",
+"start": 903.41,
+"end": 910.37,
+"text": "Well, I was thinking about that, but speech recognition is really hard to program."
+},
+{
+"id": "ES2011b.B.asr.59",
+"speaker": "B",
+"start": 910.37,
+"end": 914.37,
+"text": "And also, if the TV is on, it's making sound and the people on the TV are talking."
+},
+{
+"id": "ES2011b.B.asr.60",
+"speaker": "B",
+"start": 914.37,
+"end": 917.37,
+"text": "If the TV says like one, then the TV is going to switch itself to channel one."
+},
+{
+"id": "ES2011b.C.asr.34",
+"speaker": "C",
+"start": 917.07,
+"end": 919.33,
+"text": "Yeah, yeah"
+},
+{
+"id": "ES2011b.B.asr.61",
+"speaker": "B",
+"start": 917.37,
+"end": 922.17,
+"text": "It seems like a silly, I'm not sure, how you would implement it."
+},
+{
+"id": "ES2011b.A.asr.56",
+"speaker": "A",
+"start": 917.94,
+"end": 930.32,
+"text": "And if you consider our budget, probably, if you consider our budget to have speech recognition programmed in every single remote,"
+},
+{
+"id": "ES2011b.D.asr.28",
+"speaker": "D",
+"start": 921.35,
+"end": 980.52,
+"text": "put the values in, but the screen is the same as well, huh? Yeah, yeah, okay. So do you plug it"
+},
+{
+"id": "ES2011b.B.asr.62",
+"speaker": "B",
+"start": 922.17,
+"end": 925.7,
+"text": "It's a cool idea."
+},
+{
+"id": "ES2011b.C.asr.35",
+"speaker": "C",
+"start": 923.98,
+"end": 938.88,
+"text": "Yeah"
+},
+{
+"id": "ES2011b.B.asr.63",
+"speaker": "B",
+"start": 925.7,
+"end": 947.31,
+"text": "But you would have to have a button on a TV, or on your wall or someplace,"
+},
+{
+"id": "ES2011b.A.asr.57",
+"speaker": "A",
+"start": 930.32,
+"end": 935.38,
+"text": "might be a little pricy, yeah."
+},
+{
+"id": "ES2011b.A.asr.58",
+"speaker": "A",
+"start": 935.38,
+"end": 998.54,
+"text": "So, you'd need like a separate base for that or like something you can write, yeah."
+},
+{
+"id": "ES2011b.C.asr.36",
+"speaker": "C",
+"start": 938.88,
+"end": 943.76,
+"text": "Okay, so are we gonna have just some kind of like we'll have the buzzer on the something like on the TV itself"
+},
+{
+"id": "ES2011b.B.asr.64",
+"speaker": "B",
+"start": 947.31,
+"end": 951.54,
+"text": "but I was thinking since the TV already has power, yeah, you click the button,"
+},
+{
+"id": "ES2011b.C.asr.37",
+"speaker": "C",
+"start": 949.3,
+"end": 968.96,
+"text": "Yeah, okay, okay. All right, okay"
+},
+{
+"id": "ES2011b.B.asr.65",
+"speaker": "B",
+"start": 951.54,
+"end": 953.66,
+"text": "it's going to send out a signal."
+},
+{
+"id": "ES2011b.B.asr.66",
+"speaker": "B",
+"start": 953.66,
+"end": 958.66,
+"text": "And I was thinking IR is line of sight, so unless the remote is actually in front of the TV,"
+},
+{
+"id": "ES2011b.B.asr.67",
+"speaker": "B",
+"start": 958.66,
+"end": 960.66,
+"text": "it's not going to work."
+},
+{
+"id": "ES2011b.B.asr.68",
+"speaker": "B",
+"start": 960.66,
+"end": 963.66,
+"text": "There's a radio signal on a cell phone."
+},
+{
+"id": "ES2011b.B.asr.69",
+"speaker": "B",
+"start": 963.66,
+"end": 968.66,
+"text": "Sends out a signal, and then the remote hears the signal, and so it beeps, probably."
+},
+{
+"id": "ES2011b.B.asr.70",
+"speaker": "B",
+"start": 968.66,
+"end": 974.74,
+"text": "It would have to be sold separately, because if the sender is on the remote,"
+},
+{
+"id": "ES2011b.C.asr.38",
+"speaker": "C",
+"start": 969.08,
+"end": 973.89,
+"text": "So"
+},
+{
+"id": "ES2011b.B.asr.71",
+"speaker": "B",
+"start": 974.74,
+"end": 982.9,
+"text": "then you'd have to find the remote first to click the button to find the remote."
+},
+{
+"id": "ES2011b.C.asr.39",
+"speaker": "C",
+"start": 976.99,
+"end": 994.64,
+"text": "So it's now like a two-part thing, okay, all right, so we get to design that too fashionable"
+},
+{
+"id": "ES2011b.D.asr.29",
+"speaker": "D",
+"start": 980.52,
+"end": 1014.97,
+"text": "in TV, this thing? Okay, okay, okay. Should that thing be on the thing to put the, you're talking"
+},
+{
+"id": "ES2011b.B.asr.72",
+"speaker": "B",
+"start": 982.9,
+"end": 984.9,
+"text": "Yeah, I'd probably just take it on your TV."
+},
+{
+"id": "ES2011b.B.asr.73",
+"speaker": "B",
+"start": 984.9,
+"end": 987.86,
+"text": "So if you need to find the remote, click the button."
+},
+{
+"id": "ES2011b.B.asr.74",
+"speaker": "B",
+"start": 987.86,
+"end": 1004.74,
+"text": "Yeah, so it would be a two-part package."
+},
+{
+"id": "ES2011b.C.asr.40",
+"speaker": "C",
+"start": 996.77,
+"end": 1031.76,
+"text": "Okay, yeah, then it can live anywhere"
+},
+{
+"id": "ES2011b.A.asr.59",
+"speaker": "A",
+"start": 998.54,
+"end": 1002.54,
+"text": "So, do you think even though we're not talking about speech recognition,"
+},
+{
+"id": "ES2011b.A.asr.60",
+"speaker": "A",
+"start": 1002.54,
+"end": 1008.34,
+"text": "our target group should still be teenagers and young professionals?"
+},
+{
+"id": "ES2011b.B.asr.75",
+"speaker": "B",
+"start": 1004.74,
+"end": 1042.05,
+"text": "Yeah, I think so."
+},
+{
+"id": "ES2011b.A.asr.61",
+"speaker": "A",
+"start": 1008.34,
+"end": 1023.33,
+"text": "Yeah, we'll probably leave that."
+},
+{
+"id": "ES2011b.D.asr.30",
+"speaker": "D",
+"start": 1015.05,
+"end": 1020.17,
+"text": "about to home for it. Do you still want to build a little thing next to the telly or to hang on"
+},
+{
+"id": "ES2011b.D.asr.31",
+"speaker": "D",
+"start": 1020.17,
+"end": 1038.25,
+"text": "the wall or shall we leave that for now? Okay, okay. For them, so you have that button. So is"
+},
+{
+"id": "ES2011b.A.asr.62",
+"speaker": "A",
+"start": 1023.33,
+"end": 1054.96,
+"text": "I mean, I guess one takes care of the other, like, if you can, yeah, if you can call it, but it's, yeah."
+},
+{
+"id": "ES2011b.D.asr.32",
+"speaker": "D",
+"start": 1038.25,
+"end": 1044.01,
+"text": "there a light or shall we leave just to have a radio? We're just having a radio on the phone."
+},
+{
+"id": "ES2011b.B.asr.76",
+"speaker": "B",
+"start": 1042.05,
+"end": 1045.53,
+"text": "On the TV or on the phone?"
+},
+{
+"id": "ES2011b.B.asr.77",
+"speaker": "B",
+"start": 1045.53,
+"end": 1047.91,
+"text": "It seemed like a beep seemed the most reasonable to me."
+},
+{
+"id": "ES2011b.D.asr.33",
+"speaker": "D",
+"start": 1046.15,
+"end": 1058.76,
+"text": "We don't need the light. Yeah, yeah, yeah. Yeah, yeah. You can hear it on the couch, yeah."
+},
+{
+"id": "ES2011b.B.asr.78",
+"speaker": "B",
+"start": 1047.91,
+"end": 1049.91,
+"text": "I think that's what the phone has."
+},
+{
+"id": "ES2011b.B.asr.79",
+"speaker": "B",
+"start": 1049.91,
+"end": 1051.91,
+"text": "I mean, when you need to find your phone, you just have someone call it,"
+},
+{
+"id": "ES2011b.B.asr.80",
+"speaker": "B",
+"start": 1051.91,
+"end": 1055.91,
+"text": "and it starts ringing somewhere, and then you can figure out that it's in the couch or wherever."
+},
+{
+"id": "ES2011b.A.asr.63",
+"speaker": "A",
+"start": 1054.96,
+"end": 1071.7,
+"text": "And like if the phone's under the couch, you might not see the light, so, yeah."
+},
+{
+"id": "ES2011b.C.asr.41",
+"speaker": "C",
+"start": 1057.84,
+"end": 1074.04,
+"text": "So, yeah"
+},
+{
+"id": "ES2011b.D.asr.34",
+"speaker": "D",
+"start": 1062.39,
+"end": 1117.64,
+"text": "So I need the other buttons. So we have this. No, no, not VHS here, but VCRs. Yeah, yeah, for sure."
+},
+{
+"id": "ES2011b.A.asr.64",
+"speaker": "A",
+"start": 1071.7,
+"end": 1078.7,
+"text": "So, I mean, the two remotes that you had shown, I don't remember who showed them, yeah, you need to,"
+},
+{
+"id": "ES2011b.C.asr.42",
+"speaker": "C",
+"start": 1075.41,
+"end": 1088.61,
+"text": "That was that was me I think they're both sort of just like general they're both general remotes and"
+},
+{
+"id": "ES2011b.A.asr.65",
+"speaker": "A",
+"start": 1078.7,
+"end": 1087.53,
+"text": "there, I mean, one looked like it was for VCR type thing and the other looked like just television."
+},
+{
+"id": "ES2011b.A.asr.66",
+"speaker": "A",
+"start": 1087.53,
+"end": 1089.98,
+"text": "Oh, really?"
+},
+{
+"id": "ES2011b.A.asr.67",
+"speaker": "A",
+"start": 1089.98,
+"end": 1100.46,
+"text": "Because that is something we have to decide is whether we want to have VCR capabilities."
+},
+{
+"id": "ES2011b.C.asr.43",
+"speaker": "C",
+"start": 1094.78,
+"end": 1111.63,
+"text": "Yeah"
+},
+{
+"id": "ES2011b.B.asr.81",
+"speaker": "B",
+"start": 1095.15,
+"end": 1099.15,
+"text": "Does anyone know if VCRs are the same across international?"
+},
+{
+"id": "ES2011b.B.asr.82",
+"speaker": "B",
+"start": 1099.15,
+"end": 1105.37,
+"text": "Okay, so you'd need like a whole different set of buttons for everybody's VCRs?"
+},
+{
+"id": "ES2011b.A.asr.68",
+"speaker": "A",
+"start": 1100.46,
+"end": 1105.16,
+"text": "They're not, no, yeah."
+},
+{
+"id": "ES2011b.A.asr.69",
+"speaker": "A",
+"start": 1105.16,
+"end": 1110.84,
+"text": "But DVD probably is."
+},
+{
+"id": "ES2011b.B.asr.83",
+"speaker": "B",
+"start": 1105.37,
+"end": 1147.66,
+"text": "Yeah, other than that region encoding thing."
+},
+{
+"id": "ES2011b.A.asr.70",
+"speaker": "A",
+"start": 1110.84,
+"end": 1116.84,
+"text": "And if we're targeting young professionals and teenagers, I mean, it's going to be DVD type."
+},
+{
+"id": "ES2011b.A.asr.71",
+"speaker": "A",
+"start": 1116.84,
+"end": 1155.38,
+"text": "That's the technology these days."
+},
+{
+"id": "ES2011b.C.asr.44",
+"speaker": "C",
+"start": 1117.39,
+"end": 1118.63,
+"text": "Yeah"
+},
+{
+"id": "ES2011b.C.asr.45",
+"speaker": "C",
+"start": 1118.63,
+"end": 1126.94,
+"text": "So, okay, I think still it shouldn't be that hard to take like just reduce the number of buttons"
+},
+{
+"id": "ES2011b.C.asr.46",
+"speaker": "C",
+"start": 1126.94,
+"end": 1131.86,
+"text": "You know like because if you just have like one menu button that works like with"
+},
+{
+"id": "ES2011b.D.asr.35",
+"speaker": "D",
+"start": 1129.1,
+"end": 1147.27,
+"text": "Well, for sure, we need the, I think we can just design the channels. I mean, power's just a button"
+},
+{
+"id": "ES2011b.C.asr.47",
+"speaker": "C",
+"start": 1132.74,
+"end": 1138.84,
+"text": "You know where you can just kind of scroll through the options they come up on the TV"
+},
+{
+"id": "ES2011b.C.asr.48",
+"speaker": "C",
+"start": 1147.23,
+"end": 1149.77,
+"text": "Yeah"
+},
+{
+"id": "ES2011b.D.asr.36",
+"speaker": "D",
+"start": 1148.09,
+"end": 1153.85,
+"text": "and it's not used that much. And it's usually that red. And I think it's quite nice to keep it"
+},
+{
+"id": "ES2011b.C.asr.49",
+"speaker": "C",
+"start": 1149.77,
+"end": 1151.41,
+"text": "Yeah"
+},
+{
+"id": "ES2011b.C.asr.50",
+"speaker": "C",
+"start": 1151.41,
+"end": 1153.83,
+"text": "Yeah"
+},
+{
+"id": "ES2011b.C.asr.51",
+"speaker": "C",
+"start": 1153.83,
+"end": 1169.31,
+"text": "Yeah, it seems like that would be hard though. I mean"
+},
+{
+"id": "ES2011b.D.asr.37",
+"speaker": "D",
+"start": 1153.85,
+"end": 1192.6,
+"text": "like a red. Oh, okay. Yeah. Or even I put like, I don't know if people like this. But if you want"
+},
+{
+"id": "ES2011b.A.asr.72",
+"speaker": "A",
+"start": 1155.38,
+"end": 1161.38,
+"text": "You know, I've seen some remotes though where you just hold one, like if you hold one down,"
+},
+{
+"id": "ES2011b.B.asr.84",
+"speaker": "B",
+"start": 1156.67,
+"end": 1229.72,
+"text": "Yeah, I never think to hold something down."
+},
+{
+"id": "ES2011b.A.asr.73",
+"speaker": "A",
+"start": 1161.38,
+"end": 1164.38,
+"text": "it's a different color than the other buttons, but that turns it on."
+},
+{
+"id": "ES2011b.A.asr.74",
+"speaker": "A",
+"start": 1164.38,
+"end": 1167.38,
+"text": "So, you don't actually have a separate power button."
+},
+{
+"id": "ES2011b.A.asr.75",
+"speaker": "A",
+"start": 1167.38,
+"end": 1177.89,
+"text": "It's just, it might be confusing, yeah, yeah."
+},
+{
+"id": "ES2011b.C.asr.52",
+"speaker": "C",
+"start": 1170.6,
+"end": 1177.72,
+"text": "Because unless you know, yeah, just cuz I wouldn't I would probably pick it up and just be like why is there no on button?"
+},
+{
+"id": "ES2011b.A.asr.76",
+"speaker": "A",
+"start": 1177.89,
+"end": 1179.89,
+"text": "I'd like to be able to go power."
+},
+{
+"id": "ES2011b.C.asr.53",
+"speaker": "C",
+"start": 1179.12,
+"end": 1181.31,
+"text": "Yeah"
+},
+{
+"id": "ES2011b.A.asr.77",
+"speaker": "A",
+"start": 1179.89,
+"end": 1181.89,
+"text": "I have the power."
+},
+{
+"id": "ES2011b.C.asr.54",
+"speaker": "C",
+"start": 1181.75,
+"end": 1185.62,
+"text": "Yeah"
+},
+{
+"id": "ES2011b.A.asr.78",
+"speaker": "A",
+"start": 1181.89,
+"end": 1186.05,
+"text": "Okay, so we definitely want a power button and numbers."
+},
+{
+"id": "ES2011b.C.asr.55",
+"speaker": "C",
+"start": 1185.62,
+"end": 1205.47,
+"text": "Yeah, that's sort of like joystick flat touch thing. Yeah"
+},
+{
+"id": "ES2011b.A.asr.79",
+"speaker": "A",
+"start": 1186.05,
+"end": 1227.41,
+"text": "Right?"
+},
+{
+"id": "ES2011b.D.asr.38",
+"speaker": "D",
+"start": 1192.6,
+"end": 1200.57,
+"text": "to reduce the number of buttons instead of having like one, two, nine, half a sort of"
+},
+{
+"id": "ES2011b.D.asr.39",
+"speaker": "D",
+"start": 1202.3,
+"end": 1208.7,
+"text": "scrolling, I don't know. Yeah, because people like seem, now the iPods up, people seem to like"
+},
+{
+"id": "ES2011b.D.asr.40",
+"speaker": "D",
+"start": 1208.7,
+"end": 1228.78,
+"text": "this thing that there's no, you know, you don't have one, two, three, four, five. Yeah, it's just,"
+},
+{
+"id": "ES2011b.C.asr.56",
+"speaker": "C",
+"start": 1212.6,
+"end": 1218.8,
+"text": "Yeah, I think that's an interesting idea because it's cool. It's it's funny like you like I just I don't have an iPod"
+},
+{
+"id": "ES2011b.C.asr.57",
+"speaker": "C",
+"start": 1218.8,
+"end": 1221.92,
+"text": "But like I you know, I just like sort of messing around with one of my friends the other day"
+},
+{
+"id": "ES2011b.C.asr.58",
+"speaker": "C",
+"start": 1221.92,
+"end": 1226.24,
+"text": "And you just sort of and it's funny how you pick it up and you just figure out how to use it quite easily"
+},
+{
+"id": "ES2011b.C.asr.59",
+"speaker": "C",
+"start": 1226.24,
+"end": 1228.24,
+"text": "Like it's not that hard, you know"
+},
+{
+"id": "ES2011b.A.asr.80",
+"speaker": "A",
+"start": 1227.41,
+"end": 1236.83,
+"text": "Yeah."
+},
+{
+"id": "ES2011b.D.asr.41",
+"speaker": "D",
+"start": 1228.78,
+"end": 1239.5,
+"text": "and it's one thing which has everything. Well, can't it tell them like, can't you if you can have the"
+},
+{
+"id": "ES2011b.C.asr.60",
+"speaker": "C",
+"start": 1229.46,
+"end": 1234.82,
+"text": "Yeah, and it is yeah, it is really but do you need a screen then do you have to have a screen then?"
+},
+{
+"id": "ES2011b.B.asr.85",
+"speaker": "B",
+"start": 1237.24,
+"end": 1240.24,
+"text": "Yeah, you can have the number going around in the corner."
+},
+{
+"id": "ES2011b.C.asr.61",
+"speaker": "C",
+"start": 1238.86,
+"end": 1240.86,
+"text": "Yeah, okay. Yeah"
+},
+{
+"id": "ES2011b.D.asr.42",
+"speaker": "D",
+"start": 1239.5,
+"end": 1252.3,
+"text": "number on the tele going like one, two, three, four, five, once you scroll and then it's like this,"
+},
+{
+"id": "ES2011b.B.asr.86",
+"speaker": "B",
+"start": 1240.24,
+"end": 1282.68,
+"text": "It's just a region of the circle that you can click on."
+},
+{
+"id": "ES2011b.C.asr.62",
+"speaker": "C",
+"start": 1241.54,
+"end": 1245.5,
+"text": "Yeah, okay, so we have this like scrolling sort of button"
+},
+{
+"id": "ES2011b.A.asr.81",
+"speaker": "A",
+"start": 1242.83,
+"end": 1244.83,
+"text": "Oh, that's good."
+},
+{
+"id": "ES2011b.A.asr.82",
+"speaker": "A",
+"start": 1244.83,
+"end": 1250.63,
+"text": "Is that like on a mouse pad where, like, kind of, okay."
+},
+{
+"id": "ES2011b.C.asr.63",
+"speaker": "C",
+"start": 1245.98,
+"end": 1248.04,
+"text": "Like a disc"
+},
+{
+"id": "ES2011b.C.asr.64",
+"speaker": "C",
+"start": 1248.04,
+"end": 1252.52,
+"text": "Yeah, yeah, it's like it's just like the same technology as a mouse pad"
+},
+{
+"id": "ES2011b.A.asr.83",
+"speaker": "A",
+"start": 1250.63,
+"end": 1252.63,
+"text": "I've never used one."
+},
+{
+"id": "ES2011b.A.asr.84",
+"speaker": "A",
+"start": 1252.63,
+"end": 1255.59,
+"text": "Okay."
+},
+{
+"id": "ES2011b.D.asr.43",
+"speaker": "D",
+"start": 1252.94,
+"end": 1262.2,
+"text": "like that. And then you do that. And then you can have, if you actually just want to zap,"
+},
+{
+"id": "ES2011b.A.asr.85",
+"speaker": "A",
+"start": 1255.59,
+"end": 1277.12,
+"text": "If you actually just want to stop, you can have, like, things that are great."
+},
+{
+"id": "ES2011b.D.asr.44",
+"speaker": "D",
+"start": 1262.76,
+"end": 1277.85,
+"text": "you can have like a thing like that and that and then it can just be plus and minus. Yeah, you can"
+},
+{
+"id": "ES2011b.C.asr.65",
+"speaker": "C",
+"start": 1271.38,
+"end": 1276.92,
+"text": "Okay, so like it's like a little part of the circle that or it oh"
+},
+{
+"id": "ES2011b.A.asr.86",
+"speaker": "A",
+"start": 1277.12,
+"end": 1284.53,
+"text": "Well, we could even have four buttons."
+},
+{
+"id": "ES2011b.C.asr.66",
+"speaker": "C",
+"start": 1277.4,
+"end": 1281.88,
+"text": "So it's just a region of the circle that you can zap. Okay"
+},
+{
+"id": "ES2011b.D.asr.45",
+"speaker": "D",
+"start": 1280.46,
+"end": 1317.27,
+"text": "yeah, click on, actually click on to have, yeah, what do you mean the function? Yeah,"
+},
+{
+"id": "ES2011b.A.asr.87",
+"speaker": "A",
+"start": 1284.53,
+"end": 1292.59,
+"text": "Like, if that's the mouse, you could have the volume and the channel changes just like on that as well."
+},
+{
+"id": "ES2011b.C.asr.67",
+"speaker": "C",
+"start": 1290.44,
+"end": 1295.36,
+"text": "Yeah, so volume could be like the top and the bottom. So do you need to okay?"
+},
+{
+"id": "ES2011b.A.asr.88",
+"speaker": "A",
+"start": 1292.59,
+"end": 1332.83,
+"text": "Yeah, but it knows something."
+},
+{
+"id": "ES2011b.B.asr.87",
+"speaker": "B",
+"start": 1292.95,
+"end": 1297.88,
+"text": "Doesn't it rotate though, so it'll be moving around."
+},
+{
+"id": "ES2011b.C.asr.68",
+"speaker": "C",
+"start": 1295.84,
+"end": 1304.52,
+"text": "Well, you have to you have to like be able to change the function of it to like I mean like okay, cuz so I"
+},
+{
+"id": "ES2011b.C.asr.69",
+"speaker": "C",
+"start": 1306.34,
+"end": 1307.66,
+"text": "Don't know I guess okay"
+},
+{
+"id": "ES2011b.C.asr.70",
+"speaker": "C",
+"start": 1307.66,
+"end": 1312.86,
+"text": "So when you scroll your thumb like around it, it'll like let's say you going you're going clockwise that"
+},
+{
+"id": "ES2011b.C.asr.71",
+"speaker": "C",
+"start": 1313.5,
+"end": 1316.86,
+"text": "That means you're gonna go up the channels and then you scroll the other way and it'll go down"
+},
+{
+"id": "ES2011b.C.asr.72",
+"speaker": "C",
+"start": 1317.14,
+"end": 1320.9,
+"text": "But then so if you want to switch to the do you have to switch to a function where?"
+},
+{
+"id": "ES2011b.C.asr.73",
+"speaker": "C",
+"start": 1321.94,
+"end": 1325.1,
+"text": "like so either in that mode or you're in the mode where like"
+},
+{
+"id": "ES2011b.B.asr.88",
+"speaker": "B",
+"start": 1325.17,
+"end": 1337.99,
+"text": "If it works on an iPod, then it works."
+},
+{
+"id": "ES2011b.C.asr.74",
+"speaker": "C",
+"start": 1325.42,
+"end": 1330.66,
+"text": "It just has like the four like you know, this is channeled that way that's that way and volume is up and down"
+},
+{
+"id": "ES2011b.C.asr.75",
+"speaker": "C",
+"start": 1331.22,
+"end": 1335.92,
+"text": "It just it just no the iPod knows"
+},
+{
+"id": "ES2011b.D.asr.46",
+"speaker": "D",
+"start": 1331.48,
+"end": 1343.96,
+"text": "yeah, but it knows for some reason, the iPod knows. Well, for the volume, you have to press the middle"
+},
+{
+"id": "ES2011b.A.asr.89",
+"speaker": "A",
+"start": 1332.83,
+"end": 1334.83,
+"text": "The other button knows something."
+},
+{
+"id": "ES2011b.A.asr.90",
+"speaker": "A",
+"start": 1334.83,
+"end": 1336.83,
+"text": "It just knows."
+},
+{
+"id": "ES2011b.A.asr.91",
+"speaker": "A",
+"start": 1336.83,
+"end": 1344.25,
+"text": "Yeah, so it's just, you know, for the volume, you have to press the label."
+},
+{
+"id": "ES2011b.C.asr.76",
+"speaker": "C",
+"start": 1337.53,
+"end": 1341.81,
+"text": "Yeah, so you just you just can either do this or like you can just touch it if you want"
+},
+{
+"id": "ES2011b.B.asr.89",
+"speaker": "B",
+"start": 1337.99,
+"end": 1354.1,
+"text": "I don't have one."
+},
+{
+"id": "ES2011b.C.asr.77",
+"speaker": "C",
+"start": 1344.15,
+"end": 1346.15,
+"text": "Okay, that's what I mean. Okay"
+},
+{
+"id": "ES2011b.A.asr.92",
+"speaker": "A",
+"start": 1344.25,
+"end": 1346.25,
+"text": "Okay."
+},
+{
+"id": "ES2011b.D.asr.47",
+"speaker": "D",
+"start": 1344.68,
+"end": 1354.97,
+"text": "and then go up. And then, well, if you do that, it goes, but if you like that makes more sense,"
+},
+{
+"id": "ES2011b.C.asr.78",
+"speaker": "C",
+"start": 1346.66,
+"end": 1351.42,
+"text": "Okay, so you have to like press this middle region and then you can scroll up go up and down"
+},
+{
+"id": "ES2011b.A.asr.93",
+"speaker": "A",
+"start": 1347.25,
+"end": 1355.97,
+"text": "So, it's like holding."
+},
+{
+"id": "ES2011b.C.asr.79",
+"speaker": "C",
+"start": 1351.86,
+"end": 1398.33,
+"text": "It's like it like I think we can go on the fact that it does just work with the iPod"
+},
+{
+"id": "ES2011b.D.asr.48",
+"speaker": "D",
+"start": 1354.97,
+"end": 1367.67,
+"text": "because there's already ones with up and down here that I've seen. Well, what do you, for the iPod,"
+},
+{
+"id": "ES2011b.A.asr.94",
+"speaker": "A",
+"start": 1355.97,
+"end": 1366.42,
+"text": "You can, and you, is there an actual button, or you actually, you're just using the mouse to go up and down."
+},
+{
+"id": "ES2011b.A.asr.95",
+"speaker": "A",
+"start": 1366.42,
+"end": 1370.69,
+"text": "Like."
+},
+{
+"id": "ES2011b.D.asr.49",
+"speaker": "D",
+"start": 1368.63,
+"end": 1373.03,
+"text": "right, if you're on the channel, let's say, then you press on the middle. And then if you do that"
+},
+{
+"id": "ES2011b.D.asr.50",
+"speaker": "D",
+"start": 1373.03,
+"end": 1377.75,
+"text": "again, the volume goes up. And if you do that, it goes down. But if you want to keep it with"
+},
+{
+"id": "ES2011b.D.asr.51",
+"speaker": "D",
+"start": 1377.75,
+"end": 1393.06,
+"text": "volume here and here, I'm pretty sure. Yeah, I don't know, you could click and then have it up"
+},
+{
+"id": "ES2011b.A.asr.96",
+"speaker": "A",
+"start": 1381.88,
+"end": 1388.88,
+"text": "Well, I mean, if you're going to use this for channels, right, then wouldn't the volume need to be separate somehow?"
+},
+{
+"id": "ES2011b.A.asr.97",
+"speaker": "A",
+"start": 1388.88,
+"end": 1399.17,
+"text": "Like, you could just have, oh, like, oh, you could actually, yeah."
+},
+{
+"id": "ES2011b.D.asr.52",
+"speaker": "D",
+"start": 1393.14,
+"end": 1438.82,
+"text": "and down. But I think, yeah, yeah, yeah, well, it could just be simple instead of being a mess."
+},
+{
+"id": "ES2011b.C.asr.80",
+"speaker": "C",
+"start": 1398.33,
+"end": 1404.04,
+"text": "But the only thing is like iPods are so expensive like it has to be is that part of yeah?"
+},
+{
+"id": "ES2011b.B.asr.90",
+"speaker": "B",
+"start": 1398.46,
+"end": 1404.23,
+"text": "Yeah."
+},
+{
+"id": "ES2011b.A.asr.98",
+"speaker": "A",
+"start": 1399.17,
+"end": 1404.5,
+"text": "Is that what makes them expensive?"
+},
+{
+"id": "ES2011b.C.asr.81",
+"speaker": "C",
+"start": 1404.04,
+"end": 1407.36,
+"text": "I don't know. I don't know. You don't think so. Okay"
+},
+{
+"id": "ES2011b.B.asr.91",
+"speaker": "B",
+"start": 1404.23,
+"end": 1406.71,
+"text": "I don't think so."
+},
+{
+"id": "ES2011b.A.asr.99",
+"speaker": "A",
+"start": 1404.5,
+"end": 1406.5,
+"text": "I think it's all, they have so much memory, though."
+},
+{
+"id": "ES2011b.A.asr.100",
+"speaker": "A",
+"start": 1406.5,
+"end": 1409.46,
+"text": "That's, it's, yeah."
+},
+{
+"id": "ES2011b.B.asr.92",
+"speaker": "B",
+"start": 1406.71,
+"end": 1414.32,
+"text": "I don't think it's the wheel deli."
+},
+{
+"id": "ES2011b.A.asr.101",
+"speaker": "A",
+"start": 1409.46,
+"end": 1412.46,
+"text": "I think it's the, it's their capability."
+},
+{
+"id": "ES2011b.C.asr.82",
+"speaker": "C",
+"start": 1409.8,
+"end": 1414.42,
+"text": "Okay"
+},
+{
+"id": "ES2011b.A.asr.102",
+"speaker": "A",
+"start": 1412.46,
+"end": 1419.46,
+"text": "I mean, they can hold, what, like, 5,000 songs or something."
+},
+{
+"id": "ES2011b.B.asr.93",
+"speaker": "B",
+"start": 1414.32,
+"end": 1417.85,
+"text": "Yeah."
+},
+{
+"id": "ES2011b.C.asr.83",
+"speaker": "C",
+"start": 1414.42,
+"end": 1420.06,
+"text": "Yeah, I'm thinking we could if we're have so bait mean but an iPod just has that circle thing, you know"
+},
+{
+"id": "ES2011b.B.asr.94",
+"speaker": "B",
+"start": 1417.85,
+"end": 1419.85,
+"text": "And they're reprogrammerable, aren't they?"
+},
+{
+"id": "ES2011b.A.asr.103",
+"speaker": "A",
+"start": 1419.46,
+"end": 1421.53,
+"text": "Yeah."
+},
+{
+"id": "ES2011b.B.asr.95",
+"speaker": "B",
+"start": 1419.85,
+"end": 1421.85,
+"text": "You can put on your songs and then put on a different set."
+},
+{
+"id": "ES2011b.A.asr.104",
+"speaker": "A",
+"start": 1421.53,
+"end": 1452.84,
+"text": "Yeah."
+},
+{
+"id": "ES2011b.B.asr.96",
+"speaker": "B",
+"start": 1421.85,
+"end": 1423.85,
+"text": "That's probably why they're expensive."
+},
+{
+"id": "ES2011b.C.asr.84",
+"speaker": "C",
+"start": 1422.35,
+"end": 1424.76,
+"text": "Yeah, yeah"
+},
+{
+"id": "ES2011b.B.asr.97",
+"speaker": "B",
+"start": 1423.85,
+"end": 1451.67,
+"text": "They're like little computers."
+},
+{
+"id": "ES2011b.C.asr.85",
+"speaker": "C",
+"start": 1424.76,
+"end": 1430.88,
+"text": "But like since it just has this circle thing you could make it a kind of cool shape like it could be a cool sort of"
+},
+{
+"id": "ES2011b.C.asr.86",
+"speaker": "C",
+"start": 1431.44,
+"end": 1453.82,
+"text": "You know because it could be circular, you know or something weird like that just yeah"
+},
+{
+"id": "ES2011b.D.asr.53",
+"speaker": "D",
+"start": 1439.46,
+"end": 1449.96,
+"text": "Because the other thing I didn't tell you in my presentation is that people find that it's a"
+},
+{
+"id": "ES2011b.D.asr.54",
+"speaker": "D",
+"start": 1449.96,
+"end": 1455.96,
+"text": "big waste of time to have to learn how to use your remote. And that's another thing they complained"
+},
+{
+"id": "ES2011b.D.asr.55",
+"speaker": "D",
+"start": 1455.96,
+"end": 1474.18,
+"text": "about. What other buttons were there? Volume? Oh, we've just said that. Channel selection? Menu?"
+},
+{
+"id": "ES2011b.C.asr.87",
+"speaker": "C",
+"start": 1456.09,
+"end": 1457.17,
+"text": "Yeah"
+},
+{
+"id": "ES2011b.C.asr.88",
+"speaker": "C",
+"start": 1457.17,
+"end": 1469.12,
+"text": "So, okay, this is just for TV. It's not for or it is does need to be compatible with"
+},
+{
+"id": "ES2011b.B.asr.98",
+"speaker": "B",
+"start": 1470.57,
+"end": 1471.57,
+"text": "DVD is simple."
+},
+{
+"id": "ES2011b.B.asr.99",
+"speaker": "B",
+"start": 1471.57,
+"end": 1477.5,
+"text": "You just have play, pause, eject, and menu maybe."
+},
+{
+"id": "ES2011b.C.asr.89",
+"speaker": "C",
+"start": 1472.44,
+"end": 1474.54,
+"text": "Yeah, so how do you switch?"
+},
+{
+"id": "ES2011b.A.asr.105",
+"speaker": "A",
+"start": 1474.15,
+"end": 1484.15,
+"text": "You know, actually our new project requirements, I'm not sure if they meant use only for television as a not for DVD or just not internet type things."
+},
+{
+"id": "ES2011b.A.asr.106",
+"speaker": "A",
+"start": 1484.15,
+"end": 1494.23,
+"text": "So, I'll, I'll check that and update you on the next, but we'll hold off on that because, but yeah."
+},
+{
+"id": "ES2011b.C.asr.90",
+"speaker": "C",
+"start": 1484.55,
+"end": 1487.67,
+"text": "Okay, so like if we had that"
+},
+{
+"id": "ES2011b.B.asr.100",
+"speaker": "B",
+"start": 1488.78,
+"end": 1497.62,
+"text": "But it's cool to have it all on one,"
+},
+{
+"id": "ES2011b.C.asr.91",
+"speaker": "C",
+"start": 1488.79,
+"end": 1497.95,
+"text": "Yeah, that's true. Yeah, so I know I'm not really clear on what yeah"
+},
+{
+"id": "ES2011b.D.asr.56",
+"speaker": "D",
+"start": 1490.79,
+"end": 1492.95,
+"text": "But DVD players do usually have their own remote."
+},
+{
+"id": "ES2011b.A.asr.107",
+"speaker": "A",
+"start": 1494.23,
+"end": 1514.09,
+"text": "Yeah."
+},
+{
+"id": "ES2011b.B.asr.101",
+"speaker": "B",
+"start": 1497.62,
+"end": 1499.62,
+"text": "because you want to turn it on, then you want to turn out the volume,"
+},
+{
+"id": "ES2011b.D.asr.57",
+"speaker": "D",
+"start": 1497.64,
+"end": 1512.98,
+"text": "Yeah, yeah, yeah. Yeah. Yeah, it is."
+},
+{
+"id": "ES2011b.C.asr.92",
+"speaker": "C",
+"start": 1497.99,
+"end": 1504.66,
+"text": "Yeah, so you'd have to have like I think you would have to have like a function switch button"
+},
+{
+"id": "ES2011b.B.asr.102",
+"speaker": "B",
+"start": 1499.62,
+"end": 1502.62,
+"text": "and then you want to go to the menu, so you don't want to switch."
+},
+{
+"id": "ES2011b.B.asr.103",
+"speaker": "B",
+"start": 1502.62,
+"end": 1513.82,
+"text": "Well, the DVD is only like four buttons."
+},
+{
+"id": "ES2011b.C.asr.93",
+"speaker": "C",
+"start": 1504.66,
+"end": 1510.5,
+"text": "You know somewhere so like you can you're either on TV you're on DVD or you're on VCR or you're like so"
+},
+{
+"id": "ES2011b.C.asr.94",
+"speaker": "C",
+"start": 1512.57,
+"end": 1518.89,
+"text": "Yeah, but I mean like to switch the phone so like to switch the function of the little circle disc the touchpad"
+},
+{
+"id": "ES2011b.A.asr.108",
+"speaker": "A",
+"start": 1514.09,
+"end": 1548.31,
+"text": "But, yeah."
+},
+{
+"id": "ES2011b.B.asr.104",
+"speaker": "B",
+"start": 1518.18,
+"end": 1520.18,
+"text": "Oh, but I think the circle only does."
+},
+{
+"id": "ES2011b.B.asr.105",
+"speaker": "B",
+"start": 1520.18,
+"end": 1523.18,
+"text": "Channel isn't applicable to DVD really, because you don't want to..."
+},
+{
+"id": "ES2011b.B.asr.106",
+"speaker": "B",
+"start": 1523.18,
+"end": 1526.47,
+"text": "But volume is, and volume is actually controlled on the TV,"
+},
+{
+"id": "ES2011b.C.asr.95",
+"speaker": "C",
+"start": 1523.28,
+"end": 1528.7,
+"text": "Yeah, but it would be so but I'm saying like"
+},
+{
+"id": "ES2011b.B.asr.107",
+"speaker": "B",
+"start": 1526.47,
+"end": 1553.15,
+"text": "so you don't have to switch to control that."
+},
+{
+"id": "ES2011b.C.asr.96",
+"speaker": "C",
+"start": 1529.22,
+"end": 1534.23,
+"text": "Does it make sense to have like some kind of a button so like you're if you're on TV like you can switch channels"
+},
+{
+"id": "ES2011b.D.asr.58",
+"speaker": "D",
+"start": 1531.24,
+"end": 1538.92,
+"text": "So it's actually, if you switch channel, but then it's, if you're on DVD, then it's someone"
+},
+{
+"id": "ES2011b.C.asr.97",
+"speaker": "C",
+"start": 1534.67,
+"end": 1541.71,
+"text": "But then if if you're on DVD then like the channel button like the the region of the disc that was for channels"
+},
+{
+"id": "ES2011b.D.asr.59",
+"speaker": "D",
+"start": 1538.92,
+"end": 1550.01,
+"text": "that's like, the reason it's a good set to switch channel is that, yeah, this channel is really"
+},
+{
+"id": "ES2011b.C.asr.98",
+"speaker": "C",
+"start": 1541.71,
+"end": 1548.03,
+"text": "Is for like switching to different tracks or you know to different. I mean do we need to think about that that like"
+},
+{
+"id": "ES2011b.A.asr.109",
+"speaker": "A",
+"start": 1548.31,
+"end": 1552.31,
+"text": "Yeah, let's think about it because we need to wrap up."
+},
+{
+"id": "ES2011b.D.asr.60",
+"speaker": "D",
+"start": 1550.01,
+"end": 1552.73,
+"text": "good. Okay."
+},
+{
+"id": "ES2011b.A.asr.110",
+"speaker": "A",
+"start": 1552.31,
+"end": 1554.31,
+"text": "Let's see."
+},
+{
+"id": "ES2011b.A.asr.111",
+"speaker": "A",
+"start": 1554.31,
+"end": 1558.31,
+"text": "So everyone's going to go finish their questionnaire."
+},
+{
+"id": "ES2011b.A.asr.112",
+"speaker": "A",
+"start": 1558.31,
+"end": 1563.31,
+"text": "Then when we come back after lunch, we'll have 30 minutes of individual work."
+},
+{
+"id": "ES2011b.A.asr.113",
+"speaker": "A",
+"start": 1563.31,
+"end": 1570.92,
+"text": "Yeah, so think about the things we've discussed and bring some ideas to our next meeting."
+},
+{
+"id": "ES2011b.A.asr.114",
+"speaker": "A",
+"start": 1570.92,
+"end": 1578.59,
+"text": "See you soon."
+}
+]

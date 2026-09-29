@@ -152,8 +152,12 @@ def embed(texts, kind):
 class SeriesIndex:
     """Windows over one project's meetings, searchable by BM25 and by embedding."""
 
-    def __init__(self, series, cache_dir):
-        self.meetings = series_meetings(series)
+    def __init__(self, series, cache_dir, transcript="human"):
+        if transcript == "asr":
+            from asr import load_asr_meeting, meeting_ids
+            self.meetings = [load_asr_meeting(m) for m in meeting_ids([series])]
+        else:
+            self.meetings = series_meetings(series)
         self.ids = {m.id: short_id_map(m) for m in self.meetings}
         self.windows = []
         for pos, m in enumerate(self.meetings, start=1):
@@ -168,7 +172,7 @@ class SeriesIndex:
                                      "text": header + " " + body, "tokens": tokens(body)})
                 if start + WINDOW >= len(acts):
                     break
-        cache = cache_dir / f"{series}.emb.npy"
+        cache = cache_dir / (f"{series}.emb.npy" if transcript == "human" else f"{series}.{transcript}.emb.npy")
         if cache.exists():
             self.vectors = np.load(cache)
         else:
@@ -385,15 +389,33 @@ def apply_threshold(results, threshold):
     return out
 
 
-def score(split, results):
+def score(split, results, transcript="human"):
+    """transcript="asr": gold steps point at human dialogue acts that do not exist in our ASR
+    transcript, so a cited ASR segment matches a gold act by time: overlapping it counts as
+    exact, and starting within 60 s of it counts as near."""
     gold_meetings = {}
     per = {"trace": [], "lookup": [], "not_found": []}
     for tid, series, kind, question, steps in TRACES[split]:
         if series not in gold_meetings:
-            gold_meetings[series] = {m.id: m for m in series_meetings(series)}
+            if transcript == "asr":
+                from asr import load_asr_meeting, meeting_ids
+                gold_meetings[series] = {m: load_asr_meeting(m) for m in meeting_ids([series])}
+            else:
+                gold_meetings[series] = {m.id: m for m in series_meetings(series)}
         ms = gold_meetings[series]
         r = results[tid]
         start = {a.id: a.start for m in ms.values() for a in m.acts}
+        span = {a.id: (a.start, a.end) for m in ms.values() for a in m.acts}
+        if transcript == "asr":
+            for m in ms.values():
+                start.update({k: v[0] for k, v in m.gold_times.items()})
+                span.update(m.gold_times)
+
+        def overlaps(cited, gold):
+            if transcript != "asr":
+                return bool(set(cited) & gold)
+            return any(span[c][0] <= span[g][1] and span[g][0] <= span[c][1]
+                       for c in cited for g in gold if c in span and g in span)
         row = {"id": tid, "kind": kind, "events": len(r["events"]), "dropped": r["dropped"],
                "said_not_found": r["not_found"]}
         if kind != "not_found":
@@ -405,8 +427,8 @@ def score(split, results):
             matched_events = set()
             for m, i in scorable:
                 g = ms[m].gold[i - 1]["acts"]
-                got_retrieved += bool(g & retrieved)
-                hit_exact = [k for k, e in enumerate(r["events"]) if e["meeting"] == m and set(e["evidence_acts"]) & g]
+                got_retrieved += overlaps(retrieved, g)
+                hit_exact = [k for k, e in enumerate(r["events"]) if e["meeting"] == m and overlaps(e["evidence_acts"], g)]
                 hit_near = [k for k, e in enumerate(r["events"]) if e["meeting"] == m and any(
                     abs(start[x] - start[y]) <= 60 for x in e["evidence_acts"] for y in g if y in start)]
                 exact += bool(hit_exact)
@@ -445,6 +467,8 @@ def main():
     ap.add_argument("--model", default="qwen2.5:7b")
     ap.add_argument("--num-ctx", type=int, default=8192)
     ap.add_argument("--reader", choices=["r4", "r5"], default=READER_VERSION)
+    ap.add_argument("--transcript", choices=["human", "asr"], default="human")
+    ap.add_argument("--until", default=None, help="stop cleanly at this IST time, e.g. 04:30")
     ap.add_argument("--gate", type=float, default=None,
                     help="answer only if the best reranker score reaches this (chosen on dev: -5.0)")
     args = ap.parse_args()
@@ -452,6 +476,8 @@ def main():
     run.MODEL, run.NUM_CTX = args.model, args.num_ctx
 
     tag = f"{args.model.replace(':', '_')}.{READER_VERSION}" + (f".gate{args.gate}" if args.gate is not None else "")
+    if args.transcript != "human":
+        tag += f".{args.transcript}"
     gate_scores = {}
     out_dir = HERE / "results" / "query" / args.split
     (out_dir / "traces").mkdir(parents=True, exist_ok=True)
@@ -464,7 +490,7 @@ def main():
     progress.begin("index")
     indexes = {}
     for series in dict.fromkeys(t[1] for t in todo):
-        indexes[series] = SeriesIndex(series, cache_dir)
+        indexes[series] = SeriesIndex(series, cache_dir, args.transcript)
         progress.advance("index")
     progress.finish("index")
 
@@ -495,6 +521,21 @@ def main():
         if cached(tid).exists():
             results[tid] = json.loads(cached(tid).read_text())
             continue
+        if args.until:
+            # Same safeguards as asr.py for the shared overnight machine.
+            from asr import Deadline, guard, IST
+            import datetime as dt
+            hh, mm = map(int, args.until.split(":"))
+            deadline = dt.datetime.now(IST).replace(hour=hh, minute=mm, second=0, microsecond=0)
+            if deadline < dt.datetime.now(IST) - dt.timedelta(hours=12):
+                deadline += dt.timedelta(days=1)
+            try:
+                guard(deadline, progress, "trace")
+            except Deadline:
+                print("deadline reached, stopping; rerun to resume", flush=True)
+                progress.state["current"] = f"stopped at deadline {args.until} IST; rerun to resume"
+                progress.flush()
+                return
         t0 = time.time()
         # Evidence gate: a cross-encoder decides whether anything in the project is about the
         # question before the language model sees a single passage.
@@ -510,7 +551,7 @@ def main():
         progress.advance("trace")
     progress.finish("trace")
 
-    summary, rows = score(args.split, apply_threshold(results, RELEVANCE_THRESHOLD))
+    summary, rows = score(args.split, apply_threshold(results, RELEVANCE_THRESHOLD), args.transcript)
     summary["relevance_threshold"] = RELEVANCE_THRESHOLD
     summary.update(model=args.model, reader=READER_VERSION, split=args.split,
                    seconds_per_question=round(sum(r["seconds"] for r in results.values()) / len(results), 1))
