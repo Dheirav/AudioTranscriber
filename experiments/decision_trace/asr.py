@@ -90,14 +90,15 @@ def guard(deadline, progress, stage):
         time.sleep(30)
 
 
-def load_asr_meeting(meeting_id):
+def load_asr_meeting(meeting_id, variant="asr"):
     """A Meeting whose acts are our ASR segments, with gold decisions from the human annotation.
 
     Gold decisions point at human dialogue acts, which do not exist in the ASR transcript, so the
     human acts' times are kept (gold_times) and scoring matches by time instead of by id.
     """
     human = load_meeting(meeting_id)
-    segments = json.loads((OUT / f"{meeting_id}.json").read_text())
+    # variant "asr" is the raw transcript; "asr_dedup" has microphone bleed removed (dedup.py).
+    segments = json.loads((OUT.parent / variant / f"{meeting_id}.json").read_text())
     acts = [DialogueAct(s["id"], s["speaker"], s["start"], s["end"], s["text"]) for s in segments]
     acts.sort(key=lambda a: (a.start, a.id))
     m = Meeting(meeting_id, acts, human.gold)

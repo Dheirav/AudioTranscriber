@@ -153,9 +153,9 @@ class SeriesIndex:
     """Windows over one project's meetings, searchable by BM25 and by embedding."""
 
     def __init__(self, series, cache_dir, transcript="human"):
-        if transcript == "asr":
+        if transcript != "human":
             from asr import load_asr_meeting, meeting_ids
-            self.meetings = [load_asr_meeting(m) for m in meeting_ids([series])]
+            self.meetings = [load_asr_meeting(m, transcript) for m in meeting_ids([series])]
         else:
             self.meetings = series_meetings(series)
         self.ids = {m.id: short_id_map(m) for m in self.meetings}
@@ -397,22 +397,22 @@ def score(split, results, transcript="human"):
     per = {"trace": [], "lookup": [], "not_found": []}
     for tid, series, kind, question, steps in TRACES[split]:
         if series not in gold_meetings:
-            if transcript == "asr":
+            if transcript != "human":
                 from asr import load_asr_meeting, meeting_ids
-                gold_meetings[series] = {m: load_asr_meeting(m) for m in meeting_ids([series])}
+                gold_meetings[series] = {m: load_asr_meeting(m, transcript) for m in meeting_ids([series])}
             else:
                 gold_meetings[series] = {m.id: m for m in series_meetings(series)}
         ms = gold_meetings[series]
         r = results[tid]
         start = {a.id: a.start for m in ms.values() for a in m.acts}
         span = {a.id: (a.start, a.end) for m in ms.values() for a in m.acts}
-        if transcript == "asr":
+        if transcript != "human":
             for m in ms.values():
                 start.update({k: v[0] for k, v in m.gold_times.items()})
                 span.update(m.gold_times)
 
         def overlaps(cited, gold):
-            if transcript != "asr":
+            if transcript == "human":
                 return bool(set(cited) & gold)
             return any(span[c][0] <= span[g][1] and span[g][0] <= span[c][1]
                        for c in cited for g in gold if c in span and g in span)
@@ -467,7 +467,7 @@ def main():
     ap.add_argument("--model", default="qwen2.5:7b")
     ap.add_argument("--num-ctx", type=int, default=8192)
     ap.add_argument("--reader", choices=["r4", "r5"], default=READER_VERSION)
-    ap.add_argument("--transcript", choices=["human", "asr"], default="human")
+    ap.add_argument("--transcript", choices=["human", "asr", "asr_dedup"], default="human")
     ap.add_argument("--until", default=None, help="stop cleanly at this IST time, e.g. 04:30")
     ap.add_argument("--gate", type=float, default=None,
                     help="answer only if the best reranker score reaches this (chosen on dev: -5.0)")
@@ -496,6 +496,19 @@ def main():
 
     results = {}
     cached = lambda tid: out_dir / "traces" / f"{tid}.{tag}.json"
+    if args.until:
+        # Wait for RAM before loading anything heavy (the reranker comes first).
+        from asr import Deadline, IST, guard
+        import datetime as dt
+        hh, mm = map(int, args.until.split(":"))
+        deadline = dt.datetime.now(IST).replace(hour=hh, minute=mm, second=0, microsecond=0)
+        if deadline < dt.datetime.now(IST) - dt.timedelta(hours=12):
+            deadline += dt.timedelta(days=1)
+        try:
+            guard(deadline, progress, "trace")
+        except Deadline:
+            print("deadline reached before starting; rerun to resume", flush=True)
+            return
     if args.gate is not None:
         # Score every question with the reranker first, then free the GPU before the language
         # model runs: sharing the 8 GB card pushed the 7B model partly onto the CPU and doubled

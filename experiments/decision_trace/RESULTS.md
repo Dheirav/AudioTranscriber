@@ -399,3 +399,44 @@ up, so any claim about who proposed or agreed to something is unreliable on this
 that was not measured. The duplication may also flatter time-based scoring slightly, since the same
 moment appears in several channels. Removing bleed (keeping, for each moment, only the channel where
 the speech is loudest) is the obvious next step and would fix both.
+
+### Removing microphone bleed
+
+`dedup.py` keeps a transcript segment only if its own headset's energy over the segment is within a
+margin of the loudest headset, on the reasoning that a person's own microphone hears them loudest.
+The margin was chosen on the 14 transcribed dev meetings by the lowest word error rate that keeps at
+least 70 percent of speech credited to the right speaker (by time overlap with the human
+transcript's speaker), and then applied unchanged to test. It reads audio in short slices and used
+about 110 MB of RAM.
+
+| Dev | WER | Deleted | Inserted | Right speaker |
+|---|---|---|---|---|
+| No cleanup | 125% | 7.5% | 110.5% | 27% |
+| 0 dB (own channel must be loudest) | 35% | 30.5% | 1.3% | 80% |
+| **3 dB (chosen)** | 31% | 24.6% | 2.0% | 72% |
+| 6 dB | 28% | 19.3% | 3.5% | 65% |
+| 10 dB | 26% | 14.0% | 6.4% | 55% |
+
+On test, 3 dB gives WER 29.4% (4.0% substituted, 23.5% deleted, 1.9% inserted) and 76% of speech
+credited to the right speaker, against 27% without cleanup. So before cleanup, "who said what" on
+our transcript was wrong most of the time. The remaining error is mostly deletion: genuine speech is
+dropped when someone else is louder at the same moment.
+
+| Test, r4 + reranker gate | Human transcript | Raw ASR | Cleaned ASR |
+|---|---|---|---|
+| Gold passages retrieved | 0.90 | 0.82 | 0.96 |
+| Steps found, within 60 s | 0.70 | 0.66 | 0.70 |
+| Steps found, exact line | 0.50 | 0.42 | 0.50 |
+| Complete traces | 10/21 | 7/21 | 9/21 |
+| Lookups answered | 11/11 | 11/11 | 11/11 |
+| Invented, never-discussed | 2/48 | 4/48 | 3/48 |
+| Real questions wrongly gated | 0 | 1 | 0 |
+
+With bleed removed, tracing on our own transcription matches tracing on AMI's human transcripts on
+every measure, within the run-to-run noise measured earlier, even though a quarter of the words are
+missing. Decisions are usually stated more than once and by more than one person, so losing some
+lines rarely loses a decision, while removing the duplicated bleed made retrieval cleaner (0.96).
+The practical conclusion for the product is that per-person capture needs this kind of cleanup, and
+that with it, Whisper `small` is good enough for the decision trace on this kind of meeting. It is
+still one run on one corpus of scripted remote-control meetings with close headset microphones;
+laptop microphones in a real room will bleed differently.

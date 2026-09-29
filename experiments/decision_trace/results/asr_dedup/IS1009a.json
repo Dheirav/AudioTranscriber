@@ -1,0 +1,1280 @@
+[
+{
+"id": "IS1009a.D.asr.0",
+"speaker": "D",
+"start": 22.99,
+"end": 24.99,
+"text": "The microphone is supposed to be to your right.",
+"own_db": 55.26,
+"best_other_db": 44.54
+},
+{
+"id": "IS1009a.A.asr.0",
+"speaker": "A",
+"start": 28.11,
+"end": 59.63,
+"text": "and then where's the other one? Oh, here. Okay. Everybody ready? I think the first thing we do is",
+"own_db": 55.78,
+"best_other_db": 49.34
+},
+{
+"id": "IS1009a.A.asr.1",
+"speaker": "A",
+"start": 59.63,
+"end": 67.25,
+"text": "introduce ourselves and misname and what your function is. So maybe we start with you.",
+"own_db": 60.93,
+"best_other_db": 57.26
+},
+{
+"id": "IS1009a.D.asr.3",
+"speaker": "D",
+"start": 60.83,
+"end": 63.5,
+"text": "Yeah, that's a good plan.",
+"own_db": 61.49,
+"best_other_db": 61.74
+},
+{
+"id": "IS1009a.B.asr.2",
+"speaker": "B",
+"start": 66.65,
+"end": 67.45,
+"text": "OK.",
+"own_db": 58.96,
+"best_other_db": 58.5
+},
+{
+"id": "IS1009a.B.asr.3",
+"speaker": "B",
+"start": 67.45,
+"end": 71.45,
+"text": "Yeah, my name is Fransana, and I'm a user interface.",
+"own_db": 68.19,
+"best_other_db": 53.9
+},
+{
+"id": "IS1009a.B.asr.4",
+"speaker": "B",
+"start": 71.45,
+"end": 76.65,
+"text": "My role is the main responsibility is user interface,",
+"own_db": 65.71,
+"best_other_db": 55.27
+},
+{
+"id": "IS1009a.B.asr.5",
+"speaker": "B",
+"start": 76.65,
+"end": 103.82,
+"text": "and my role is to design a television remote control.",
+"own_db": 60.63,
+"best_other_db": 60.44
+},
+{
+"id": "IS1009a.D.asr.10",
+"speaker": "D",
+"start": 83.13,
+"end": 85.13,
+"text": "And I'm a marketing person.",
+"own_db": 66.43,
+"best_other_db": 47.81
+},
+{
+"id": "IS1009a.D.asr.11",
+"speaker": "D",
+"start": 85.13,
+"end": 87.13,
+"text": "I want to figure out how to sell them.",
+"own_db": 63.52,
+"best_other_db": 46.79
+},
+{
+"id": "IS1009a.C.asr.5",
+"speaker": "C",
+"start": 89.87,
+"end": 92.8,
+"text": "I'm Janvi.",
+"own_db": 62.61,
+"best_other_db": 51.4
+},
+{
+"id": "IS1009a.C.asr.6",
+"speaker": "C",
+"start": 92.8,
+"end": 95.8,
+"text": "My role is industrial designer.",
+"own_db": 65.35,
+"best_other_db": 54.7
+},
+{
+"id": "IS1009a.C.asr.7",
+"speaker": "C",
+"start": 95.8,
+"end": 102.9,
+"text": "And my responsibilities are deal with the technical functional designs",
+"own_db": 62.52,
+"best_other_db": 52.16
+},
+{
+"id": "IS1009a.A.asr.6",
+"speaker": "A",
+"start": 105.94,
+"end": 111.38,
+"text": "with user interface design. Very good. And as you already know, I'm Betsy. I'm the project",
+"own_db": 61.21,
+"best_other_db": 54.72
+},
+{
+"id": "IS1009a.A.asr.7",
+"speaker": "A",
+"start": 111.38,
+"end": 117.7,
+"text": "manager for today. So why don't we look at the presentation to see what we really are supposed",
+"own_db": 65.41,
+"best_other_db": 50.33
+},
+{
+"id": "IS1009a.A.asr.8",
+"speaker": "A",
+"start": 117.7,
+"end": 129.54,
+"text": "to do. Yes, opening, quaintance, tool training. Well, the tools, I think we already, I guess the tool",
+"own_db": 61.38,
+"best_other_db": 49.37
+},
+{
+"id": "IS1009a.A.asr.9",
+"speaker": "A",
+"start": 129.54,
+"end": 136.26,
+"text": "is really our the computer, as far as I can see. We get each of us will get instructions and we'll",
+"own_db": 61.94,
+"best_other_db": 53.64
+},
+{
+"id": "IS1009a.A.asr.10",
+"speaker": "A",
+"start": 136.26,
+"end": 142.66,
+"text": "take it from their project plan that falls under the same heading pretty much. I don't think we",
+"own_db": 61.11,
+"best_other_db": 47.45
+},
+{
+"id": "IS1009a.A.asr.11",
+"speaker": "A",
+"start": 142.66,
+"end": 152.43,
+"text": "have any great discussion at this point. Here is what this thing should be. This thing we are going",
+"own_db": 60.49,
+"best_other_db": 49.68
+},
+{
+"id": "IS1009a.D.asr.25",
+"speaker": "D",
+"start": 145.52,
+"end": 149.53,
+"text": "No.",
+"own_db": 50.81,
+"best_other_db": 52.91
+},
+{
+"id": "IS1009a.A.asr.12",
+"speaker": "A",
+"start": 152.43,
+"end": 162.19,
+"text": "to design is a new remote control should be original, trendy, and of course user friendly.",
+"own_db": 64.45,
+"best_other_db": 53.6
+},
+{
+"id": "IS1009a.A.asr.13",
+"speaker": "A",
+"start": 165.02,
+"end": 198.8,
+"text": "So maybe you want to make some notes of that. Okay. All right. Here is what the functional",
+"own_db": 55.34,
+"best_other_db": 46.82
+},
+{
+"id": "IS1009a.A.asr.14",
+"speaker": "A",
+"start": 198.8,
+"end": 206.4,
+"text": "design is supposed to achieve. That is, it's going to be individual work. And then at the meeting,",
+"own_db": 62.03,
+"best_other_db": 47.95
+},
+{
+"id": "IS1009a.A.asr.15",
+"speaker": "A",
+"start": 206.4,
+"end": 213.52,
+"text": "we'll discuss what we have come up with. The same goes for the conceptual design.",
+"own_db": 62.5,
+"best_other_db": 48.73
+},
+{
+"id": "IS1009a.A.asr.16",
+"speaker": "A",
+"start": 214.16,
+"end": 221.46,
+"text": "There will be individual work, which and then discussion afterwards, detail design. Same thing,",
+"own_db": 59.8,
+"best_other_db": 50.96
+},
+{
+"id": "IS1009a.D.asr.36",
+"speaker": "D",
+"start": 220.71,
+"end": 236.19,
+"text": "Okay, so three different types of design that we're going to be concerned about.",
+"own_db": 54.69,
+"best_other_db": 55.66
+},
+{
+"id": "IS1009a.A.asr.17",
+"speaker": "A",
+"start": 221.54,
+"end": 262.4,
+"text": "basically. You can't write this thing. Yes. Then tool training, try the whiteboard,",
+"own_db": 62.72,
+"best_other_db": 58.21
+},
+{
+"id": "IS1009a.D.asr.37",
+"speaker": "D",
+"start": 236.19,
+"end": 238.35,
+"text": "Function, conceptual.",
+"own_db": 56.96,
+"best_other_db": 41.71
+},
+{
+"id": "IS1009a.D.asr.39",
+"speaker": "D",
+"start": 252.73,
+"end": 260.62,
+"text": "After we finish the remote control, we'll get to that.",
+"own_db": 61.61,
+"best_other_db": 62.29
+},
+{
+"id": "IS1009a.A.asr.18",
+"speaker": "A",
+"start": 262.4,
+"end": 267.84,
+"text": "participant control, their favorite animal. Does anybody want to go and see how the whiteboard",
+"own_db": 63.94,
+"best_other_db": 49.85
+},
+{
+"id": "IS1009a.A.asr.19",
+"speaker": "A",
+"start": 267.84,
+"end": 272.4,
+"text": "works so that in case we have to in the next meeting present something on the whiteboard,",
+"own_db": 62.51,
+"best_other_db": 49.29
+},
+{
+"id": "IS1009a.A.asr.20",
+"speaker": "A",
+"start": 274.43,
+"end": 289.46,
+"text": "you want to go Eileen and whether you, without hanging yourself. And remember you have to press",
+"own_db": 65.52,
+"best_other_db": 66.11
+},
+{
+"id": "IS1009a.D.asr.44",
+"speaker": "D",
+"start": 274.97,
+"end": 277.97,
+"text": "Okay, I'll see what I can do.",
+"own_db": 61.25,
+"best_other_db": 62.67
+},
+{
+"id": "IS1009a.D.asr.45",
+"speaker": "D",
+"start": 277.97,
+"end": 284.97,
+"text": "See if I remember how to draw a kitty cat or a rabbit or something.",
+"own_db": 68.8,
+"best_other_db": 67.61
+},
+{
+"id": "IS1009a.C.asr.31",
+"speaker": "C",
+"start": 279.94,
+"end": 284.94,
+"text": "See if I remember how to draw a kitty cat or a rabbit.",
+"own_db": 67.21,
+"best_other_db": 69.6
+},
+{
+"id": "IS1009a.D.asr.46",
+"speaker": "D",
+"start": 284.97,
+"end": 295.17,
+"text": "And remember you have to press so that it will record, okay.",
+"own_db": 59.99,
+"best_other_db": 60.35
+},
+{
+"id": "IS1009a.A.asr.21",
+"speaker": "A",
+"start": 289.46,
+"end": 326.42,
+"text": "so it works. Okay. And you're Francine, right? Would you like just to see how it feels so that you",
+"own_db": 64.46,
+"best_other_db": 67.06
+},
+{
+"id": "IS1009a.D.asr.47",
+"speaker": "D",
+"start": 295.17,
+"end": 310.95,
+"text": "Traditional kitty cat.",
+"own_db": 66.37,
+"best_other_db": 66.29
+},
+{
+"id": "IS1009a.D.asr.48",
+"speaker": "D",
+"start": 310.95,
+"end": 313.95,
+"text": "I have a very fat cat.",
+"own_db": 75.51,
+"best_other_db": 62.43
+},
+{
+"id": "IS1009a.D.asr.49",
+"speaker": "D",
+"start": 313.95,
+"end": 318.52,
+"text": "And it likes to sit like that.",
+"own_db": 61.43,
+"best_other_db": 54.77
+},
+{
+"id": "IS1009a.A.asr.22",
+"speaker": "A",
+"start": 326.42,
+"end": 335.39,
+"text": "have a little idea? No, no, no, that's okay. I don't know. Get to that later.",
+"own_db": 61.74,
+"best_other_db": 62.41
+},
+{
+"id": "IS1009a.D.asr.51",
+"speaker": "D",
+"start": 327.81,
+"end": 330.35,
+"text": "Am I supposed to wipe off that?",
+"own_db": 66.97,
+"best_other_db": 58.72
+},
+{
+"id": "IS1009a.D.asr.52",
+"speaker": "D",
+"start": 330.35,
+"end": 332.35,
+"text": "No, that's okay.",
+"own_db": 60.43,
+"best_other_db": 63.31
+},
+{
+"id": "IS1009a.B.asr.52",
+"speaker": "B",
+"start": 331.93,
+"end": 334.82,
+"text": "No?",
+"own_db": 50.63,
+"best_other_db": 53.57
+},
+{
+"id": "IS1009a.B.asr.54",
+"speaker": "B",
+"start": 337.48,
+"end": 339.48,
+"text": "What should I draw?",
+"own_db": 66.13,
+"best_other_db": 62.31
+},
+{
+"id": "IS1009a.B.asr.55",
+"speaker": "B",
+"start": 339.48,
+"end": 349.64,
+"text": "I'm going to draw a snake.",
+"own_db": 61.14,
+"best_other_db": 48.66
+},
+{
+"id": "IS1009a.B.asr.56",
+"speaker": "B",
+"start": 349.64,
+"end": 357.34,
+"text": "How does it look like?",
+"own_db": 70.4,
+"best_other_db": 71.97
+},
+{
+"id": "IS1009a.D.asr.57",
+"speaker": "D",
+"start": 359.76,
+"end": 364.76,
+"text": "I hope the kitty cat is hungry because I don't like snakes.",
+"own_db": 75.42,
+"best_other_db": 72.91
+},
+{
+"id": "IS1009a.A.asr.23",
+"speaker": "A",
+"start": 367.2,
+"end": 371.92,
+"text": "Here's a project finance, which of course we all have to think about when we design this thing.",
+"own_db": 69.13,
+"best_other_db": 53.56
+},
+{
+"id": "IS1009a.A.asr.24",
+"speaker": "A",
+"start": 373.44,
+"end": 381.23,
+"text": "Selling price is supposed to be 25 euro. Profit aim for the company is 50 million euro.",
+"own_db": 67.24,
+"best_other_db": 54.92
+},
+{
+"id": "IS1009a.A.asr.25",
+"speaker": "A",
+"start": 382.61,
+"end": 390.21,
+"text": "The market range unlimited, meaning international. And production cost should not exceed,",
+"own_db": 68.12,
+"best_other_db": 55.3
+},
+{
+"id": "IS1009a.A.asr.26",
+"speaker": "A",
+"start": 390.21,
+"end": 405.97,
+"text": "hopefully should be less than 1250 euro. So these are all things, of course,",
+"own_db": 64.12,
+"best_other_db": 59.69
+},
+{
+"id": "IS1009a.D.asr.64",
+"speaker": "D",
+"start": 395.41,
+"end": 399.41,
+"text": "Okay, that should keep everybody on their toes and challenged.",
+"own_db": 63.72,
+"best_other_db": 59.83
+},
+{
+"id": "IS1009a.A.asr.27",
+"speaker": "A",
+"start": 406.93,
+"end": 420.9,
+"text": "to remember with a budget and when you design to materials, cost, etc. Now, the discussion,",
+"own_db": 62.88,
+"best_other_db": 51.13
+},
+{
+"id": "IS1009a.A.asr.28",
+"speaker": "A",
+"start": 420.9,
+"end": 431.23,
+"text": "I guess, is does any one of you have experience with remote control? I guess we use them, we use",
+"own_db": 67.14,
+"best_other_db": 55.76
+},
+{
+"id": "IS1009a.A.asr.29",
+"speaker": "A",
+"start": 431.23,
+"end": 440.64,
+"text": "them, right? Every day. And now, having used the remote control for years, does anybody already",
+"own_db": 66.6,
+"best_other_db": 52.32
+},
+{
+"id": "IS1009a.A.asr.30",
+"speaker": "A",
+"start": 440.64,
+"end": 445.68,
+"text": "have like an idea, like things you didn't like with it, things you would like to change,",
+"own_db": 66.56,
+"best_other_db": 52.89
+},
+{
+"id": "IS1009a.A.asr.31",
+"speaker": "A",
+"start": 445.68,
+"end": 451.65,
+"text": "things you would like to improve with this thing? Any first ideas? Would you like it to be smaller,",
+"own_db": 65.18,
+"best_other_db": 53.14
+},
+{
+"id": "IS1009a.A.asr.32",
+"speaker": "A",
+"start": 452.45,
+"end": 459.73,
+"text": "bigger, have more, have more buttons on it, or maybe clearly better marked buttons, you know,",
+"own_db": 71.16,
+"best_other_db": 57.99
+},
+{
+"id": "IS1009a.A.asr.33",
+"speaker": "A",
+"start": 459.73,
+"end": 467.62,
+"text": "things like that? That all the remote should be very small, right? Those which we get, you know,",
+"own_db": 62.65,
+"best_other_db": 64.7
+},
+{
+"id": "IS1009a.B.asr.84",
+"speaker": "B",
+"start": 460.66,
+"end": 461.66,
+"text": "Yes.",
+"own_db": 56.12,
+"best_other_db": 49.51
+},
+{
+"id": "IS1009a.B.asr.85",
+"speaker": "B",
+"start": 461.66,
+"end": 465.66,
+"text": "I feel that all the remote should be very compact.",
+"own_db": 65.52,
+"best_other_db": 62.17
+},
+{
+"id": "IS1009a.B.asr.86",
+"speaker": "B",
+"start": 465.66,
+"end": 469.66,
+"text": "Those which we get here nowadays, it's very long.",
+"own_db": 64.78,
+"best_other_db": 62.17
+},
+{
+"id": "IS1009a.B.asr.87",
+"speaker": "B",
+"start": 469.66,
+"end": 472.66,
+"text": "And it should have multipurpose,",
+"own_db": 65.6,
+"best_other_db": 53.29
+},
+{
+"id": "IS1009a.B.asr.88",
+"speaker": "B",
+"start": 472.66,
+"end": 475.66,
+"text": "like the remote control which we use for TV,",
+"own_db": 66.74,
+"best_other_db": 53.42
+},
+{
+"id": "IS1009a.B.asr.89",
+"speaker": "B",
+"start": 475.66,
+"end": 478.66,
+"text": "it should be used for some other purpose also,",
+"own_db": 65.8,
+"best_other_db": 52.59
+},
+{
+"id": "IS1009a.B.asr.90",
+"speaker": "B",
+"start": 478.66,
+"end": 483.66,
+"text": "like controlling the temperature inside the house,",
+"own_db": 68.54,
+"best_other_db": 54.47
+},
+{
+"id": "IS1009a.A.asr.36",
+"speaker": "A",
+"start": 483.58,
+"end": 490.22,
+"text": "of the air conditioners for heating systems. So it should be a multifunctional gadget that would",
+"own_db": 68.76,
+"best_other_db": 63.85
+},
+{
+"id": "IS1009a.B.asr.91",
+"speaker": "B",
+"start": 483.66,
+"end": 486.66,
+"text": "or for air conditioners, or for heating system.",
+"own_db": 65.14,
+"best_other_db": 51.64
+},
+{
+"id": "IS1009a.A.asr.37",
+"speaker": "A",
+"start": 491.02,
+"end": 495.02,
+"text": "control all your household machines, basically.",
+"own_db": 74.29,
+"best_other_db": 64.52
+},
+{
+"id": "IS1009a.B.asr.97",
+"speaker": "B",
+"start": 494.66,
+"end": 498.52,
+"text": "Yes, exactly.",
+"own_db": 62.85,
+"best_other_db": 61.83
+},
+{
+"id": "IS1009a.D.asr.78",
+"speaker": "D",
+"start": 496.78,
+"end": 502.78,
+"text": "12.50 euros per.",
+"own_db": 75.05,
+"best_other_db": 65.01
+},
+{
+"id": "IS1009a.A.asr.38",
+"speaker": "A",
+"start": 502.64,
+"end": 503.04,
+"text": "Well,",
+"own_db": 79.83,
+"best_other_db": 73.28
+},
+{
+"id": "IS1009a.D.asr.79",
+"speaker": "D",
+"start": 502.78,
+"end": 507.04,
+"text": "Well, who knows if we get a really good designer, maybe we can do that.",
+"own_db": 70.69,
+"best_other_db": 72.38
+},
+{
+"id": "IS1009a.D.asr.80",
+"speaker": "D",
+"start": 507.04,
+"end": 512.68,
+"text": "We certainly can try to, I agree with her, that to market something successfully, it should do some more things.",
+"own_db": 67.91,
+"best_other_db": 49.01
+},
+{
+"id": "IS1009a.A.asr.39",
+"speaker": "A",
+"start": 513.01,
+"end": 517.97,
+"text": "it should be something new, it should do something different than just what we have.",
+"own_db": 70.56,
+"best_other_db": 62.34
+},
+{
+"id": "IS1009a.D.asr.82",
+"speaker": "D",
+"start": 516.68,
+"end": 517.68,
+"text": "That's right.",
+"own_db": 67.22,
+"best_other_db": 69.6
+},
+{
+"id": "IS1009a.A.asr.40",
+"speaker": "A",
+"start": 517.97,
+"end": 520.85,
+"text": "Now, of course, the other thing to think there is maybe the design.",
+"own_db": 70.16,
+"best_other_db": 56.16
+},
+{
+"id": "IS1009a.B.asr.106",
+"speaker": "B",
+"start": 520.99,
+"end": 523.99,
+"text": "Yeah, design should be, yeah, it should be different.",
+"own_db": 69.83,
+"best_other_db": 55.12
+},
+{
+"id": "IS1009a.A.asr.42",
+"speaker": "A",
+"start": 524.13,
+"end": 528.21,
+"text": "like trendy, you know, like earlier we saw maybe it should be something trendy, you know,",
+"own_db": 74.06,
+"best_other_db": 66.35
+},
+{
+"id": "IS1009a.A.asr.43",
+"speaker": "A",
+"start": 528.21,
+"end": 535.89,
+"text": "maybe different colors or materials, or, you know, so yeah, shapes, right? You know,",
+"own_db": 75.53,
+"best_other_db": 65.25
+},
+{
+"id": "IS1009a.A.asr.44",
+"speaker": "A",
+"start": 535.89,
+"end": 538.37,
+"text": "like kidney shape feels better in your hand or something, you know.",
+"own_db": 70.93,
+"best_other_db": 62.62
+},
+{
+"id": "IS1009a.D.asr.87",
+"speaker": "D",
+"start": 537.68,
+"end": 541.68,
+"text": "Oh, okay, friendly shape, that would help.",
+"own_db": 66.12,
+"best_other_db": 67.81
+},
+{
+"id": "IS1009a.D.asr.88",
+"speaker": "D",
+"start": 541.68,
+"end": 549.9,
+"text": "I think another thing that would help is if it beeps when you clap, because I think one of the big things that happens is people lose them.",
+"own_db": 67.01,
+"best_other_db": 55.47
+},
+{
+"id": "IS1009a.D.asr.89",
+"speaker": "D",
+"start": 549.9,
+"end": 551.9,
+"text": "They can't find it.",
+"own_db": 61.33,
+"best_other_db": 62.93
+},
+{
+"id": "IS1009a.B.asr.124",
+"speaker": "B",
+"start": 550.38,
+"end": 552.38,
+"text": "They can't find it.",
+"own_db": 61.17,
+"best_other_db": 63.22
+},
+{
+"id": "IS1009a.A.asr.47",
+"speaker": "A",
+"start": 552.38,
+"end": 558.14,
+"text": "That is true, because they put a newspaper or they put it behind a plant or, you know, whatever,",
+"own_db": 72.99,
+"best_other_db": 72.22
+},
+{
+"id": "IS1009a.D.asr.91",
+"speaker": "D",
+"start": 552.9,
+"end": 561.9,
+"text": "They put the newspaper, or they put it behind the plant, or we are whatever, and then suddenly the phone rings and they want to turn the TV off and say,",
+"own_db": 70.58,
+"best_other_db": 71.61
+},
+{
+"id": "IS1009a.A.asr.48",
+"speaker": "A",
+"start": 558.14,
+"end": 562.22,
+"text": "and suddenly the phone rings and they want to turn the TV off and they say,",
+"own_db": 69.18,
+"best_other_db": 62.71
+},
+{
+"id": "IS1009a.A.asr.49",
+"speaker": "A",
+"start": 562.22,
+"end": 567.66,
+"text": "oh yeah, the hell is my remote control, yeah. Well, or yeah, or if it's really,",
+"own_db": 73.3,
+"best_other_db": 60.58
+},
+{
+"id": "IS1009a.A.asr.50",
+"speaker": "A",
+"start": 568.38,
+"end": 573.42,
+"text": "if it's really in a dark spot that it gives out a sound or a signal, yeah.",
+"own_db": 71.08,
+"best_other_db": 65.14
+},
+{
+"id": "IS1009a.D.asr.94",
+"speaker": "D",
+"start": 572.9,
+"end": 576.9,
+"text": "So it should either beep or a light should blink.",
+"own_db": 75.21,
+"best_other_db": 74.5
+},
+{
+"id": "IS1009a.A.asr.51",
+"speaker": "A",
+"start": 574.38,
+"end": 581.26,
+"text": "So if lost, if lost signal, throw signal, you know.",
+"own_db": 74.5,
+"best_other_db": 71.97
+},
+{
+"id": "IS1009a.C.asr.84",
+"speaker": "C",
+"start": 581.24,
+"end": 585.24,
+"text": "Yeah, maybe it should have a light so that we can just recognize where it is.",
+"own_db": 63.97,
+"best_other_db": 56.64
+},
+{
+"id": "IS1009a.A.asr.52",
+"speaker": "A",
+"start": 585.58,
+"end": 589.9,
+"text": "Exactly, I mean, just, that's why I'm saying, I'm just saying throw signal meaning just whether",
+"own_db": 74.26,
+"best_other_db": 64.14
+},
+{
+"id": "IS1009a.A.asr.53",
+"speaker": "A",
+"start": 589.9,
+"end": 592.22,
+"text": "it's a beep or whether a light or.",
+"own_db": 74.04,
+"best_other_db": 68.19
+},
+{
+"id": "IS1009a.D.asr.99",
+"speaker": "D",
+"start": 591.9,
+"end": 602.9,
+"text": "And do you think a good clue for that is that it would respond to a clap, or it would respond to your voice, or it would respond.",
+"own_db": 70.19,
+"best_other_db": 59.2
+},
+{
+"id": "IS1009a.D.asr.100",
+"speaker": "D",
+"start": 602.9,
+"end": 605.9,
+"text": "What should you have to do to make it beep or blink?",
+"own_db": 71.35,
+"best_other_db": 64.32
+},
+{
+"id": "IS1009a.A.asr.56",
+"speaker": "A",
+"start": 605.62,
+"end": 611.46,
+"text": "Okay, my idea is maybe that the minute it's really hidden, in other words, if it's like",
+"own_db": 70.43,
+"best_other_db": 54.77
+},
+{
+"id": "IS1009a.A.asr.57",
+"speaker": "A",
+"start": 612.18,
+"end": 617.78,
+"text": "in a dark spot, meaning, you know, like newspaper is on top, a sweater is on top,",
+"own_db": 69.99,
+"best_other_db": 60.16
+},
+{
+"id": "IS1009a.A.asr.58",
+"speaker": "A",
+"start": 617.78,
+"end": 624.9,
+"text": "or it's behind a plant, at that moment, it's like, what do you call it, the light sensors,",
+"own_db": 69.53,
+"best_other_db": 57.76
+},
+{
+"id": "IS1009a.A.asr.59",
+"speaker": "A",
+"start": 624.9,
+"end": 631.3,
+"text": "you know, in that moment, it has a sensor, it gets a certain darkness, it has a sensor and it",
+"own_db": 71.67,
+"best_other_db": 63.84
+},
+{
+"id": "IS1009a.A.asr.60",
+"speaker": "A",
+"start": 631.3,
+"end": 636.66,
+"text": "gives out a signal, whether that be a light signal or a beep, I mean, that we can discuss that later,",
+"own_db": 70.22,
+"best_other_db": 60.71
+},
+{
+"id": "IS1009a.D.asr.107",
+"speaker": "D",
+"start": 638.42,
+"end": 641.42,
+"text": "So the light sensor would activate the signal.",
+"own_db": 71.16,
+"best_other_db": 65.13
+},
+{
+"id": "IS1009a.A.asr.62",
+"speaker": "A",
+"start": 641.22,
+"end": 645.46,
+"text": "That's right, you know, that would be, right, you have to have some kind of sensor.",
+"own_db": 69.8,
+"best_other_db": 55.25
+},
+{
+"id": "IS1009a.A.asr.63",
+"speaker": "A",
+"start": 645.46,
+"end": 652.1,
+"text": "And I think voice or clapping, that's not specific enough. I know there are the lamps",
+"own_db": 70.02,
+"best_other_db": 55.64
+},
+{
+"id": "IS1009a.A.asr.64",
+"speaker": "A",
+"start": 652.1,
+"end": 657.06,
+"text": "and stuff, you know, you can clap on and off, but I think they only work to a certain degree.",
+"own_db": 66.79,
+"best_other_db": 59.12
+},
+{
+"id": "IS1009a.D.asr.112",
+"speaker": "D",
+"start": 657.42,
+"end": 663.92,
+"text": "But it could be someplace really obvious and you still wouldn't be able to find it.",
+"own_db": 64.73,
+"best_other_db": 56.47
+},
+{
+"id": "IS1009a.D.asr.114",
+"speaker": "D",
+"start": 664.92,
+"end": 667.92,
+"text": "Well, because you're silly, because people are silly.",
+"own_db": 72.61,
+"best_other_db": 71.45
+},
+{
+"id": "IS1009a.A.asr.66",
+"speaker": "A",
+"start": 667.62,
+"end": 670.5,
+"text": "Oh yeah, well, but then those people, we can't help everybody.",
+"own_db": 77.44,
+"best_other_db": 73.01
+},
+{
+"id": "IS1009a.D.asr.115",
+"speaker": "D",
+"start": 667.92,
+"end": 670.92,
+"text": "Yeah, well, but they can't help everybody.",
+"own_db": 74.04,
+"best_other_db": 76.04
+},
+{
+"id": "IS1009a.D.asr.116",
+"speaker": "D",
+"start": 670.92,
+"end": 680.66,
+"text": "Well, if we're like on top of your bookcase and you usually kept it on the coffee table, you know, maybe we have to move along, okay.",
+"own_db": 71.42,
+"best_other_db": 64.98
+},
+{
+"id": "IS1009a.A.asr.67",
+"speaker": "A",
+"start": 677.97,
+"end": 682.13,
+"text": "Okay, we have, yeah, we have to move along, but I think we have some good,",
+"own_db": 69.83,
+"best_other_db": 66.06
+},
+{
+"id": "IS1009a.A.asr.68",
+"speaker": "A",
+"start": 682.13,
+"end": 688.38,
+"text": "good points to start with here. Okay, the next meeting will be in 30 minutes.",
+"own_db": 66.86,
+"best_other_db": 53.95
+},
+{
+"id": "IS1009a.A.asr.69",
+"speaker": "A",
+"start": 688.38,
+"end": 692.06,
+"text": "I think you all, did you get the notices on your computer for this?",
+"own_db": 69.36,
+"best_other_db": 62.36
+},
+{
+"id": "IS1009a.A.asr.70",
+"speaker": "A",
+"start": 692.06,
+"end": 693.58,
+"text": "Okay, so we'll, you'll get the notice.",
+"own_db": 68.9,
+"best_other_db": 54.86
+},
+{
+"id": "IS1009a.A.asr.71",
+"speaker": "A",
+"start": 696.94,
+"end": 702.54,
+"text": "The working design, I guess that's the function ID, who is this, the industrial designer?",
+"own_db": 65.33,
+"best_other_db": 49.91
+},
+{
+"id": "IS1009a.C.asr.118",
+"speaker": "C",
+"start": 702.84,
+"end": 703.84,
+"text": "Yeah.",
+"own_db": 57.61,
+"best_other_db": 59.8
+},
+{
+"id": "IS1009a.A.asr.72",
+"speaker": "A",
+"start": 703.42,
+"end": 710.91,
+"text": "That's you? Okay, so we're looking for a working design when we come back.",
+"own_db": 63.67,
+"best_other_db": 54.47
+},
+{
+"id": "IS1009a.C.asr.120",
+"speaker": "C",
+"start": 704.84,
+"end": 705.84,
+"text": "Yeah, it's a function.",
+"own_db": 57.01,
+"best_other_db": 49.1
+},
+{
+"id": "IS1009a.C.asr.125",
+"speaker": "C",
+"start": 711.84,
+"end": 712.84,
+"text": "Working design, yeah.",
+"own_db": 63.02,
+"best_other_db": 52.97
+},
+{
+"id": "IS1009a.A.asr.73",
+"speaker": "A",
+"start": 715.55,
+"end": 718.51,
+"text": "And then the technical function, you're the technical function. So,",
+"own_db": 69.18,
+"best_other_db": 57.06
+},
+{
+"id": "IS1009a.A.asr.74",
+"speaker": "A",
+"start": 718.59,
+"end": 723.23,
+"text": "so you're the working design. So you have a working design and then a functional design.",
+"own_db": 66.27,
+"best_other_db": 52.72
+},
+{
+"id": "IS1009a.A.asr.75",
+"speaker": "A",
+"start": 724.35,
+"end": 730.35,
+"text": "And the marketing manager is coming up with some user requirement specification,",
+"own_db": 67.37,
+"best_other_db": 52.36
+},
+{
+"id": "IS1009a.A.asr.76",
+"speaker": "A",
+"start": 730.35,
+"end": 736.83,
+"text": "like friendliness and what we just discussed in general. That would be your idea. And of course,",
+"own_db": 64.72,
+"best_other_db": 50.65
+},
+{
+"id": "IS1009a.A.asr.77",
+"speaker": "A",
+"start": 736.83,
+"end": 742.83,
+"text": "price. That did, that did, that the price is a good price. I mean, the price is given, but",
+"own_db": 64.71,
+"best_other_db": 59.64
+},
+{
+"id": "IS1009a.A.asr.78",
+"speaker": "A",
+"start": 743.63,
+"end": 746.75,
+"text": "that was, we have to justify that. That's right.",
+"own_db": 66.69,
+"best_other_db": 67.63
+},
+{
+"id": "IS1009a.D.asr.139",
+"speaker": "D",
+"start": 745.29,
+"end": 750.29,
+"text": "We have to justify that price by having sufficient features to make it sell at that price.",
+"own_db": 68.3,
+"best_other_db": 64.35
+},
+{
+"id": "IS1009a.A.asr.79",
+"speaker": "A",
+"start": 749.39,
+"end": 756.51,
+"text": "That's right. And, you know, you will get specific instructions for that. I think that's",
+"own_db": 65.66,
+"best_other_db": 53.34
+},
+{
+"id": "IS1009a.A.asr.80",
+"speaker": "A",
+"start": 756.51,
+"end": 773.02,
+"text": "the end of the show. Yeah. So we have, well, we have two, three minutes. Any questions at this",
+"own_db": 64.93,
+"best_other_db": 50.81
+},
+{
+"id": "IS1009a.A.asr.81",
+"speaker": "A",
+"start": 773.02,
+"end": 782.99,
+"text": "point or suggestions? I think basically, basically, you will get instructions to work with. And if",
+"own_db": 64.67,
+"best_other_db": 53.63
+},
+{
+"id": "IS1009a.A.asr.82",
+"speaker": "A",
+"start": 782.99,
+"end": 802.56,
+"text": "you have any questions, I guess you can, okay, then we see you in about 30 minutes and see what",
+"own_db": 61.07,
+"best_other_db": 58.63
+},
+{
+"id": "IS1009a.D.asr.146",
+"speaker": "D",
+"start": 787.38,
+"end": 791.38,
+"text": "I think I have enough to think about till our next meeting.",
+"own_db": 61.8,
+"best_other_db": 56.4
+},
+{
+"id": "IS1009a.D.asr.147",
+"speaker": "D",
+"start": 791.38,
+"end": 795.6,
+"text": "How about you people?",
+"own_db": 59.36,
+"best_other_db": 56.19
+},
+{
+"id": "IS1009a.D.asr.148",
+"speaker": "D",
+"start": 795.6,
+"end": 796.6,
+"text": "Okay.",
+"own_db": 58.38,
+"best_other_db": 60.55
+},
+{
+"id": "IS1009a.D.asr.149",
+"speaker": "D",
+"start": 796.6,
+"end": 798.6,
+"text": "Alright, well...",
+"own_db": 62.02,
+"best_other_db": 63.42
+},
+{
+"id": "IS1009a.A.asr.83",
+"speaker": "A",
+"start": 802.56,
+"end": 815.3,
+"text": "we can come up with. Okay. So then we have to walk out.",
+"own_db": 55.65,
+"best_other_db": 58.43
+},
+{
+"id": "IS1009a.D.asr.151",
+"speaker": "D",
+"start": 804.02,
+"end": 805.02,
+"text": "Okay, very good.",
+"own_db": 67.93,
+"best_other_db": 58.41
+},
+{
+"id": "IS1009a.B.asr.230",
+"speaker": "B",
+"start": 805.39,
+"end": 821.3,
+"text": "Yes.",
+"own_db": 56.52,
+"best_other_db": 58.23
+},
+{
+"id": "IS1009a.C.asr.158",
+"speaker": "C",
+"start": 805.55,
+"end": 821.08,
+"text": "Yeah.",
+"own_db": 58.29,
+"best_other_db": 57.75
+},
+{
+"id": "IS1009a.C.asr.159",
+"speaker": "C",
+"start": 821.08,
+"end": 823.08,
+"text": "I think we have to keep it here.",
+"own_db": 50.22,
+"best_other_db": 50.15
+},
+{
+"id": "IS1009a.B.asr.231",
+"speaker": "B",
+"start": 821.3,
+"end": 822.3,
+"text": "I think we have to keep it here.",
+"own_db": 52.19,
+"best_other_db": 52.09
+}
+]

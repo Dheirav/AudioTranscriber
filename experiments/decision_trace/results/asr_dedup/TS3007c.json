@@ -1,0 +1,9533 @@
+[
+{
+"id": "TS3007c.C.asr.0",
+"speaker": "C",
+"start": 3.34,
+"end": 5.34,
+"text": "Hi",
+"own_db": 52.01,
+"best_other_db": 48.04
+},
+{
+"id": "TS3007c.D.asr.0",
+"speaker": "D",
+"start": 3.38,
+"end": 45.83,
+"text": "hey project manager what was it the laptop it hang on project manager do our project",
+"own_db": 44.35,
+"best_other_db": 44.54
+},
+{
+"id": "TS3007c.B.asr.2",
+"speaker": "B",
+"start": 7.41,
+"end": 10.41,
+"text": "Project manager, I have something to tell you.",
+"own_db": 50.44,
+"best_other_db": 43.61
+},
+{
+"id": "TS3007c.A.asr.1",
+"speaker": "A",
+"start": 8.59,
+"end": 13.09,
+"text": "Yeah, okay",
+"own_db": 48.68,
+"best_other_db": 48.55
+},
+{
+"id": "TS3007c.B.asr.3",
+"speaker": "B",
+"start": 10.41,
+"end": 13.41,
+"text": "I have a little problem with my laptop.",
+"own_db": 47.78,
+"best_other_db": 49.55
+},
+{
+"id": "TS3007c.B.asr.4",
+"speaker": "B",
+"start": 13.41,
+"end": 24.16,
+"text": "So I had a little less time to complete.",
+"own_db": 41.31,
+"best_other_db": 39.01
+},
+{
+"id": "TS3007c.B.asr.5",
+"speaker": "B",
+"start": 24.16,
+"end": 27.29,
+"text": "Little problem, big problem.",
+"own_db": 42.23,
+"best_other_db": 32.95
+},
+{
+"id": "TS3007c.B.asr.7",
+"speaker": "B",
+"start": 29.45,
+"end": 31.83,
+"text": "It didn't work anymore.",
+"own_db": 48.12,
+"best_other_db": 46.67
+},
+{
+"id": "TS3007c.B.asr.8",
+"speaker": "B",
+"start": 31.83,
+"end": 33.83,
+"text": "It's the entire windows.",
+"own_db": 46.27,
+"best_other_db": 29.2
+},
+{
+"id": "TS3007c.B.asr.9",
+"speaker": "B",
+"start": 33.83,
+"end": 40.86,
+"text": "I'm hungry.",
+"own_db": 38.21,
+"best_other_db": 40.63
+},
+{
+"id": "TS3007c.A.asr.3",
+"speaker": "A",
+"start": 41.79,
+"end": 43.79,
+"text": "Yes",
+"own_db": 47.59,
+"best_other_db": 34.63
+},
+{
+"id": "TS3007c.A.asr.6",
+"speaker": "A",
+"start": 50.28,
+"end": 55.25,
+"text": "Welcome to the conceptual design meeting for real reaction",
+"own_db": 54.01,
+"best_other_db": 37.75
+},
+{
+"id": "TS3007c.A.asr.7",
+"speaker": "A",
+"start": 57.31,
+"end": 60.19,
+"text": "Hello again, it's the same as the last time",
+"own_db": 58.32,
+"best_other_db": 35.19
+},
+{
+"id": "TS3007c.A.asr.8",
+"speaker": "A",
+"start": 62.47,
+"end": 66.19,
+"text": "Also this time there will be three presentations and we",
+"own_db": 52.51,
+"best_other_db": 35.3
+},
+{
+"id": "TS3007c.A.asr.9",
+"speaker": "A",
+"start": 67.03,
+"end": 71.31,
+"text": "Must reach a decision on the remote control concepts",
+"own_db": 49.88,
+"best_other_db": 28.84
+},
+{
+"id": "TS3007c.A.asr.10",
+"speaker": "A",
+"start": 74.53,
+"end": 76.53,
+"text": "And at the end I",
+"own_db": 51.99,
+"best_other_db": 30.84
+},
+{
+"id": "TS3007c.A.asr.11",
+"speaker": "A",
+"start": 77.53,
+"end": 81.89,
+"text": "When I finish it off, I have some info from a masterclass. I",
+"own_db": 52.21,
+"best_other_db": 30.55
+},
+{
+"id": "TS3007c.B.asr.20",
+"speaker": "B",
+"start": 86.19,
+"end": 91.07,
+"text": "Doing lunch.",
+"own_db": 42.15,
+"best_other_db": 38.26
+},
+{
+"id": "TS3007c.B.asr.21",
+"speaker": "B",
+"start": 91.07,
+"end": 93.07,
+"text": "He's the master.",
+"own_db": 46.18,
+"best_other_db": 47.88
+},
+{
+"id": "TS3007c.A.asr.12",
+"speaker": "A",
+"start": 94.56,
+"end": 99.0,
+"text": "The concepts on we where we must reach a decision on",
+"own_db": 54.4,
+"best_other_db": 33.17
+},
+{
+"id": "TS3007c.A.asr.13",
+"speaker": "A",
+"start": 99.16,
+"end": 106.88,
+"text": "Our from our of two sorts component concepts and user interface",
+"own_db": 52.98,
+"best_other_db": 30.14
+},
+{
+"id": "TS3007c.A.asr.14",
+"speaker": "A",
+"start": 107.4,
+"end": 108.56,
+"text": "concepts",
+"own_db": 44.69,
+"best_other_db": 23.4
+},
+{
+"id": "TS3007c.A.asr.15",
+"speaker": "A",
+"start": 108.56,
+"end": 113.76,
+"text": "The first one is really about the the total package with",
+"own_db": 51.65,
+"best_other_db": 30.03
+},
+{
+"id": "TS3007c.A.asr.16",
+"speaker": "A",
+"start": 114.2,
+"end": 120.76,
+"text": "Well, we have decided to do it with a touch screen, but mr. Be a case around it. So it won't be",
+"own_db": 50.52,
+"best_other_db": 29.58
+},
+{
+"id": "TS3007c.A.asr.17",
+"speaker": "A",
+"start": 121.48,
+"end": 123.48,
+"text": "as breakable",
+"own_db": 48.2,
+"best_other_db": 27.53
+},
+{
+"id": "TS3007c.A.asr.18",
+"speaker": "A",
+"start": 123.48,
+"end": 128.28,
+"text": "How about the energy? Can you can you reload it or just berries?",
+"own_db": 53.25,
+"best_other_db": 32.08
+},
+{
+"id": "TS3007c.A.asr.19",
+"speaker": "A",
+"start": 128.28,
+"end": 133.52,
+"text": "Which you must act change the user interface concept with the type and",
+"own_db": 52.13,
+"best_other_db": 32.07
+},
+{
+"id": "TS3007c.A.asr.20",
+"speaker": "A",
+"start": 134.48,
+"end": 137.44,
+"text": "the the supplements so where to put what button and",
+"own_db": 50.91,
+"best_other_db": 31.56
+},
+{
+"id": "TS3007c.A.asr.21",
+"speaker": "A",
+"start": 138.85,
+"end": 141.07,
+"text": "I would say",
+"own_db": 49.01,
+"best_other_db": 30.06
+},
+{
+"id": "TS3007c.C.asr.3",
+"speaker": "C",
+"start": 142.78,
+"end": 145.2,
+"text": "Yeah, sure",
+"own_db": 55.73,
+"best_other_db": 52.62
+},
+{
+"id": "TS3007c.A.asr.23",
+"speaker": "A",
+"start": 143.67,
+"end": 150.79,
+"text": "Okay, at the end I will take notes and at the end of the minutes will be at the shared folder",
+"own_db": 53.33,
+"best_other_db": 50.39
+},
+{
+"id": "TS3007c.C.asr.4",
+"speaker": "C",
+"start": 147.0,
+"end": 150.18,
+"text": "Okay",
+"own_db": 53.67,
+"best_other_db": 50.17
+},
+{
+"id": "TS3007c.C.asr.5",
+"speaker": "C",
+"start": 153.9,
+"end": 170.26,
+"text": "She figures this one, huh, right? Well, I'll be talking about components",
+"own_db": 57.29,
+"best_other_db": 29.32
+},
+{
+"id": "TS3007c.C.asr.6",
+"speaker": "C",
+"start": 172.39,
+"end": 179.19,
+"text": "What I did was I reviewed previously used items by two two different",
+"own_db": 63.5,
+"best_other_db": 34.93
+},
+{
+"id": "TS3007c.C.asr.7",
+"speaker": "C",
+"start": 180.03,
+"end": 181.51,
+"text": "age groups",
+"own_db": 56.81,
+"best_other_db": 33.87
+},
+{
+"id": "TS3007c.C.asr.8",
+"speaker": "C",
+"start": 181.51,
+"end": 183.51,
+"text": "below 45 and above and",
+"own_db": 62.94,
+"best_other_db": 39.27
+},
+{
+"id": "TS3007c.C.asr.9",
+"speaker": "C",
+"start": 183.99,
+"end": 185.75,
+"text": "I just",
+"own_db": 65.85,
+"best_other_db": 36.47
+},
+{
+"id": "TS3007c.C.asr.10",
+"speaker": "C",
+"start": 185.75,
+"end": 192.03,
+"text": "Watched what the differences are and checked. Well, what do we want and how can we?",
+"own_db": 61.26,
+"best_other_db": 34.96
+},
+{
+"id": "TS3007c.C.asr.11",
+"speaker": "C",
+"start": 193.15,
+"end": 198.39,
+"text": "Aim at the target group. Well, what I found was that a senior",
+"own_db": 65.11,
+"best_other_db": 36.45
+},
+{
+"id": "TS3007c.C.asr.12",
+"speaker": "C",
+"start": 200.83,
+"end": 202.83,
+"text": "Senior citizens",
+"own_db": 59.98,
+"best_other_db": 43.42
+},
+{
+"id": "TS3007c.C.asr.13",
+"speaker": "C",
+"start": 204.57,
+"end": 206.57,
+"text": "It's okay",
+"own_db": 64.25,
+"best_other_db": 50.77
+},
+{
+"id": "TS3007c.C.asr.14",
+"speaker": "C",
+"start": 207.17,
+"end": 213.17,
+"text": "Then well, they like more they like the traditional materials like wood and and such more wooden chrome and",
+"own_db": 64.1,
+"best_other_db": 37.61
+},
+{
+"id": "TS3007c.C.asr.15",
+"speaker": "C",
+"start": 214.45,
+"end": 216.45,
+"text": "They like straightforward shapes",
+"own_db": 64.48,
+"best_other_db": 37.13
+},
+{
+"id": "TS3007c.C.asr.16",
+"speaker": "C",
+"start": 218.49,
+"end": 223.25,
+"text": "Now they like luxurious styles where whereas the young and dynamic",
+"own_db": 64.45,
+"best_other_db": 38.17
+},
+{
+"id": "TS3007c.C.asr.17",
+"speaker": "C",
+"start": 223.45,
+"end": 227.77,
+"text": "They like a more soft materials think of the Teletubbies for instance",
+"own_db": 61.77,
+"best_other_db": 35.22
+},
+{
+"id": "TS3007c.C.asr.18",
+"speaker": "C",
+"start": 228.85,
+"end": 230.85,
+"text": "soft and fluffy and colorful and",
+"own_db": 64.86,
+"best_other_db": 53.73
+},
+{
+"id": "TS3007c.C.asr.19",
+"speaker": "C",
+"start": 231.65,
+"end": 239.05,
+"text": "Well shapes are curved and round you get the picture and that they like sports and gaming and that gives them",
+"own_db": 65.94,
+"best_other_db": 45.61
+},
+{
+"id": "TS3007c.C.asr.20",
+"speaker": "C",
+"start": 239.85,
+"end": 241.85,
+"text": "vitality",
+"own_db": 63.05,
+"best_other_db": 34.62
+},
+{
+"id": "TS3007c.C.asr.21",
+"speaker": "C",
+"start": 241.85,
+"end": 243.85,
+"text": "So well",
+"own_db": 63.39,
+"best_other_db": 54.45
+},
+{
+"id": "TS3007c.A.asr.26",
+"speaker": "A",
+"start": 242.8,
+"end": 245.96,
+"text": "One little question about the material",
+"own_db": 57.2,
+"best_other_db": 56.58
+},
+{
+"id": "TS3007c.C.asr.22",
+"speaker": "C",
+"start": 246.08,
+"end": 251.86,
+"text": "Yeah, yeah, I'll get to that you'll see",
+"own_db": 63.94,
+"best_other_db": 53.34
+},
+{
+"id": "TS3007c.A.asr.27",
+"speaker": "A",
+"start": 247.64,
+"end": 250.0,
+"text": "A soft material for a remote control",
+"own_db": 52.51,
+"best_other_db": 38.35
+},
+{
+"id": "TS3007c.C.asr.23",
+"speaker": "C",
+"start": 252.58,
+"end": 256.32,
+"text": "Well, first off, let's start with the energy",
+"own_db": 63.26,
+"best_other_db": 39.76
+},
+{
+"id": "TS3007c.C.asr.24",
+"speaker": "C",
+"start": 256.32,
+"end": 259.24,
+"text": "I had a choice between a few different",
+"own_db": 64.46,
+"best_other_db": 37.65
+},
+{
+"id": "TS3007c.C.asr.25",
+"speaker": "C",
+"start": 259.8,
+"end": 266.52,
+"text": "Sources, but the two basic sources that I found were the best possible with a battery versus",
+"own_db": 63.5,
+"best_other_db": 37.77
+},
+{
+"id": "TS3007c.C.asr.26",
+"speaker": "C",
+"start": 266.56,
+"end": 271.4,
+"text": "Kinetic or kinetic that's when you move something then it gets energy",
+"own_db": 61.42,
+"best_other_db": 34.12
+},
+{
+"id": "TS3007c.C.asr.27",
+"speaker": "C",
+"start": 271.4,
+"end": 276.84,
+"text": "I figured well, that's kind of high-tech when when you have remote control that well when you pick it up",
+"own_db": 63.44,
+"best_other_db": 36.32
+},
+{
+"id": "TS3007c.C.asr.28",
+"speaker": "C",
+"start": 276.84,
+"end": 283.08,
+"text": "It has power that would be actually very nice. I figured but we could also use a battery. That's a bit",
+"own_db": 62.64,
+"best_other_db": 43.62
+},
+{
+"id": "TS3007c.C.asr.29",
+"speaker": "C",
+"start": 286.17,
+"end": 291.93,
+"text": "Yeah, yeah, you just have to shake it around a bit and then then then it has some more energy",
+"own_db": 69.43,
+"best_other_db": 52.93
+},
+{
+"id": "TS3007c.C.asr.30",
+"speaker": "C",
+"start": 292.45,
+"end": 295.71,
+"text": "Well, you could just go for a better you or you couldn't go for both",
+"own_db": 63.43,
+"best_other_db": 39.45
+},
+{
+"id": "TS3007c.C.asr.31",
+"speaker": "C",
+"start": 298.7,
+"end": 304.42,
+"text": "Yeah, I actually did but the thing is about solar panels. You have to have light",
+"own_db": 63.29,
+"best_other_db": 36.52
+},
+{
+"id": "TS3007c.C.asr.32",
+"speaker": "C",
+"start": 305.98,
+"end": 307.38,
+"text": "Some light",
+"own_db": 62.76,
+"best_other_db": 36.48
+},
+{
+"id": "TS3007c.C.asr.33",
+"speaker": "C",
+"start": 307.38,
+"end": 308.7,
+"text": "Preferably",
+"own_db": 56.95,
+"best_other_db": 42.1
+},
+{
+"id": "TS3007c.C.asr.34",
+"speaker": "C",
+"start": 308.7,
+"end": 316.1,
+"text": "And you could you could use normal light, but you wouldn't get the same amount of energy that you would from battery or something for",
+"own_db": 62.62,
+"best_other_db": 40.11
+},
+{
+"id": "TS3007c.C.asr.35",
+"speaker": "C",
+"start": 316.62,
+"end": 318.42,
+"text": "ultimate",
+"own_db": 61.12,
+"best_other_db": 33.38
+},
+{
+"id": "TS3007c.C.asr.36",
+"speaker": "C",
+"start": 318.42,
+"end": 323.34,
+"text": "Use of solar panels. You could actually use you could use solar panels, but",
+"own_db": 60.21,
+"best_other_db": 33.3
+},
+{
+"id": "TS3007c.C.asr.37",
+"speaker": "C",
+"start": 323.82,
+"end": 332.34,
+"text": "Yeah, you'd have to implement them into the remote control leaving you a bit less space for the interface",
+"own_db": 63.38,
+"best_other_db": 42.22
+},
+{
+"id": "TS3007c.C.asr.38",
+"speaker": "C",
+"start": 332.7,
+"end": 333.78,
+"text": "so",
+"own_db": 56.75,
+"best_other_db": 52.84
+},
+{
+"id": "TS3007c.C.asr.39",
+"speaker": "C",
+"start": 333.78,
+"end": 340.98,
+"text": "So it was actually I just I figured that well seeing that you'll always be within the",
+"own_db": 65.42,
+"best_other_db": 37.39
+},
+{
+"id": "TS3007c.C.asr.40",
+"speaker": "C",
+"start": 341.34,
+"end": 348.54,
+"text": "distance of TV and from the TV there comes a whole bunch of light so it would actually power itself from the TV, but",
+"own_db": 65.21,
+"best_other_db": 40.47
+},
+{
+"id": "TS3007c.C.asr.41",
+"speaker": "C",
+"start": 349.22,
+"end": 356.22,
+"text": "You would just take up all the space and you wouldn't have to full amount of power actually used so I",
+"own_db": 61.47,
+"best_other_db": 44.01
+},
+{
+"id": "TS3007c.C.asr.42",
+"speaker": "C",
+"start": 357.26,
+"end": 361.62,
+"text": "prefer kinetic because it's well the costs on that much higher and",
+"own_db": 64.5,
+"best_other_db": 39.19
+},
+{
+"id": "TS3007c.C.asr.43",
+"speaker": "C",
+"start": 362.62,
+"end": 366.54,
+"text": "It's just a bit more high-tech than a normal battery. I mean",
+"own_db": 63.27,
+"best_other_db": 41.88
+},
+{
+"id": "TS3007c.C.asr.44",
+"speaker": "C",
+"start": 367.3,
+"end": 371.72,
+"text": "No, but well you pick it up and you press buttons and",
+"own_db": 65.23,
+"best_other_db": 49.89
+},
+{
+"id": "TS3007c.C.asr.45",
+"speaker": "C",
+"start": 375.75,
+"end": 379.95,
+"text": "Yeah, well actually it is and if it isn't you just shake it a bit and",
+"own_db": 67.95,
+"best_other_db": 41.85
+},
+{
+"id": "TS3007c.D.asr.66",
+"speaker": "D",
+"start": 377.62,
+"end": 380.62,
+"text": "and if it isn't you just shake it a bit",
+"own_db": 62.27,
+"best_other_db": 61.75
+},
+{
+"id": "TS3007c.C.asr.46",
+"speaker": "C",
+"start": 380.79,
+"end": 382.15,
+"text": "And would power up again",
+"own_db": 73.41,
+"best_other_db": 60.17
+},
+{
+"id": "TS3007c.C.asr.47",
+"speaker": "C",
+"start": 382.15,
+"end": 387.87,
+"text": "But what like said you could you could use a battery that you just keep on the recharging whenever it moves and for us",
+"own_db": 65.98,
+"best_other_db": 46.52
+},
+{
+"id": "TS3007c.C.asr.48",
+"speaker": "C",
+"start": 387.87,
+"end": 389.87,
+"text": "You just juice on the battery",
+"own_db": 58.06,
+"best_other_db": 31.82
+},
+{
+"id": "TS3007c.D.asr.71",
+"speaker": "D",
+"start": 389.62,
+"end": 392.62,
+"text": "and when the battery doesn't work",
+"own_db": 53.77,
+"best_other_db": 42.99
+},
+{
+"id": "TS3007c.D.asr.72",
+"speaker": "D",
+"start": 392.62,
+"end": 394.62,
+"text": "I usually shake it too",
+"own_db": 52.09,
+"best_other_db": 37.7
+},
+{
+"id": "TS3007c.C.asr.49",
+"speaker": "C",
+"start": 396.05,
+"end": 398.05,
+"text": "Exactly",
+"own_db": 68.75,
+"best_other_db": 62.3
+},
+{
+"id": "TS3007c.D.asr.74",
+"speaker": "D",
+"start": 396.62,
+"end": 398.62,
+"text": "it's exactly the same",
+"own_db": 62.28,
+"best_other_db": 63.45
+},
+{
+"id": "TS3007c.C.asr.50",
+"speaker": "C",
+"start": 400.05,
+"end": 401.04,
+"text": "Oh",
+"own_db": 53.42,
+"best_other_db": 49.35
+},
+{
+"id": "TS3007c.C.asr.51",
+"speaker": "C",
+"start": 401.04,
+"end": 403.04,
+"text": "Well furthermore you really",
+"own_db": 70.35,
+"best_other_db": 42.7
+},
+{
+"id": "TS3007c.C.asr.52",
+"speaker": "C",
+"start": 403.76,
+"end": 406.56,
+"text": "Checked the cases we have different options",
+"own_db": 64.16,
+"best_other_db": 36.0
+},
+{
+"id": "TS3007c.C.asr.53",
+"speaker": "C",
+"start": 407.16,
+"end": 413.96,
+"text": "Concerning the case here. Are you saying you simply had a basic standard model was kind of squared",
+"own_db": 63.33,
+"best_other_db": 36.58
+},
+{
+"id": "TS3007c.C.asr.54",
+"speaker": "C",
+"start": 413.96,
+"end": 416.4,
+"text": "And I figured that's a bit boring",
+"own_db": 61.17,
+"best_other_db": 34.04
+},
+{
+"id": "TS3007c.C.asr.55",
+"speaker": "C",
+"start": 416.4,
+"end": 422.2,
+"text": "So you we could go for the single curve or the double curve single curve. It's just well",
+"own_db": 63.16,
+"best_other_db": 37.39
+},
+{
+"id": "TS3007c.C.asr.56",
+"speaker": "C",
+"start": 423.0,
+"end": 425.12,
+"text": "You know, it's just a nice curve",
+"own_db": 63.47,
+"best_other_db": 35.82
+},
+{
+"id": "TS3007c.C.asr.57",
+"speaker": "C",
+"start": 425.36,
+"end": 431.78,
+"text": "Or but but you could go in a double curve and that's like several different dimensions that gives you a whole new",
+"own_db": 62.73,
+"best_other_db": 36.63
+},
+{
+"id": "TS3007c.C.asr.58",
+"speaker": "C",
+"start": 433.88,
+"end": 440.04,
+"text": "Yeah, that gives you a younger and more high-tech look I figured but that's a we'll discuss later",
+"own_db": 67.79,
+"best_other_db": 39.93
+},
+{
+"id": "TS3007c.D.asr.88",
+"speaker": "D",
+"start": 439.78,
+"end": 443.16,
+"text": "but are you going to draw it?",
+"own_db": 53.38,
+"best_other_db": 51.45
+},
+{
+"id": "TS3007c.C.asr.59",
+"speaker": "C",
+"start": 443.06,
+"end": 446.73,
+"text": "What you want me to draw in 3d?",
+"own_db": 61.98,
+"best_other_db": 51.58
+},
+{
+"id": "TS3007c.C.asr.60",
+"speaker": "C",
+"start": 451.01,
+"end": 456.01,
+"text": "Yeah, I could I could I could show you I could show you well, let's say you",
+"own_db": 71.64,
+"best_other_db": 55.59
+},
+{
+"id": "TS3007c.C.asr.61",
+"speaker": "C",
+"start": 456.85,
+"end": 462.08,
+"text": "Let's say that's your standard",
+"own_db": 61.8,
+"best_other_db": 42.65
+},
+{
+"id": "TS3007c.C.asr.62",
+"speaker": "C",
+"start": 462.84,
+"end": 472.8,
+"text": "That's a bit your standard design, but you could actually go like",
+"own_db": 57.59,
+"best_other_db": 39.33
+},
+{
+"id": "TS3007c.C.asr.63",
+"speaker": "C",
+"start": 473.64,
+"end": 480.9,
+"text": "something like this and then in 3d effect you could go",
+"own_db": 57.66,
+"best_other_db": 28.23
+},
+{
+"id": "TS3007c.C.asr.64",
+"speaker": "C",
+"start": 482.18,
+"end": 487.58,
+"text": "So you just",
+"own_db": 54.03,
+"best_other_db": 40.25
+},
+{
+"id": "TS3007c.C.asr.65",
+"speaker": "C",
+"start": 487.58,
+"end": 489.9,
+"text": "Yeah, this is a bit",
+"own_db": 67.48,
+"best_other_db": 53.78
+},
+{
+"id": "TS3007c.C.asr.66",
+"speaker": "C",
+"start": 490.06,
+"end": 493.06,
+"text": "Difficulties in I didn't take a major in art",
+"own_db": 70.48,
+"best_other_db": 57.92
+},
+{
+"id": "TS3007c.C.asr.67",
+"speaker": "C",
+"start": 493.58,
+"end": 500.22,
+"text": "But you could have a whole new the back back to the depth you could you could just play around a bit with you",
+"own_db": 68.24,
+"best_other_db": 52.2
+},
+{
+"id": "TS3007c.C.asr.68",
+"speaker": "C",
+"start": 500.22,
+"end": 502.22,
+"text": "You don't have to use standard",
+"own_db": 62.71,
+"best_other_db": 36.24
+},
+{
+"id": "TS3007c.C.asr.69",
+"speaker": "C",
+"start": 504.23,
+"end": 510.63,
+"text": "Yeah, you could at least more space for creativity and it might be an idea, but just",
+"own_db": 63.69,
+"best_other_db": 38.53
+},
+{
+"id": "TS3007c.C.asr.70",
+"speaker": "C",
+"start": 510.99,
+"end": 512.99,
+"text": "Well furthermore, well",
+"own_db": 66.77,
+"best_other_db": 38.81
+},
+{
+"id": "TS3007c.C.asr.71",
+"speaker": "C",
+"start": 513.15,
+"end": 518.23,
+"text": "Plastic versus rubber we could choose whatever what's better plastic or rubber. I",
+"own_db": 63.04,
+"best_other_db": 35.97
+},
+{
+"id": "TS3007c.C.asr.72",
+"speaker": "C",
+"start": 519.03,
+"end": 521.23,
+"text": "Prefer rubber because it feels yeah",
+"own_db": 61.19,
+"best_other_db": 34.29
+},
+{
+"id": "TS3007c.C.asr.73",
+"speaker": "C",
+"start": 522.19,
+"end": 524.19,
+"text": "Yeah, it's soft and I",
+"own_db": 66.01,
+"best_other_db": 46.87
+},
+{
+"id": "TS3007c.C.asr.74",
+"speaker": "C",
+"start": 524.75,
+"end": 526.51,
+"text": "Like soft",
+"own_db": 67.79,
+"best_other_db": 59.56
+},
+{
+"id": "TS3007c.C.asr.75",
+"speaker": "C",
+"start": 526.51,
+"end": 532.31,
+"text": "Yeah, I mean plastic as plastic also has that cheap feeling to it like plastic",
+"own_db": 66.4,
+"best_other_db": 40.96
+},
+{
+"id": "TS3007c.C.asr.76",
+"speaker": "C",
+"start": 532.71,
+"end": 538.55,
+"text": "You I usually associate plastic with something as cheap, but that's maybe just me but",
+"own_db": 61.54,
+"best_other_db": 33.77
+},
+{
+"id": "TS3007c.C.asr.77",
+"speaker": "C",
+"start": 539.35,
+"end": 541.67,
+"text": "we could",
+"own_db": 55.61,
+"best_other_db": 27.85
+},
+{
+"id": "TS3007c.C.asr.78",
+"speaker": "C",
+"start": 542.31,
+"end": 543.83,
+"text": "Talk about a layer",
+"own_db": 61.18,
+"best_other_db": 32.84
+},
+{
+"id": "TS3007c.C.asr.79",
+"speaker": "C",
+"start": 543.83,
+"end": 550.27,
+"text": "Furthermore buttons traditional or a touchscreen while we discussed it in a previous meeting",
+"own_db": 62.45,
+"best_other_db": 35.32
+},
+{
+"id": "TS3007c.C.asr.80",
+"speaker": "C",
+"start": 550.27,
+"end": 553.51,
+"text": "So I figured I'll just leave it at the LCD and",
+"own_db": 59.58,
+"best_other_db": 33.8
+},
+{
+"id": "TS3007c.C.asr.81",
+"speaker": "C",
+"start": 554.67,
+"end": 560.87,
+"text": "Chipset well if we are going to use traditional buttons, we could go with a simple chipset",
+"own_db": 64.09,
+"best_other_db": 38.25
+},
+{
+"id": "TS3007c.C.asr.82",
+"speaker": "C",
+"start": 561.31,
+"end": 564.07,
+"text": "but if we decide to go on a",
+"own_db": 63.84,
+"best_other_db": 37.67
+},
+{
+"id": "TS3007c.C.asr.83",
+"speaker": "C",
+"start": 565.59,
+"end": 570.43,
+"text": "LCD screen we would use and we have to use an advanced chipset and that would bring",
+"own_db": 61.66,
+"best_other_db": 35.21
+},
+{
+"id": "TS3007c.C.asr.84",
+"speaker": "C",
+"start": 571.07,
+"end": 577.55,
+"text": "Necessary cost with it. So that's something we have to keep in mind if it isn't manageable budget wise",
+"own_db": 62.03,
+"best_other_db": 34.5
+},
+{
+"id": "TS3007c.C.asr.85",
+"speaker": "C",
+"start": 577.67,
+"end": 579.67,
+"text": "We'd have to go over to",
+"own_db": 61.71,
+"best_other_db": 34.51
+},
+{
+"id": "TS3007c.C.asr.86",
+"speaker": "C",
+"start": 579.95,
+"end": 588.51,
+"text": "Some two simple buttons",
+"own_db": 50.13,
+"best_other_db": 51.01
+},
+{
+"id": "TS3007c.D.asr.118",
+"speaker": "D",
+"start": 581.18,
+"end": 583.18,
+"text": "well I think",
+"own_db": 51.17,
+"best_other_db": 32.18
+},
+{
+"id": "TS3007c.D.asr.119",
+"speaker": "D",
+"start": 583.18,
+"end": 586.18,
+"text": "we're going to sell 10 millions of them",
+"own_db": 52.41,
+"best_other_db": 30.48
+},
+{
+"id": "TS3007c.D.asr.120",
+"speaker": "D",
+"start": 586.18,
+"end": 588.5,
+"text": "so",
+"own_db": 51.02,
+"best_other_db": 34.38
+},
+{
+"id": "TS3007c.D.asr.121",
+"speaker": "D",
+"start": 588.5,
+"end": 590.5,
+"text": "I bet a big company in Korea",
+"own_db": 54.64,
+"best_other_db": 52.92
+},
+{
+"id": "TS3007c.D.asr.122",
+"speaker": "D",
+"start": 590.5,
+"end": 593.5,
+"text": "or Taiwan like Samsung",
+"own_db": 53.15,
+"best_other_db": 35.49
+},
+{
+"id": "TS3007c.D.asr.123",
+"speaker": "D",
+"start": 593.5,
+"end": 596.5,
+"text": "can give us a big discount on the chips",
+"own_db": 51.31,
+"best_other_db": 49.7
+},
+{
+"id": "TS3007c.C.asr.87",
+"speaker": "C",
+"start": 596.9,
+"end": 606.54,
+"text": "Yeah, probably yeah, probably but but yeah, that's just",
+"own_db": 64.46,
+"best_other_db": 53.18
+},
+{
+"id": "TS3007c.D.asr.125",
+"speaker": "D",
+"start": 599.5,
+"end": 602.5,
+"text": "aren't more expensive than one dollar",
+"own_db": 49.74,
+"best_other_db": 27.85
+},
+{
+"id": "TS3007c.C.asr.88",
+"speaker": "C",
+"start": 607.22,
+"end": 613.94,
+"text": "That shouldn't shouldn't be that big a issue. I just had a put a big summary here, so we could discuss a little bit",
+"own_db": 65.32,
+"best_other_db": 46.83
+},
+{
+"id": "TS3007c.C.asr.89",
+"speaker": "C",
+"start": 615.06,
+"end": 619.3,
+"text": "What are your ideas when when concerning battery versus kinetic?",
+"own_db": 64.16,
+"best_other_db": 38.07
+},
+{
+"id": "TS3007c.B.asr.163",
+"speaker": "B",
+"start": 619.54,
+"end": 622.54,
+"text": "I think you should use kinetic as a backup.",
+"own_db": 47.34,
+"best_other_db": 29.83
+},
+{
+"id": "TS3007c.C.asr.90",
+"speaker": "C",
+"start": 619.86,
+"end": 624.51,
+"text": "Yeah, you should we should",
+"own_db": 56.12,
+"best_other_db": 46.21
+},
+{
+"id": "TS3007c.C.asr.91",
+"speaker": "C",
+"start": 625.71,
+"end": 632.85,
+"text": "Combination and you use the battery and charge it up with kinetic when you pick it up it charges up. Yeah",
+"own_db": 62.41,
+"best_other_db": 47.89
+},
+{
+"id": "TS3007c.D.asr.130",
+"speaker": "D",
+"start": 630.78,
+"end": 632.78,
+"text": "like an acu",
+"own_db": 51.34,
+"best_other_db": 51.09
+},
+{
+"id": "TS3007c.C.asr.92",
+"speaker": "C",
+"start": 633.96,
+"end": 638.17,
+"text": "Yeah, yeah, yeah",
+"own_db": 58.41,
+"best_other_db": 47.55
+},
+{
+"id": "TS3007c.A.asr.55",
+"speaker": "A",
+"start": 636.1,
+"end": 638.1,
+"text": "You just like to watch from psycho?",
+"own_db": 49.51,
+"best_other_db": 49.78
+},
+{
+"id": "TS3007c.C.asr.93",
+"speaker": "C",
+"start": 639.17,
+"end": 641.17,
+"text": "Exactly, what do you think?",
+"own_db": 57.26,
+"best_other_db": 44.56
+},
+{
+"id": "TS3007c.A.asr.57",
+"speaker": "A",
+"start": 640.1,
+"end": 642.1,
+"text": "What do you think?",
+"own_db": 54.85,
+"best_other_db": 57.85
+},
+{
+"id": "TS3007c.C.asr.94",
+"speaker": "C",
+"start": 644.89,
+"end": 647.14,
+"text": "Yeah, both",
+"own_db": 52.95,
+"best_other_db": 48.5
+},
+{
+"id": "TS3007c.C.asr.95",
+"speaker": "C",
+"start": 647.14,
+"end": 648.7,
+"text": "Okay",
+"own_db": 67.5,
+"best_other_db": 38.02
+},
+{
+"id": "TS3007c.C.asr.96",
+"speaker": "C",
+"start": 648.7,
+"end": 652.46,
+"text": "Well, that would bring in some more cuts, but I mean",
+"own_db": 63.13,
+"best_other_db": 35.02
+},
+{
+"id": "TS3007c.C.asr.97",
+"speaker": "C",
+"start": 653.62,
+"end": 655.62,
+"text": "Who cares, right?",
+"own_db": 66.54,
+"best_other_db": 51.87
+},
+{
+"id": "TS3007c.C.asr.98",
+"speaker": "C",
+"start": 655.7,
+"end": 657.7,
+"text": "That's the project manager's problem",
+"own_db": 64.55,
+"best_other_db": 55.24
+},
+{
+"id": "TS3007c.C.asr.99",
+"speaker": "C",
+"start": 659.72,
+"end": 661.72,
+"text": "Yeah",
+"own_db": 68.18,
+"best_other_db": 51.04
+},
+{
+"id": "TS3007c.C.asr.100",
+"speaker": "C",
+"start": 662.24,
+"end": 664.24,
+"text": "50 cent",
+"own_db": 62.42,
+"best_other_db": 37.71
+},
+{
+"id": "TS3007c.C.asr.101",
+"speaker": "C",
+"start": 664.24,
+"end": 667.88,
+"text": "Well, and then we have single curve versus double curve that's",
+"own_db": 65.01,
+"best_other_db": 39.96
+},
+{
+"id": "TS3007c.C.asr.102",
+"speaker": "C",
+"start": 671.6,
+"end": 673.6,
+"text": "Okay, no, we'll just wait and",
+"own_db": 63.65,
+"best_other_db": 37.8
+},
+{
+"id": "TS3007c.C.asr.103",
+"speaker": "C",
+"start": 674.44,
+"end": 676.44,
+"text": "Plastic versus rubber any ideas",
+"own_db": 63.45,
+"best_other_db": 44.06
+},
+{
+"id": "TS3007c.B.asr.184",
+"speaker": "B",
+"start": 677.74,
+"end": 680.74,
+"text": "Isn't it possible to make a combination?",
+"own_db": 48.71,
+"best_other_db": 44.55
+},
+{
+"id": "TS3007c.B.asr.185",
+"speaker": "B",
+"start": 680.74,
+"end": 682.74,
+"text": "What kind of rubber?",
+"own_db": 54.1,
+"best_other_db": 34.89
+},
+{
+"id": "TS3007c.B.asr.186",
+"speaker": "B",
+"start": 682.74,
+"end": 684.74,
+"text": "Is it all bendable?",
+"own_db": 52.18,
+"best_other_db": 32.37
+},
+{
+"id": "TS3007c.C.asr.105",
+"speaker": "C",
+"start": 685.31,
+"end": 687.31,
+"text": "Figured it would be rather hard",
+"own_db": 64.15,
+"best_other_db": 53.75
+},
+{
+"id": "TS3007c.C.asr.106",
+"speaker": "C",
+"start": 687.91,
+"end": 692.19,
+"text": "Rubber here. This is a casing a rubber casing because well if you use an",
+"own_db": 67.02,
+"best_other_db": 46.17
+},
+{
+"id": "TS3007c.C.asr.107",
+"speaker": "C",
+"start": 692.71,
+"end": 694.51,
+"text": "Touch screen",
+"own_db": 60.56,
+"best_other_db": 33.56
+},
+{
+"id": "TS3007c.C.asr.108",
+"speaker": "C",
+"start": 694.51,
+"end": 699.7,
+"text": "It's just a casing around it. So you could go for plastic, but I figured I",
+"own_db": 61.08,
+"best_other_db": 36.99
+},
+{
+"id": "TS3007c.C.asr.109",
+"speaker": "C",
+"start": 701.5,
+"end": 713.81,
+"text": "Would choose a rubber. I don't know now",
+"own_db": 53.82,
+"best_other_db": 48.64
+},
+{
+"id": "TS3007c.B.asr.193",
+"speaker": "B",
+"start": 702.9,
+"end": 704.9,
+"text": "Maybe I can ask it right now.",
+"own_db": 52.35,
+"best_other_db": 34.21
+},
+{
+"id": "TS3007c.B.asr.194",
+"speaker": "B",
+"start": 704.9,
+"end": 706.9,
+"text": "The question that I have, is it possible,",
+"own_db": 50.34,
+"best_other_db": 31.67
+},
+{
+"id": "TS3007c.B.asr.195",
+"speaker": "B",
+"start": 706.9,
+"end": 709.9,
+"text": "is it necessary to make a touch screen square?",
+"own_db": 47.17,
+"best_other_db": 27.91
+},
+{
+"id": "TS3007c.D.asr.153",
+"speaker": "D",
+"start": 714.5,
+"end": 716.5,
+"text": "touch screens are generally square",
+"own_db": 56.69,
+"best_other_db": 32.38
+},
+{
+"id": "TS3007c.D.asr.154",
+"speaker": "D",
+"start": 716.5,
+"end": 718.5,
+"text": "but it's the case you put around it",
+"own_db": 57.52,
+"best_other_db": 54.95
+},
+{
+"id": "TS3007c.D.asr.155",
+"speaker": "D",
+"start": 718.5,
+"end": 720.5,
+"text": "that makes the shape",
+"own_db": 56.75,
+"best_other_db": 52.34
+},
+{
+"id": "TS3007c.B.asr.199",
+"speaker": "B",
+"start": 719.23,
+"end": 722.23,
+"text": "We put fashion in electronics, so maybe we can...",
+"own_db": 51.26,
+"best_other_db": 53.67
+},
+{
+"id": "TS3007c.D.asr.156",
+"speaker": "D",
+"start": 720.5,
+"end": 722.98,
+"text": "yeah okay",
+"own_db": 58.33,
+"best_other_db": 44.09
+},
+{
+"id": "TS3007c.D.asr.157",
+"speaker": "D",
+"start": 722.98,
+"end": 724.98,
+"text": "but if you have a square LCD screen",
+"own_db": 59.39,
+"best_other_db": 35.25
+},
+{
+"id": "TS3007c.D.asr.158",
+"speaker": "D",
+"start": 724.98,
+"end": 726.98,
+"text": "and you put a case around it",
+"own_db": 52.47,
+"best_other_db": 39.54
+},
+{
+"id": "TS3007c.D.asr.159",
+"speaker": "D",
+"start": 726.98,
+"end": 728.98,
+"text": "that has like",
+"own_db": 54.47,
+"best_other_db": 30.14
+},
+{
+"id": "TS3007c.D.asr.160",
+"speaker": "D",
+"start": 728.98,
+"end": 730.98,
+"text": "bulbs or that covers",
+"own_db": 52.8,
+"best_other_db": 36.35
+},
+{
+"id": "TS3007c.D.asr.161",
+"speaker": "D",
+"start": 730.98,
+"end": 732.98,
+"text": "part of the LCD screen",
+"own_db": 53.52,
+"best_other_db": 29.18
+},
+{
+"id": "TS3007c.B.asr.204",
+"speaker": "B",
+"start": 735.23,
+"end": 737.23,
+"text": "Oh, yeah.",
+"own_db": 53.97,
+"best_other_db": 55.32
+},
+{
+"id": "TS3007c.D.asr.163",
+"speaker": "D",
+"start": 735.23,
+"end": 737.23,
+"text": "in",
+"own_db": 55.32,
+"best_other_db": 53.97
+},
+{
+"id": "TS3007c.C.asr.112",
+"speaker": "C",
+"start": 738.01,
+"end": 739.65,
+"text": "so",
+"own_db": 61.03,
+"best_other_db": 35.22
+},
+{
+"id": "TS3007c.C.asr.113",
+"speaker": "C",
+"start": 740.25,
+"end": 744.21,
+"text": "What are the opinions rubber or plastic I prefer rubber",
+"own_db": 64.2,
+"best_other_db": 38.27
+},
+{
+"id": "TS3007c.C.asr.114",
+"speaker": "C",
+"start": 745.21,
+"end": 748.56,
+"text": "Yeah, you too. You sure you seem to hesitate a bit",
+"own_db": 64.77,
+"best_other_db": 55.78
+},
+{
+"id": "TS3007c.C.asr.115",
+"speaker": "C",
+"start": 749.4,
+"end": 758.55,
+"text": "Yeah, it shouldn't you shouldn't flop over when you hold it in your hand",
+"own_db": 62.96,
+"best_other_db": 53.11
+},
+{
+"id": "TS3007c.B.asr.210",
+"speaker": "B",
+"start": 750.23,
+"end": 753.23,
+"text": "and you don't say it's not bendable or something,",
+"own_db": 54.58,
+"best_other_db": 41.58
+},
+{
+"id": "TS3007c.B.asr.211",
+"speaker": "B",
+"start": 753.23,
+"end": 755.23,
+"text": "I think that goes too far.",
+"own_db": 49.11,
+"best_other_db": 31.99
+},
+{
+"id": "TS3007c.C.asr.116",
+"speaker": "C",
+"start": 759.71,
+"end": 766.59,
+"text": "Now that that's cause the chipset will hold it firm in place and and and an LCD screen also",
+"own_db": 68.22,
+"best_other_db": 56.96
+},
+{
+"id": "TS3007c.B.asr.216",
+"speaker": "B",
+"start": 766.23,
+"end": 769.23,
+"text": "It might even bounce back when you drop it on the floor.",
+"own_db": 54.84,
+"best_other_db": 54.78
+},
+{
+"id": "TS3007c.C.asr.117",
+"speaker": "C",
+"start": 768.79,
+"end": 770.79,
+"text": "Yeah, might it might",
+"own_db": 70.01,
+"best_other_db": 51.09
+},
+{
+"id": "TS3007c.C.asr.118",
+"speaker": "C",
+"start": 771.63,
+"end": 776.79,
+"text": "And traditional versus LCD. Well, I figured we were all set on that and",
+"own_db": 64.58,
+"best_other_db": 59.56
+},
+{
+"id": "TS3007c.C.asr.119",
+"speaker": "C",
+"start": 777.83,
+"end": 783.43,
+"text": "Then also the simple versus advanced. I figure if we go for LCD we should have the advanced",
+"own_db": 60.58,
+"best_other_db": 33.71
+},
+{
+"id": "TS3007c.C.asr.120",
+"speaker": "C",
+"start": 783.71,
+"end": 786.75,
+"text": "So that shouldn't be a problem. Okay. Well, that's my",
+"own_db": 58.7,
+"best_other_db": 41.05
+},
+{
+"id": "TS3007c.C.asr.121",
+"speaker": "C",
+"start": 789.0,
+"end": 794.52,
+"text": "Welcome",
+"own_db": 53.2,
+"best_other_db": 47.72
+},
+{
+"id": "TS3007c.D.asr.169",
+"speaker": "D",
+"start": 790.1,
+"end": 792.29,
+"text": "do one thing",
+"own_db": 42.72,
+"best_other_db": 39.03
+},
+{
+"id": "TS3007c.D.asr.171",
+"speaker": "D",
+"start": 800.08,
+"end": 807.42,
+"text": "okay",
+"own_db": 50.48,
+"best_other_db": 53.22
+},
+{
+"id": "TS3007c.D.asr.172",
+"speaker": "D",
+"start": 807.42,
+"end": 811.31,
+"text": "last week",
+"own_db": 52.53,
+"best_other_db": 27.56
+},
+{
+"id": "TS3007c.D.asr.173",
+"speaker": "D",
+"start": 811.31,
+"end": 813.5,
+"text": "I went to",
+"own_db": 58.39,
+"best_other_db": 42.69
+},
+{
+"id": "TS3007c.D.asr.174",
+"speaker": "D",
+"start": 813.5,
+"end": 816.72,
+"text": "Paris and Milan",
+"own_db": 50.41,
+"best_other_db": 52.69
+},
+{
+"id": "TS3007c.D.asr.175",
+"speaker": "D",
+"start": 816.72,
+"end": 820.22,
+"text": "for some transwatching",
+"own_db": 52.55,
+"best_other_db": 37.77
+},
+{
+"id": "TS3007c.D.asr.176",
+"speaker": "D",
+"start": 820.22,
+"end": 822.22,
+"text": "for marketing",
+"own_db": 56.37,
+"best_other_db": 29.56
+},
+{
+"id": "TS3007c.D.asr.177",
+"speaker": "D",
+"start": 822.22,
+"end": 824.22,
+"text": "our research and development department",
+"own_db": 54.29,
+"best_other_db": 28.47
+},
+{
+"id": "TS3007c.D.asr.178",
+"speaker": "D",
+"start": 824.22,
+"end": 827.28,
+"text": "and I went to Paris and Milan",
+"own_db": 55.51,
+"best_other_db": 31.72
+},
+{
+"id": "TS3007c.D.asr.179",
+"speaker": "D",
+"start": 827.28,
+"end": 829.28,
+"text": "we",
+"own_db": 57.55,
+"best_other_db": 29.32
+},
+{
+"id": "TS3007c.D.asr.180",
+"speaker": "D",
+"start": 829.28,
+"end": 831.28,
+"text": "asked different people",
+"own_db": 54.28,
+"best_other_db": 37.56
+},
+{
+"id": "TS3007c.D.asr.181",
+"speaker": "D",
+"start": 831.28,
+"end": 833.28,
+"text": "differing in age",
+"own_db": 54.24,
+"best_other_db": 33.0
+},
+{
+"id": "TS3007c.D.asr.182",
+"speaker": "D",
+"start": 833.28,
+"end": 835.28,
+"text": "and in income",
+"own_db": 51.99,
+"best_other_db": 34.97
+},
+{
+"id": "TS3007c.D.asr.183",
+"speaker": "D",
+"start": 835.28,
+"end": 837.28,
+"text": "the amount of money to spend",
+"own_db": 52.26,
+"best_other_db": 24.86
+},
+{
+"id": "TS3007c.D.asr.184",
+"speaker": "D",
+"start": 837.28,
+"end": 839.28,
+"text": "what they like",
+"own_db": 57.49,
+"best_other_db": 30.47
+},
+{
+"id": "TS3007c.D.asr.185",
+"speaker": "D",
+"start": 839.28,
+"end": 841.34,
+"text": "in design",
+"own_db": 59.27,
+"best_other_db": 28.38
+},
+{
+"id": "TS3007c.D.asr.186",
+"speaker": "D",
+"start": 841.34,
+"end": 843.34,
+"text": "and material nowadays",
+"own_db": 54.76,
+"best_other_db": 25.49
+},
+{
+"id": "TS3007c.D.asr.187",
+"speaker": "D",
+"start": 843.34,
+"end": 847.9,
+"text": "findings",
+"own_db": 49.92,
+"best_other_db": 22.56
+},
+{
+"id": "TS3007c.D.asr.188",
+"speaker": "D",
+"start": 847.9,
+"end": 849.9,
+"text": "our main audience",
+"own_db": 59.47,
+"best_other_db": 31.44
+},
+{
+"id": "TS3007c.D.asr.189",
+"speaker": "D",
+"start": 849.9,
+"end": 851.9,
+"text": "so that's people below 40",
+"own_db": 56.69,
+"best_other_db": 27.57
+},
+{
+"id": "TS3007c.D.asr.190",
+"speaker": "D",
+"start": 851.9,
+"end": 853.9,
+"text": "prefer the following",
+"own_db": 53.35,
+"best_other_db": 24.54
+},
+{
+"id": "TS3007c.D.asr.191",
+"speaker": "D",
+"start": 853.9,
+"end": 856.03,
+"text": "at first",
+"own_db": 56.87,
+"best_other_db": 28.47
+},
+{
+"id": "TS3007c.D.asr.192",
+"speaker": "D",
+"start": 856.03,
+"end": 858.42,
+"text": "the colors of fruit",
+"own_db": 57.62,
+"best_other_db": 30.31
+},
+{
+"id": "TS3007c.D.asr.193",
+"speaker": "D",
+"start": 858.42,
+"end": 860.42,
+"text": "like Janus explained",
+"own_db": 56.36,
+"best_other_db": 28.41
+},
+{
+"id": "TS3007c.D.asr.194",
+"speaker": "D",
+"start": 860.42,
+"end": 862.42,
+"text": "um",
+"own_db": 58.03,
+"best_other_db": 28.11
+},
+{
+"id": "TS3007c.D.asr.195",
+"speaker": "D",
+"start": 862.42,
+"end": 864.42,
+"text": "fresh colors",
+"own_db": 53.49,
+"best_other_db": 24.67
+},
+{
+"id": "TS3007c.D.asr.196",
+"speaker": "D",
+"start": 864.42,
+"end": 866.42,
+"text": "green, red",
+"own_db": 56.13,
+"best_other_db": 27.78
+},
+{
+"id": "TS3007c.D.asr.197",
+"speaker": "D",
+"start": 866.42,
+"end": 868.42,
+"text": "strawberry red",
+"own_db": 55.45,
+"best_other_db": 25.88
+},
+{
+"id": "TS3007c.D.asr.198",
+"speaker": "D",
+"start": 868.42,
+"end": 870.42,
+"text": "banana yellow",
+"own_db": 58.29,
+"best_other_db": 46.22
+},
+{
+"id": "TS3007c.D.asr.199",
+"speaker": "D",
+"start": 870.42,
+"end": 872.51,
+"text": "um",
+"own_db": 55.83,
+"best_other_db": 31.39
+},
+{
+"id": "TS3007c.D.asr.200",
+"speaker": "D",
+"start": 872.51,
+"end": 874.51,
+"text": "considering material",
+"own_db": 56.1,
+"best_other_db": 29.15
+},
+{
+"id": "TS3007c.D.asr.201",
+"speaker": "D",
+"start": 875.79,
+"end": 877.79,
+"text": "yeah",
+"own_db": 53.88,
+"best_other_db": 24.48
+},
+{
+"id": "TS3007c.D.asr.202",
+"speaker": "D",
+"start": 877.79,
+"end": 879.79,
+"text": "they like spongy material",
+"own_db": 53.4,
+"best_other_db": 39.72
+},
+{
+"id": "TS3007c.D.asr.204",
+"speaker": "D",
+"start": 881.79,
+"end": 883.79,
+"text": "soft material",
+"own_db": 54.69,
+"best_other_db": 51.13
+},
+{
+"id": "TS3007c.D.asr.205",
+"speaker": "D",
+"start": 883.79,
+"end": 885.79,
+"text": "Janus mentioned it also",
+"own_db": 53.19,
+"best_other_db": 36.26
+},
+{
+"id": "TS3007c.D.asr.206",
+"speaker": "D",
+"start": 885.79,
+"end": 888.82,
+"text": "I think he did some",
+"own_db": 49.6,
+"best_other_db": 31.53
+},
+{
+"id": "TS3007c.D.asr.207",
+"speaker": "D",
+"start": 888.82,
+"end": 890.82,
+"text": "findings himself",
+"own_db": 60.62,
+"best_other_db": 63.37
+},
+{
+"id": "TS3007c.D.asr.209",
+"speaker": "D",
+"start": 892.82,
+"end": 894.82,
+"text": "in Paris",
+"own_db": 59.83,
+"best_other_db": 62.06
+},
+{
+"id": "TS3007c.D.asr.210",
+"speaker": "D",
+"start": 894.82,
+"end": 897.23,
+"text": "like this",
+"own_db": 58.61,
+"best_other_db": 49.4
+},
+{
+"id": "TS3007c.D.asr.211",
+"speaker": "D",
+"start": 897.23,
+"end": 899.23,
+"text": "like big",
+"own_db": 49.76,
+"best_other_db": 49.48
+},
+{
+"id": "TS3007c.D.asr.212",
+"speaker": "D",
+"start": 899.23,
+"end": 901.23,
+"text": "flashy colors",
+"own_db": 58.19,
+"best_other_db": 51.94
+},
+{
+"id": "TS3007c.D.asr.213",
+"speaker": "D",
+"start": 901.23,
+"end": 903.39,
+"text": "fresh",
+"own_db": 49.38,
+"best_other_db": 23.52
+},
+{
+"id": "TS3007c.D.asr.214",
+"speaker": "D",
+"start": 903.39,
+"end": 906.58,
+"text": "our secondary audience",
+"own_db": 53.03,
+"best_other_db": 27.86
+},
+{
+"id": "TS3007c.D.asr.215",
+"speaker": "D",
+"start": 906.58,
+"end": 908.58,
+"text": "people above",
+"own_db": 53.16,
+"best_other_db": 26.49
+},
+{
+"id": "TS3007c.D.asr.216",
+"speaker": "D",
+"start": 908.58,
+"end": 910.58,
+"text": "40 years in age",
+"own_db": 55.0,
+"best_other_db": 28.89
+},
+{
+"id": "TS3007c.D.asr.217",
+"speaker": "D",
+"start": 910.58,
+"end": 912.58,
+"text": "they like the dark",
+"own_db": 54.93,
+"best_other_db": 28.02
+},
+{
+"id": "TS3007c.D.asr.218",
+"speaker": "D",
+"start": 912.58,
+"end": 914.58,
+"text": "traditional colors",
+"own_db": 54.08,
+"best_other_db": 28.42
+},
+{
+"id": "TS3007c.D.asr.219",
+"speaker": "D",
+"start": 914.58,
+"end": 917.57,
+"text": "yeah",
+"own_db": 49.12,
+"best_other_db": 24.34
+},
+{
+"id": "TS3007c.D.asr.220",
+"speaker": "D",
+"start": 917.57,
+"end": 919.57,
+"text": "materials like wood",
+"own_db": 53.07,
+"best_other_db": 52.92
+},
+{
+"id": "TS3007c.A.asr.140",
+"speaker": "A",
+"start": 918.68,
+"end": 920.68,
+"text": "Yeah, but wood is not a material...",
+"own_db": 55.98,
+"best_other_db": 45.37
+},
+{
+"id": "TS3007c.D.asr.221",
+"speaker": "D",
+"start": 919.57,
+"end": 925.5,
+"text": "no",
+"own_db": 55.12,
+"best_other_db": 53.52
+},
+{
+"id": "TS3007c.A.asr.141",
+"speaker": "A",
+"start": 920.68,
+"end": 922.68,
+"text": "...which you'll build a remote control of.",
+"own_db": 55.69,
+"best_other_db": 34.27
+},
+{
+"id": "TS3007c.C.asr.123",
+"speaker": "C",
+"start": 923.16,
+"end": 925.16,
+"text": "You could",
+"own_db": 57.08,
+"best_other_db": 59.52
+},
+{
+"id": "TS3007c.A.asr.143",
+"speaker": "A",
+"start": 925.29,
+"end": 926.29,
+"text": "Yeah, but...",
+"own_db": 62.68,
+"best_other_db": 58.15
+},
+{
+"id": "TS3007c.A.asr.144",
+"speaker": "A",
+"start": 926.29,
+"end": 928.29,
+"text": "...I've never seen one.",
+"own_db": 69.33,
+"best_other_db": 65.04
+},
+{
+"id": "TS3007c.D.asr.223",
+"speaker": "D",
+"start": 928.21,
+"end": 930.21,
+"text": "no okay but just a wooden",
+"own_db": 64.94,
+"best_other_db": 45.87
+},
+{
+"id": "TS3007c.D.asr.224",
+"speaker": "D",
+"start": 930.21,
+"end": 932.88,
+"text": "look",
+"own_db": 55.81,
+"best_other_db": 53.83
+},
+{
+"id": "TS3007c.D.asr.225",
+"speaker": "D",
+"start": 932.88,
+"end": 934.88,
+"text": "like you have those",
+"own_db": 56.42,
+"best_other_db": 30.63
+},
+{
+"id": "TS3007c.D.asr.226",
+"speaker": "D",
+"start": 934.88,
+"end": 936.88,
+"text": "fake panels on the floor",
+"own_db": 55.51,
+"best_other_db": 46.47
+},
+{
+"id": "TS3007c.D.asr.227",
+"speaker": "D",
+"start": 936.88,
+"end": 938.88,
+"text": "that isn't wood anyway",
+"own_db": 56.7,
+"best_other_db": 44.88
+},
+{
+"id": "TS3007c.D.asr.228",
+"speaker": "D",
+"start": 938.88,
+"end": 941.68,
+"text": "but",
+"own_db": 54.41,
+"best_other_db": 33.37
+},
+{
+"id": "TS3007c.D.asr.229",
+"speaker": "D",
+"start": 941.68,
+"end": 943.94,
+"text": "that's our secondary audience",
+"own_db": 53.47,
+"best_other_db": 41.58
+},
+{
+"id": "TS3007c.D.asr.230",
+"speaker": "D",
+"start": 943.94,
+"end": 945.94,
+"text": "we decided to take",
+"own_db": 54.73,
+"best_other_db": 27.14
+},
+{
+"id": "TS3007c.D.asr.231",
+"speaker": "D",
+"start": 945.94,
+"end": 948.54,
+"text": "the people below 40",
+"own_db": 50.59,
+"best_other_db": 23.43
+},
+{
+"id": "TS3007c.D.asr.232",
+"speaker": "D",
+"start": 948.54,
+"end": 950.54,
+"text": "so this doesn't apply",
+"own_db": 49.55,
+"best_other_db": 44.66
+},
+{
+"id": "TS3007c.D.asr.233",
+"speaker": "D",
+"start": 952.96,
+"end": 954.96,
+"text": "the third",
+"own_db": 59.59,
+"best_other_db": 32.67
+},
+{
+"id": "TS3007c.D.asr.234",
+"speaker": "D",
+"start": 954.96,
+"end": 956.96,
+"text": "overall thoughts about new remote controls",
+"own_db": 57.57,
+"best_other_db": 30.5
+},
+{
+"id": "TS3007c.D.asr.235",
+"speaker": "D",
+"start": 956.96,
+"end": 958.96,
+"text": "they have to look fancy",
+"own_db": 55.41,
+"best_other_db": 32.04
+},
+{
+"id": "TS3007c.D.asr.236",
+"speaker": "D",
+"start": 961.7,
+"end": 963.7,
+"text": "they should be technological",
+"own_db": 53.79,
+"best_other_db": 26.35
+},
+{
+"id": "TS3007c.D.asr.237",
+"speaker": "D",
+"start": 963.7,
+"end": 965.82,
+"text": "innovative",
+"own_db": 52.21,
+"best_other_db": 30.01
+},
+{
+"id": "TS3007c.D.asr.238",
+"speaker": "D",
+"start": 965.82,
+"end": 967.82,
+"text": "that means",
+"own_db": 49.87,
+"best_other_db": 25.03
+},
+{
+"id": "TS3007c.D.asr.239",
+"speaker": "D",
+"start": 967.82,
+"end": 969.82,
+"text": "fancy things in",
+"own_db": 52.05,
+"best_other_db": 24.36
+},
+{
+"id": "TS3007c.D.asr.240",
+"speaker": "D",
+"start": 969.82,
+"end": 971.82,
+"text": "and easy to use",
+"own_db": 50.45,
+"best_other_db": 23.75
+},
+{
+"id": "TS3007c.D.asr.241",
+"speaker": "D",
+"start": 971.82,
+"end": 974.98,
+"text": "but that's common",
+"own_db": 46.61,
+"best_other_db": 20.83
+},
+{
+"id": "TS3007c.D.asr.242",
+"speaker": "D",
+"start": 974.98,
+"end": 977.2,
+"text": "my personal preferences",
+"own_db": 50.16,
+"best_other_db": 25.69
+},
+{
+"id": "TS3007c.D.asr.243",
+"speaker": "D",
+"start": 977.2,
+"end": 979.2,
+"text": "we have to aim at",
+"own_db": 55.77,
+"best_other_db": 28.48
+},
+{
+"id": "TS3007c.D.asr.244",
+"speaker": "D",
+"start": 979.2,
+"end": 981.2,
+"text": "our main audience",
+"own_db": 52.35,
+"best_other_db": 27.33
+},
+{
+"id": "TS3007c.D.asr.245",
+"speaker": "D",
+"start": 981.2,
+"end": 983.2,
+"text": "and therefore use fresh colors",
+"own_db": 53.09,
+"best_other_db": 28.49
+},
+{
+"id": "TS3007c.A.asr.150",
+"speaker": "A",
+"start": 983.09,
+"end": 985.09,
+"text": "Would you prefer...",
+"own_db": 57.17,
+"best_other_db": 33.86
+},
+{
+"id": "TS3007c.A.asr.151",
+"speaker": "A",
+"start": 985.09,
+"end": 987.09,
+"text": "...did you can choose the color...",
+"own_db": 52.87,
+"best_other_db": 41.97
+},
+{
+"id": "TS3007c.A.asr.152",
+"speaker": "A",
+"start": 987.09,
+"end": 989.09,
+"text": "...of your remote control or...",
+"own_db": 55.24,
+"best_other_db": 47.86
+},
+{
+"id": "TS3007c.D.asr.247",
+"speaker": "D",
+"start": 990.1,
+"end": 992.1,
+"text": "in the second point",
+"own_db": 52.45,
+"best_other_db": 44.75
+},
+{
+"id": "TS3007c.D.asr.248",
+"speaker": "D",
+"start": 992.1,
+"end": 994.1,
+"text": "think about removable covers",
+"own_db": 58.78,
+"best_other_db": 48.05
+},
+{
+"id": "TS3007c.D.asr.249",
+"speaker": "D",
+"start": 994.1,
+"end": 996.1,
+"text": "as seen in the mobile telephone market",
+"own_db": 55.88,
+"best_other_db": 37.18
+},
+{
+"id": "TS3007c.D.asr.250",
+"speaker": "D",
+"start": 996.1,
+"end": 998.1,
+"text": "to customize your own remote control",
+"own_db": 52.37,
+"best_other_db": 49.66
+},
+{
+"id": "TS3007c.D.asr.251",
+"speaker": "D",
+"start": 998.1,
+"end": 1000.1,
+"text": "like the Nokia",
+"own_db": 57.17,
+"best_other_db": 47.54
+},
+{
+"id": "TS3007c.D.asr.252",
+"speaker": "D",
+"start": 1000.1,
+"end": 1002.1,
+"text": "the removable covers",
+"own_db": 52.47,
+"best_other_db": 43.2
+},
+{
+"id": "TS3007c.D.asr.253",
+"speaker": "D",
+"start": 1002.1,
+"end": 1004.1,
+"text": "just put a red on it",
+"own_db": 52.49,
+"best_other_db": 40.95
+},
+{
+"id": "TS3007c.D.asr.254",
+"speaker": "D",
+"start": 1004.1,
+"end": 1006.1,
+"text": "and go to a shop and buy a green one",
+"own_db": 53.27,
+"best_other_db": 27.52
+},
+{
+"id": "TS3007c.D.asr.255",
+"speaker": "D",
+"start": 1006.1,
+"end": 1008.1,
+"text": "as third, material being used",
+"own_db": 57.35,
+"best_other_db": 31.0
+},
+{
+"id": "TS3007c.D.asr.256",
+"speaker": "D",
+"start": 1008.1,
+"end": 1010.1,
+"text": "could well be stuff like rubber",
+"own_db": 56.63,
+"best_other_db": 30.73
+},
+{
+"id": "TS3007c.D.asr.257",
+"speaker": "D",
+"start": 1012.51,
+"end": 1014.51,
+"text": "two advantages",
+"own_db": 52.74,
+"best_other_db": 35.49
+},
+{
+"id": "TS3007c.D.asr.258",
+"speaker": "D",
+"start": 1014.51,
+"end": 1016.51,
+"text": "it fits within the current market trends",
+"own_db": 52.2,
+"best_other_db": 27.72
+},
+{
+"id": "TS3007c.D.asr.259",
+"speaker": "D",
+"start": 1016.51,
+"end": 1018.51,
+"text": "and",
+"own_db": 52.08,
+"best_other_db": 26.93
+},
+{
+"id": "TS3007c.D.asr.260",
+"speaker": "D",
+"start": 1018.51,
+"end": 1020.51,
+"text": "it adds safety to your remote",
+"own_db": 52.32,
+"best_other_db": 29.64
+},
+{
+"id": "TS3007c.D.asr.261",
+"speaker": "D",
+"start": 1020.51,
+"end": 1022.67,
+"text": "when you drop it",
+"own_db": 48.29,
+"best_other_db": 25.28
+},
+{
+"id": "TS3007c.D.asr.262",
+"speaker": "D",
+"start": 1022.67,
+"end": 1025.12,
+"text": "to come back to your question",
+"own_db": 49.72,
+"best_other_db": 25.36
+},
+{
+"id": "TS3007c.D.asr.263",
+"speaker": "D",
+"start": 1025.12,
+"end": 1027.12,
+"text": "I think",
+"own_db": 50.61,
+"best_other_db": 30.36
+},
+{
+"id": "TS3007c.D.asr.264",
+"speaker": "D",
+"start": 1027.12,
+"end": 1029.12,
+"text": "and the people in Milan and Paris",
+"own_db": 53.38,
+"best_other_db": 27.82
+},
+{
+"id": "TS3007c.D.asr.265",
+"speaker": "D",
+"start": 1029.12,
+"end": 1031.12,
+"text": "also think that",
+"own_db": 53.39,
+"best_other_db": 30.02
+},
+{
+"id": "TS3007c.D.asr.266",
+"speaker": "D",
+"start": 1031.12,
+"end": 1033.12,
+"text": "the rubber should be pretty hard",
+"own_db": 50.23,
+"best_other_db": 24.01
+},
+{
+"id": "TS3007c.D.asr.267",
+"speaker": "D",
+"start": 1033.12,
+"end": 1035.73,
+"text": "like",
+"own_db": 48.29,
+"best_other_db": 24.59
+},
+{
+"id": "TS3007c.D.asr.268",
+"speaker": "D",
+"start": 1035.73,
+"end": 1038.72,
+"text": "seen on regular mobile phones",
+"own_db": 48.1,
+"best_other_db": 21.87
+},
+{
+"id": "TS3007c.D.asr.269",
+"speaker": "D",
+"start": 1038.72,
+"end": 1040.72,
+"text": "actually they have a lot in common",
+"own_db": 51.14,
+"best_other_db": 24.46
+},
+{
+"id": "TS3007c.C.asr.126",
+"speaker": "C",
+"start": 1041.58,
+"end": 1044.86,
+"text": "Well, I actually saw a phone that could use as a remote so",
+"own_db": 59.21,
+"best_other_db": 34.23
+},
+{
+"id": "TS3007c.C.asr.127",
+"speaker": "C",
+"start": 1047.98,
+"end": 1050.22,
+"text": "Hey, that may be a next step",
+"own_db": 63.09,
+"best_other_db": 55.98
+},
+{
+"id": "TS3007c.D.asr.272",
+"speaker": "D",
+"start": 1051.28,
+"end": 1053.28,
+"text": "exactly",
+"own_db": 57.07,
+"best_other_db": 45.5
+},
+{
+"id": "TS3007c.D.asr.273",
+"speaker": "D",
+"start": 1053.28,
+"end": 1055.28,
+"text": "my second sheet of personal preferences",
+"own_db": 55.89,
+"best_other_db": 34.12
+},
+{
+"id": "TS3007c.D.asr.274",
+"speaker": "D",
+"start": 1055.28,
+"end": 1057.31,
+"text": "we have to",
+"own_db": 54.93,
+"best_other_db": 27.41
+},
+{
+"id": "TS3007c.D.asr.275",
+"speaker": "D",
+"start": 1057.31,
+"end": 1059.31,
+"text": "reconsider the speech function",
+"own_db": 53.97,
+"best_other_db": 34.96
+},
+{
+"id": "TS3007c.D.asr.276",
+"speaker": "D",
+"start": 1059.31,
+"end": 1061.31,
+"text": "recognition",
+"own_db": 55.91,
+"best_other_db": 29.42
+},
+{
+"id": "TS3007c.D.asr.277",
+"speaker": "D",
+"start": 1061.31,
+"end": 1063.31,
+"text": "it's very",
+"own_db": 55.07,
+"best_other_db": 28.89
+},
+{
+"id": "TS3007c.A.asr.159",
+"speaker": "A",
+"start": 1063.05,
+"end": 1066.52,
+"text": "So that you say...",
+"own_db": 53.36,
+"best_other_db": 47.24
+},
+{
+"id": "TS3007c.D.asr.278",
+"speaker": "D",
+"start": 1063.31,
+"end": 1065.34,
+"text": "innovative",
+"own_db": 49.53,
+"best_other_db": 49.95
+},
+{
+"id": "TS3007c.D.asr.279",
+"speaker": "D",
+"start": 1065.34,
+"end": 1068.62,
+"text": "yeah like something",
+"own_db": 52.48,
+"best_other_db": 53.32
+},
+{
+"id": "TS3007c.D.asr.280",
+"speaker": "D",
+"start": 1068.62,
+"end": 1070.62,
+"text": "you can see that the market",
+"own_db": 55.24,
+"best_other_db": 41.36
+},
+{
+"id": "TS3007c.D.asr.281",
+"speaker": "D",
+"start": 1070.62,
+"end": 1072.62,
+"text": "is just screaming for new technologies",
+"own_db": 51.92,
+"best_other_db": 25.28
+},
+{
+"id": "TS3007c.D.asr.282",
+"speaker": "D",
+"start": 1072.62,
+"end": 1074.62,
+"text": "like",
+"own_db": 52.25,
+"best_other_db": 26.39
+},
+{
+"id": "TS3007c.D.asr.283",
+"speaker": "D",
+"start": 1074.62,
+"end": 1076.62,
+"text": "speech recognition and stuff",
+"own_db": 50.19,
+"best_other_db": 23.48
+},
+{
+"id": "TS3007c.D.asr.284",
+"speaker": "D",
+"start": 1076.62,
+"end": 1078.62,
+"text": "but we have to keep the cost",
+"own_db": 52.35,
+"best_other_db": 26.26
+},
+{
+"id": "TS3007c.D.asr.285",
+"speaker": "D",
+"start": 1078.62,
+"end": 1080.91,
+"text": "in mind",
+"own_db": 44.96,
+"best_other_db": 46.74
+},
+{
+"id": "TS3007c.D.asr.286",
+"speaker": "D",
+"start": 1080.91,
+"end": 1082.91,
+"text": "it can be",
+"own_db": 55.25,
+"best_other_db": 35.49
+},
+{
+"id": "TS3007c.D.asr.287",
+"speaker": "D",
+"start": 1082.91,
+"end": 1084.91,
+"text": "very expensive",
+"own_db": 47.76,
+"best_other_db": 22.35
+},
+{
+"id": "TS3007c.D.asr.288",
+"speaker": "D",
+"start": 1084.91,
+"end": 1086.91,
+"text": "second",
+"own_db": 56.04,
+"best_other_db": 31.87
+},
+{
+"id": "TS3007c.D.asr.289",
+"speaker": "D",
+"start": 1086.91,
+"end": 1088.91,
+"text": "building games like Snake or Tetris",
+"own_db": 57.62,
+"best_other_db": 53.02
+},
+{
+"id": "TS3007c.D.asr.290",
+"speaker": "D",
+"start": 1088.91,
+"end": 1090.91,
+"text": "to amuse the younger users",
+"own_db": 57.9,
+"best_other_db": 46.6
+},
+{
+"id": "TS3007c.D.asr.291",
+"speaker": "D",
+"start": 1090.91,
+"end": 1092.91,
+"text": "also the link with",
+"own_db": 56.08,
+"best_other_db": 41.22
+},
+{
+"id": "TS3007c.A.asr.162",
+"speaker": "A",
+"start": 1091.74,
+"end": 1095.94,
+"text": "Yeah, but you don't use the...",
+"own_db": 52.11,
+"best_other_db": 54.01
+},
+{
+"id": "TS3007c.D.asr.292",
+"speaker": "D",
+"start": 1092.91,
+"end": 1094.91,
+"text": "mobile phones",
+"own_db": 54.93,
+"best_other_db": 52.42
+},
+{
+"id": "TS3007c.A.asr.163",
+"speaker": "A",
+"start": 1095.94,
+"end": 1099.17,
+"text": "...games when you're watching television, I think.",
+"own_db": 53.58,
+"best_other_db": 51.69
+},
+{
+"id": "TS3007c.D.asr.293",
+"speaker": "D",
+"start": 1099.41,
+"end": 1101.41,
+"text": "but you don't use games",
+"own_db": 58.45,
+"best_other_db": 33.27
+},
+{
+"id": "TS3007c.D.asr.294",
+"speaker": "D",
+"start": 1101.41,
+"end": 1103.41,
+"text": "when you're making a telephone call",
+"own_db": 50.51,
+"best_other_db": 25.78
+},
+{
+"id": "TS3007c.B.asr.345",
+"speaker": "B",
+"start": 1104.17,
+"end": 1106.17,
+"text": "When your parents are watching some boring program",
+"own_db": 53.22,
+"best_other_db": 37.1
+},
+{
+"id": "TS3007c.B.asr.346",
+"speaker": "B",
+"start": 1106.17,
+"end": 1108.17,
+"text": "you can take the remote and do something else.",
+"own_db": 50.64,
+"best_other_db": 48.02
+},
+{
+"id": "TS3007c.D.asr.296",
+"speaker": "D",
+"start": 1109.41,
+"end": 1112.11,
+"text": "when you're at college",
+"own_db": 51.59,
+"best_other_db": 46.05
+},
+{
+"id": "TS3007c.A.asr.165",
+"speaker": "A",
+"start": 1110.98,
+"end": 1115.49,
+"text": "You take your remote control with you.",
+"own_db": 65.48,
+"best_other_db": 65.44
+},
+{
+"id": "TS3007c.C.asr.130",
+"speaker": "C",
+"start": 1112.15,
+"end": 1114.68,
+"text": "You take care of the mode with you to school",
+"own_db": 67.54,
+"best_other_db": 67.92
+},
+{
+"id": "TS3007c.D.asr.297",
+"speaker": "D",
+"start": 1114.5,
+"end": 1116.5,
+"text": "you also take",
+"own_db": 59.12,
+"best_other_db": 60.4
+},
+{
+"id": "TS3007c.D.asr.299",
+"speaker": "D",
+"start": 1118.5,
+"end": 1120.5,
+"text": "ipad and go play games",
+"own_db": 63.05,
+"best_other_db": 55.44
+},
+{
+"id": "TS3007c.D.asr.301",
+"speaker": "D",
+"start": 1122.59,
+"end": 1124.59,
+"text": "well I do that",
+"own_db": 58.67,
+"best_other_db": 57.13
+},
+{
+"id": "TS3007c.D.asr.302",
+"speaker": "D",
+"start": 1124.59,
+"end": 1126.75,
+"text": "and",
+"own_db": 56.42,
+"best_other_db": 34.54
+},
+{
+"id": "TS3007c.D.asr.303",
+"speaker": "D",
+"start": 1126.75,
+"end": 1129.01,
+"text": "at third I stick with it",
+"own_db": 59.98,
+"best_other_db": 48.25
+},
+{
+"id": "TS3007c.D.asr.304",
+"speaker": "D",
+"start": 1129.01,
+"end": 1131.01,
+"text": "the login functionality",
+"own_db": 60.24,
+"best_other_db": 53.66
+},
+{
+"id": "TS3007c.D.asr.305",
+"speaker": "D",
+"start": 1131.01,
+"end": 1133.01,
+"text": "with the slogan",
+"own_db": 59.31,
+"best_other_db": 41.87
+},
+{
+"id": "TS3007c.C.asr.131",
+"speaker": "C",
+"start": 1136.13,
+"end": 1180.02,
+"text": "Very nice",
+"own_db": 52.36,
+"best_other_db": 45.61
+},
+{
+"id": "TS3007c.B.asr.351",
+"speaker": "B",
+"start": 1175.22,
+"end": 1177.22,
+"text": "Interface content.",
+"own_db": 47.27,
+"best_other_db": 27.31
+},
+{
+"id": "TS3007c.B.asr.352",
+"speaker": "B",
+"start": 1177.22,
+"end": 1179.74,
+"text": "Well, that's just a simple",
+"own_db": 46.18,
+"best_other_db": 27.12
+},
+{
+"id": "TS3007c.B.asr.353",
+"speaker": "B",
+"start": 1179.74,
+"end": 1181.74,
+"text": "PowerPoint mockup.",
+"own_db": 53.6,
+"best_other_db": 34.21
+},
+{
+"id": "TS3007c.B.asr.354",
+"speaker": "B",
+"start": 1181.74,
+"end": 1183.74,
+"text": "I want to make it more dynamic for you.",
+"own_db": 50.73,
+"best_other_db": 31.04
+},
+{
+"id": "TS3007c.B.asr.355",
+"speaker": "B",
+"start": 1183.74,
+"end": 1185.74,
+"text": "So I'll draw there.",
+"own_db": 51.49,
+"best_other_db": 33.18
+},
+{
+"id": "TS3007c.B.asr.356",
+"speaker": "B",
+"start": 1185.74,
+"end": 1187.74,
+"text": "But the main concept is",
+"own_db": 47.73,
+"best_other_db": 30.17
+},
+{
+"id": "TS3007c.B.asr.357",
+"speaker": "B",
+"start": 1187.74,
+"end": 1189.74,
+"text": "take one big touch screen.",
+"own_db": 50.65,
+"best_other_db": 31.29
+},
+{
+"id": "TS3007c.B.asr.358",
+"speaker": "B",
+"start": 1192.28,
+"end": 1194.28,
+"text": "Always display",
+"own_db": 52.73,
+"best_other_db": 33.31
+},
+{
+"id": "TS3007c.B.asr.359",
+"speaker": "B",
+"start": 1194.28,
+"end": 1196.6,
+"text": "the primary buttons, clear and visible.",
+"own_db": 49.06,
+"best_other_db": 30.41
+},
+{
+"id": "TS3007c.B.asr.360",
+"speaker": "B",
+"start": 1196.6,
+"end": 1198.6,
+"text": "Maybe even like this",
+"own_db": 49.7,
+"best_other_db": 29.05
+},
+{
+"id": "TS3007c.B.asr.361",
+"speaker": "B",
+"start": 1198.6,
+"end": 1200.6,
+"text": "with the usage of a lot of",
+"own_db": 49.19,
+"best_other_db": 29.46
+},
+{
+"id": "TS3007c.B.asr.362",
+"speaker": "B",
+"start": 1200.6,
+"end": 1202.6,
+"text": "space.",
+"own_db": 50.03,
+"best_other_db": 29.21
+},
+{
+"id": "TS3007c.B.asr.363",
+"speaker": "B",
+"start": 1202.6,
+"end": 1204.6,
+"text": "And make the menu structure changeable.",
+"own_db": 51.8,
+"best_other_db": 32.03
+},
+{
+"id": "TS3007c.B.asr.365",
+"speaker": "B",
+"start": 1206.6,
+"end": 1208.6,
+"text": "you can see",
+"own_db": 52.75,
+"best_other_db": 55.71
+},
+{
+"id": "TS3007c.B.asr.366",
+"speaker": "B",
+"start": 1208.6,
+"end": 1210.6,
+"text": "multiple system options.",
+"own_db": 49.17,
+"best_other_db": 29.2
+},
+{
+"id": "TS3007c.B.asr.367",
+"speaker": "B",
+"start": 1210.6,
+"end": 1212.6,
+"text": "Maybe five or ten or one",
+"own_db": 51.78,
+"best_other_db": 31.89
+},
+{
+"id": "TS3007c.B.asr.368",
+"speaker": "B",
+"start": 1212.6,
+"end": 1214.6,
+"text": "can fit in.",
+"own_db": 52.84,
+"best_other_db": 32.33
+},
+{
+"id": "TS3007c.B.asr.369",
+"speaker": "B",
+"start": 1214.6,
+"end": 1216.6,
+"text": "Or maybe even a step further when you want to",
+"own_db": 52.52,
+"best_other_db": 34.73
+},
+{
+"id": "TS3007c.B.asr.370",
+"speaker": "B",
+"start": 1216.6,
+"end": 1219.82,
+"text": "have some other",
+"own_db": 48.37,
+"best_other_db": 29.35
+},
+{
+"id": "TS3007c.B.asr.371",
+"speaker": "B",
+"start": 1219.82,
+"end": 1221.85,
+"text": "options that are not",
+"own_db": 49.83,
+"best_other_db": 33.01
+},
+{
+"id": "TS3007c.B.asr.372",
+"speaker": "B",
+"start": 1221.85,
+"end": 1223.85,
+"text": "programmable with one horizontal",
+"own_db": 52.89,
+"best_other_db": 31.25
+},
+{
+"id": "TS3007c.B.asr.373",
+"speaker": "B",
+"start": 1223.85,
+"end": 1225.85,
+"text": "button.",
+"own_db": 49.27,
+"best_other_db": 29.04
+},
+{
+"id": "TS3007c.B.asr.374",
+"speaker": "B",
+"start": 1225.85,
+"end": 1227.85,
+"text": "Other buttons can maybe be displayed here",
+"own_db": 51.57,
+"best_other_db": 29.9
+},
+{
+"id": "TS3007c.B.asr.375",
+"speaker": "B",
+"start": 1227.85,
+"end": 1230.07,
+"text": "if that's necessary.",
+"own_db": 47.92,
+"best_other_db": 27.05
+},
+{
+"id": "TS3007c.B.asr.376",
+"speaker": "B",
+"start": 1230.07,
+"end": 1232.07,
+"text": "Well, how do we want to look",
+"own_db": 54.95,
+"best_other_db": 31.78
+},
+{
+"id": "TS3007c.B.asr.377",
+"speaker": "B",
+"start": 1232.07,
+"end": 1234.07,
+"text": "of...",
+"own_db": 48.34,
+"best_other_db": 26.89
+},
+{
+"id": "TS3007c.B.asr.378",
+"speaker": "B",
+"start": 1234.07,
+"end": 1236.07,
+"text": "That's a remote look.",
+"own_db": 52.51,
+"best_other_db": 30.51
+},
+{
+"id": "TS3007c.B.asr.379",
+"speaker": "B",
+"start": 1236.07,
+"end": 1238.07,
+"text": "You've got to hold it in one hand.",
+"own_db": 55.22,
+"best_other_db": 32.84
+},
+{
+"id": "TS3007c.B.asr.380",
+"speaker": "B",
+"start": 1238.07,
+"end": 1240.07,
+"text": "So",
+"own_db": 51.71,
+"best_other_db": 30.55
+},
+{
+"id": "TS3007c.B.asr.381",
+"speaker": "B",
+"start": 1240.07,
+"end": 1242.07,
+"text": "the middle like all remotes",
+"own_db": 51.13,
+"best_other_db": 30.3
+},
+{
+"id": "TS3007c.B.asr.382",
+"speaker": "B",
+"start": 1242.07,
+"end": 1244.07,
+"text": "have to be a little bit small.",
+"own_db": 50.8,
+"best_other_db": 29.9
+},
+{
+"id": "TS3007c.B.asr.383",
+"speaker": "B",
+"start": 1244.07,
+"end": 1248.82,
+"text": "So you can put it inside",
+"own_db": 42.2,
+"best_other_db": 23.0
+},
+{
+"id": "TS3007c.B.asr.384",
+"speaker": "B",
+"start": 1248.82,
+"end": 1250.82,
+"text": "your hands.",
+"own_db": 50.02,
+"best_other_db": 29.1
+},
+{
+"id": "TS3007c.B.asr.385",
+"speaker": "B",
+"start": 1250.82,
+"end": 1252.82,
+"text": "And some remotes you can use with your thumb.",
+"own_db": 51.3,
+"best_other_db": 28.2
+},
+{
+"id": "TS3007c.B.asr.386",
+"speaker": "B",
+"start": 1252.82,
+"end": 1254.82,
+"text": "But I think that's too difficult for this one.",
+"own_db": 48.02,
+"best_other_db": 27.7
+},
+{
+"id": "TS3007c.B.asr.387",
+"speaker": "B",
+"start": 1254.82,
+"end": 1256.82,
+"text": "So you can make it a little broader",
+"own_db": 48.43,
+"best_other_db": 26.84
+},
+{
+"id": "TS3007c.B.asr.388",
+"speaker": "B",
+"start": 1256.82,
+"end": 1259.18,
+"text": "here and here.",
+"own_db": 47.93,
+"best_other_db": 26.45
+},
+{
+"id": "TS3007c.B.asr.389",
+"speaker": "B",
+"start": 1259.18,
+"end": 1261.18,
+"text": "And maybe use your thumb",
+"own_db": 50.09,
+"best_other_db": 29.81
+},
+{
+"id": "TS3007c.B.asr.390",
+"speaker": "B",
+"start": 1261.18,
+"end": 1264.07,
+"text": "on the main buttons.",
+"own_db": 51.63,
+"best_other_db": 31.58
+},
+{
+"id": "TS3007c.B.asr.391",
+"speaker": "B",
+"start": 1264.07,
+"end": 1266.55,
+"text": "And use your other hand",
+"own_db": 50.01,
+"best_other_db": 28.21
+},
+{
+"id": "TS3007c.B.asr.392",
+"speaker": "B",
+"start": 1266.55,
+"end": 1268.58,
+"text": "on the menu structure.",
+"own_db": 47.03,
+"best_other_db": 29.33
+},
+{
+"id": "TS3007c.B.asr.393",
+"speaker": "B",
+"start": 1268.58,
+"end": 1270.58,
+"text": "So here are going to be the",
+"own_db": 48.39,
+"best_other_db": 30.77
+},
+{
+"id": "TS3007c.B.asr.394",
+"speaker": "B",
+"start": 1270.58,
+"end": 1272.58,
+"text": "gram buttons one, two, three, four, etc.",
+"own_db": 50.04,
+"best_other_db": 29.16
+},
+{
+"id": "TS3007c.B.asr.395",
+"speaker": "B",
+"start": 1272.58,
+"end": 1275.32,
+"text": "And the volume",
+"own_db": 47.96,
+"best_other_db": 29.2
+},
+{
+"id": "TS3007c.B.asr.396",
+"speaker": "B",
+"start": 1275.32,
+"end": 1277.32,
+"text": "control and program control maybe.",
+"own_db": 51.4,
+"best_other_db": 32.39
+},
+{
+"id": "TS3007c.B.asr.397",
+"speaker": "B",
+"start": 1277.32,
+"end": 1280.02,
+"text": "And",
+"own_db": 45.54,
+"best_other_db": 25.08
+},
+{
+"id": "TS3007c.B.asr.398",
+"speaker": "B",
+"start": 1280.02,
+"end": 1282.34,
+"text": "down here",
+"own_db": 49.91,
+"best_other_db": 29.38
+},
+{
+"id": "TS3007c.B.asr.399",
+"speaker": "B",
+"start": 1282.34,
+"end": 1284.34,
+"text": "this could be one",
+"own_db": 48.21,
+"best_other_db": 28.05
+},
+{
+"id": "TS3007c.B.asr.400",
+"speaker": "B",
+"start": 1284.34,
+"end": 1286.34,
+"text": "big LCD",
+"own_db": 45.76,
+"best_other_db": 26.98
+},
+{
+"id": "TS3007c.B.asr.401",
+"speaker": "B",
+"start": 1286.34,
+"end": 1289.59,
+"text": "menu structure.",
+"own_db": 46.8,
+"best_other_db": 27.45
+},
+{
+"id": "TS3007c.B.asr.402",
+"speaker": "B",
+"start": 1289.59,
+"end": 1291.59,
+"text": "So you can use it in this way.",
+"own_db": 50.61,
+"best_other_db": 29.59
+},
+{
+"id": "TS3007c.B.asr.403",
+"speaker": "B",
+"start": 1291.59,
+"end": 1299.61,
+"text": "One thing you've got to keep in mind",
+"own_db": 49.14,
+"best_other_db": 29.72
+},
+{
+"id": "TS3007c.B.asr.404",
+"speaker": "B",
+"start": 1299.61,
+"end": 1301.61,
+"text": "keep the remote clear",
+"own_db": 54.21,
+"best_other_db": 40.6
+},
+{
+"id": "TS3007c.B.asr.405",
+"speaker": "B",
+"start": 1301.61,
+"end": 1303.61,
+"text": "of too much functions at the same time.",
+"own_db": 51.55,
+"best_other_db": 32.18
+},
+{
+"id": "TS3007c.B.asr.406",
+"speaker": "B",
+"start": 1303.61,
+"end": 1305.86,
+"text": "Note that",
+"own_db": 53.2,
+"best_other_db": 33.13
+},
+{
+"id": "TS3007c.B.asr.407",
+"speaker": "B",
+"start": 1305.86,
+"end": 1307.86,
+"text": "if you are changing the menu structure here",
+"own_db": 54.99,
+"best_other_db": 34.75
+},
+{
+"id": "TS3007c.B.asr.408",
+"speaker": "B",
+"start": 1307.86,
+"end": 1310.63,
+"text": "and",
+"own_db": 47.84,
+"best_other_db": 27.03
+},
+{
+"id": "TS3007c.B.asr.409",
+"speaker": "B",
+"start": 1310.63,
+"end": 1312.63,
+"text": "well I still believe you should",
+"own_db": 51.62,
+"best_other_db": 31.07
+},
+{
+"id": "TS3007c.B.asr.410",
+"speaker": "B",
+"start": 1312.63,
+"end": 1314.63,
+"text": "keep displaying the buttons.",
+"own_db": 53.99,
+"best_other_db": 34.26
+},
+{
+"id": "TS3007c.B.asr.411",
+"speaker": "B",
+"start": 1314.63,
+"end": 1316.63,
+"text": "But if you are programming the color of the TV",
+"own_db": 52.86,
+"best_other_db": 32.08
+},
+{
+"id": "TS3007c.B.asr.412",
+"speaker": "B",
+"start": 1316.63,
+"end": 1318.63,
+"text": "do not display 20 other",
+"own_db": 53.29,
+"best_other_db": 32.88
+},
+{
+"id": "TS3007c.B.asr.413",
+"speaker": "B",
+"start": 1318.63,
+"end": 1320.63,
+"text": "options that are possible.",
+"own_db": 47.1,
+"best_other_db": 27.9
+},
+{
+"id": "TS3007c.B.asr.414",
+"speaker": "B",
+"start": 1320.63,
+"end": 1322.63,
+"text": "Just keep it as simple as possible.",
+"own_db": 49.97,
+"best_other_db": 28.49
+},
+{
+"id": "TS3007c.B.asr.415",
+"speaker": "B",
+"start": 1322.63,
+"end": 1324.63,
+"text": "And do not use too many levels.",
+"own_db": 51.68,
+"best_other_db": 31.73
+},
+{
+"id": "TS3007c.B.asr.416",
+"speaker": "B",
+"start": 1324.63,
+"end": 1326.63,
+"text": "Do not have to select a screen",
+"own_db": 51.25,
+"best_other_db": 33.48
+},
+{
+"id": "TS3007c.B.asr.417",
+"speaker": "B",
+"start": 1326.63,
+"end": 1328.63,
+"text": "first and then brightness and then color",
+"own_db": 53.13,
+"best_other_db": 33.76
+},
+{
+"id": "TS3007c.B.asr.418",
+"speaker": "B",
+"start": 1328.63,
+"end": 1330.63,
+"text": "and then plus and then push",
+"own_db": 54.18,
+"best_other_db": 33.82
+},
+{
+"id": "TS3007c.B.asr.419",
+"speaker": "B",
+"start": 1330.63,
+"end": 1332.63,
+"text": "plus 20 times.",
+"own_db": 49.21,
+"best_other_db": 37.52
+},
+{
+"id": "TS3007c.B.asr.420",
+"speaker": "B",
+"start": 1332.63,
+"end": 1334.63,
+"text": "But just in one",
+"own_db": 49.79,
+"best_other_db": 28.02
+},
+{
+"id": "TS3007c.B.asr.421",
+"speaker": "B",
+"start": 1334.63,
+"end": 1337.34,
+"text": "button if possible.",
+"own_db": 45.28,
+"best_other_db": 25.86
+},
+{
+"id": "TS3007c.B.asr.422",
+"speaker": "B",
+"start": 1337.34,
+"end": 1339.34,
+"text": "And well",
+"own_db": 54.85,
+"best_other_db": 33.94
+},
+{
+"id": "TS3007c.B.asr.423",
+"speaker": "B",
+"start": 1339.34,
+"end": 1341.34,
+"text": "in all noted TV levels",
+"own_db": 50.7,
+"best_other_db": 31.46
+},
+{
+"id": "TS3007c.B.asr.424",
+"speaker": "B",
+"start": 1341.34,
+"end": 1343.34,
+"text": "channel 1, 2 and when you get to",
+"own_db": 51.87,
+"best_other_db": 31.84
+},
+{
+"id": "TS3007c.B.asr.425",
+"speaker": "B",
+"start": 1343.34,
+"end": 1345.34,
+"text": "10 and want to go back",
+"own_db": 51.86,
+"best_other_db": 31.92
+},
+{
+"id": "TS3007c.B.asr.426",
+"speaker": "B",
+"start": 1345.34,
+"end": 1347.34,
+"text": "well you have a problem.",
+"own_db": 52.45,
+"best_other_db": 33.75
+},
+{
+"id": "TS3007c.B.asr.427",
+"speaker": "B",
+"start": 1347.34,
+"end": 1349.34,
+"text": "Just most modern TV",
+"own_db": 48.39,
+"best_other_db": 28.54
+},
+{
+"id": "TS3007c.B.asr.428",
+"speaker": "B",
+"start": 1349.34,
+"end": 1351.34,
+"text": "you press 1, 0 and it goes",
+"own_db": 51.18,
+"best_other_db": 31.67
+},
+{
+"id": "TS3007c.B.asr.429",
+"speaker": "B",
+"start": 1351.34,
+"end": 1353.34,
+"text": "to 10 and not to 1",
+"own_db": 46.97,
+"best_other_db": 27.42
+},
+{
+"id": "TS3007c.B.asr.430",
+"speaker": "B",
+"start": 1353.34,
+"end": 1355.34,
+"text": "and 0 after that.",
+"own_db": 45.43,
+"best_other_db": 25.79
+},
+{
+"id": "TS3007c.B.asr.431",
+"speaker": "B",
+"start": 1355.34,
+"end": 1357.34,
+"text": "So it's a button less.",
+"own_db": 48.88,
+"best_other_db": 28.98
+},
+{
+"id": "TS3007c.B.asr.432",
+"speaker": "B",
+"start": 1357.34,
+"end": 1359.34,
+"text": "And things like",
+"own_db": 51.11,
+"best_other_db": 30.29
+},
+{
+"id": "TS3007c.B.asr.433",
+"speaker": "B",
+"start": 1359.34,
+"end": 1361.34,
+"text": "teletext put them in the menu.",
+"own_db": 51.96,
+"best_other_db": 31.61
+},
+{
+"id": "TS3007c.B.asr.434",
+"speaker": "B",
+"start": 1361.34,
+"end": 1363.34,
+"text": "Things like",
+"own_db": 49.67,
+"best_other_db": 28.66
+},
+{
+"id": "TS3007c.D.asr.375",
+"speaker": "D",
+"start": 1365.82,
+"end": 1367.82,
+"text": "what do you think about a back",
+"own_db": 53.72,
+"best_other_db": 30.3
+},
+{
+"id": "TS3007c.D.asr.376",
+"speaker": "D",
+"start": 1367.82,
+"end": 1369.82,
+"text": "and forth",
+"own_db": 48.33,
+"best_other_db": 25.12
+},
+{
+"id": "TS3007c.B.asr.436",
+"speaker": "B",
+"start": 1370.33,
+"end": 1372.33,
+"text": "Yeah.",
+"own_db": 62.67,
+"best_other_db": 56.23
+},
+{
+"id": "TS3007c.B.asr.437",
+"speaker": "B",
+"start": 1372.33,
+"end": 1374.55,
+"text": "I was",
+"own_db": 54.54,
+"best_other_db": 48.05
+},
+{
+"id": "TS3007c.B.asr.438",
+"speaker": "B",
+"start": 1374.55,
+"end": 1376.55,
+"text": "trying to tell that.",
+"own_db": 51.56,
+"best_other_db": 30.74
+},
+{
+"id": "TS3007c.B.asr.439",
+"speaker": "B",
+"start": 1376.55,
+"end": 1378.55,
+"text": "It's volume plus and minus.",
+"own_db": 50.23,
+"best_other_db": 28.06
+},
+{
+"id": "TS3007c.B.asr.440",
+"speaker": "B",
+"start": 1378.55,
+"end": 1380.55,
+"text": "And this is program",
+"own_db": 47.53,
+"best_other_db": 26.26
+},
+{
+"id": "TS3007c.B.asr.441",
+"speaker": "B",
+"start": 1380.55,
+"end": 1382.78,
+"text": "plus and minus.",
+"own_db": 46.78,
+"best_other_db": 25.08
+},
+{
+"id": "TS3007c.D.asr.381",
+"speaker": "D",
+"start": 1380.74,
+"end": 1383.25,
+"text": "plus and minus",
+"own_db": 52.13,
+"best_other_db": 46.4
+},
+{
+"id": "TS3007c.D.asr.382",
+"speaker": "D",
+"start": 1383.25,
+"end": 1385.25,
+"text": "that is for",
+"own_db": 54.52,
+"best_other_db": 31.18
+},
+{
+"id": "TS3007c.D.asr.383",
+"speaker": "D",
+"start": 1385.25,
+"end": 1387.25,
+"text": "going from 4 to 5",
+"own_db": 49.1,
+"best_other_db": 46.66
+},
+{
+"id": "TS3007c.D.asr.384",
+"speaker": "D",
+"start": 1387.25,
+"end": 1389.25,
+"text": "but if you go from 2",
+"own_db": 50.6,
+"best_other_db": 45.58
+},
+{
+"id": "TS3007c.B.asr.443",
+"speaker": "B",
+"start": 1387.37,
+"end": 1390.65,
+"text": "If you are watching studio sports",
+"own_db": 53.86,
+"best_other_db": 52.29
+},
+{
+"id": "TS3007c.B.asr.444",
+"speaker": "B",
+"start": 1390.65,
+"end": 1392.65,
+"text": "on 17",
+"own_db": 54.44,
+"best_other_db": 47.2
+},
+{
+"id": "TS3007c.B.asr.445",
+"speaker": "B",
+"start": 1392.65,
+"end": 1394.65,
+"text": "and your wife is watching some",
+"own_db": 56.22,
+"best_other_db": 53.63
+},
+{
+"id": "TS3007c.B.asr.446",
+"speaker": "B",
+"start": 1394.65,
+"end": 1396.65,
+"text": "soap on 2, well yes I think",
+"own_db": 57.19,
+"best_other_db": 48.16
+},
+{
+"id": "TS3007c.B.asr.447",
+"speaker": "B",
+"start": 1396.65,
+"end": 1398.65,
+"text": "that's a good idea.",
+"own_db": 55.18,
+"best_other_db": 34.43
+},
+{
+"id": "TS3007c.B.asr.448",
+"speaker": "B",
+"start": 1398.65,
+"end": 1400.65,
+"text": "But",
+"own_db": 48.66,
+"best_other_db": 29.75
+},
+{
+"id": "TS3007c.B.asr.449",
+"speaker": "B",
+"start": 1400.65,
+"end": 1402.65,
+"text": "preference would be to put it in a menu structure.",
+"own_db": 53.58,
+"best_other_db": 51.04
+},
+{
+"id": "TS3007c.B.asr.450",
+"speaker": "B",
+"start": 1402.65,
+"end": 1404.65,
+"text": "And if you are using",
+"own_db": 50.16,
+"best_other_db": 38.59
+},
+{
+"id": "TS3007c.B.asr.451",
+"speaker": "B",
+"start": 1404.65,
+"end": 1406.65,
+"text": "that button a lot of times well",
+"own_db": 52.97,
+"best_other_db": 33.12
+},
+{
+"id": "TS3007c.B.asr.452",
+"speaker": "B",
+"start": 1406.65,
+"end": 1408.65,
+"text": "of course that menu will still be displayed",
+"own_db": 50.07,
+"best_other_db": 30.26
+},
+{
+"id": "TS3007c.B.asr.453",
+"speaker": "B",
+"start": 1408.65,
+"end": 1410.65,
+"text": "on screen. You just don't have to",
+"own_db": 49.45,
+"best_other_db": 30.17
+},
+{
+"id": "TS3007c.B.asr.454",
+"speaker": "B",
+"start": 1410.65,
+"end": 1412.65,
+"text": "play games in between.",
+"own_db": 50.94,
+"best_other_db": 30.65
+},
+{
+"id": "TS3007c.B.asr.455",
+"speaker": "B",
+"start": 1412.65,
+"end": 1414.65,
+"text": "But if you are really switching between",
+"own_db": 49.52,
+"best_other_db": 29.4
+},
+{
+"id": "TS3007c.B.asr.456",
+"speaker": "B",
+"start": 1414.65,
+"end": 1416.65,
+"text": "two channels you won't have time",
+"own_db": 48.67,
+"best_other_db": 37.92
+},
+{
+"id": "TS3007c.B.asr.457",
+"speaker": "B",
+"start": 1416.65,
+"end": 1418.97,
+"text": "to use the other options.",
+"own_db": 47.92,
+"best_other_db": 37.1
+},
+{
+"id": "TS3007c.B.asr.458",
+"speaker": "B",
+"start": 1418.97,
+"end": 1420.97,
+"text": "Well",
+"own_db": 47.35,
+"best_other_db": 29.11
+},
+{
+"id": "TS3007c.B.asr.459",
+"speaker": "B",
+"start": 1420.97,
+"end": 1425.02,
+"text": "I already told that.",
+"own_db": 42.88,
+"best_other_db": 37.83
+},
+{
+"id": "TS3007c.A.asr.307",
+"speaker": "A",
+"start": 1427.6,
+"end": 1428.6,
+"text": "...okay...",
+"own_db": 43.04,
+"best_other_db": 36.76
+},
+{
+"id": "TS3007c.A.asr.308",
+"speaker": "A",
+"start": 1428.6,
+"end": 1430.37,
+"text": "...uh...",
+"own_db": 47.27,
+"best_other_db": 29.46
+},
+{
+"id": "TS3007c.A.asr.309",
+"speaker": "A",
+"start": 1430.37,
+"end": 1434.17,
+"text": "...I think we can discuss a little...",
+"own_db": 52.11,
+"best_other_db": 33.6
+},
+{
+"id": "TS3007c.A.asr.310",
+"speaker": "A",
+"start": 1434.17,
+"end": 1435.17,
+"text": "...about the three...",
+"own_db": 54.31,
+"best_other_db": 36.01
+},
+{
+"id": "TS3007c.A.asr.311",
+"speaker": "A",
+"start": 1435.17,
+"end": 1436.17,
+"text": "...uh...",
+"own_db": 52.49,
+"best_other_db": 34.87
+},
+{
+"id": "TS3007c.A.asr.312",
+"speaker": "A",
+"start": 1436.17,
+"end": 1438.17,
+"text": "...kind of revolutionary things...",
+"own_db": 52.74,
+"best_other_db": 35.51
+},
+{
+"id": "TS3007c.A.asr.313",
+"speaker": "A",
+"start": 1438.17,
+"end": 1439.17,
+"text": "...uh...",
+"own_db": 52.3,
+"best_other_db": 33.92
+},
+{
+"id": "TS3007c.A.asr.314",
+"speaker": "A",
+"start": 1439.17,
+"end": 1440.17,
+"text": "...Tim came with...",
+"own_db": 53.97,
+"best_other_db": 37.9
+},
+{
+"id": "TS3007c.A.asr.315",
+"speaker": "A",
+"start": 1440.17,
+"end": 1441.17,
+"text": "...the parental control...",
+"own_db": 58.26,
+"best_other_db": 45.61
+},
+{
+"id": "TS3007c.A.asr.316",
+"speaker": "A",
+"start": 1441.17,
+"end": 1442.17,
+"text": "...the games...",
+"own_db": 52.65,
+"best_other_db": 38.05
+},
+{
+"id": "TS3007c.A.asr.317",
+"speaker": "A",
+"start": 1442.17,
+"end": 1443.17,
+"text": "...and the voice recognition...",
+"own_db": 47.21,
+"best_other_db": 31.51
+},
+{
+"id": "TS3007c.A.asr.318",
+"speaker": "A",
+"start": 1443.17,
+"end": 1445.16,
+"text": "...uh...",
+"own_db": 42.86,
+"best_other_db": 30.14
+},
+{
+"id": "TS3007c.A.asr.319",
+"speaker": "A",
+"start": 1445.16,
+"end": 1446.16,
+"text": "...there's not...",
+"own_db": 52.72,
+"best_other_db": 38.99
+},
+{
+"id": "TS3007c.A.asr.320",
+"speaker": "A",
+"start": 1446.16,
+"end": 1447.16,
+"text": "...uh...",
+"own_db": 50.39,
+"best_other_db": 33.23
+},
+{
+"id": "TS3007c.A.asr.321",
+"speaker": "A",
+"start": 1447.16,
+"end": 1448.16,
+"text": "...too much decision on that one...",
+"own_db": 48.2,
+"best_other_db": 33.0
+},
+{
+"id": "TS3007c.A.asr.322",
+"speaker": "A",
+"start": 1448.16,
+"end": 1449.16,
+"text": "...so...",
+"own_db": 47.05,
+"best_other_db": 30.61
+},
+{
+"id": "TS3007c.A.asr.323",
+"speaker": "A",
+"start": 1449.16,
+"end": 1450.16,
+"text": "...uh...",
+"own_db": 55.87,
+"best_other_db": 36.41
+},
+{
+"id": "TS3007c.A.asr.324",
+"speaker": "A",
+"start": 1450.16,
+"end": 1451.16,
+"text": "...I think the parental control...",
+"own_db": 56.42,
+"best_other_db": 38.04
+},
+{
+"id": "TS3007c.A.asr.325",
+"speaker": "A",
+"start": 1451.16,
+"end": 1453.16,
+"text": "...is a good function to...",
+"own_db": 49.81,
+"best_other_db": 34.21
+},
+{
+"id": "TS3007c.A.asr.326",
+"speaker": "A",
+"start": 1453.16,
+"end": 1454.16,
+"text": "...uh...",
+"own_db": 44.0,
+"best_other_db": 26.88
+},
+{
+"id": "TS3007c.A.asr.327",
+"speaker": "A",
+"start": 1454.16,
+"end": 1455.16,
+"text": "...to put in the remote...",
+"own_db": 48.4,
+"best_other_db": 33.6
+},
+{
+"id": "TS3007c.A.asr.328",
+"speaker": "A",
+"start": 1455.16,
+"end": 1456.16,
+"text": "...I...",
+"own_db": 44.48,
+"best_other_db": 29.06
+},
+{
+"id": "TS3007c.A.asr.329",
+"speaker": "A",
+"start": 1456.16,
+"end": 1457.16,
+"text": "...don't know how you think about it...",
+"own_db": 46.51,
+"best_other_db": 44.68
+},
+{
+"id": "TS3007c.B.asr.473",
+"speaker": "B",
+"start": 1458.18,
+"end": 1460.18,
+"text": "Well I agree. Just put it in the menu",
+"own_db": 47.73,
+"best_other_db": 33.09
+},
+{
+"id": "TS3007c.D.asr.406",
+"speaker": "D",
+"start": 1461.2,
+"end": 1464.1,
+"text": "yeah",
+"own_db": 49.73,
+"best_other_db": 41.91
+},
+{
+"id": "TS3007c.D.asr.407",
+"speaker": "D",
+"start": 1464.1,
+"end": 1466.86,
+"text": "what I see",
+"own_db": 50.66,
+"best_other_db": 42.98
+},
+{
+"id": "TS3007c.D.asr.408",
+"speaker": "D",
+"start": 1466.86,
+"end": 1469.02,
+"text": "how I see it is",
+"own_db": 52.85,
+"best_other_db": 28.04
+},
+{
+"id": "TS3007c.D.asr.409",
+"speaker": "D",
+"start": 1469.02,
+"end": 1471.02,
+"text": "you put it on",
+"own_db": 51.72,
+"best_other_db": 27.68
+},
+{
+"id": "TS3007c.D.asr.410",
+"speaker": "D",
+"start": 1471.02,
+"end": 1473.28,
+"text": "the remote",
+"own_db": 45.42,
+"best_other_db": 38.01
+},
+{
+"id": "TS3007c.D.asr.411",
+"speaker": "D",
+"start": 1473.28,
+"end": 1475.28,
+"text": "and then you have like",
+"own_db": 52.32,
+"best_other_db": 27.22
+},
+{
+"id": "TS3007c.D.asr.412",
+"speaker": "D",
+"start": 1475.28,
+"end": 1477.28,
+"text": "a windows log on screen",
+"own_db": 52.79,
+"best_other_db": 28.54
+},
+{
+"id": "TS3007c.D.asr.413",
+"speaker": "D",
+"start": 1477.28,
+"end": 1479.28,
+"text": "with parents, children",
+"own_db": 50.13,
+"best_other_db": 25.64
+},
+{
+"id": "TS3007c.D.asr.414",
+"speaker": "D",
+"start": 1479.28,
+"end": 1482.75,
+"text": "something like that",
+"own_db": 45.5,
+"best_other_db": 43.03
+},
+{
+"id": "TS3007c.D.asr.415",
+"speaker": "D",
+"start": 1482.75,
+"end": 1484.75,
+"text": "when you want to use a parents",
+"own_db": 55.43,
+"best_other_db": 45.02
+},
+{
+"id": "TS3007c.D.asr.416",
+"speaker": "D",
+"start": 1484.75,
+"end": 1486.75,
+"text": "option",
+"own_db": 53.71,
+"best_other_db": 46.44
+},
+{
+"id": "TS3007c.B.asr.485",
+"speaker": "B",
+"start": 1485.8,
+"end": 1487.8,
+"text": "It has to be fast.",
+"own_db": 53.51,
+"best_other_db": 48.32
+},
+{
+"id": "TS3007c.B.asr.486",
+"speaker": "B",
+"start": 1487.8,
+"end": 1489.8,
+"text": "You don't want to go down and watch the news",
+"own_db": 53.11,
+"best_other_db": 35.57
+},
+{
+"id": "TS3007c.B.asr.487",
+"speaker": "B",
+"start": 1489.8,
+"end": 1491.8,
+"text": "at 8 o'clock and turn it on",
+"own_db": 52.51,
+"best_other_db": 34.63
+},
+{
+"id": "TS3007c.B.asr.488",
+"speaker": "B",
+"start": 1491.8,
+"end": 1493.8,
+"text": "and wait 20 seconds for",
+"own_db": 50.5,
+"best_other_db": 32.35
+},
+{
+"id": "TS3007c.B.asr.489",
+"speaker": "B",
+"start": 1493.8,
+"end": 1495.8,
+"text": "the login screen and then remember",
+"own_db": 52.95,
+"best_other_db": 35.35
+},
+{
+"id": "TS3007c.B.asr.490",
+"speaker": "B",
+"start": 1495.8,
+"end": 1497.8,
+"text": "your code and all kind of settings.",
+"own_db": 51.98,
+"best_other_db": 52.82
+},
+{
+"id": "TS3007c.A.asr.331",
+"speaker": "A",
+"start": 1496.99,
+"end": 1498.99,
+"text": "...no but I think most people...",
+"own_db": 55.02,
+"best_other_db": 52.78
+},
+{
+"id": "TS3007c.A.asr.332",
+"speaker": "A",
+"start": 1498.99,
+"end": 1499.99,
+"text": "...uh...",
+"own_db": 52.84,
+"best_other_db": 32.41
+},
+{
+"id": "TS3007c.A.asr.333",
+"speaker": "A",
+"start": 1499.99,
+"end": 1500.99,
+"text": "...find it much more important...",
+"own_db": 54.02,
+"best_other_db": 34.97
+},
+{
+"id": "TS3007c.A.asr.334",
+"speaker": "A",
+"start": 1500.99,
+"end": 1501.99,
+"text": "...that their children...",
+"own_db": 53.57,
+"best_other_db": 34.33
+},
+{
+"id": "TS3007c.A.asr.335",
+"speaker": "A",
+"start": 1501.99,
+"end": 1502.99,
+"text": "...don't watch...",
+"own_db": 52.51,
+"best_other_db": 32.95
+},
+{
+"id": "TS3007c.A.asr.336",
+"speaker": "A",
+"start": 1502.99,
+"end": 1503.99,
+"text": "...uh...",
+"own_db": 48.58,
+"best_other_db": 31.77
+},
+{
+"id": "TS3007c.A.asr.337",
+"speaker": "A",
+"start": 1503.99,
+"end": 1504.99,
+"text": "...sex or violence...",
+"own_db": 49.87,
+"best_other_db": 32.29
+},
+{
+"id": "TS3007c.A.asr.338",
+"speaker": "A",
+"start": 1504.99,
+"end": 1505.99,
+"text": "...uh...",
+"own_db": 50.23,
+"best_other_db": 40.99
+},
+{
+"id": "TS3007c.A.asr.339",
+"speaker": "A",
+"start": 1505.99,
+"end": 1506.99,
+"text": "...on the television...",
+"own_db": 47.62,
+"best_other_db": 29.76
+},
+{
+"id": "TS3007c.A.asr.340",
+"speaker": "A",
+"start": 1506.99,
+"end": 1508.99,
+"text": "...and wait ten or fifteen seconds longer...",
+"own_db": 50.4,
+"best_other_db": 45.42
+},
+{
+"id": "TS3007c.A.asr.341",
+"speaker": "A",
+"start": 1508.99,
+"end": 1510.99,
+"text": "...so they can finally watch it...",
+"own_db": 48.2,
+"best_other_db": 31.21
+},
+{
+"id": "TS3007c.B.asr.497",
+"speaker": "B",
+"start": 1509.96,
+"end": 1511.96,
+"text": "So they can finally watch it.",
+"own_db": 43.9,
+"best_other_db": 46.78
+},
+{
+"id": "TS3007c.A.asr.342",
+"speaker": "A",
+"start": 1510.99,
+"end": 1511.99,
+"text": "...uh...",
+"own_db": 45.34,
+"best_other_db": 48.01
+},
+{
+"id": "TS3007c.B.asr.498",
+"speaker": "B",
+"start": 1511.96,
+"end": 1513.96,
+"text": "You may use like Windows XP",
+"own_db": 50.48,
+"best_other_db": 39.7
+},
+{
+"id": "TS3007c.D.asr.421",
+"speaker": "D",
+"start": 1512.88,
+"end": 1514.88,
+"text": "yeah",
+"own_db": 45.42,
+"best_other_db": 47.9
+},
+{
+"id": "TS3007c.B.asr.499",
+"speaker": "B",
+"start": 1513.96,
+"end": 1515.96,
+"text": "a simple login.",
+"own_db": 52.48,
+"best_other_db": 47.45
+},
+{
+"id": "TS3007c.B.asr.500",
+"speaker": "B",
+"start": 1515.96,
+"end": 1517.96,
+"text": "You just push one or two",
+"own_db": 54.24,
+"best_other_db": 50.9
+},
+{
+"id": "TS3007c.D.asr.423",
+"speaker": "D",
+"start": 1516.88,
+"end": 1518.88,
+"text": "push parents",
+"own_db": 57.1,
+"best_other_db": 52.99
+},
+{
+"id": "TS3007c.D.asr.424",
+"speaker": "D",
+"start": 1518.88,
+"end": 1520.88,
+"text": "then you have to",
+"own_db": 56.61,
+"best_other_db": 53.3
+},
+{
+"id": "TS3007c.D.asr.425",
+"speaker": "D",
+"start": 1520.88,
+"end": 1522.88,
+"text": "go",
+"own_db": 56.22,
+"best_other_db": 45.94
+},
+{
+"id": "TS3007c.D.asr.426",
+"speaker": "D",
+"start": 1522.88,
+"end": 1524.88,
+"text": "the 3 digit",
+"own_db": 56.45,
+"best_other_db": 42.19
+},
+{
+"id": "TS3007c.D.asr.427",
+"speaker": "D",
+"start": 1524.88,
+"end": 1526.88,
+"text": "login",
+"own_db": 54.86,
+"best_other_db": 49.84
+},
+{
+"id": "TS3007c.D.asr.428",
+"speaker": "D",
+"start": 1526.88,
+"end": 1528.98,
+"text": "like 2 on 3",
+"own_db": 51.09,
+"best_other_db": 44.45
+},
+{
+"id": "TS3007c.B.asr.506",
+"speaker": "B",
+"start": 1528.28,
+"end": 1530.28,
+"text": "login, but you can",
+"own_db": 48.69,
+"best_other_db": 46.22
+},
+{
+"id": "TS3007c.A.asr.359",
+"speaker": "A",
+"start": 1528.63,
+"end": 1529.63,
+"text": "...that's it...",
+"own_db": 47.6,
+"best_other_db": 49.57
+},
+{
+"id": "TS3007c.B.asr.507",
+"speaker": "B",
+"start": 1530.28,
+"end": 1532.28,
+"text": "only watch",
+"own_db": 51.6,
+"best_other_db": 34.77
+},
+{
+"id": "TS3007c.D.asr.430",
+"speaker": "D",
+"start": 1531.74,
+"end": 1533.74,
+"text": "it automatically goes",
+"own_db": 55.55,
+"best_other_db": 55.09
+},
+{
+"id": "TS3007c.B.asr.508",
+"speaker": "B",
+"start": 1532.28,
+"end": 1534.28,
+"text": "children's channels over there.",
+"own_db": 55.31,
+"best_other_db": 55.73
+},
+{
+"id": "TS3007c.B.asr.509",
+"speaker": "B",
+"start": 1534.28,
+"end": 1536.28,
+"text": "Okay.",
+"own_db": 49.67,
+"best_other_db": 31.61
+},
+{
+"id": "TS3007c.C.asr.148",
+"speaker": "C",
+"start": 1537.1,
+"end": 1542.02,
+"text": "I don't know if it's worth the time and effort we're going to spend on it because well",
+"own_db": 60.23,
+"best_other_db": 38.4
+},
+{
+"id": "TS3007c.C.asr.149",
+"speaker": "C",
+"start": 1542.02,
+"end": 1546.86,
+"text": "It's a simple function, but it's gonna take a lot of resources and a lot of time",
+"own_db": 60.05,
+"best_other_db": 36.34
+},
+{
+"id": "TS3007c.C.asr.150",
+"speaker": "C",
+"start": 1547.22,
+"end": 1551.02,
+"text": "Into programming because you'll have to start working with the profiles and such",
+"own_db": 60.36,
+"best_other_db": 35.8
+},
+{
+"id": "TS3007c.C.asr.151",
+"speaker": "C",
+"start": 1551.54,
+"end": 1557.53,
+"text": "And I'm not sure if it's actually worth investing that much time and effort into it. I don't know",
+"own_db": 55.31,
+"best_other_db": 41.79
+},
+{
+"id": "TS3007c.A.asr.386",
+"speaker": "A",
+"start": 1557.7,
+"end": 1558.7,
+"text": "Well I think that's a...",
+"own_db": 51.38,
+"best_other_db": 34.44
+},
+{
+"id": "TS3007c.A.asr.387",
+"speaker": "A",
+"start": 1558.7,
+"end": 1559.7,
+"text": "...there's a big market for it...",
+"own_db": 52.73,
+"best_other_db": 34.92
+},
+{
+"id": "TS3007c.D.asr.438",
+"speaker": "D",
+"start": 1559.2,
+"end": 1561.97,
+"text": "market for it",
+"own_db": 44.85,
+"best_other_db": 45.6
+},
+{
+"id": "TS3007c.A.asr.389",
+"speaker": "A",
+"start": 1560.7,
+"end": 1561.7,
+"text": "...you...",
+"own_db": 43.11,
+"best_other_db": 28.21
+},
+{
+"id": "TS3007c.A.asr.390",
+"speaker": "A",
+"start": 1561.7,
+"end": 1562.7,
+"text": "...yeah...",
+"own_db": 50.61,
+"best_other_db": 33.8
+},
+{
+"id": "TS3007c.A.asr.391",
+"speaker": "A",
+"start": 1562.7,
+"end": 1563.7,
+"text": "...you read many times in magazines...",
+"own_db": 47.3,
+"best_other_db": 31.52
+},
+{
+"id": "TS3007c.A.asr.392",
+"speaker": "A",
+"start": 1563.7,
+"end": 1564.7,
+"text": "...and kind of stuff...",
+"own_db": 46.35,
+"best_other_db": 30.99
+},
+{
+"id": "TS3007c.A.asr.393",
+"speaker": "A",
+"start": 1564.7,
+"end": 1565.7,
+"text": "...and you read it on the news that...",
+"own_db": 44.48,
+"best_other_db": 29.15
+},
+{
+"id": "TS3007c.A.asr.394",
+"speaker": "A",
+"start": 1565.7,
+"end": 1566.7,
+"text": "...uh...",
+"own_db": 48.65,
+"best_other_db": 31.54
+},
+{
+"id": "TS3007c.D.asr.440",
+"speaker": "D",
+"start": 1566.02,
+"end": 1568.37,
+"text": "that",
+"own_db": 48.44,
+"best_other_db": 47.61
+},
+{
+"id": "TS3007c.A.asr.395",
+"speaker": "A",
+"start": 1566.7,
+"end": 1567.7,
+"text": "...that...",
+"own_db": 47.59,
+"best_other_db": 29.71
+},
+{
+"id": "TS3007c.A.asr.396",
+"speaker": "A",
+"start": 1567.7,
+"end": 1568.7,
+"text": "...hey...",
+"own_db": 53.66,
+"best_other_db": 53.82
+},
+{
+"id": "TS3007c.A.asr.397",
+"speaker": "A",
+"start": 1568.7,
+"end": 1569.7,
+"text": "...yeah...",
+"own_db": 55.76,
+"best_other_db": 48.44
+},
+{
+"id": "TS3007c.A.asr.398",
+"speaker": "A",
+"start": 1569.7,
+"end": 1570.7,
+"text": "...they believe that children...",
+"own_db": 52.93,
+"best_other_db": 34.63
+},
+{
+"id": "TS3007c.A.asr.399",
+"speaker": "A",
+"start": 1570.7,
+"end": 1571.7,
+"text": "...uh...are influenced by the television...",
+"own_db": 49.18,
+"best_other_db": 32.36
+},
+{
+"id": "TS3007c.A.asr.400",
+"speaker": "A",
+"start": 1571.7,
+"end": 1572.7,
+"text": "...and...",
+"own_db": 43.47,
+"best_other_db": 29.16
+},
+{
+"id": "TS3007c.A.asr.401",
+"speaker": "A",
+"start": 1572.7,
+"end": 1573.7,
+"text": "...uh...",
+"own_db": 45.58,
+"best_other_db": 32.26
+},
+{
+"id": "TS3007c.A.asr.402",
+"speaker": "A",
+"start": 1573.7,
+"end": 1574.7,
+"text": "...well we're...",
+"own_db": 56.07,
+"best_other_db": 38.68
+},
+{
+"id": "TS3007c.A.asr.403",
+"speaker": "A",
+"start": 1574.7,
+"end": 1575.7,
+"text": "...we're aiming...",
+"own_db": 51.46,
+"best_other_db": 35.53
+},
+{
+"id": "TS3007c.A.asr.404",
+"speaker": "A",
+"start": 1575.7,
+"end": 1576.7,
+"text": "...uh...to...",
+"own_db": 52.36,
+"best_other_db": 34.22
+},
+{
+"id": "TS3007c.A.asr.405",
+"speaker": "A",
+"start": 1576.7,
+"end": 1577.7,
+"text": "...uh...",
+"own_db": 50.77,
+"best_other_db": 33.63
+},
+{
+"id": "TS3007c.A.asr.406",
+"speaker": "A",
+"start": 1577.7,
+"end": 1578.7,
+"text": "...below 40 years...",
+"own_db": 44.85,
+"best_other_db": 31.08
+},
+{
+"id": "TS3007c.A.asr.407",
+"speaker": "A",
+"start": 1578.7,
+"end": 1579.7,
+"text": "...but there are a lot of...",
+"own_db": 53.88,
+"best_other_db": 35.24
+},
+{
+"id": "TS3007c.A.asr.408",
+"speaker": "A",
+"start": 1579.7,
+"end": 1580.7,
+"text": "...uh...",
+"own_db": 48.5,
+"best_other_db": 32.24
+},
+{
+"id": "TS3007c.A.asr.409",
+"speaker": "A",
+"start": 1580.7,
+"end": 1581.7,
+"text": "...people below 40...",
+"own_db": 50.95,
+"best_other_db": 33.91
+},
+{
+"id": "TS3007c.A.asr.410",
+"speaker": "A",
+"start": 1581.7,
+"end": 1582.7,
+"text": "...who have children...",
+"own_db": 48.31,
+"best_other_db": 36.99
+},
+{
+"id": "TS3007c.A.asr.411",
+"speaker": "A",
+"start": 1582.7,
+"end": 1583.7,
+"text": "...in young age...",
+"own_db": 51.73,
+"best_other_db": 34.26
+},
+{
+"id": "TS3007c.A.asr.412",
+"speaker": "A",
+"start": 1583.7,
+"end": 1584.7,
+"text": "...and...",
+"own_db": 48.2,
+"best_other_db": 31.91
+},
+{
+"id": "TS3007c.A.asr.413",
+"speaker": "A",
+"start": 1584.7,
+"end": 1585.7,
+"text": "...who want them...",
+"own_db": 49.06,
+"best_other_db": 31.95
+},
+{
+"id": "TS3007c.A.asr.414",
+"speaker": "A",
+"start": 1585.7,
+"end": 1586.7,
+"text": "...to not watch...",
+"own_db": 48.02,
+"best_other_db": 31.84
+},
+{
+"id": "TS3007c.A.asr.415",
+"speaker": "A",
+"start": 1586.7,
+"end": 1587.7,
+"text": "...uh...",
+"own_db": 46.29,
+"best_other_db": 42.07
+},
+{
+"id": "TS3007c.B.asr.535",
+"speaker": "B",
+"start": 1587.72,
+"end": 1589.72,
+"text": "movies.",
+"own_db": 51.28,
+"best_other_db": 34.08
+},
+{
+"id": "TS3007c.B.asr.536",
+"speaker": "B",
+"start": 1589.72,
+"end": 1591.72,
+"text": "Well, maybe some idea on that.",
+"own_db": 47.91,
+"best_other_db": 37.05
+},
+{
+"id": "TS3007c.B.asr.537",
+"speaker": "B",
+"start": 1591.72,
+"end": 1593.72,
+"text": "Just make the remote as it is.",
+"own_db": 47.68,
+"best_other_db": 40.1
+},
+{
+"id": "TS3007c.B.asr.538",
+"speaker": "B",
+"start": 1593.72,
+"end": 1595.72,
+"text": "But make an option",
+"own_db": 49.81,
+"best_other_db": 36.35
+},
+{
+"id": "TS3007c.B.asr.539",
+"speaker": "B",
+"start": 1595.72,
+"end": 1597.72,
+"text": "to insert profiles.",
+"own_db": 48.12,
+"best_other_db": 40.59
+},
+{
+"id": "TS3007c.D.asr.454",
+"speaker": "D",
+"start": 1595.97,
+"end": 1597.97,
+"text": "insert profiles specifically",
+"own_db": 50.08,
+"best_other_db": 48.41
+},
+{
+"id": "TS3007c.B.asr.540",
+"speaker": "B",
+"start": 1597.72,
+"end": 1599.72,
+"text": "Because if my granddad would buy this",
+"own_db": 55.68,
+"best_other_db": 50.49
+},
+{
+"id": "TS3007c.B.asr.541",
+"speaker": "B",
+"start": 1599.72,
+"end": 1601.72,
+"text": "remote, he wouldn't want to bother",
+"own_db": 51.98,
+"best_other_db": 36.75
+},
+{
+"id": "TS3007c.B.asr.542",
+"speaker": "B",
+"start": 1601.72,
+"end": 1603.72,
+"text": "with all the obligate",
+"own_db": 51.28,
+"best_other_db": 40.7
+},
+{
+"id": "TS3007c.B.asr.543",
+"speaker": "B",
+"start": 1603.72,
+"end": 1605.72,
+"text": "things to do. Just make it",
+"own_db": 48.52,
+"best_other_db": 32.54
+},
+{
+"id": "TS3007c.B.asr.544",
+"speaker": "B",
+"start": 1605.72,
+"end": 1607.72,
+"text": "an option in the menu, install",
+"own_db": 49.26,
+"best_other_db": 34.2
+},
+{
+"id": "TS3007c.B.asr.545",
+"speaker": "B",
+"start": 1607.72,
+"end": 1609.98,
+"text": "profiles or something.",
+"own_db": 41.87,
+"best_other_db": 43.99
+},
+{
+"id": "TS3007c.A.asr.434",
+"speaker": "A",
+"start": 1608.1,
+"end": 1609.1,
+"text": "...for...",
+"own_db": 46.6,
+"best_other_db": 40.53
+},
+{
+"id": "TS3007c.A.asr.435",
+"speaker": "A",
+"start": 1609.1,
+"end": 1610.1,
+"text": "...uh...",
+"own_db": 40.33,
+"best_other_db": 27.7
+},
+{
+"id": "TS3007c.A.asr.437",
+"speaker": "A",
+"start": 1611.38,
+"end": 1612.38,
+"text": "...that's...",
+"own_db": 50.89,
+"best_other_db": 32.31
+},
+{
+"id": "TS3007c.D.asr.462",
+"speaker": "D",
+"start": 1612.32,
+"end": 1614.32,
+"text": "yeah",
+"own_db": 51.94,
+"best_other_db": 45.05
+},
+{
+"id": "TS3007c.A.asr.438",
+"speaker": "A",
+"start": 1612.38,
+"end": 1613.38,
+"text": "...that's a better idea...",
+"own_db": 47.92,
+"best_other_db": 50.22
+},
+{
+"id": "TS3007c.D.asr.463",
+"speaker": "D",
+"start": 1614.32,
+"end": 1616.32,
+"text": "it just has to be when it's",
+"own_db": 51.19,
+"best_other_db": 26.75
+},
+{
+"id": "TS3007c.D.asr.464",
+"speaker": "D",
+"start": 1616.32,
+"end": 1618.32,
+"text": "delivered out of the store",
+"own_db": 50.62,
+"best_other_db": 42.69
+},
+{
+"id": "TS3007c.A.asr.443",
+"speaker": "A",
+"start": 1617.54,
+"end": 1618.54,
+"text": "...out of the store...",
+"own_db": 46.6,
+"best_other_db": 48.68
+},
+{
+"id": "TS3007c.D.asr.465",
+"speaker": "D",
+"start": 1618.32,
+"end": 1620.32,
+"text": "it has to be just simple",
+"own_db": 48.34,
+"best_other_db": 36.83
+},
+{
+"id": "TS3007c.D.asr.466",
+"speaker": "D",
+"start": 1620.32,
+"end": 1622.32,
+"text": "and plain but if you want to install",
+"own_db": 49.87,
+"best_other_db": 47.38
+},
+{
+"id": "TS3007c.A.asr.446",
+"speaker": "A",
+"start": 1620.54,
+"end": 1621.54,
+"text": "...yeah...",
+"own_db": 50.19,
+"best_other_db": 43.13
+},
+{
+"id": "TS3007c.D.asr.467",
+"speaker": "D",
+"start": 1622.32,
+"end": 1624.32,
+"text": "it personally",
+"own_db": 54.59,
+"best_other_db": 35.25
+},
+{
+"id": "TS3007c.D.asr.468",
+"speaker": "D",
+"start": 1624.32,
+"end": 1627.09,
+"text": "if I",
+"own_db": 51.29,
+"best_other_db": 28.25
+},
+{
+"id": "TS3007c.D.asr.469",
+"speaker": "D",
+"start": 1627.09,
+"end": 1629.31,
+"text": "got kids",
+"own_db": 46.31,
+"best_other_db": 26.59
+},
+{
+"id": "TS3007c.D.asr.470",
+"speaker": "D",
+"start": 1629.31,
+"end": 1631.31,
+"text": "and I could choose between",
+"own_db": 50.06,
+"best_other_db": 29.18
+},
+{
+"id": "TS3007c.D.asr.471",
+"speaker": "D",
+"start": 1631.31,
+"end": 1633.38,
+"text": "two remote controls",
+"own_db": 49.16,
+"best_other_db": 27.88
+},
+{
+"id": "TS3007c.D.asr.472",
+"speaker": "D",
+"start": 1633.38,
+"end": 1635.47,
+"text": "one",
+"own_db": 49.35,
+"best_other_db": 46.81
+},
+{
+"id": "TS3007c.A.asr.455",
+"speaker": "A",
+"start": 1633.7,
+"end": 1634.7,
+"text": "...one...",
+"own_db": 46.05,
+"best_other_db": 47.71
+},
+{
+"id": "TS3007c.A.asr.456",
+"speaker": "A",
+"start": 1634.7,
+"end": 1635.7,
+"text": "...with and one without...",
+"own_db": 49.32,
+"best_other_db": 49.53
+},
+{
+"id": "TS3007c.D.asr.473",
+"speaker": "D",
+"start": 1635.47,
+"end": 1637.47,
+"text": "with parent control and one without",
+"own_db": 52.2,
+"best_other_db": 44.67
+},
+{
+"id": "TS3007c.D.asr.474",
+"speaker": "D",
+"start": 1637.47,
+"end": 1639.47,
+"text": "and I would buy the one",
+"own_db": 51.05,
+"best_other_db": 30.02
+},
+{
+"id": "TS3007c.D.asr.475",
+"speaker": "D",
+"start": 1639.47,
+"end": 1642.72,
+"text": "with I think",
+"own_db": 44.28,
+"best_other_db": 46.43
+},
+{
+"id": "TS3007c.A.asr.461",
+"speaker": "A",
+"start": 1639.7,
+"end": 1640.7,
+"text": "...uh...",
+"own_db": 35.67,
+"best_other_db": 21.93
+},
+{
+"id": "TS3007c.B.asr.560",
+"speaker": "B",
+"start": 1639.74,
+"end": 1641.74,
+"text": "Well,",
+"own_db": 43.98,
+"best_other_db": 33.39
+},
+{
+"id": "TS3007c.B.asr.561",
+"speaker": "B",
+"start": 1641.74,
+"end": 1643.74,
+"text": "still some questions I have",
+"own_db": 49.37,
+"best_other_db": 44.21
+},
+{
+"id": "TS3007c.B.asr.562",
+"speaker": "B",
+"start": 1643.74,
+"end": 1645.74,
+"text": "about how to incorporate it.",
+"own_db": 49.12,
+"best_other_db": 33.68
+},
+{
+"id": "TS3007c.B.asr.563",
+"speaker": "B",
+"start": 1645.74,
+"end": 1647.74,
+"text": "When you're thinking about some channels",
+"own_db": 45.78,
+"best_other_db": 30.16
+},
+{
+"id": "TS3007c.B.asr.564",
+"speaker": "B",
+"start": 1647.74,
+"end": 1649.74,
+"text": "they cannot see.",
+"own_db": 47.47,
+"best_other_db": 33.43
+},
+{
+"id": "TS3007c.B.asr.565",
+"speaker": "B",
+"start": 1649.74,
+"end": 1651.74,
+"text": "When I think",
+"own_db": 45.09,
+"best_other_db": 29.45
+},
+{
+"id": "TS3007c.B.asr.566",
+"speaker": "B",
+"start": 1651.74,
+"end": 1653.74,
+"text": "you have all the standard channels",
+"own_db": 49.04,
+"best_other_db": 33.66
+},
+{
+"id": "TS3007c.B.asr.567",
+"speaker": "B",
+"start": 1653.74,
+"end": 1655.74,
+"text": "and only",
+"own_db": 47.57,
+"best_other_db": 32.33
+},
+{
+"id": "TS3007c.B.asr.568",
+"speaker": "B",
+"start": 1655.74,
+"end": 1657.74,
+"text": "maybe after 10 o'clock in the evening",
+"own_db": 50.05,
+"best_other_db": 33.73
+},
+{
+"id": "TS3007c.B.asr.569",
+"speaker": "B",
+"start": 1657.74,
+"end": 1659.74,
+"text": "violent films and movies",
+"own_db": 51.22,
+"best_other_db": 38.11
+},
+{
+"id": "TS3007c.B.asr.570",
+"speaker": "B",
+"start": 1659.74,
+"end": 1661.74,
+"text": "will come.",
+"own_db": 49.13,
+"best_other_db": 50.52
+},
+{
+"id": "TS3007c.B.asr.571",
+"speaker": "B",
+"start": 1661.74,
+"end": 1663.74,
+"text": "Maybe some timing",
+"own_db": 49.36,
+"best_other_db": 32.8
+},
+{
+"id": "TS3007c.B.asr.572",
+"speaker": "B",
+"start": 1663.74,
+"end": 1665.74,
+"text": "will be needed",
+"own_db": 48.88,
+"best_other_db": 50.42
+},
+{
+"id": "TS3007c.D.asr.476",
+"speaker": "D",
+"start": 1664.21,
+"end": 1666.21,
+"text": "yeah",
+"own_db": 50.4,
+"best_other_db": 49.11
+},
+{
+"id": "TS3007c.B.asr.573",
+"speaker": "B",
+"start": 1665.74,
+"end": 1667.74,
+"text": "instead of channels.",
+"own_db": 53.05,
+"best_other_db": 38.56
+},
+{
+"id": "TS3007c.B.asr.574",
+"speaker": "B",
+"start": 1667.74,
+"end": 1669.74,
+"text": "If you're watching, I don't know,",
+"own_db": 50.92,
+"best_other_db": 35.51
+},
+{
+"id": "TS3007c.B.asr.575",
+"speaker": "B",
+"start": 1669.74,
+"end": 1671.74,
+"text": "you're in a day",
+"own_db": 54.58,
+"best_other_db": 37.71
+},
+{
+"id": "TS3007c.B.asr.576",
+"speaker": "B",
+"start": 1671.74,
+"end": 1673.74,
+"text": "cartoons will come up, maybe",
+"own_db": 50.08,
+"best_other_db": 35.09
+},
+{
+"id": "TS3007c.B.asr.577",
+"speaker": "B",
+"start": 1673.74,
+"end": 1675.74,
+"text": "Friday night.",
+"own_db": 56.77,
+"best_other_db": 41.07
+},
+{
+"id": "TS3007c.A.asr.495",
+"speaker": "A",
+"start": 1676.14,
+"end": 1677.14,
+"text": "...yeah maybe...",
+"own_db": 54.8,
+"best_other_db": 53.87
+},
+{
+"id": "TS3007c.A.asr.496",
+"speaker": "A",
+"start": 1677.14,
+"end": 1678.14,
+"text": "...it can work with show view...",
+"own_db": 52.7,
+"best_other_db": 43.16
+},
+{
+"id": "TS3007c.A.asr.497",
+"speaker": "A",
+"start": 1678.14,
+"end": 1679.14,
+"text": "...you can...",
+"own_db": 45.7,
+"best_other_db": 46.86
+},
+{
+"id": "TS3007c.A.asr.498",
+"speaker": "A",
+"start": 1679.14,
+"end": 1680.14,
+"text": "...control your...",
+"own_db": 50.55,
+"best_other_db": 34.81
+},
+{
+"id": "TS3007c.A.asr.499",
+"speaker": "A",
+"start": 1680.14,
+"end": 1681.14,
+"text": "...video recorder with show view...",
+"own_db": 48.1,
+"best_other_db": 37.89
+},
+{
+"id": "TS3007c.A.asr.500",
+"speaker": "A",
+"start": 1682.14,
+"end": 1683.14,
+"text": "...when you tick in the number...",
+"own_db": 46.54,
+"best_other_db": 32.72
+},
+{
+"id": "TS3007c.A.asr.501",
+"speaker": "A",
+"start": 1683.14,
+"end": 1684.14,
+"text": "...it will...",
+"own_db": 49.44,
+"best_other_db": 33.89
+},
+{
+"id": "TS3007c.A.asr.502",
+"speaker": "A",
+"start": 1684.14,
+"end": 1685.14,
+"text": "...start and end...",
+"own_db": 48.33,
+"best_other_db": 31.64
+},
+{
+"id": "TS3007c.A.asr.503",
+"speaker": "A",
+"start": 1685.14,
+"end": 1686.14,
+"text": "...recording...",
+"own_db": 47.27,
+"best_other_db": 31.65
+},
+{
+"id": "TS3007c.A.asr.504",
+"speaker": "A",
+"start": 1686.14,
+"end": 1687.14,
+"text": "...but...",
+"own_db": 46.36,
+"best_other_db": 30.21
+},
+{
+"id": "TS3007c.A.asr.505",
+"speaker": "A",
+"start": 1687.14,
+"end": 1689.14,
+"text": "...maybe there's some option that...",
+"own_db": 50.41,
+"best_other_db": 33.46
+},
+{
+"id": "TS3007c.A.asr.506",
+"speaker": "A",
+"start": 1689.14,
+"end": 1690.14,
+"text": "...that...",
+"own_db": 47.65,
+"best_other_db": 27.3
+},
+{
+"id": "TS3007c.A.asr.507",
+"speaker": "A",
+"start": 1690.14,
+"end": 1691.14,
+"text": "...the kind of show view numbers...",
+"own_db": 50.03,
+"best_other_db": 30.09
+},
+{
+"id": "TS3007c.A.asr.508",
+"speaker": "A",
+"start": 1691.14,
+"end": 1692.14,
+"text": "...are violent...",
+"own_db": 52.62,
+"best_other_db": 35.37
+},
+{
+"id": "TS3007c.A.asr.509",
+"speaker": "A",
+"start": 1692.14,
+"end": 1693.14,
+"text": "...and...",
+"own_db": 51.1,
+"best_other_db": 32.68
+},
+{
+"id": "TS3007c.A.asr.510",
+"speaker": "A",
+"start": 1693.14,
+"end": 1694.14,
+"text": "...that...",
+"own_db": 41.42,
+"best_other_db": 24.62
+},
+{
+"id": "TS3007c.A.asr.511",
+"speaker": "A",
+"start": 1694.14,
+"end": 1695.14,
+"text": "...they are blocked out...",
+"own_db": 49.84,
+"best_other_db": 31.72
+},
+{
+"id": "TS3007c.B.asr.584",
+"speaker": "B",
+"start": 1694.71,
+"end": 1696.71,
+"text": "Yeah, this one she's",
+"own_db": 45.42,
+"best_other_db": 37.83
+},
+{
+"id": "TS3007c.B.asr.585",
+"speaker": "B",
+"start": 1696.71,
+"end": 1698.71,
+"text": "fantasized that someone will",
+"own_db": 48.38,
+"best_other_db": 31.96
+},
+{
+"id": "TS3007c.B.asr.586",
+"speaker": "B",
+"start": 1698.71,
+"end": 1700.71,
+"text": "have to send all the show view",
+"own_db": 49.73,
+"best_other_db": 44.74
+},
+{
+"id": "TS3007c.A.asr.515",
+"speaker": "A",
+"start": 1699.81,
+"end": 1700.81,
+"text": "...in the program...",
+"own_db": 47.68,
+"best_other_db": 48.52
+},
+{
+"id": "TS3007c.B.asr.587",
+"speaker": "B",
+"start": 1700.71,
+"end": 1702.71,
+"text": "programs that they took remotes",
+"own_db": 51.76,
+"best_other_db": 38.24
+},
+{
+"id": "TS3007c.C.asr.156",
+"speaker": "C",
+"start": 1703.2,
+"end": 1711.36,
+"text": "Well, if you want if we",
+"own_db": 54.64,
+"best_other_db": 49.54
+},
+{
+"id": "TS3007c.D.asr.492",
+"speaker": "D",
+"start": 1704.24,
+"end": 1706.24,
+"text": "yeah but that is impossible",
+"own_db": 55.59,
+"best_other_db": 44.88
+},
+{
+"id": "TS3007c.C.asr.157",
+"speaker": "C",
+"start": 1712.24,
+"end": 1720.1,
+"text": "Incorporate the parental control and that's how we do and well, whatever chill a child just goes up to the TV and presses up",
+"own_db": 62.22,
+"best_other_db": 35.22
+},
+{
+"id": "TS3007c.C.asr.158",
+"speaker": "C",
+"start": 1720.64,
+"end": 1722.04,
+"text": "for instance",
+"own_db": 50.31,
+"best_other_db": 46.02
+},
+{
+"id": "TS3007c.C.asr.159",
+"speaker": "C",
+"start": 1722.04,
+"end": 1723.49,
+"text": "well",
+"own_db": 58.73,
+"best_other_db": 30.82
+},
+{
+"id": "TS3007c.C.asr.160",
+"speaker": "C",
+"start": 1723.49,
+"end": 1727.69,
+"text": "No, nobody's stopping the child from what checking the channel",
+"own_db": 58.35,
+"best_other_db": 33.98
+},
+{
+"id": "TS3007c.B.asr.600",
+"speaker": "B",
+"start": 1728.12,
+"end": 1730.47,
+"text": "Well, yeah, you could say",
+"own_db": 48.41,
+"best_other_db": 45.88
+},
+{
+"id": "TS3007c.B.asr.601",
+"speaker": "B",
+"start": 1730.47,
+"end": 1732.47,
+"text": "if parental control is on",
+"own_db": 49.22,
+"best_other_db": 33.32
+},
+{
+"id": "TS3007c.B.asr.602",
+"speaker": "B",
+"start": 1732.47,
+"end": 1734.47,
+"text": "it will go from 14 to 16",
+"own_db": 48.2,
+"best_other_db": 32.57
+},
+{
+"id": "TS3007c.B.asr.603",
+"speaker": "B",
+"start": 1734.47,
+"end": 1736.47,
+"text": "with that page up",
+"own_db": 46.14,
+"best_other_db": 29.85
+},
+{
+"id": "TS3007c.C.asr.161",
+"speaker": "C",
+"start": 1738.22,
+"end": 1740.22,
+"text": "I'm not sure because",
+"own_db": 61.55,
+"best_other_db": 35.6
+},
+{
+"id": "TS3007c.C.asr.162",
+"speaker": "C",
+"start": 1740.54,
+"end": 1744.66,
+"text": "For that to happen, you don't have to receive a signal from the remote control",
+"own_db": 64.95,
+"best_other_db": 48.04
+},
+{
+"id": "TS3007c.C.asr.163",
+"speaker": "C",
+"start": 1744.66,
+"end": 1748.42,
+"text": "So it would be a have to be constant constant signaling",
+"own_db": 58.22,
+"best_other_db": 34.34
+},
+{
+"id": "TS3007c.C.asr.164",
+"speaker": "C",
+"start": 1749.26,
+"end": 1757.1,
+"text": "What what may be better is to incorporate and a separate device that that you can program with the remote control and that",
+"own_db": 62.81,
+"best_other_db": 36.34
+},
+{
+"id": "TS3007c.C.asr.165",
+"speaker": "C",
+"start": 1757.66,
+"end": 1759.74,
+"text": "provides parental control for instance and",
+"own_db": 58.58,
+"best_other_db": 32.46
+},
+{
+"id": "TS3007c.C.asr.166",
+"speaker": "C",
+"start": 1760.38,
+"end": 1764.02,
+"text": "That's just an optional device. So this this is",
+"own_db": 59.47,
+"best_other_db": 33.59
+},
+{
+"id": "TS3007c.C.asr.167",
+"speaker": "C",
+"start": 1764.74,
+"end": 1767.5,
+"text": "besides the remote control you will have a separate",
+"own_db": 63.28,
+"best_other_db": 37.25
+},
+{
+"id": "TS3007c.A.asr.582",
+"speaker": "A",
+"start": 1767.86,
+"end": 1768.86,
+"text": "...well...",
+"own_db": 50.5,
+"best_other_db": 40.35
+},
+{
+"id": "TS3007c.A.asr.583",
+"speaker": "A",
+"start": 1768.86,
+"end": 1769.86,
+"text": "...I wouldn't put it in an...",
+"own_db": 49.34,
+"best_other_db": 31.21
+},
+{
+"id": "TS3007c.A.asr.584",
+"speaker": "A",
+"start": 1769.86,
+"end": 1770.86,
+"text": "...optional device...",
+"own_db": 43.89,
+"best_other_db": 26.04
+},
+{
+"id": "TS3007c.A.asr.585",
+"speaker": "A",
+"start": 1770.86,
+"end": 1771.86,
+"text": "...that it becomes too much...",
+"own_db": 46.7,
+"best_other_db": 27.91
+},
+{
+"id": "TS3007c.D.asr.524",
+"speaker": "D",
+"start": 1772.58,
+"end": 1774.58,
+"text": "if we do it",
+"own_db": 54.23,
+"best_other_db": 54.17
+},
+{
+"id": "TS3007c.A.asr.587",
+"speaker": "A",
+"start": 1772.86,
+"end": 1773.86,
+"text": "...if we do it...",
+"own_db": 55.32,
+"best_other_db": 36.97
+},
+{
+"id": "TS3007c.A.asr.588",
+"speaker": "A",
+"start": 1773.86,
+"end": 1774.86,
+"text": "...we must do it...",
+"own_db": 56.12,
+"best_other_db": 57.27
+},
+{
+"id": "TS3007c.C.asr.169",
+"speaker": "C",
+"start": 1774.07,
+"end": 1798.41,
+"text": "Yeah, that's true. That's true. But the same instant same happens when you have remote control. So",
+"own_db": 53.55,
+"best_other_db": 51.32
+},
+{
+"id": "TS3007c.A.asr.589",
+"speaker": "A",
+"start": 1774.86,
+"end": 1775.86,
+"text": "...in a kind of...",
+"own_db": 53.71,
+"best_other_db": 35.31
+},
+{
+"id": "TS3007c.A.asr.590",
+"speaker": "A",
+"start": 1775.86,
+"end": 1776.86,
+"text": "...way he said...",
+"own_db": 53.35,
+"best_other_db": 34.91
+},
+{
+"id": "TS3007c.A.asr.591",
+"speaker": "A",
+"start": 1776.86,
+"end": 1777.86,
+"text": "...like a profile...",
+"own_db": 49.79,
+"best_other_db": 30.72
+},
+{
+"id": "TS3007c.B.asr.624",
+"speaker": "B",
+"start": 1776.98,
+"end": 1778.98,
+"text": "like program or parent program.",
+"own_db": 46.97,
+"best_other_db": 49.5
+},
+{
+"id": "TS3007c.A.asr.592",
+"speaker": "A",
+"start": 1777.86,
+"end": 1778.86,
+"text": "...a parent profile...",
+"own_db": 49.38,
+"best_other_db": 49.59
+},
+{
+"id": "TS3007c.D.asr.527",
+"speaker": "D",
+"start": 1778.58,
+"end": 1780.58,
+"text": "and otherwise",
+"own_db": 49.29,
+"best_other_db": 48.06
+},
+{
+"id": "TS3007c.A.asr.593",
+"speaker": "A",
+"start": 1778.86,
+"end": 1779.86,
+"text": "...a family profile...",
+"own_db": 47.99,
+"best_other_db": 49.87
+},
+{
+"id": "TS3007c.D.asr.528",
+"speaker": "D",
+"start": 1780.58,
+"end": 1782.58,
+"text": "and you know",
+"own_db": 53.44,
+"best_other_db": 33.33
+},
+{
+"id": "TS3007c.D.asr.529",
+"speaker": "D",
+"start": 1782.58,
+"end": 1784.58,
+"text": "when you install another device",
+"own_db": 53.15,
+"best_other_db": 31.75
+},
+{
+"id": "TS3007c.D.asr.530",
+"speaker": "D",
+"start": 1784.58,
+"end": 1786.58,
+"text": "children can still go up to the TV",
+"own_db": 52.97,
+"best_other_db": 30.99
+},
+{
+"id": "TS3007c.D.asr.531",
+"speaker": "D",
+"start": 1786.58,
+"end": 1788.58,
+"text": "pop open",
+"own_db": 49.49,
+"best_other_db": 26.83
+},
+{
+"id": "TS3007c.D.asr.532",
+"speaker": "D",
+"start": 1788.58,
+"end": 1790.58,
+"text": "the thing and",
+"own_db": 46.17,
+"best_other_db": 39.57
+},
+{
+"id": "TS3007c.D.asr.536",
+"speaker": "D",
+"start": 1797.18,
+"end": 1799.18,
+"text": "yeah yeah of course",
+"own_db": 54.52,
+"best_other_db": 50.79
+},
+{
+"id": "TS3007c.C.asr.170",
+"speaker": "C",
+"start": 1800.23,
+"end": 1802.23,
+"text": "Only differences",
+"own_db": 57.83,
+"best_other_db": 33.85
+},
+{
+"id": "TS3007c.C.asr.171",
+"speaker": "C",
+"start": 1802.27,
+"end": 1809.43,
+"text": "The people buying the remote control will now get the added feature of parental control and those people wouldn't necessarily want it",
+"own_db": 61.66,
+"best_other_db": 45.16
+},
+{
+"id": "TS3007c.D.asr.540",
+"speaker": "D",
+"start": 1809.57,
+"end": 1811.57,
+"text": "wouldn't necessarily want it",
+"own_db": 56.25,
+"best_other_db": 48.74
+},
+{
+"id": "TS3007c.D.asr.541",
+"speaker": "D",
+"start": 1811.57,
+"end": 1813.57,
+"text": "but it's just an edit",
+"own_db": 51.63,
+"best_other_db": 47.51
+},
+{
+"id": "TS3007c.A.asr.622",
+"speaker": "A",
+"start": 1814.27,
+"end": 1815.27,
+"text": "...okay...",
+"own_db": 49.61,
+"best_other_db": 41.32
+},
+{
+"id": "TS3007c.A.asr.623",
+"speaker": "A",
+"start": 1815.27,
+"end": 1816.27,
+"text": "...and what do you...",
+"own_db": 56.4,
+"best_other_db": 37.62
+},
+{
+"id": "TS3007c.A.asr.624",
+"speaker": "A",
+"start": 1816.27,
+"end": 1817.27,
+"text": "...guys think of the...",
+"own_db": 53.1,
+"best_other_db": 33.96
+},
+{
+"id": "TS3007c.A.asr.625",
+"speaker": "A",
+"start": 1817.27,
+"end": 1819.27,
+"text": "...games in the voice recognition...",
+"own_db": 52.0,
+"best_other_db": 32.69
+},
+{
+"id": "TS3007c.A.asr.626",
+"speaker": "A",
+"start": 1819.27,
+"end": 1820.27,
+"text": "...I personally think that...",
+"own_db": 53.89,
+"best_other_db": 34.69
+},
+{
+"id": "TS3007c.A.asr.627",
+"speaker": "A",
+"start": 1820.27,
+"end": 1821.27,
+"text": "...that becomes too much...",
+"own_db": 49.34,
+"best_other_db": 29.31
+},
+{
+"id": "TS3007c.A.asr.629",
+"speaker": "A",
+"start": 1822.78,
+"end": 1824.78,
+"text": "...it gets you to functionality...",
+"own_db": 57.13,
+"best_other_db": 49.91
+},
+{
+"id": "TS3007c.B.asr.647",
+"speaker": "B",
+"start": 1824.04,
+"end": 1826.04,
+"text": "It's more like it gets you to...",
+"own_db": 51.37,
+"best_other_db": 44.75
+},
+{
+"id": "TS3007c.B.asr.648",
+"speaker": "B",
+"start": 1826.04,
+"end": 1828.04,
+"text": "A mail to management that it's very popular",
+"own_db": 47.68,
+"best_other_db": 31.31
+},
+{
+"id": "TS3007c.B.asr.649",
+"speaker": "B",
+"start": 1828.04,
+"end": 1830.04,
+"text": "to use voice recognition.",
+"own_db": 48.8,
+"best_other_db": 43.48
+},
+{
+"id": "TS3007c.B.asr.650",
+"speaker": "B",
+"start": 1830.04,
+"end": 1832.04,
+"text": "But I don't think when you're watching TV",
+"own_db": 52.39,
+"best_other_db": 34.78
+},
+{
+"id": "TS3007c.B.asr.651",
+"speaker": "B",
+"start": 1832.04,
+"end": 1834.04,
+"text": "and hearing loud noises from the TV",
+"own_db": 53.82,
+"best_other_db": 45.07
+},
+{
+"id": "TS3007c.B.asr.652",
+"speaker": "B",
+"start": 1834.04,
+"end": 1836.04,
+"text": "someone's screaming, ah, one!",
+"own_db": 61.9,
+"best_other_db": 49.96
+},
+{
+"id": "TS3007c.B.asr.653",
+"speaker": "B",
+"start": 1836.04,
+"end": 1838.04,
+"text": "And your channel switches.",
+"own_db": 60.38,
+"best_other_db": 55.24
+},
+{
+"id": "TS3007c.D.asr.545",
+"speaker": "D",
+"start": 1838.1,
+"end": 1840.1,
+"text": "yeah like voice recognition",
+"own_db": 60.6,
+"best_other_db": 53.2
+},
+{
+"id": "TS3007c.D.asr.546",
+"speaker": "D",
+"start": 1840.1,
+"end": 1842.1,
+"text": "is too much I think",
+"own_db": 51.74,
+"best_other_db": 41.58
+},
+{
+"id": "TS3007c.A.asr.644",
+"speaker": "A",
+"start": 1841.65,
+"end": 1842.65,
+"text": "...okay...",
+"own_db": 53.07,
+"best_other_db": 46.09
+},
+{
+"id": "TS3007c.D.asr.547",
+"speaker": "D",
+"start": 1842.1,
+"end": 1844.1,
+"text": "games",
+"own_db": 52.22,
+"best_other_db": 49.87
+},
+{
+"id": "TS3007c.D.asr.548",
+"speaker": "D",
+"start": 1844.1,
+"end": 1848.94,
+"text": "yeah",
+"own_db": 50.35,
+"best_other_db": 48.89
+},
+{
+"id": "TS3007c.C.asr.174",
+"speaker": "C",
+"start": 1844.99,
+"end": 1846.99,
+"text": "I can see games happening",
+"own_db": 48.88,
+"best_other_db": 51.7
+},
+{
+"id": "TS3007c.B.asr.657",
+"speaker": "B",
+"start": 1846.73,
+"end": 1848.73,
+"text": "You can put it on the chip anyway, so...",
+"own_db": 50.96,
+"best_other_db": 45.18
+},
+{
+"id": "TS3007c.D.asr.549",
+"speaker": "D",
+"start": 1848.94,
+"end": 1850.94,
+"text": "that doesn't",
+"own_db": 59.31,
+"best_other_db": 52.22
+},
+{
+"id": "TS3007c.D.asr.550",
+"speaker": "D",
+"start": 1850.94,
+"end": 1854.64,
+"text": "yeah that doesn't cost",
+"own_db": 52.92,
+"best_other_db": 50.54
+},
+{
+"id": "TS3007c.B.asr.659",
+"speaker": "B",
+"start": 1851.05,
+"end": 1853.05,
+"text": "As long as it isn't a primary feature of the remote.",
+"own_db": 52.99,
+"best_other_db": 37.01
+},
+{
+"id": "TS3007c.D.asr.551",
+"speaker": "D",
+"start": 1854.64,
+"end": 1856.64,
+"text": "a lot of extra resources I think",
+"own_db": 56.09,
+"best_other_db": 50.08
+},
+{
+"id": "TS3007c.D.asr.552",
+"speaker": "D",
+"start": 1856.64,
+"end": 1869.62,
+"text": "yeah it's in it",
+"own_db": 48.7,
+"best_other_db": 50.47
+},
+{
+"id": "TS3007c.A.asr.658",
+"speaker": "A",
+"start": 1856.65,
+"end": 1857.65,
+"text": "...okay...",
+"own_db": 56.44,
+"best_other_db": 42.44
+},
+{
+"id": "TS3007c.A.asr.659",
+"speaker": "A",
+"start": 1857.65,
+"end": 1858.65,
+"text": "...so that will...",
+"own_db": 45.48,
+"best_other_db": 28.13
+},
+{
+"id": "TS3007c.A.asr.660",
+"speaker": "A",
+"start": 1858.65,
+"end": 1859.65,
+"text": "...that must be in it...",
+"own_db": 44.37,
+"best_other_db": 29.18
+},
+{
+"id": "TS3007c.C.asr.175",
+"speaker": "C",
+"start": 1859.72,
+"end": 1862.46,
+"text": "Yeah, that would be nice",
+"own_db": 51.88,
+"best_other_db": 37.29
+},
+{
+"id": "TS3007c.A.asr.663",
+"speaker": "A",
+"start": 1861.65,
+"end": 1862.68,
+"text": "...okay...",
+"own_db": 36.32,
+"best_other_db": 22.38
+},
+{
+"id": "TS3007c.A.asr.664",
+"speaker": "A",
+"start": 1862.68,
+"end": 1863.68,
+"text": "...so the games are in it...",
+"own_db": 56.14,
+"best_other_db": 38.31
+},
+{
+"id": "TS3007c.A.asr.665",
+"speaker": "A",
+"start": 1863.68,
+"end": 1864.68,
+"text": "...the voice recognition...",
+"own_db": 53.41,
+"best_other_db": 35.04
+},
+{
+"id": "TS3007c.A.asr.666",
+"speaker": "A",
+"start": 1864.68,
+"end": 1865.68,
+"text": "...are not...",
+"own_db": 49.15,
+"best_other_db": 32.74
+},
+{
+"id": "TS3007c.A.asr.667",
+"speaker": "A",
+"start": 1865.68,
+"end": 1866.68,
+"text": "...and the primary control...",
+"own_db": 49.7,
+"best_other_db": 32.02
+},
+{
+"id": "TS3007c.A.asr.668",
+"speaker": "A",
+"start": 1866.68,
+"end": 1867.68,
+"text": "...are...",
+"own_db": 46.83,
+"best_other_db": 41.22
+},
+{
+"id": "TS3007c.B.asr.665",
+"speaker": "B",
+"start": 1869.61,
+"end": 1871.61,
+"text": "But how we do it?",
+"own_db": 52.68,
+"best_other_db": 50.06
+},
+{
+"id": "TS3007c.B.asr.666",
+"speaker": "B",
+"start": 1871.61,
+"end": 1873.61,
+"text": "I think so.",
+"own_db": 51.05,
+"best_other_db": 53.65
+},
+{
+"id": "TS3007c.B.asr.667",
+"speaker": "B",
+"start": 1873.61,
+"end": 1875.61,
+"text": "Well, I think also it's a good idea",
+"own_db": 53.17,
+"best_other_db": 38.65
+},
+{
+"id": "TS3007c.B.asr.668",
+"speaker": "B",
+"start": 1875.61,
+"end": 1877.61,
+"text": "but very difficult to incorporate",
+"own_db": 49.76,
+"best_other_db": 34.78
+},
+{
+"id": "TS3007c.B.asr.669",
+"speaker": "B",
+"start": 1877.61,
+"end": 1879.61,
+"text": "so we shouldn't make it too complex.",
+"own_db": 50.43,
+"best_other_db": 35.0
+},
+{
+"id": "TS3007c.B.asr.670",
+"speaker": "B",
+"start": 1879.61,
+"end": 1881.61,
+"text": "There's some manual function",
+"own_db": 51.34,
+"best_other_db": 38.78
+},
+{
+"id": "TS3007c.B.asr.671",
+"speaker": "B",
+"start": 1881.61,
+"end": 1883.61,
+"text": "you choose parental control",
+"own_db": 50.81,
+"best_other_db": 35.16
+},
+{
+"id": "TS3007c.B.asr.672",
+"speaker": "B",
+"start": 1883.61,
+"end": 1885.61,
+"text": "and maybe profiles will emerge",
+"own_db": 52.51,
+"best_other_db": 36.35
+},
+{
+"id": "TS3007c.B.asr.673",
+"speaker": "B",
+"start": 1885.61,
+"end": 1887.61,
+"text": "when you put it on.",
+"own_db": 50.49,
+"best_other_db": 44.33
+},
+{
+"id": "TS3007c.B.asr.674",
+"speaker": "B",
+"start": 1887.61,
+"end": 1889.61,
+"text": "But how it's going to work",
+"own_db": 49.13,
+"best_other_db": 32.6
+},
+{
+"id": "TS3007c.A.asr.691",
+"speaker": "A",
+"start": 1890.81,
+"end": 1891.81,
+"text": "...okay...",
+"own_db": 55.5,
+"best_other_db": 36.29
+},
+{
+"id": "TS3007c.A.asr.692",
+"speaker": "A",
+"start": 1891.81,
+"end": 1892.81,
+"text": "...but...",
+"own_db": 52.71,
+"best_other_db": 35.47
+},
+{
+"id": "TS3007c.A.asr.693",
+"speaker": "A",
+"start": 1892.81,
+"end": 1893.81,
+"text": "...will there...",
+"own_db": 48.1,
+"best_other_db": 29.9
+},
+{
+"id": "TS3007c.A.asr.694",
+"speaker": "A",
+"start": 1893.81,
+"end": 1895.1,
+"text": "...like...",
+"own_db": 43.07,
+"best_other_db": 25.99
+},
+{
+"id": "TS3007c.A.asr.695",
+"speaker": "A",
+"start": 1895.1,
+"end": 1896.1,
+"text": "...the first ID...",
+"own_db": 51.24,
+"best_other_db": 33.79
+},
+{
+"id": "TS3007c.A.asr.696",
+"speaker": "A",
+"start": 1896.1,
+"end": 1897.1,
+"text": "...from...",
+"own_db": 49.84,
+"best_other_db": 32.11
+},
+{
+"id": "TS3007c.A.asr.697",
+"speaker": "A",
+"start": 1897.1,
+"end": 1899.1,
+"text": "...you can buy it without...",
+"own_db": 50.73,
+"best_other_db": 32.27
+},
+{
+"id": "TS3007c.A.asr.698",
+"speaker": "A",
+"start": 1899.1,
+"end": 1900.1,
+"text": "...and...",
+"own_db": 45.98,
+"best_other_db": 30.94
+},
+{
+"id": "TS3007c.A.asr.699",
+"speaker": "A",
+"start": 1900.1,
+"end": 1901.1,
+"text": "...with parameter control...",
+"own_db": 49.17,
+"best_other_db": 32.6
+},
+{
+"id": "TS3007c.A.asr.700",
+"speaker": "A",
+"start": 1901.1,
+"end": 1902.1,
+"text": "...or...",
+"own_db": 48.05,
+"best_other_db": 40.26
+},
+{
+"id": "TS3007c.A.asr.701",
+"speaker": "A",
+"start": 1902.1,
+"end": 1903.1,
+"text": "...are we going to put it in...",
+"own_db": 50.31,
+"best_other_db": 42.43
+},
+{
+"id": "TS3007c.A.asr.702",
+"speaker": "A",
+"start": 1903.1,
+"end": 1904.1,
+"text": "...and just...",
+"own_db": 48.59,
+"best_other_db": 39.13
+},
+{
+"id": "TS3007c.B.asr.680",
+"speaker": "B",
+"start": 1904.47,
+"end": 1906.47,
+"text": "best would be to put it in",
+"own_db": 52.19,
+"best_other_db": 36.14
+},
+{
+"id": "TS3007c.B.asr.681",
+"speaker": "B",
+"start": 1906.47,
+"end": 1908.47,
+"text": "and make it a menu option",
+"own_db": 49.77,
+"best_other_db": 45.82
+},
+{
+"id": "TS3007c.B.asr.683",
+"speaker": "B",
+"start": 1910.47,
+"end": 1912.47,
+"text": "And you can just...",
+"own_db": 50.68,
+"best_other_db": 34.1
+},
+{
+"id": "TS3007c.B.asr.684",
+"speaker": "B",
+"start": 1912.47,
+"end": 1914.47,
+"text": "When you buy it, you can select",
+"own_db": 53.94,
+"best_other_db": 37.38
+},
+{
+"id": "TS3007c.B.asr.685",
+"speaker": "B",
+"start": 1914.47,
+"end": 1916.47,
+"text": "personal preference, parental control",
+"own_db": 53.47,
+"best_other_db": 37.55
+},
+{
+"id": "TS3007c.B.asr.686",
+"speaker": "B",
+"start": 1916.47,
+"end": 1918.47,
+"text": "on and the password or something.",
+"own_db": 50.6,
+"best_other_db": 40.43
+},
+{
+"id": "TS3007c.A.asr.717",
+"speaker": "A",
+"start": 1918.1,
+"end": 1920.06,
+"text": "...yeah...",
+"own_db": 40.19,
+"best_other_db": 39.53
+},
+{
+"id": "TS3007c.C.asr.178",
+"speaker": "C",
+"start": 1919.98,
+"end": 1924.42,
+"text": "Don't know I figured if you had two different remotes you could choose one with",
+"own_db": 62.48,
+"best_other_db": 38.7
+},
+{
+"id": "TS3007c.C.asr.179",
+"speaker": "C",
+"start": 1925.58,
+"end": 1927.58,
+"text": "well",
+"own_db": 61.83,
+"best_other_db": 34.96
+},
+{
+"id": "TS3007c.C.asr.180",
+"speaker": "C",
+"start": 1927.62,
+"end": 1930.7,
+"text": "Receiver in it so you could actually easily",
+"own_db": 60.75,
+"best_other_db": 38.22
+},
+{
+"id": "TS3007c.C.asr.181",
+"speaker": "C",
+"start": 1931.66,
+"end": 1935.54,
+"text": "Build in parental control, but it would would be more expensive",
+"own_db": 62.35,
+"best_other_db": 39.71
+},
+{
+"id": "TS3007c.C.asr.182",
+"speaker": "C",
+"start": 1936.26,
+"end": 1940.38,
+"text": "So in that that way you could make cheap model and expensive model",
+"own_db": 63.49,
+"best_other_db": 38.93
+},
+{
+"id": "TS3007c.C.asr.183",
+"speaker": "C",
+"start": 1940.54,
+"end": 1944.98,
+"text": "Could I make the simple model and do Lux model for instance?",
+"own_db": 61.8,
+"best_other_db": 40.1
+},
+{
+"id": "TS3007c.D.asr.565",
+"speaker": "D",
+"start": 1944.75,
+"end": 1946.75,
+"text": "for instance",
+"own_db": 52.86,
+"best_other_db": 43.0
+},
+{
+"id": "TS3007c.D.asr.566",
+"speaker": "D",
+"start": 1946.75,
+"end": 1948.75,
+"text": "yeah but TVs aren't capable of",
+"own_db": 54.72,
+"best_other_db": 30.26
+},
+{
+"id": "TS3007c.D.asr.567",
+"speaker": "D",
+"start": 1948.75,
+"end": 1951.49,
+"text": "sending",
+"own_db": 51.3,
+"best_other_db": 46.37
+},
+{
+"id": "TS3007c.C.asr.184",
+"speaker": "C",
+"start": 1949.1,
+"end": 1955.17,
+"text": "Yes, yeah, yeah, yeah, you have some TVs and you",
+"own_db": 58.53,
+"best_other_db": 55.08
+},
+{
+"id": "TS3007c.D.asr.568",
+"speaker": "D",
+"start": 1951.49,
+"end": 1953.49,
+"text": "I thought they were just",
+"own_db": 51.62,
+"best_other_db": 52.28
+},
+{
+"id": "TS3007c.A.asr.751",
+"speaker": "A",
+"start": 1956.06,
+"end": 1957.06,
+"text": "...but most of them...",
+"own_db": 48.68,
+"best_other_db": 34.3
+},
+{
+"id": "TS3007c.C.asr.185",
+"speaker": "C",
+"start": 1956.72,
+"end": 1958.72,
+"text": "Yeah, that is true",
+"own_db": 55.06,
+"best_other_db": 41.23
+},
+{
+"id": "TS3007c.B.asr.707",
+"speaker": "B",
+"start": 1959.18,
+"end": 1961.18,
+"text": "Maybe you just have to restrict it",
+"own_db": 49.12,
+"best_other_db": 33.96
+},
+{
+"id": "TS3007c.B.asr.708",
+"speaker": "B",
+"start": 1961.18,
+"end": 1963.18,
+"text": "to what program. So the parent says",
+"own_db": 49.9,
+"best_other_db": 33.98
+},
+{
+"id": "TS3007c.B.asr.709",
+"speaker": "B",
+"start": 1963.18,
+"end": 1965.18,
+"text": "you cannot watch channel 7, 9 and 10",
+"own_db": 52.97,
+"best_other_db": 35.83
+},
+{
+"id": "TS3007c.B.asr.710",
+"speaker": "B",
+"start": 1965.18,
+"end": 1967.18,
+"text": "and you cannot watch all channels",
+"own_db": 51.56,
+"best_other_db": 44.08
+},
+{
+"id": "TS3007c.B.asr.711",
+"speaker": "B",
+"start": 1967.18,
+"end": 1969.18,
+"text": "after 10 o'clock",
+"own_db": 51.09,
+"best_other_db": 34.38
+},
+{
+"id": "TS3007c.B.asr.712",
+"speaker": "B",
+"start": 1969.18,
+"end": 1971.18,
+"text": "and there's just some little",
+"own_db": 50.14,
+"best_other_db": 52.37
+},
+{
+"id": "TS3007c.C.asr.187",
+"speaker": "C",
+"start": 1970.68,
+"end": 1975.36,
+"text": "Well, yeah, you could you could easily you could easily you could easily do that with the remote control",
+"own_db": 59.65,
+"best_other_db": 49.82
+},
+{
+"id": "TS3007c.C.asr.188",
+"speaker": "C",
+"start": 1975.36,
+"end": 1980.04,
+"text": "But you still have the problem about the television itself. It's very simple",
+"own_db": 59.46,
+"best_other_db": 47.94
+},
+{
+"id": "TS3007c.B.asr.717",
+"speaker": "B",
+"start": 1979.18,
+"end": 1981.18,
+"text": "No, it's very simple.",
+"own_db": 54.76,
+"best_other_db": 39.22
+},
+{
+"id": "TS3007c.B.asr.718",
+"speaker": "B",
+"start": 1981.18,
+"end": 1983.18,
+"text": "I've seen some of that remotes",
+"own_db": 51.07,
+"best_other_db": 35.17
+},
+{
+"id": "TS3007c.C.asr.189",
+"speaker": "C",
+"start": 1982.92,
+"end": 1984.92,
+"text": "Yeah",
+"own_db": 57.83,
+"best_other_db": 53.19
+},
+{
+"id": "TS3007c.B.asr.720",
+"speaker": "B",
+"start": 1985.18,
+"end": 1987.18,
+"text": "So the remote doesn't transmit",
+"own_db": 52.18,
+"best_other_db": 35.97
+},
+{
+"id": "TS3007c.D.asr.582",
+"speaker": "D",
+"start": 1986.98,
+"end": 1988.98,
+"text": "yeah okay but on the TV",
+"own_db": 60.36,
+"best_other_db": 50.92
+},
+{
+"id": "TS3007c.D.asr.583",
+"speaker": "D",
+"start": 1988.98,
+"end": 1990.98,
+"text": "at least my TV",
+"own_db": 49.94,
+"best_other_db": 42.29
+},
+{
+"id": "TS3007c.D.asr.584",
+"speaker": "D",
+"start": 1990.98,
+"end": 1992.98,
+"text": "is a compartment",
+"own_db": 53.13,
+"best_other_db": 47.84
+},
+{
+"id": "TS3007c.D.asr.585",
+"speaker": "D",
+"start": 1992.98,
+"end": 1994.98,
+"text": "which you can press",
+"own_db": 50.1,
+"best_other_db": 43.92
+},
+{
+"id": "TS3007c.D.asr.586",
+"speaker": "D",
+"start": 1994.98,
+"end": 1996.98,
+"text": "and there are buttons behind it",
+"own_db": 57.39,
+"best_other_db": 51.98
+},
+{
+"id": "TS3007c.D.asr.587",
+"speaker": "D",
+"start": 1996.98,
+"end": 1998.98,
+"text": "which you can use",
+"own_db": 54.52,
+"best_other_db": 48.24
+},
+{
+"id": "TS3007c.D.asr.588",
+"speaker": "D",
+"start": 1998.98,
+"end": 2000.98,
+"text": "if you don't have a",
+"own_db": 56.46,
+"best_other_db": 48.58
+},
+{
+"id": "TS3007c.B.asr.728",
+"speaker": "B",
+"start": 2001.18,
+"end": 2003.18,
+"text": "It's very blunt. That's not our problem.",
+"own_db": 50.99,
+"best_other_db": 34.42
+},
+{
+"id": "TS3007c.B.asr.729",
+"speaker": "B",
+"start": 2003.18,
+"end": 2005.18,
+"text": "Just have the parents buy",
+"own_db": 52.02,
+"best_other_db": 48.76
+},
+{
+"id": "TS3007c.D.asr.591",
+"speaker": "D",
+"start": 2004.98,
+"end": 2006.98,
+"text": "it's blue",
+"own_db": 52.35,
+"best_other_db": 51.53
+},
+{
+"id": "TS3007c.B.asr.730",
+"speaker": "B",
+"start": 2005.18,
+"end": 2007.18,
+"text": "some glue and...",
+"own_db": 52.72,
+"best_other_db": 50.24
+},
+{
+"id": "TS3007c.D.asr.592",
+"speaker": "D",
+"start": 2006.98,
+"end": 2008.98,
+"text": "not part of the remotes",
+"own_db": 53.87,
+"best_other_db": 52.27
+},
+{
+"id": "TS3007c.C.asr.191",
+"speaker": "C",
+"start": 2008.76,
+"end": 2011.44,
+"text": "Yeah, that is true. Yeah, that is true",
+"own_db": 51.73,
+"best_other_db": 40.46
+},
+{
+"id": "TS3007c.C.asr.192",
+"speaker": "C",
+"start": 2012.2,
+"end": 2016.92,
+"text": "Yeah, you could you could you could go like that that would actually make things a lot more easy",
+"own_db": 65.75,
+"best_other_db": 52.52
+},
+{
+"id": "TS3007c.C.asr.193",
+"speaker": "C",
+"start": 2016.92,
+"end": 2018.92,
+"text": "You could just blame it on television",
+"own_db": 59.32,
+"best_other_db": 42.2
+},
+{
+"id": "TS3007c.C.asr.194",
+"speaker": "C",
+"start": 2019.84,
+"end": 2025.34,
+"text": "Make it that problem. Yeah, I think I figure we could do that. Yeah",
+"own_db": 58.82,
+"best_other_db": 43.89
+},
+{
+"id": "TS3007c.C.asr.195",
+"speaker": "C",
+"start": 2026.22,
+"end": 2029.78,
+"text": "I'm not sure what marketing thinks about it",
+"own_db": 65.32,
+"best_other_db": 46.05
+},
+{
+"id": "TS3007c.D.asr.603",
+"speaker": "D",
+"start": 2031.09,
+"end": 2033.09,
+"text": "I have to",
+"own_db": 59.04,
+"best_other_db": 61.46
+},
+{
+"id": "TS3007c.A.asr.816",
+"speaker": "A",
+"start": 2039.1,
+"end": 2040.1,
+"text": "...okay...",
+"own_db": 58.02,
+"best_other_db": 38.83
+},
+{
+"id": "TS3007c.A.asr.817",
+"speaker": "A",
+"start": 2040.1,
+"end": 2041.1,
+"text": "...so...",
+"own_db": 54.17,
+"best_other_db": 36.11
+},
+{
+"id": "TS3007c.A.asr.818",
+"speaker": "A",
+"start": 2041.1,
+"end": 2042.1,
+"text": "...I think we have decided...",
+"own_db": 50.42,
+"best_other_db": 34.06
+},
+{
+"id": "TS3007c.A.asr.819",
+"speaker": "A",
+"start": 2042.1,
+"end": 2043.1,
+"text": "...on the things...",
+"own_db": 43.32,
+"best_other_db": 26.85
+},
+{
+"id": "TS3007c.A.asr.820",
+"speaker": "A",
+"start": 2044.1,
+"end": 2045.1,
+"text": "...from Janus...",
+"own_db": 51.57,
+"best_other_db": 35.05
+},
+{
+"id": "TS3007c.A.asr.821",
+"speaker": "A",
+"start": 2045.1,
+"end": 2046.1,
+"text": "...the energy...",
+"own_db": 48.44,
+"best_other_db": 33.3
+},
+{
+"id": "TS3007c.A.asr.822",
+"speaker": "A",
+"start": 2046.1,
+"end": 2047.1,
+"text": "...the combination between...",
+"own_db": 48.36,
+"best_other_db": 30.84
+},
+{
+"id": "TS3007c.A.asr.823",
+"speaker": "A",
+"start": 2047.1,
+"end": 2048.1,
+"text": "...battery...",
+"own_db": 46.54,
+"best_other_db": 30.86
+},
+{
+"id": "TS3007c.A.asr.824",
+"speaker": "A",
+"start": 2048.1,
+"end": 2049.1,
+"text": "...and kinetic...",
+"own_db": 49.78,
+"best_other_db": 31.3
+},
+{
+"id": "TS3007c.A.asr.825",
+"speaker": "A",
+"start": 2049.1,
+"end": 2050.1,
+"text": "...the case will be...",
+"own_db": 50.67,
+"best_other_db": 31.77
+},
+{
+"id": "TS3007c.A.asr.826",
+"speaker": "A",
+"start": 2050.1,
+"end": 2051.1,
+"text": "...double curves...",
+"own_db": 49.86,
+"best_other_db": 32.78
+},
+{
+"id": "TS3007c.A.asr.827",
+"speaker": "A",
+"start": 2051.1,
+"end": 2052.1,
+"text": "...and rubber...",
+"own_db": 49.27,
+"best_other_db": 32.14
+},
+{
+"id": "TS3007c.A.asr.828",
+"speaker": "A",
+"start": 2052.1,
+"end": 2053.1,
+"text": "...in a...",
+"own_db": 47.27,
+"best_other_db": 31.31
+},
+{
+"id": "TS3007c.A.asr.829",
+"speaker": "A",
+"start": 2053.1,
+"end": 2054.1,
+"text": "...fleshy...",
+"own_db": 50.36,
+"best_other_db": 32.51
+},
+{
+"id": "TS3007c.A.asr.830",
+"speaker": "A",
+"start": 2054.1,
+"end": 2055.1,
+"text": "...fruity color...",
+"own_db": 49.07,
+"best_other_db": 45.78
+},
+{
+"id": "TS3007c.A.asr.831",
+"speaker": "A",
+"start": 2056.1,
+"end": 2058.1,
+"text": "...which cover is removable...",
+"own_db": 51.49,
+"best_other_db": 40.78
+},
+{
+"id": "TS3007c.A.asr.832",
+"speaker": "A",
+"start": 2058.1,
+"end": 2060.1,
+"text": "...the buttons will be...",
+"own_db": 50.14,
+"best_other_db": 33.56
+},
+{
+"id": "TS3007c.A.asr.833",
+"speaker": "A",
+"start": 2060.1,
+"end": 2061.1,
+"text": "...touch screen...",
+"own_db": 48.76,
+"best_other_db": 33.17
+},
+{
+"id": "TS3007c.A.asr.834",
+"speaker": "A",
+"start": 2062.1,
+"end": 2063.1,
+"text": "...but there may not be...",
+"own_db": 48.88,
+"best_other_db": 34.26
+},
+{
+"id": "TS3007c.A.asr.835",
+"speaker": "A",
+"start": 2063.1,
+"end": 2064.1,
+"text": "...too many buttons...",
+"own_db": 45.43,
+"best_other_db": 30.03
+},
+{
+"id": "TS3007c.A.asr.836",
+"speaker": "A",
+"start": 2064.1,
+"end": 2065.1,
+"text": "...and in the...",
+"own_db": 55.33,
+"best_other_db": 35.95
+},
+{
+"id": "TS3007c.A.asr.837",
+"speaker": "A",
+"start": 2065.1,
+"end": 2067.1,
+"text": "...the menu structure...",
+"own_db": 51.97,
+"best_other_db": 33.72
+},
+{
+"id": "TS3007c.A.asr.838",
+"speaker": "A",
+"start": 2068.1,
+"end": 2069.1,
+"text": "...there must not be...",
+"own_db": 50.26,
+"best_other_db": 32.98
+},
+{
+"id": "TS3007c.A.asr.839",
+"speaker": "A",
+"start": 2070.38,
+"end": 2071.38,
+"text": "...five minutes to go...",
+"own_db": 45.39,
+"best_other_db": 28.63
+},
+{
+"id": "TS3007c.A.asr.840",
+"speaker": "A",
+"start": 2072.38,
+"end": 2073.38,
+"text": "...too many levels...",
+"own_db": 51.32,
+"best_other_db": 37.48
+},
+{
+"id": "TS3007c.A.asr.841",
+"speaker": "A",
+"start": 2073.38,
+"end": 2074.38,
+"text": "...and...",
+"own_db": 51.91,
+"best_other_db": 35.95
+},
+{
+"id": "TS3007c.A.asr.842",
+"speaker": "A",
+"start": 2074.38,
+"end": 2075.38,
+"text": "...it must be...",
+"own_db": 47.43,
+"best_other_db": 31.06
+},
+{
+"id": "TS3007c.A.asr.843",
+"speaker": "A",
+"start": 2075.38,
+"end": 2076.38,
+"text": "...easy to use...",
+"own_db": 44.8,
+"best_other_db": 31.77
+},
+{
+"id": "TS3007c.A.asr.844",
+"speaker": "A",
+"start": 2077.38,
+"end": 2078.38,
+"text": "...the parental control...",
+"own_db": 52.73,
+"best_other_db": 36.58
+},
+{
+"id": "TS3007c.A.asr.845",
+"speaker": "A",
+"start": 2078.38,
+"end": 2079.38,
+"text": "...will be...",
+"own_db": 50.99,
+"best_other_db": 35.03
+},
+{
+"id": "TS3007c.A.asr.846",
+"speaker": "A",
+"start": 2079.38,
+"end": 2080.38,
+"text": "...incorporated...",
+"own_db": 48.92,
+"best_other_db": 32.76
+},
+{
+"id": "TS3007c.A.asr.847",
+"speaker": "A",
+"start": 2080.38,
+"end": 2081.38,
+"text": "...but it must be...",
+"own_db": 46.44,
+"best_other_db": 30.95
+},
+{
+"id": "TS3007c.A.asr.848",
+"speaker": "A",
+"start": 2081.38,
+"end": 2082.38,
+"text": "...not too complex...",
+"own_db": 45.91,
+"best_other_db": 30.84
+},
+{
+"id": "TS3007c.A.asr.849",
+"speaker": "A",
+"start": 2082.38,
+"end": 2083.38,
+"text": "...and the games...",
+"own_db": 48.26,
+"best_other_db": 32.15
+},
+{
+"id": "TS3007c.A.asr.850",
+"speaker": "A",
+"start": 2083.38,
+"end": 2084.38,
+"text": "...are in it...",
+"own_db": 44.15,
+"best_other_db": 27.52
+},
+{
+"id": "TS3007c.D.asr.626",
+"speaker": "D",
+"start": 2084.35,
+"end": 2086.35,
+"text": "so",
+"own_db": 58.37,
+"best_other_db": 48.59
+},
+{
+"id": "TS3007c.A.asr.851",
+"speaker": "A",
+"start": 2084.38,
+"end": 2085.38,
+"text": "...so...",
+"own_db": 51.38,
+"best_other_db": 33.66
+},
+{
+"id": "TS3007c.A.asr.852",
+"speaker": "A",
+"start": 2086.38,
+"end": 2087.48,
+"text": "...I think we have...",
+"own_db": 58.44,
+"best_other_db": 40.45
+},
+{
+"id": "TS3007c.A.asr.853",
+"speaker": "A",
+"start": 2087.48,
+"end": 2088.48,
+"text": "...we have decided...",
+"own_db": 56.58,
+"best_other_db": 38.78
+},
+{
+"id": "TS3007c.D.asr.628",
+"speaker": "D",
+"start": 2088.38,
+"end": 2090.38,
+"text": "consensus",
+"own_db": 51.48,
+"best_other_db": 52.49
+},
+{
+"id": "TS3007c.A.asr.854",
+"speaker": "A",
+"start": 2088.48,
+"end": 2089.48,
+"text": "...okay...",
+"own_db": 54.53,
+"best_other_db": 54.42
+},
+{
+"id": "TS3007c.A.asr.855",
+"speaker": "A",
+"start": 2090.77,
+"end": 2091.77,
+"text": "...a little more...",
+"own_db": 60.93,
+"best_other_db": 41.11
+},
+{
+"id": "TS3007c.D.asr.629",
+"speaker": "D",
+"start": 2091.28,
+"end": 2093.28,
+"text": "oh I have one thing left",
+"own_db": 60.92,
+"best_other_db": 58.3
+},
+{
+"id": "TS3007c.D.asr.630",
+"speaker": "D",
+"start": 2093.28,
+"end": 2095.28,
+"text": "maybe for",
+"own_db": 56.24,
+"best_other_db": 51.62
+},
+{
+"id": "TS3007c.D.asr.631",
+"speaker": "D",
+"start": 2095.28,
+"end": 2097.28,
+"text": "Jeroen",
+"own_db": 58.01,
+"best_other_db": 50.32
+},
+{
+"id": "TS3007c.D.asr.632",
+"speaker": "D",
+"start": 2097.28,
+"end": 2099.34,
+"text": "the views",
+"own_db": 60.63,
+"best_other_db": 36.79
+},
+{
+"id": "TS3007c.D.asr.633",
+"speaker": "D",
+"start": 2099.34,
+"end": 2101.6,
+"text": "maybe it's",
+"own_db": 55.2,
+"best_other_db": 27.67
+},
+{
+"id": "TS3007c.D.asr.634",
+"speaker": "D",
+"start": 2101.6,
+"end": 2103.6,
+"text": "handy",
+"own_db": 54.38,
+"best_other_db": 27.91
+},
+{
+"id": "TS3007c.D.asr.635",
+"speaker": "D",
+"start": 2103.6,
+"end": 2105.6,
+"text": "to build in an expert view",
+"own_db": 56.58,
+"best_other_db": 30.88
+},
+{
+"id": "TS3007c.D.asr.636",
+"speaker": "D",
+"start": 2105.6,
+"end": 2108.46,
+"text": "and a simple view",
+"own_db": 49.08,
+"best_other_db": 48.4
+},
+{
+"id": "TS3007c.A.asr.858",
+"speaker": "A",
+"start": 2107.28,
+"end": 2108.28,
+"text": "...like a mode...",
+"own_db": 49.34,
+"best_other_db": 28.51
+},
+{
+"id": "TS3007c.D.asr.637",
+"speaker": "D",
+"start": 2108.46,
+"end": 2110.46,
+"text": "in the expert view",
+"own_db": 57.49,
+"best_other_db": 56.13
+},
+{
+"id": "TS3007c.B.asr.776",
+"speaker": "B",
+"start": 2108.47,
+"end": 2110.47,
+"text": "Yeah.",
+"own_db": 56.13,
+"best_other_db": 57.52
+},
+{
+"id": "TS3007c.D.asr.638",
+"speaker": "D",
+"start": 2110.46,
+"end": 2112.46,
+"text": "you have a lot of more buttons",
+"own_db": 60.31,
+"best_other_db": 61.37
+},
+{
+"id": "TS3007c.B.asr.777",
+"speaker": "B",
+"start": 2110.47,
+"end": 2112.47,
+"text": "Well, what I was thinking",
+"own_db": 59.22,
+"best_other_db": 61.37
+},
+{
+"id": "TS3007c.A.asr.861",
+"speaker": "A",
+"start": 2110.98,
+"end": 2113.02,
+"text": "...yeah but you have that in the...",
+"own_db": 61.29,
+"best_other_db": 60.04
+},
+{
+"id": "TS3007c.B.asr.778",
+"speaker": "B",
+"start": 2112.47,
+"end": 2114.47,
+"text": "about is just the menu structure.",
+"own_db": 55.74,
+"best_other_db": 35.56
+},
+{
+"id": "TS3007c.B.asr.779",
+"speaker": "B",
+"start": 2114.47,
+"end": 2116.47,
+"text": "When you don't use it, it's simple.",
+"own_db": 52.53,
+"best_other_db": 50.78
+},
+{
+"id": "TS3007c.A.asr.862",
+"speaker": "A",
+"start": 2115.42,
+"end": 2116.42,
+"text": "...yeah...",
+"own_db": 53.71,
+"best_other_db": 49.79
+},
+{
+"id": "TS3007c.B.asr.780",
+"speaker": "B",
+"start": 2116.47,
+"end": 2118.47,
+"text": "And when you push system properties",
+"own_db": 55.36,
+"best_other_db": 48.2
+},
+{
+"id": "TS3007c.B.asr.781",
+"speaker": "B",
+"start": 2118.47,
+"end": 2120.47,
+"text": "the entire list pops up with",
+"own_db": 55.65,
+"best_other_db": 33.33
+},
+{
+"id": "TS3007c.B.asr.782",
+"speaker": "B",
+"start": 2120.47,
+"end": 2122.47,
+"text": "all kinds of stuff you can program.",
+"own_db": 50.72,
+"best_other_db": 52.48
+},
+{
+"id": "TS3007c.D.asr.640",
+"speaker": "D",
+"start": 2122.43,
+"end": 2124.43,
+"text": "fairly enough",
+"own_db": 51.93,
+"best_other_db": 53.75
+},
+{
+"id": "TS3007c.A.asr.864",
+"speaker": "A",
+"start": 2122.46,
+"end": 2124.46,
+"text": "...it's already incorporated a little...",
+"own_db": 53.77,
+"best_other_db": 51.19
+},
+{
+"id": "TS3007c.C.asr.197",
+"speaker": "C",
+"start": 2124.66,
+"end": 2129.62,
+"text": "You could actually build in a function that you can program it yourself for the more advanced users",
+"own_db": 58.42,
+"best_other_db": 39.75
+},
+{
+"id": "TS3007c.C.asr.198",
+"speaker": "C",
+"start": 2131.46,
+"end": 2136.46,
+"text": "Yeah, which buttons do you want to in it because you can you can like build on the back forward button and",
+"own_db": 61.47,
+"best_other_db": 47.89
+},
+{
+"id": "TS3007c.C.asr.199",
+"speaker": "C",
+"start": 2137.22,
+"end": 2140.14,
+"text": "Some somebody would just want to watch two channels",
+"own_db": 59.51,
+"best_other_db": 36.06
+},
+{
+"id": "TS3007c.D.asr.644",
+"speaker": "D",
+"start": 2141.18,
+"end": 2143.18,
+"text": "just leave the other numbers away",
+"own_db": 57.29,
+"best_other_db": 57.01
+},
+{
+"id": "TS3007c.C.asr.200",
+"speaker": "C",
+"start": 2142.55,
+"end": 2145.83,
+"text": "Yeah, you could you could have people want",
+"own_db": 57.14,
+"best_other_db": 48.1
+},
+{
+"id": "TS3007c.D.asr.645",
+"speaker": "D",
+"start": 2143.18,
+"end": 2151.2,
+"text": "okay gone",
+"own_db": 51.82,
+"best_other_db": 53.48
+},
+{
+"id": "TS3007c.A.asr.867",
+"speaker": "A",
+"start": 2146.34,
+"end": 2147.34,
+"text": "...we take it to the other meeting...",
+"own_db": 56.49,
+"best_other_db": 47.97
+},
+{
+"id": "TS3007c.A.asr.868",
+"speaker": "A",
+"start": 2147.34,
+"end": 2148.34,
+"text": "...okay...",
+"own_db": 55.8,
+"best_other_db": 58.52
+},
+{
+"id": "TS3007c.A.asr.869",
+"speaker": "A",
+"start": 2148.34,
+"end": 2149.34,
+"text": "...I have a little...",
+"own_db": 58.11,
+"best_other_db": 56.38
+},
+{
+"id": "TS3007c.A.asr.870",
+"speaker": "A",
+"start": 2149.34,
+"end": 2150.34,
+"text": "...a little chat to do...",
+"own_db": 53.45,
+"best_other_db": 45.73
+},
+{
+"id": "TS3007c.A.asr.871",
+"speaker": "A",
+"start": 2150.34,
+"end": 2151.34,
+"text": "...and then we finish...",
+"own_db": 49.41,
+"best_other_db": 48.16
+},
+{
+"id": "TS3007c.A.asr.872",
+"speaker": "A",
+"start": 2151.34,
+"end": 2152.34,
+"text": "...I went to...",
+"own_db": 61.52,
+"best_other_db": 52.25
+},
+{
+"id": "TS3007c.A.asr.873",
+"speaker": "A",
+"start": 2152.34,
+"end": 2153.34,
+"text": "...a masterclass...",
+"own_db": 58.71,
+"best_other_db": 36.89
+},
+{
+"id": "TS3007c.A.asr.874",
+"speaker": "A",
+"start": 2153.34,
+"end": 2154.34,
+"text": "...and...",
+"own_db": 52.87,
+"best_other_db": 46.57
+},
+{
+"id": "TS3007c.A.asr.875",
+"speaker": "A",
+"start": 2154.34,
+"end": 2155.34,
+"text": "...two things...",
+"own_db": 61.77,
+"best_other_db": 41.71
+},
+{
+"id": "TS3007c.A.asr.876",
+"speaker": "A",
+"start": 2155.34,
+"end": 2156.34,
+"text": "...are...",
+"own_db": 60.98,
+"best_other_db": 47.05
+},
+{
+"id": "TS3007c.A.asr.877",
+"speaker": "A",
+"start": 2156.34,
+"end": 2157.34,
+"text": "...are...",
+"own_db": 53.01,
+"best_other_db": 34.97
+},
+{
+"id": "TS3007c.A.asr.878",
+"speaker": "A",
+"start": 2157.34,
+"end": 2158.34,
+"text": "...can come in handy...",
+"own_db": 53.69,
+"best_other_db": 32.51
+},
+{
+"id": "TS3007c.A.asr.879",
+"speaker": "A",
+"start": 2158.34,
+"end": 2159.34,
+"text": "...for us...",
+"own_db": 56.19,
+"best_other_db": 35.77
+},
+{
+"id": "TS3007c.A.asr.880",
+"speaker": "A",
+"start": 2159.34,
+"end": 2160.34,
+"text": "...first thing...",
+"own_db": 54.68,
+"best_other_db": 33.44
+},
+{
+"id": "TS3007c.A.asr.881",
+"speaker": "A",
+"start": 2160.34,
+"end": 2161.34,
+"text": "...is...",
+"own_db": 57.22,
+"best_other_db": 34.95
+},
+{
+"id": "TS3007c.A.asr.882",
+"speaker": "A",
+"start": 2161.34,
+"end": 2162.34,
+"text": "...we talked about knowledge...",
+"own_db": 51.1,
+"best_other_db": 29.7
+},
+{
+"id": "TS3007c.A.asr.883",
+"speaker": "A",
+"start": 2162.34,
+"end": 2163.34,
+"text": "...knowledge engineering...",
+"own_db": 50.89,
+"best_other_db": 29.42
+},
+{
+"id": "TS3007c.A.asr.884",
+"speaker": "A",
+"start": 2163.34,
+"end": 2164.34,
+"text": "...and...",
+"own_db": 46.49,
+"best_other_db": 27.52
+},
+{
+"id": "TS3007c.A.asr.885",
+"speaker": "A",
+"start": 2165.34,
+"end": 2166.34,
+"text": "...the fact that...",
+"own_db": 53.29,
+"best_other_db": 32.11
+},
+{
+"id": "TS3007c.A.asr.886",
+"speaker": "A",
+"start": 2167.34,
+"end": 2168.34,
+"text": "...that...",
+"own_db": 48.25,
+"best_other_db": 26.52
+},
+{
+"id": "TS3007c.A.asr.887",
+"speaker": "A",
+"start": 2168.34,
+"end": 2169.34,
+"text": "...the idea of knowledge...",
+"own_db": 52.41,
+"best_other_db": 30.93
+},
+{
+"id": "TS3007c.A.asr.888",
+"speaker": "A",
+"start": 2169.34,
+"end": 2170.34,
+"text": "...sharing and learning knowledge...",
+"own_db": 51.39,
+"best_other_db": 30.48
+},
+{
+"id": "TS3007c.A.asr.889",
+"speaker": "A",
+"start": 2170.34,
+"end": 2172.34,
+"text": "...from other companies and so...",
+"own_db": 48.9,
+"best_other_db": 28.21
+},
+{
+"id": "TS3007c.A.asr.890",
+"speaker": "A",
+"start": 2172.34,
+"end": 2173.34,
+"text": "...like that...",
+"own_db": 49.04,
+"best_other_db": 41.88
+},
+{
+"id": "TS3007c.A.asr.891",
+"speaker": "A",
+"start": 2174.34,
+"end": 2175.34,
+"text": "...is...",
+"own_db": 59.32,
+"best_other_db": 40.85
+},
+{
+"id": "TS3007c.A.asr.892",
+"speaker": "A",
+"start": 2175.34,
+"end": 2176.34,
+"text": "...very hot at the moment...",
+"own_db": 58.87,
+"best_other_db": 37.54
+},
+{
+"id": "TS3007c.A.asr.893",
+"speaker": "A",
+"start": 2176.34,
+"end": 2177.34,
+"text": "...so it's mostly for the...",
+"own_db": 54.6,
+"best_other_db": 34.39
+},
+{
+"id": "TS3007c.A.asr.894",
+"speaker": "A",
+"start": 2177.34,
+"end": 2178.34,
+"text": "...management expert...",
+"own_db": 53.45,
+"best_other_db": 32.71
+},
+{
+"id": "TS3007c.A.asr.895",
+"speaker": "A",
+"start": 2178.34,
+"end": 2179.34,
+"text": "...to...",
+"own_db": 48.84,
+"best_other_db": 30.0
+},
+{
+"id": "TS3007c.A.asr.896",
+"speaker": "A",
+"start": 2179.34,
+"end": 2180.34,
+"text": "...to look what other...",
+"own_db": 55.49,
+"best_other_db": 50.72
+},
+{
+"id": "TS3007c.A.asr.897",
+"speaker": "A",
+"start": 2180.34,
+"end": 2181.34,
+"text": "...marketing...",
+"own_db": 48.15,
+"best_other_db": 45.5
+},
+{
+"id": "TS3007c.A.asr.898",
+"speaker": "A",
+"start": 2181.34,
+"end": 2182.34,
+"text": "...what did I say...",
+"own_db": 48.45,
+"best_other_db": 39.25
+},
+{
+"id": "TS3007c.A.asr.899",
+"speaker": "A",
+"start": 2182.34,
+"end": 2183.34,
+"text": "...management...",
+"own_db": 46.86,
+"best_other_db": 49.52
+},
+{
+"id": "TS3007c.D.asr.648",
+"speaker": "D",
+"start": 2182.45,
+"end": 2184.61,
+"text": "management",
+"own_db": 54.4,
+"best_other_db": 54.9
+},
+{
+"id": "TS3007c.A.asr.900",
+"speaker": "A",
+"start": 2183.34,
+"end": 2185.34,
+"text": "...just talking about myself...",
+"own_db": 57.52,
+"best_other_db": 59.1
+},
+{
+"id": "TS3007c.D.asr.650",
+"speaker": "D",
+"start": 2190.18,
+"end": 2192.3,
+"text": "okay gone",
+"own_db": 54.77,
+"best_other_db": 54.65
+},
+{
+"id": "TS3007c.A.asr.901",
+"speaker": "A",
+"start": 2190.56,
+"end": 2194.1,
+"text": "...what other companies...",
+"own_db": 58.97,
+"best_other_db": 52.55
+},
+{
+"id": "TS3007c.A.asr.902",
+"speaker": "A",
+"start": 2194.1,
+"end": 2195.1,
+"text": "...had to...",
+"own_db": 56.95,
+"best_other_db": 35.35
+},
+{
+"id": "TS3007c.A.asr.903",
+"speaker": "A",
+"start": 2195.1,
+"end": 2196.1,
+"text": "...also with the...",
+"own_db": 54.46,
+"best_other_db": 33.63
+},
+{
+"id": "TS3007c.A.asr.904",
+"speaker": "A",
+"start": 2196.1,
+"end": 2197.1,
+"text": "...the marketing campaign...",
+"own_db": 53.89,
+"best_other_db": 31.82
+},
+{
+"id": "TS3007c.A.asr.905",
+"speaker": "A",
+"start": 2197.1,
+"end": 2198.1,
+"text": "...when they put on a new...",
+"own_db": 51.35,
+"best_other_db": 30.88
+},
+{
+"id": "TS3007c.A.asr.906",
+"speaker": "A",
+"start": 2198.1,
+"end": 2199.1,
+"text": "...remote...",
+"own_db": 48.88,
+"best_other_db": 28.1
+},
+{
+"id": "TS3007c.A.asr.907",
+"speaker": "A",
+"start": 2199.1,
+"end": 2200.1,
+"text": "...just some...",
+"own_db": 41.66,
+"best_other_db": 23.82
+},
+{
+"id": "TS3007c.A.asr.908",
+"speaker": "A",
+"start": 2200.1,
+"end": 2201.1,
+"text": "...yeah...",
+"own_db": 53.03,
+"best_other_db": 29.54
+},
+{
+"id": "TS3007c.A.asr.909",
+"speaker": "A",
+"start": 2201.1,
+"end": 2202.1,
+"text": "...import export...",
+"own_db": 55.98,
+"best_other_db": 34.28
+},
+{
+"id": "TS3007c.A.asr.910",
+"speaker": "A",
+"start": 2203.48,
+"end": 2204.48,
+"text": "...and...",
+"own_db": 62.67,
+"best_other_db": 39.52
+},
+{
+"id": "TS3007c.A.asr.911",
+"speaker": "A",
+"start": 2204.48,
+"end": 2205.48,
+"text": "...another one...",
+"own_db": 56.88,
+"best_other_db": 46.37
+},
+{
+"id": "TS3007c.A.asr.912",
+"speaker": "A",
+"start": 2205.48,
+"end": 2206.48,
+"text": "...there...",
+"own_db": 56.06,
+"best_other_db": 40.37
+},
+{
+"id": "TS3007c.A.asr.913",
+"speaker": "A",
+"start": 2206.48,
+"end": 2207.48,
+"text": "...there are...",
+"own_db": 54.72,
+"best_other_db": 33.83
+},
+{
+"id": "TS3007c.A.asr.914",
+"speaker": "A",
+"start": 2207.48,
+"end": 2208.48,
+"text": "...yeah benchmarking...",
+"own_db": 49.04,
+"best_other_db": 28.77
+},
+{
+"id": "TS3007c.A.asr.915",
+"speaker": "A",
+"start": 2208.48,
+"end": 2210.25,
+"text": "...that's the word I saw...",
+"own_db": 38.11,
+"best_other_db": 32.19
+},
+{
+"id": "TS3007c.A.asr.916",
+"speaker": "A",
+"start": 2210.25,
+"end": 2211.25,
+"text": "...I couldn't...",
+"own_db": 48.61,
+"best_other_db": 28.75
+},
+{
+"id": "TS3007c.A.asr.917",
+"speaker": "A",
+"start": 2211.25,
+"end": 2212.25,
+"text": "...okay...",
+"own_db": 55.28,
+"best_other_db": 34.69
+},
+{
+"id": "TS3007c.A.asr.918",
+"speaker": "A",
+"start": 2212.25,
+"end": 2213.25,
+"text": "...another...",
+"own_db": 61.08,
+"best_other_db": 39.37
+},
+{
+"id": "TS3007c.A.asr.919",
+"speaker": "A",
+"start": 2213.25,
+"end": 2214.25,
+"text": "...thing...",
+"own_db": 52.24,
+"best_other_db": 33.49
+},
+{
+"id": "TS3007c.A.asr.920",
+"speaker": "A",
+"start": 2214.25,
+"end": 2215.25,
+"text": "...there were...",
+"own_db": 52.67,
+"best_other_db": 32.01
+},
+{
+"id": "TS3007c.A.asr.921",
+"speaker": "A",
+"start": 2215.25,
+"end": 2216.25,
+"text": "...there was a survey...",
+"own_db": 53.35,
+"best_other_db": 35.87
+},
+{
+"id": "TS3007c.A.asr.922",
+"speaker": "A",
+"start": 2216.25,
+"end": 2217.25,
+"text": "...and...",
+"own_db": 47.37,
+"best_other_db": 26.46
+},
+{
+"id": "TS3007c.A.asr.923",
+"speaker": "A",
+"start": 2217.25,
+"end": 2219.25,
+"text": "...it came out that...",
+"own_db": 55.73,
+"best_other_db": 34.46
+},
+{
+"id": "TS3007c.A.asr.924",
+"speaker": "A",
+"start": 2219.25,
+"end": 2221.25,
+"text": "...people like to buy things...",
+"own_db": 54.79,
+"best_other_db": 33.04
+},
+{
+"id": "TS3007c.A.asr.925",
+"speaker": "A",
+"start": 2221.25,
+"end": 2222.25,
+"text": "...from a single...",
+"own_db": 56.08,
+"best_other_db": 34.32
+},
+{
+"id": "TS3007c.A.asr.926",
+"speaker": "A",
+"start": 2222.25,
+"end": 2223.25,
+"text": "...large provider...",
+"own_db": 53.4,
+"best_other_db": 32.21
+},
+{
+"id": "TS3007c.A.asr.927",
+"speaker": "A",
+"start": 2223.25,
+"end": 2224.25,
+"text": "...instead of those who...",
+"own_db": 53.99,
+"best_other_db": 34.23
+},
+{
+"id": "TS3007c.A.asr.928",
+"speaker": "A",
+"start": 2224.25,
+"end": 2225.25,
+"text": "...are...",
+"own_db": 52.35,
+"best_other_db": 31.26
+},
+{
+"id": "TS3007c.A.asr.929",
+"speaker": "A",
+"start": 2225.25,
+"end": 2226.25,
+"text": "...partning with us...",
+"own_db": 49.43,
+"best_other_db": 28.91
+},
+{
+"id": "TS3007c.A.asr.930",
+"speaker": "A",
+"start": 2226.25,
+"end": 2227.25,
+"text": "...so...",
+"own_db": 51.02,
+"best_other_db": 30.52
+},
+{
+"id": "TS3007c.A.asr.931",
+"speaker": "A",
+"start": 2227.25,
+"end": 2228.25,
+"text": "...we must...",
+"own_db": 52.99,
+"best_other_db": 31.61
+},
+{
+"id": "TS3007c.A.asr.932",
+"speaker": "A",
+"start": 2228.25,
+"end": 2229.25,
+"text": "...we must bring it as if...",
+"own_db": 56.34,
+"best_other_db": 34.96
+},
+{
+"id": "TS3007c.A.asr.933",
+"speaker": "A",
+"start": 2229.25,
+"end": 2231.25,
+"text": "...real reaction is a...",
+"own_db": 55.22,
+"best_other_db": 33.75
+},
+{
+"id": "TS3007c.A.asr.934",
+"speaker": "A",
+"start": 2231.25,
+"end": 2232.25,
+"text": "...is a big company...",
+"own_db": 54.68,
+"best_other_db": 32.55
+},
+{
+"id": "TS3007c.A.asr.935",
+"speaker": "A",
+"start": 2232.25,
+"end": 2233.25,
+"text": "...a trustful company...",
+"own_db": 51.33,
+"best_other_db": 29.6
+},
+{
+"id": "TS3007c.A.asr.936",
+"speaker": "A",
+"start": 2233.25,
+"end": 2234.25,
+"text": "...and...",
+"own_db": 49.52,
+"best_other_db": 28.17
+},
+{
+"id": "TS3007c.D.asr.651",
+"speaker": "D",
+"start": 2234.96,
+"end": 2236.96,
+"text": "I know a marketing name for a product",
+"own_db": 54.18,
+"best_other_db": 41.54
+},
+{
+"id": "TS3007c.D.asr.652",
+"speaker": "D",
+"start": 2236.96,
+"end": 2239.47,
+"text": "R to the third power",
+"own_db": 56.23,
+"best_other_db": 46.88
+},
+{
+"id": "TS3007c.D.asr.653",
+"speaker": "D",
+"start": 2239.47,
+"end": 2241.47,
+"text": "R3",
+"own_db": 60.08,
+"best_other_db": 60.76
+},
+{
+"id": "TS3007c.D.asr.654",
+"speaker": "D",
+"start": 2241.47,
+"end": 2243.47,
+"text": "real reaction remote",
+"own_db": 61.57,
+"best_other_db": 48.0
+},
+{
+"id": "TS3007c.A.asr.940",
+"speaker": "A",
+"start": 2244.44,
+"end": 2245.44,
+"text": "...I had...",
+"own_db": 63.2,
+"best_other_db": 48.47
+},
+{
+"id": "TS3007c.A.asr.941",
+"speaker": "A",
+"start": 2245.44,
+"end": 2247.44,
+"text": "...I had another idea to put...",
+"own_db": 57.88,
+"best_other_db": 36.49
+},
+{
+"id": "TS3007c.A.asr.942",
+"speaker": "A",
+"start": 2247.44,
+"end": 2248.44,
+"text": "...the...",
+"own_db": 56.06,
+"best_other_db": 35.07
+},
+{
+"id": "TS3007c.A.asr.943",
+"speaker": "A",
+"start": 2248.44,
+"end": 2249.44,
+"text": "...the whole idea of...",
+"own_db": 56.77,
+"best_other_db": 35.94
+},
+{
+"id": "TS3007c.A.asr.944",
+"speaker": "A",
+"start": 2249.44,
+"end": 2250.44,
+"text": "...real reaction...",
+"own_db": 51.84,
+"best_other_db": 31.5
+},
+{
+"id": "TS3007c.A.asr.945",
+"speaker": "A",
+"start": 2250.44,
+"end": 2251.44,
+"text": "...and...",
+"own_db": 47.08,
+"best_other_db": 45.3
+},
+{
+"id": "TS3007c.A.asr.946",
+"speaker": "A",
+"start": 2251.44,
+"end": 2252.44,
+"text": "...a single brand...",
+"own_db": 52.55,
+"best_other_db": 31.37
+},
+{
+"id": "TS3007c.A.asr.947",
+"speaker": "A",
+"start": 2252.44,
+"end": 2253.44,
+"text": "...and...",
+"own_db": 47.21,
+"best_other_db": 25.72
+},
+{
+"id": "TS3007c.A.asr.948",
+"speaker": "A",
+"start": 2253.44,
+"end": 2254.44,
+"text": "...that kind of thing...",
+"own_db": 49.09,
+"best_other_db": 27.33
+},
+{
+"id": "TS3007c.A.asr.949",
+"speaker": "A",
+"start": 2254.44,
+"end": 2255.44,
+"text": "...when you...",
+"own_db": 58.54,
+"best_other_db": 37.4
+},
+{
+"id": "TS3007c.A.asr.950",
+"speaker": "A",
+"start": 2255.44,
+"end": 2256.44,
+"text": "...put on the remote...",
+"own_db": 56.46,
+"best_other_db": 34.99
+},
+{
+"id": "TS3007c.A.asr.951",
+"speaker": "A",
+"start": 2256.44,
+"end": 2257.44,
+"text": "...you see...",
+"own_db": 54.95,
+"best_other_db": 34.14
+},
+{
+"id": "TS3007c.A.asr.952",
+"speaker": "A",
+"start": 2257.44,
+"end": 2258.44,
+"text": "...just like when you telephone...",
+"own_db": 52.28,
+"best_other_db": 32.09
+},
+{
+"id": "TS3007c.A.asr.953",
+"speaker": "A",
+"start": 2258.44,
+"end": 2259.44,
+"text": "...you see a little...",
+"own_db": 51.33,
+"best_other_db": 30.51
+},
+{
+"id": "TS3007c.A.asr.954",
+"speaker": "A",
+"start": 2259.44,
+"end": 2260.44,
+"text": "...animation...",
+"own_db": 56.39,
+"best_other_db": 56.53
+},
+{
+"id": "TS3007c.A.asr.955",
+"speaker": "A",
+"start": 2260.44,
+"end": 2261.44,
+"text": "...real reaction...",
+"own_db": 64.25,
+"best_other_db": 49.25
+},
+{
+"id": "TS3007c.A.asr.956",
+"speaker": "A",
+"start": 2261.44,
+"end": 2262.44,
+"text": "...remote...",
+"own_db": 62.47,
+"best_other_db": 40.22
+},
+{
+"id": "TS3007c.A.asr.957",
+"speaker": "A",
+"start": 2262.44,
+"end": 2263.44,
+"text": "...and...",
+"own_db": 60.05,
+"best_other_db": 53.17
+},
+{
+"id": "TS3007c.A.asr.958",
+"speaker": "A",
+"start": 2263.44,
+"end": 2264.44,
+"text": "...with...",
+"own_db": 55.72,
+"best_other_db": 40.53
+},
+{
+"id": "TS3007c.A.asr.959",
+"speaker": "A",
+"start": 2264.44,
+"end": 2265.44,
+"text": "...with...",
+"own_db": 56.83,
+"best_other_db": 38.4
+},
+{
+"id": "TS3007c.A.asr.960",
+"speaker": "A",
+"start": 2265.44,
+"end": 2266.44,
+"text": "...with the motto...",
+"own_db": 54.91,
+"best_other_db": 33.85
+},
+{
+"id": "TS3007c.A.asr.961",
+"speaker": "A",
+"start": 2266.44,
+"end": 2267.44,
+"text": "...we put fashion in electronics...",
+"own_db": 54.79,
+"best_other_db": 34.35
+},
+{
+"id": "TS3007c.A.asr.962",
+"speaker": "A",
+"start": 2267.44,
+"end": 2268.44,
+"text": "...and then...",
+"own_db": 51.51,
+"best_other_db": 40.75
+},
+{
+"id": "TS3007c.A.asr.963",
+"speaker": "A",
+"start": 2268.44,
+"end": 2269.44,
+"text": "...you go...",
+"own_db": 47.1,
+"best_other_db": 43.76
+},
+{
+"id": "TS3007c.D.asr.656",
+"speaker": "D",
+"start": 2270.9,
+"end": 2272.9,
+"text": "because you have to",
+"own_db": 57.96,
+"best_other_db": 53.08
+},
+{
+"id": "TS3007c.D.asr.657",
+"speaker": "D",
+"start": 2272.9,
+"end": 2274.9,
+"text": "put in a code also",
+"own_db": 59.08,
+"best_other_db": 54.93
+},
+{
+"id": "TS3007c.B.asr.853",
+"speaker": "B",
+"start": 2274.44,
+"end": 2276.44,
+"text": "You can show somebody a logo",
+"own_db": 56.05,
+"best_other_db": 45.83
+},
+{
+"id": "TS3007c.B.asr.854",
+"speaker": "B",
+"start": 2276.44,
+"end": 2278.44,
+"text": "for 0.5 seconds.",
+"own_db": 51.58,
+"best_other_db": 33.42
+},
+{
+"id": "TS3007c.B.asr.855",
+"speaker": "B",
+"start": 2278.44,
+"end": 2280.44,
+"text": "They'll still remember it.",
+"own_db": 53.89,
+"best_other_db": 54.12
+},
+{
+"id": "TS3007c.A.asr.966",
+"speaker": "A",
+"start": 2279.22,
+"end": 2280.22,
+"text": "...but...",
+"own_db": 55.51,
+"best_other_db": 55.28
+},
+{
+"id": "TS3007c.A.asr.968",
+"speaker": "A",
+"start": 2281.41,
+"end": 2282.41,
+"text": "...the idea from this...",
+"own_db": 58.79,
+"best_other_db": 43.74
+},
+{
+"id": "TS3007c.A.asr.969",
+"speaker": "A",
+"start": 2282.41,
+"end": 2283.41,
+"text": "...thing is that...",
+"own_db": 52.76,
+"best_other_db": 32.91
+},
+{
+"id": "TS3007c.A.asr.970",
+"speaker": "A",
+"start": 2283.41,
+"end": 2284.41,
+"text": "...we must present it...",
+"own_db": 54.44,
+"best_other_db": 32.6
+},
+{
+"id": "TS3007c.A.asr.971",
+"speaker": "A",
+"start": 2284.41,
+"end": 2285.41,
+"text": "...as we are...",
+"own_db": 52.99,
+"best_other_db": 32.09
+},
+{
+"id": "TS3007c.A.asr.972",
+"speaker": "A",
+"start": 2285.41,
+"end": 2286.41,
+"text": "...a single large provider...",
+"own_db": 53.52,
+"best_other_db": 32.18
+},
+{
+"id": "TS3007c.A.asr.973",
+"speaker": "A",
+"start": 2286.41,
+"end": 2287.41,
+"text": "...who will stand on our...",
+"own_db": 52.38,
+"best_other_db": 30.13
+},
+{
+"id": "TS3007c.C.asr.204",
+"speaker": "C",
+"start": 2287.5,
+"end": 2294.7,
+"text": "Well, if you if you have the LCD screen you can you can have a small logo at the bottom and we could just stay there",
+"own_db": 55.95,
+"best_other_db": 51.39
+},
+{
+"id": "TS3007c.D.asr.659",
+"speaker": "D",
+"start": 2288.77,
+"end": 2295.06,
+"text": "yeah that spins around",
+"own_db": 52.72,
+"best_other_db": 55.41
+},
+{
+"id": "TS3007c.D.asr.660",
+"speaker": "D",
+"start": 2295.06,
+"end": 2297.06,
+"text": "like all the time",
+"own_db": 56.51,
+"best_other_db": 57.54
+},
+{
+"id": "TS3007c.C.asr.205",
+"speaker": "C",
+"start": 2295.1,
+"end": 2297.1,
+"text": "Yeah, that spins around or something",
+"own_db": 57.54,
+"best_other_db": 56.31
+},
+{
+"id": "TS3007c.A.asr.976",
+"speaker": "A",
+"start": 2296.03,
+"end": 2297.32,
+"text": "...also...",
+"own_db": 56.43,
+"best_other_db": 57.16
+},
+{
+"id": "TS3007c.A.asr.977",
+"speaker": "A",
+"start": 2297.32,
+"end": 2298.32,
+"text": "...also...",
+"own_db": 59.09,
+"best_other_db": 51.9
+},
+{
+"id": "TS3007c.A.asr.978",
+"speaker": "A",
+"start": 2298.32,
+"end": 2299.32,
+"text": "...but we...",
+"own_db": 54.96,
+"best_other_db": 34.68
+},
+{
+"id": "TS3007c.D.asr.662",
+"speaker": "D",
+"start": 2301.42,
+"end": 2303.42,
+"text": "globe in internet explorer",
+"own_db": 56.59,
+"best_other_db": 53.17
+},
+{
+"id": "TS3007c.A.asr.980",
+"speaker": "A",
+"start": 2302.59,
+"end": 2303.59,
+"text": "...yeah...",
+"own_db": 56.17,
+"best_other_db": 53.32
+},
+{
+"id": "TS3007c.C.asr.206",
+"speaker": "C",
+"start": 2303.5,
+"end": 2305.58,
+"text": "Yeah",
+"own_db": 53.17,
+"best_other_db": 54.24
+},
+{
+"id": "TS3007c.B.asr.868",
+"speaker": "B",
+"start": 2304.44,
+"end": 2306.44,
+"text": "But the small icon.",
+"own_db": 52.46,
+"best_other_db": 55.03
+},
+{
+"id": "TS3007c.A.asr.982",
+"speaker": "A",
+"start": 2304.59,
+"end": 2305.59,
+"text": "...okay...",
+"own_db": 56.45,
+"best_other_db": 52.62
+},
+{
+"id": "TS3007c.A.asr.983",
+"speaker": "A",
+"start": 2305.59,
+"end": 2306.59,
+"text": "...but...",
+"own_db": 55.67,
+"best_other_db": 56.06
+},
+{
+"id": "TS3007c.A.asr.984",
+"speaker": "A",
+"start": 2306.59,
+"end": 2307.59,
+"text": "...think about...",
+"own_db": 54.21,
+"best_other_db": 36.47
+},
+{
+"id": "TS3007c.A.asr.985",
+"speaker": "A",
+"start": 2307.59,
+"end": 2308.59,
+"text": "...that kind of things...",
+"own_db": 54.65,
+"best_other_db": 47.87
+},
+{
+"id": "TS3007c.A.asr.986",
+"speaker": "A",
+"start": 2308.59,
+"end": 2309.59,
+"text": "...that's what they said in the masterclass...",
+"own_db": 54.79,
+"best_other_db": 44.2
+},
+{
+"id": "TS3007c.A.asr.988",
+"speaker": "A",
+"start": 2310.59,
+"end": 2311.59,
+"text": "...in...",
+"own_db": 57.44,
+"best_other_db": 38.85
+},
+{
+"id": "TS3007c.A.asr.989",
+"speaker": "A",
+"start": 2311.59,
+"end": 2312.59,
+"text": "...in Geneva...",
+"own_db": 55.45,
+"best_other_db": 33.25
+},
+{
+"id": "TS3007c.A.asr.990",
+"speaker": "A",
+"start": 2312.59,
+"end": 2313.59,
+"text": "...next...",
+"own_db": 60.05,
+"best_other_db": 59.04
+},
+{
+"id": "TS3007c.A.asr.991",
+"speaker": "A",
+"start": 2313.59,
+"end": 2314.59,
+"text": "...next meeting...",
+"own_db": 64.82,
+"best_other_db": 56.49
+},
+{
+"id": "TS3007c.A.asr.992",
+"speaker": "A",
+"start": 2314.59,
+"end": 2315.59,
+"text": "...starts in 30 minutes...",
+"own_db": 57.1,
+"best_other_db": 36.88
+},
+{
+"id": "TS3007c.A.asr.993",
+"speaker": "A",
+"start": 2315.59,
+"end": 2316.59,
+"text": "...so...",
+"own_db": 49.21,
+"best_other_db": 29.57
+},
+{
+"id": "TS3007c.A.asr.994",
+"speaker": "A",
+"start": 2316.59,
+"end": 2317.59,
+"text": "...maybe you can go to...",
+"own_db": 57.53,
+"best_other_db": 35.22
+},
+{
+"id": "TS3007c.A.asr.995",
+"speaker": "A",
+"start": 2317.59,
+"end": 2318.59,
+"text": "...Paris and Milan...",
+"own_db": 61.12,
+"best_other_db": 39.41
+},
+{
+"id": "TS3007c.A.asr.996",
+"speaker": "A",
+"start": 2318.59,
+"end": 2319.59,
+"text": "...once again...",
+"own_db": 61.0,
+"best_other_db": 55.3
+},
+{
+"id": "TS3007c.A.asr.998",
+"speaker": "A",
+"start": 2320.59,
+"end": 2321.88,
+"text": "...the masterclass...",
+"own_db": 54.39,
+"best_other_db": 56.18
+},
+{
+"id": "TS3007c.D.asr.665",
+"speaker": "D",
+"start": 2320.99,
+"end": 2322.99,
+"text": "ronald bettenberg",
+"own_db": 54.74,
+"best_other_db": 54.92
+},
+{
+"id": "TS3007c.A.asr.999",
+"speaker": "A",
+"start": 2321.88,
+"end": 2322.88,
+"text": "...the masterclass...",
+"own_db": 54.26,
+"best_other_db": 56.19
+},
+{
+"id": "TS3007c.A.asr.1000",
+"speaker": "A",
+"start": 2322.88,
+"end": 2323.88,
+"text": "...Friends...",
+"own_db": 59.64,
+"best_other_db": 49.73
+},
+{
+"id": "TS3007c.D.asr.666",
+"speaker": "D",
+"start": 2322.99,
+"end": 2326.46,
+"text": "okay thanks",
+"own_db": 56.3,
+"best_other_db": 58.26
+},
+{
+"id": "TS3007c.A.asr.1001",
+"speaker": "A",
+"start": 2323.88,
+"end": 2324.88,
+"text": "...Manners...",
+"own_db": 57.76,
+"best_other_db": 46.64
+},
+{
+"id": "TS3007c.B.asr.878",
+"speaker": "B",
+"start": 2324.44,
+"end": 2326.44,
+"text": "Okay, thanks.",
+"own_db": 60.63,
+"best_other_db": 58.26
+},
+{
+"id": "TS3007c.A.asr.1003",
+"speaker": "A",
+"start": 2326.36,
+"end": 2327.36,
+"text": "...next...",
+"own_db": 66.98,
+"best_other_db": 57.53
+},
+{
+"id": "TS3007c.A.asr.1004",
+"speaker": "A",
+"start": 2327.36,
+"end": 2328.36,
+"text": "...next...",
+"own_db": 61.64,
+"best_other_db": 44.48
+},
+{
+"id": "TS3007c.A.asr.1005",
+"speaker": "A",
+"start": 2328.36,
+"end": 2329.36,
+"text": "...very special...",
+"own_db": 61.27,
+"best_other_db": 41.43
+},
+{
+"id": "TS3007c.A.asr.1006",
+"speaker": "A",
+"start": 2329.36,
+"end": 2330.36,
+"text": "...next...",
+"own_db": 52.78,
+"best_other_db": 30.88
+},
+{
+"id": "TS3007c.A.asr.1007",
+"speaker": "A",
+"start": 2330.36,
+"end": 2331.36,
+"text": "...session...",
+"own_db": 54.34,
+"best_other_db": 31.94
+},
+{
+"id": "TS3007c.A.asr.1008",
+"speaker": "A",
+"start": 2331.36,
+"end": 2332.36,
+"text": "...ID...",
+"own_db": 58.1,
+"best_other_db": 36.35
+},
+{
+"id": "TS3007c.A.asr.1009",
+"speaker": "A",
+"start": 2332.36,
+"end": 2333.36,
+"text": "...the...",
+"own_db": 52.84,
+"best_other_db": 36.11
+},
+{
+"id": "TS3007c.A.asr.1010",
+"speaker": "A",
+"start": 2333.36,
+"end": 2334.36,
+"text": "...industrial...",
+"own_db": 50.15,
+"best_other_db": 44.99
+},
+{
+"id": "TS3007c.A.asr.1011",
+"speaker": "A",
+"start": 2334.36,
+"end": 2335.36,
+"text": "...development...",
+"own_db": 48.77,
+"best_other_db": 36.35
+},
+{
+"id": "TS3007c.A.asr.1012",
+"speaker": "A",
+"start": 2335.36,
+"end": 2336.36,
+"text": "...center...",
+"own_db": 57.68,
+"best_other_db": 45.78
+},
+{
+"id": "TS3007c.A.asr.1013",
+"speaker": "A",
+"start": 2336.36,
+"end": 2338.36,
+"text": "...user interface...",
+"own_db": 55.06,
+"best_other_db": 49.49
+},
+{
+"id": "TS3007c.A.asr.1014",
+"speaker": "A",
+"start": 2338.36,
+"end": 2339.36,
+"text": "...will work together...",
+"own_db": 58.81,
+"best_other_db": 40.8
+},
+{
+"id": "TS3007c.A.asr.1015",
+"speaker": "A",
+"start": 2339.36,
+"end": 2340.36,
+"text": "...on a prototype...",
+"own_db": 52.99,
+"best_other_db": 35.08
+},
+{
+"id": "TS3007c.A.asr.1016",
+"speaker": "A",
+"start": 2340.36,
+"end": 2341.36,
+"text": "...and...",
+"own_db": 57.22,
+"best_other_db": 38.58
+},
+{
+"id": "TS3007c.A.asr.1017",
+"speaker": "A",
+"start": 2341.36,
+"end": 2342.36,
+"text": "...will drawing it on the smart board...",
+"own_db": 55.09,
+"best_other_db": 35.01
+},
+{
+"id": "TS3007c.A.asr.1018",
+"speaker": "A",
+"start": 2342.36,
+"end": 2343.36,
+"text": "...so that's...",
+"own_db": 51.51,
+"best_other_db": 37.4
+},
+{
+"id": "TS3007c.A.asr.1019",
+"speaker": "A",
+"start": 2343.36,
+"end": 2344.36,
+"text": "...kind of a newer thing...",
+"own_db": 48.21,
+"best_other_db": 34.35
+},
+{
+"id": "TS3007c.A.asr.1020",
+"speaker": "A",
+"start": 2344.36,
+"end": 2345.36,
+"text": "...and...",
+"own_db": 55.79,
+"best_other_db": 41.16
+},
+{
+"id": "TS3007c.A.asr.1021",
+"speaker": "A",
+"start": 2345.36,
+"end": 2346.36,
+"text": "...um...",
+"own_db": 53.09,
+"best_other_db": 32.17
+},
+{
+"id": "TS3007c.A.asr.1022",
+"speaker": "A",
+"start": 2346.36,
+"end": 2348.36,
+"text": "...the marketing expert will...",
+"own_db": 53.2,
+"best_other_db": 36.32
+},
+{
+"id": "TS3007c.A.asr.1023",
+"speaker": "A",
+"start": 2348.36,
+"end": 2349.36,
+"text": "...will...",
+"own_db": 46.69,
+"best_other_db": 26.25
+},
+{
+"id": "TS3007c.A.asr.1024",
+"speaker": "A",
+"start": 2349.36,
+"end": 2350.36,
+"text": "...keep...",
+"own_db": 49.63,
+"best_other_db": 28.0
+},
+{
+"id": "TS3007c.A.asr.1025",
+"speaker": "A",
+"start": 2350.36,
+"end": 2351.36,
+"text": "...it will be keeping busy with...",
+"own_db": 48.04,
+"best_other_db": 27.69
+},
+{
+"id": "TS3007c.A.asr.1026",
+"speaker": "A",
+"start": 2351.36,
+"end": 2352.36,
+"text": "...the...",
+"own_db": 48.34,
+"best_other_db": 28.5
+},
+{
+"id": "TS3007c.A.asr.1027",
+"speaker": "A",
+"start": 2352.36,
+"end": 2353.36,
+"text": "...product evaluation...",
+"own_db": 47.08,
+"best_other_db": 26.1
+},
+{
+"id": "TS3007c.A.asr.1028",
+"speaker": "A",
+"start": 2353.36,
+"end": 2354.36,
+"text": "...but the most...",
+"own_db": 48.64,
+"best_other_db": 27.16
+},
+{
+"id": "TS3007c.A.asr.1029",
+"speaker": "A",
+"start": 2354.36,
+"end": 2355.36,
+"text": "...specific instructions...",
+"own_db": 51.47,
+"best_other_db": 30.26
+},
+{
+"id": "TS3007c.A.asr.1030",
+"speaker": "A",
+"start": 2355.36,
+"end": 2356.36,
+"text": "...will be sent to you...",
+"own_db": 43.69,
+"best_other_db": 23.6
+},
+{
+"id": "TS3007c.A.asr.1031",
+"speaker": "A",
+"start": 2356.36,
+"end": 2357.36,
+"text": "...by email...",
+"own_db": 47.15,
+"best_other_db": 42.77
+},
+{
+"id": "TS3007c.C.asr.208",
+"speaker": "C",
+"start": 2357.11,
+"end": 2359.51,
+"text": "So we're going to work together right now",
+"own_db": 57.04,
+"best_other_db": 50.25
+},
+{
+"id": "TS3007c.A.asr.1032",
+"speaker": "A",
+"start": 2357.36,
+"end": 2359.83,
+"text": "...yeah...",
+"own_db": 55.53,
+"best_other_db": 57.4
+},
+{
+"id": "TS3007c.A.asr.1033",
+"speaker": "A",
+"start": 2359.83,
+"end": 2360.83,
+"text": "...well...",
+"own_db": 63.95,
+"best_other_db": 42.04
+},
+{
+"id": "TS3007c.A.asr.1034",
+"speaker": "A",
+"start": 2360.83,
+"end": 2361.83,
+"text": "...this...",
+"own_db": 56.36,
+"best_other_db": 33.96
+},
+{
+"id": "TS3007c.A.asr.1035",
+"speaker": "A",
+"start": 2361.83,
+"end": 2362.83,
+"text": "...this is what I...",
+"own_db": 53.69,
+"best_other_db": 35.84
+},
+{
+"id": "TS3007c.A.asr.1036",
+"speaker": "A",
+"start": 2362.83,
+"end": 2363.83,
+"text": "...heard...",
+"own_db": 57.33,
+"best_other_db": 45.95
+},
+{
+"id": "TS3007c.A.asr.1037",
+"speaker": "A",
+"start": 2363.83,
+"end": 2366.83,
+"text": "...not in the master class...",
+"own_db": 65.4,
+"best_other_db": 61.01
+},
+{
+"id": "TS3007c.A.asr.1039",
+"speaker": "A",
+"start": 2368.18,
+"end": 2369.18,
+"text": "...so you...",
+"own_db": 62.0,
+"best_other_db": 40.67
+},
+{
+"id": "TS3007c.A.asr.1040",
+"speaker": "A",
+"start": 2369.18,
+"end": 2370.18,
+"text": "...just wait for the...",
+"own_db": 56.79,
+"best_other_db": 35.62
+},
+{
+"id": "TS3007c.B.asr.901",
+"speaker": "B",
+"start": 2370.73,
+"end": 2372.73,
+"text": "But I think",
+"own_db": 57.71,
+"best_other_db": 55.52
+},
+{
+"id": "TS3007c.A.asr.1043",
+"speaker": "A",
+"start": 2372.18,
+"end": 2373.18,
+"text": "...but I think it was a very...",
+"own_db": 60.29,
+"best_other_db": 36.85
+},
+{
+"id": "TS3007c.A.asr.1044",
+"speaker": "A",
+"start": 2373.18,
+"end": 2374.18,
+"text": "...very good...",
+"own_db": 55.11,
+"best_other_db": 32.55
+},
+{
+"id": "TS3007c.A.asr.1045",
+"speaker": "A",
+"start": 2374.18,
+"end": 2375.18,
+"text": "...session...",
+"own_db": 49.07,
+"best_other_db": 26.06
+},
+{
+"id": "TS3007c.A.asr.1046",
+"speaker": "A",
+"start": 2375.18,
+"end": 2376.18,
+"text": "...gentleman...",
+"own_db": 49.17,
+"best_other_db": 27.63
+},
+{
+"id": "TS3007c.A.asr.1047",
+"speaker": "A",
+"start": 2376.18,
+"end": 2382.15,
+"text": "...I will thank you all...",
+"own_db": 47.85,
+"best_other_db": 49.0
+},
+{
+"id": "TS3007c.C.asr.209",
+"speaker": "C",
+"start": 2376.66,
+"end": 2382.01,
+"text": "Definitely oh, thank you too",
+"own_db": 48.24,
+"best_other_db": 48.32
+},
+{
+"id": "TS3007c.B.asr.904",
+"speaker": "B",
+"start": 2376.86,
+"end": 2379.53,
+"text": "No new email.",
+"own_db": 45.38,
+"best_other_db": 44.37
+},
+{
+"id": "TS3007c.B.asr.906",
+"speaker": "B",
+"start": 2381.66,
+"end": 2383.66,
+"text": "Thank you.",
+"own_db": 51.57,
+"best_other_db": 52.18
+},
+{
+"id": "TS3007c.D.asr.670",
+"speaker": "D",
+"start": 2382.34,
+"end": 2385.17,
+"text": "thank you too",
+"own_db": 50.26,
+"best_other_db": 48.35
+},
+{
+"id": "TS3007c.D.asr.671",
+"speaker": "D",
+"start": 2385.17,
+"end": 2389.98,
+"text": "lord",
+"own_db": 55.68,
+"best_other_db": 56.97
+},
+{
+"id": "TS3007c.A.asr.1050",
+"speaker": "A",
+"start": 2385.37,
+"end": 2386.37,
+"text": "...evaluation...",
+"own_db": 53.83,
+"best_other_db": 52.49
+},
+{
+"id": "TS3007c.A.asr.1051",
+"speaker": "A",
+"start": 2386.37,
+"end": 2387.37,
+"text": "...hehehe...",
+"own_db": 61.51,
+"best_other_db": 54.67
+},
+{
+"id": "TS3007c.A.asr.1052",
+"speaker": "A",
+"start": 2387.37,
+"end": 2390.03,
+"text": "...hehehe...",
+"own_db": 54.84,
+"best_other_db": 57.67
+},
+{
+"id": "TS3007c.C.asr.210",
+"speaker": "C",
+"start": 2389.94,
+"end": 2391.94,
+"text": "You wish hey cheers",
+"own_db": 58.34,
+"best_other_db": 58.37
+},
+{
+"id": "TS3007c.D.asr.672",
+"speaker": "D",
+"start": 2389.98,
+"end": 2391.98,
+"text": "okay guys love success",
+"own_db": 58.37,
+"best_other_db": 58.34
+},
+{
+"id": "TS3007c.A.asr.1054",
+"speaker": "A",
+"start": 2392.47,
+"end": 2394.47,
+"text": "...see you in a half hour...",
+"own_db": 52.43,
+"best_other_db": 34.31
+},
+{
+"id": "TS3007c.A.asr.1055",
+"speaker": "A",
+"start": 2394.47,
+"end": 2398.45,
+"text": "...but keep an eye on your...",
+"own_db": 46.15,
+"best_other_db": 40.01
+},
+{
+"id": "TS3007c.C.asr.211",
+"speaker": "C",
+"start": 2399.13,
+"end": 2403.61,
+"text": "Yeah, I'm not sure if we we because I saw something about individual actions",
+"own_db": 59.56,
+"best_other_db": 55.57
+},
+{
+"id": "TS3007c.A.asr.1057",
+"speaker": "A",
+"start": 2399.45,
+"end": 2400.45,
+"text": "...laptop...",
+"own_db": 54.14,
+"best_other_db": 54.55
+},
+{
+"id": "TS3007c.A.asr.1058",
+"speaker": "A",
+"start": 2400.45,
+"end": 2401.45,
+"text": "...for a real...",
+"own_db": 61.29,
+"best_other_db": 63.46
+},
+{
+"id": "TS3007c.A.asr.1059",
+"speaker": "A",
+"start": 2401.45,
+"end": 2404.4,
+"text": "...yeah...",
+"own_db": 53.53,
+"best_other_db": 54.7
+},
+{
+"id": "TS3007c.A.asr.1060",
+"speaker": "A",
+"start": 2404.4,
+"end": 2405.4,
+"text": "...but...",
+"own_db": 58.63,
+"best_other_db": 35.09
+},
+{
+"id": "TS3007c.A.asr.1061",
+"speaker": "A",
+"start": 2405.4,
+"end": 2406.4,
+"text": "...just...",
+"own_db": 51.35,
+"best_other_db": 31.63
+},
+{
+"id": "TS3007c.A.asr.1062",
+"speaker": "A",
+"start": 2406.4,
+"end": 2407.4,
+"text": "...just do the...",
+"own_db": 56.5,
+"best_other_db": 39.24
+},
+{
+"id": "TS3007c.A.asr.1063",
+"speaker": "A",
+"start": 2407.4,
+"end": 2408.4,
+"text": "...my...",
+"own_db": 50.15,
+"best_other_db": 29.59
+},
+{
+"id": "TS3007c.A.asr.1064",
+"speaker": "A",
+"start": 2408.4,
+"end": 2409.4,
+"text": "...instructions...",
+"own_db": 54.56,
+"best_other_db": 29.23
+},
+{
+"id": "TS3007c.B.asr.917",
+"speaker": "B",
+"start": 2410.15,
+"end": 2412.47,
+"text": "Yeah. Here or",
+"own_db": 52.62,
+"best_other_db": 29.62
+},
+{
+"id": "TS3007c.A.asr.1066",
+"speaker": "A",
+"start": 2412.45,
+"end": 2413.45,
+"text": "...that's not my problem...",
+"own_db": 57.32,
+"best_other_db": 52.18
+},
+{
+"id": "TS3007c.A.asr.1067",
+"speaker": "A",
+"start": 2413.45,
+"end": 2414.45,
+"text": "...bye-bye...",
+"own_db": 61.5,
+"best_other_db": 52.89
+},
+{
+"id": "TS3007c.B.asr.919",
+"speaker": "B",
+"start": 2414.47,
+"end": 2416.47,
+"text": "Stupid manager.",
+"own_db": 57.03,
+"best_other_db": 56.98
+},
+{
+"id": "TS3007c.A.asr.1069",
+"speaker": "A",
+"start": 2415.93,
+"end": 2416.93,
+"text": "...the product manager...",
+"own_db": 61.01,
+"best_other_db": 55.73
+},
+{
+"id": "TS3007c.A.asr.1070",
+"speaker": "A",
+"start": 2416.93,
+"end": 2417.93,
+"text": "...always works alone...",
+"own_db": 62.93,
+"best_other_db": 47.31
+},
+{
+"id": "TS3007c.A.asr.1071",
+"speaker": "A",
+"start": 2417.93,
+"end": 2418.93,
+"text": "...hehehe...",
+"own_db": 54.06,
+"best_other_db": 48.17
+}
+]

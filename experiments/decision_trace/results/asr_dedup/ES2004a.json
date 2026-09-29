@@ -1,0 +1,1820 @@
+[
+{
+"id": "ES2004a.D.asr.0",
+"speaker": "D",
+"start": 25.23,
+"end": 31.29,
+"text": "We've got both of these clipped on, to me or not.",
+"own_db": 53.89,
+"best_other_db": 46.67
+},
+{
+"id": "ES2004a.B.asr.9",
+"speaker": "B",
+"start": 91.95,
+"end": 93.95,
+"text": "Okay, this is our agenda.",
+"own_db": 47.05,
+"best_other_db": 42.67
+},
+{
+"id": "ES2004a.B.asr.10",
+"speaker": "B",
+"start": 93.95,
+"end": 99.72,
+"text": "We will do some stuff, get to know each other a bit better,",
+"own_db": 42.92,
+"best_other_db": 39.48
+},
+{
+"id": "ES2004a.B.asr.12",
+"speaker": "B",
+"start": 101.72,
+"end": 107.88,
+"text": "then we'll go do tool training, talk about the project plan,",
+"own_db": 41.81,
+"best_other_db": 40.63
+},
+{
+"id": "ES2004a.B.asr.13",
+"speaker": "B",
+"start": 107.88,
+"end": 110.91,
+"text": "discuss our own ideas and everything,",
+"own_db": 40.04,
+"best_other_db": 41.41
+},
+{
+"id": "ES2004a.B.asr.15",
+"speaker": "B",
+"start": 116.07,
+"end": 121.97,
+"text": "Now, we're developing a remote control, which you probably already know.",
+"own_db": 44.72,
+"best_other_db": 39.11
+},
+{
+"id": "ES2004a.B.asr.16",
+"speaker": "B",
+"start": 121.97,
+"end": 126.97,
+"text": "We want it to be original, something that people haven't thought of.",
+"own_db": 40.69,
+"best_other_db": 32.66
+},
+{
+"id": "ES2004a.B.asr.17",
+"speaker": "B",
+"start": 126.97,
+"end": 128.97,
+"text": "It's not out in the shops.",
+"own_db": 38.88,
+"best_other_db": 15.85
+},
+{
+"id": "ES2004a.B.asr.18",
+"speaker": "B",
+"start": 128.97,
+"end": 135.13,
+"text": "Trendy, appealing to a wide market, but not a hunk of metal.",
+"own_db": 42.81,
+"best_other_db": 34.05
+},
+{
+"id": "ES2004a.B.asr.19",
+"speaker": "B",
+"start": 135.13,
+"end": 141.26,
+"text": "And user-friendly, grannies to kids, maybe even poochers, should be able to use it.",
+"own_db": 42.52,
+"best_other_db": 42.96
+},
+{
+"id": "ES2004a.B.asr.20",
+"speaker": "B",
+"start": 141.26,
+"end": 143.47,
+"text": "Okay.",
+"own_db": 36.7,
+"best_other_db": 31.02
+},
+{
+"id": "ES2004a.B.asr.21",
+"speaker": "B",
+"start": 143.47,
+"end": 146.47,
+"text": "First is the functional design.",
+"own_db": 42.95,
+"best_other_db": 17.77
+},
+{
+"id": "ES2004a.B.asr.22",
+"speaker": "B",
+"start": 146.47,
+"end": 149.47,
+"text": "This is where we all go off and do our individual work.",
+"own_db": 39.09,
+"best_other_db": 22.46
+},
+{
+"id": "ES2004a.B.asr.23",
+"speaker": "B",
+"start": 149.47,
+"end": 153.47,
+"text": "What needs to be fulfilled by the product,",
+"own_db": 43.08,
+"best_other_db": 27.06
+},
+{
+"id": "ES2004a.B.asr.24",
+"speaker": "B",
+"start": 153.47,
+"end": 158.47,
+"text": "what effect the product has to have, and how it's actually going to do that.",
+"own_db": 41.48,
+"best_other_db": 33.76
+},
+{
+"id": "ES2004a.B.asr.25",
+"speaker": "B",
+"start": 158.47,
+"end": 164.02,
+"text": "Conceptual design, what we're thinking, how it's going to go,",
+"own_db": 42.74,
+"best_other_db": 24.15
+},
+{
+"id": "ES2004a.B.asr.26",
+"speaker": "B",
+"start": 164.02,
+"end": 168.02,
+"text": "and then the detailed design, how we're actually going to put it into practice and make it work.",
+"own_db": 40.45,
+"best_other_db": 16.89
+},
+{
+"id": "ES2004a.B.asr.27",
+"speaker": "B",
+"start": 168.02,
+"end": 171.81,
+"text": "Okay, right.",
+"own_db": 40.34,
+"best_other_db": 17.77
+},
+{
+"id": "ES2004a.B.asr.28",
+"speaker": "B",
+"start": 171.81,
+"end": 177.81,
+"text": "We're going to practice with the pens and draw our favourite animal on the whiteboard.",
+"own_db": 46.78,
+"best_other_db": 27.44
+},
+{
+"id": "ES2004a.B.asr.29",
+"speaker": "B",
+"start": 177.81,
+"end": 179.81,
+"text": "I'll go first.",
+"own_db": 41.86,
+"best_other_db": 20.58
+},
+{
+"id": "ES2004a.B.asr.34",
+"speaker": "B",
+"start": 247.07,
+"end": 248.07,
+"text": "Okay.",
+"own_db": 41.45,
+"best_other_db": 16.68
+},
+{
+"id": "ES2004a.B.asr.35",
+"speaker": "B",
+"start": 248.07,
+"end": 249.07,
+"text": "I'm not going to ask you to guess.",
+"own_db": 47.89,
+"best_other_db": 23.6
+},
+{
+"id": "ES2004a.B.asr.36",
+"speaker": "B",
+"start": 249.07,
+"end": 251.07,
+"text": "I'm going to tell you that it's supposed to be a tiger.",
+"own_db": 45.34,
+"best_other_db": 43.78
+},
+{
+"id": "ES2004a.B.asr.37",
+"speaker": "B",
+"start": 251.07,
+"end": 262.24,
+"text": "I see them as majestic, independent.",
+"own_db": 41.32,
+"best_other_db": 35.75
+},
+{
+"id": "ES2004a.B.asr.38",
+"speaker": "B",
+"start": 262.24,
+"end": 275.28,
+"text": "Who would like to go next?",
+"own_db": 33.54,
+"best_other_db": 32.51
+},
+{
+"id": "ES2004a.A.asr.0",
+"speaker": "A",
+"start": 285.49,
+"end": 290.68,
+"text": "Just come from here.",
+"own_db": 56.42,
+"best_other_db": 35.68
+},
+{
+"id": "ES2004a.A.asr.1",
+"speaker": "A",
+"start": 290.68,
+"end": 294.02,
+"text": "Thank you.",
+"own_db": 53.31,
+"best_other_db": 37.21
+},
+{
+"id": "ES2004a.A.asr.2",
+"speaker": "A",
+"start": 294.02,
+"end": 313.5,
+"text": "Maybe you can guess what I'm trying to make.",
+"own_db": 48.75,
+"best_other_db": 42.23
+},
+{
+"id": "ES2004a.A.asr.3",
+"speaker": "A",
+"start": 313.5,
+"end": 314.74,
+"text": "It's actually a sitting.",
+"own_db": 56.6,
+"best_other_db": 37.79
+},
+{
+"id": "ES2004a.A.asr.4",
+"speaker": "A",
+"start": 314.74,
+"end": 317.61,
+"text": "So it's sitting.",
+"own_db": 55.86,
+"best_other_db": 58.16
+},
+{
+"id": "ES2004a.A.asr.5",
+"speaker": "A",
+"start": 317.61,
+"end": 319.17,
+"text": "It's not standing.",
+"own_db": 52.73,
+"best_other_db": 47.64
+},
+{
+"id": "ES2004a.A.asr.6",
+"speaker": "A",
+"start": 319.17,
+"end": 320.73,
+"text": "OK, I see it as one thing.",
+"own_db": 60.71,
+"best_other_db": 25.05
+},
+{
+"id": "ES2004a.A.asr.7",
+"speaker": "A",
+"start": 320.73,
+"end": 324.15,
+"text": "It's very supportive.",
+"own_db": 54.61,
+"best_other_db": 27.83
+},
+{
+"id": "ES2004a.A.asr.8",
+"speaker": "A",
+"start": 324.15,
+"end": 326.99,
+"text": "It's your best friend in your, you can talk to a dog.",
+"own_db": 59.25,
+"best_other_db": 27.5
+},
+{
+"id": "ES2004a.A.asr.9",
+"speaker": "A",
+"start": 326.99,
+"end": 327.99,
+"text": "It can be your best friend.",
+"own_db": 57.86,
+"best_other_db": 29.79
+},
+{
+"id": "ES2004a.A.asr.10",
+"speaker": "A",
+"start": 327.99,
+"end": 329.75,
+"text": "It doesn't discriminate between you",
+"own_db": 56.53,
+"best_other_db": 32.05
+},
+{
+"id": "ES2004a.A.asr.11",
+"speaker": "A",
+"start": 329.75,
+"end": 331.4,
+"text": "based on what you are.",
+"own_db": 57.54,
+"best_other_db": 30.66
+},
+{
+"id": "ES2004a.A.asr.12",
+"speaker": "A",
+"start": 331.4,
+"end": 335.52,
+"text": "Second, it's loyal.",
+"own_db": 53.3,
+"best_other_db": 20.0
+},
+{
+"id": "ES2004a.A.asr.13",
+"speaker": "A",
+"start": 335.52,
+"end": 340.69,
+"text": "And third thing, it's got intuition.",
+"own_db": 56.28,
+"best_other_db": 29.92
+},
+{
+"id": "ES2004a.A.asr.14",
+"speaker": "A",
+"start": 340.73,
+"end": 345.56,
+"text": "Dogs can sometimes make out between a thief and a person.",
+"own_db": 59.32,
+"best_other_db": 37.62
+},
+{
+"id": "ES2004a.A.asr.15",
+"speaker": "A",
+"start": 345.56,
+"end": 347.68,
+"text": "So basically, these are the three unique features",
+"own_db": 58.99,
+"best_other_db": 19.91
+},
+{
+"id": "ES2004a.D.asr.2",
+"speaker": "D",
+"start": 356.85,
+"end": 359.13,
+"text": "Please leave me a space at the bottom, I'm little.",
+"own_db": 62.86,
+"best_other_db": 48.13
+},
+{
+"id": "ES2004a.D.asr.3",
+"speaker": "D",
+"start": 359.13,
+"end": 360.49,
+"text": "You can get to the top.",
+"own_db": 64.07,
+"best_other_db": 56.49
+},
+{
+"id": "ES2004a.D.asr.4",
+"speaker": "D",
+"start": 360.49,
+"end": 361.93,
+"text": "We standing on a chair.",
+"own_db": 55.98,
+"best_other_db": 51.74
+},
+{
+"id": "ES2004a.C.asr.1",
+"speaker": "C",
+"start": 364.11,
+"end": 374.06,
+"text": "do i have to have to go for something a bit random and also my drawing skill isn't that great so",
+"own_db": 52.37,
+"best_other_db": 54.21
+},
+{
+"id": "ES2004a.D.asr.5",
+"speaker": "D",
+"start": 374.6,
+"end": 378.46,
+"text": "I think it's outstandingly good.",
+"own_db": 50.63,
+"best_other_db": 47.78
+},
+{
+"id": "ES2004a.C.asr.2",
+"speaker": "C",
+"start": 374.94,
+"end": 383.34,
+"text": "yeah okay now i'm gonna have to change what it was originally gonna be because that looks like a",
+"own_db": 53.6,
+"best_other_db": 55.79
+},
+{
+"id": "ES2004a.C.asr.3",
+"speaker": "C",
+"start": 383.34,
+"end": 399.63,
+"text": "beak now so yeah it can be a crocodile it can be a crocodile well it was it was in it first",
+"own_db": 55.14,
+"best_other_db": 57.27
+},
+{
+"id": "ES2004a.C.asr.4",
+"speaker": "C",
+"start": 399.71,
+"end": 404.83,
+"text": "firstly it was an attempt at a t-rex and then it's sort of changing to a pelican but it can",
+"own_db": 57.05,
+"best_other_db": 43.99
+},
+{
+"id": "ES2004a.C.asr.6",
+"speaker": "C",
+"start": 429.1,
+"end": 439.86,
+"text": "scary uh strong yeah that's about it and i think",
+"own_db": 49.35,
+"best_other_db": 36.88
+},
+{
+"id": "ES2004a.D.asr.7",
+"speaker": "D",
+"start": 441.6,
+"end": 443.21,
+"text": "Okay.",
+"own_db": 52.81,
+"best_other_db": 51.11
+},
+{
+"id": "ES2004a.D.asr.8",
+"speaker": "D",
+"start": 443.21,
+"end": 445.35,
+"text": "I'm very impressed with your artistic skills.",
+"own_db": 60.98,
+"best_other_db": 34.4
+},
+{
+"id": "ES2004a.D.asr.9",
+"speaker": "D",
+"start": 445.35,
+"end": 447.99,
+"text": "Minds are dreadful.",
+"own_db": 55.61,
+"best_other_db": 36.31
+},
+{
+"id": "ES2004a.D.asr.10",
+"speaker": "D",
+"start": 447.99,
+"end": 449.71,
+"text": "Oops, this is now coming apart.",
+"own_db": 60.02,
+"best_other_db": 36.12
+},
+{
+"id": "ES2004a.D.asr.11",
+"speaker": "D",
+"start": 449.71,
+"end": 454.01,
+"text": "Let me just put the top in.",
+"own_db": 52.81,
+"best_other_db": 48.74
+},
+{
+"id": "ES2004a.D.asr.12",
+"speaker": "D",
+"start": 454.09,
+"end": 455.29,
+"text": "I hope that clicks in.",
+"own_db": 56.87,
+"best_other_db": 32.34
+},
+{
+"id": "ES2004a.D.asr.13",
+"speaker": "D",
+"start": 455.29,
+"end": 458.57,
+"text": "I'll just, I'll hold it on.",
+"own_db": 53.88,
+"best_other_db": 51.3
+},
+{
+"id": "ES2004a.D.asr.14",
+"speaker": "D",
+"start": 458.57,
+"end": 465.47,
+"text": "Oh dear, what happened there?",
+"own_db": 48.91,
+"best_other_db": 35.54
+},
+{
+"id": "ES2004a.B.asr.52",
+"speaker": "B",
+"start": 460.86,
+"end": 461.86,
+"text": "Technical help.",
+"own_db": 43.24,
+"best_other_db": 30.03
+},
+{
+"id": "ES2004a.D.asr.15",
+"speaker": "D",
+"start": 465.47,
+"end": 468.65,
+"text": "Hopefully that'll stay on, two-handed version.",
+"own_db": 55.93,
+"best_other_db": 39.71
+},
+{
+"id": "ES2004a.D.asr.16",
+"speaker": "D",
+"start": 468.65,
+"end": 476.0,
+"text": "Okay, again, this is off the top of my head.",
+"own_db": 55.51,
+"best_other_db": 24.96
+},
+{
+"id": "ES2004a.D.asr.17",
+"speaker": "D",
+"start": 476.0,
+"end": 477.72,
+"text": "I was gonna do a big cat too.",
+"own_db": 64.96,
+"best_other_db": 44.79
+},
+{
+"id": "ES2004a.D.asr.18",
+"speaker": "D",
+"start": 481.34,
+"end": 488.87,
+"text": "Oh dear, it doesn't look like what I want it to be.",
+"own_db": 58.67,
+"best_other_db": 35.6
+},
+{
+"id": "ES2004a.D.asr.19",
+"speaker": "D",
+"start": 488.87,
+"end": 490.39,
+"text": "It's not a vampire bat, honestly.",
+"own_db": 70.75,
+"best_other_db": 57.05
+},
+{
+"id": "ES2004a.D.asr.20",
+"speaker": "D",
+"start": 493.43,
+"end": 497.87,
+"text": "Somewhere there's a body behind.",
+"own_db": 52.34,
+"best_other_db": 29.74
+},
+{
+"id": "ES2004a.D.asr.21",
+"speaker": "D",
+"start": 497.87,
+"end": 499.67,
+"text": "That's my dreadful, that's the worst.",
+"own_db": 65.7,
+"best_other_db": 44.81
+},
+{
+"id": "ES2004a.D.asr.22",
+"speaker": "D",
+"start": 499.67,
+"end": 501.83,
+"text": "Yeah, that's meant to be an eagle.",
+"own_db": 64.19,
+"best_other_db": 57.24
+},
+{
+"id": "ES2004a.D.asr.23",
+"speaker": "D",
+"start": 502.87,
+"end": 504.79,
+"text": "You can tell it's a flying animal.",
+"own_db": 70.17,
+"best_other_db": 57.46
+},
+{
+"id": "ES2004a.D.asr.24",
+"speaker": "D",
+"start": 505.71,
+"end": 508.15,
+"text": "Could have been a seagull, I never thought of a seagull.",
+"own_db": 63.87,
+"best_other_db": 36.15
+},
+{
+"id": "ES2004a.D.asr.25",
+"speaker": "D",
+"start": 508.15,
+"end": 509.19,
+"text": "An eagle.",
+"own_db": 61.06,
+"best_other_db": 40.2
+},
+{
+"id": "ES2004a.D.asr.26",
+"speaker": "D",
+"start": 509.19,
+"end": 511.55,
+"text": "Again, I'm thinking on my feet, goodness.",
+"own_db": 57.92,
+"best_other_db": 29.88
+},
+{
+"id": "ES2004a.D.asr.27",
+"speaker": "D",
+"start": 511.55,
+"end": 512.95,
+"text": "I suppose they're also independent.",
+"own_db": 66.75,
+"best_other_db": 19.17
+},
+{
+"id": "ES2004a.D.asr.28",
+"speaker": "D",
+"start": 512.95,
+"end": 514.31,
+"text": "I'll put that one down again.",
+"own_db": 60.49,
+"best_other_db": 25.96
+},
+{
+"id": "ES2004a.D.asr.29",
+"speaker": "D",
+"start": 520.3,
+"end": 523.3,
+"text": "Independent, right?",
+"own_db": 61.89,
+"best_other_db": 45.28
+},
+{
+"id": "ES2004a.D.asr.30",
+"speaker": "D",
+"start": 523.3,
+"end": 525.02,
+"text": "Did you say they're good at golf?",
+"own_db": 62.26,
+"best_other_db": 45.72
+},
+{
+"id": "ES2004a.D.asr.31",
+"speaker": "D",
+"start": 525.02,
+"end": 526.34,
+"text": "Are they?",
+"own_db": 56.91,
+"best_other_db": 48.89
+},
+{
+"id": "ES2004a.D.asr.32",
+"speaker": "D",
+"start": 526.34,
+"end": 527.98,
+"text": "Oh, right, okay.",
+"own_db": 63.5,
+"best_other_db": 48.21
+},
+{
+"id": "ES2004a.D.asr.33",
+"speaker": "D",
+"start": 527.98,
+"end": 529.26,
+"text": "I'm not good at golf.",
+"own_db": 61.19,
+"best_other_db": 56.12
+},
+{
+"id": "ES2004a.D.asr.34",
+"speaker": "D",
+"start": 529.26,
+"end": 531.96,
+"text": "I'll say they're quite free-spirited.",
+"own_db": 62.88,
+"best_other_db": 20.07
+},
+{
+"id": "ES2004a.D.asr.35",
+"speaker": "D",
+"start": 531.96,
+"end": 541.55,
+"text": "Flying around everywhere, doing their own thing.",
+"own_db": 52.89,
+"best_other_db": 39.59
+},
+{
+"id": "ES2004a.D.asr.36",
+"speaker": "D",
+"start": 541.55,
+"end": 545.0,
+"text": "And birds of prey, aren't they?",
+"own_db": 59.75,
+"best_other_db": 13.28
+},
+{
+"id": "ES2004a.D.asr.37",
+"speaker": "D",
+"start": 545.0,
+"end": 553.74,
+"text": "Oh dear, intrepid, intrepid.",
+"own_db": 55.56,
+"best_other_db": 36.3
+},
+{
+"id": "ES2004a.D.asr.38",
+"speaker": "D",
+"start": 553.74,
+"end": 554.86,
+"text": "There we go.",
+"own_db": 56.14,
+"best_other_db": 32.99
+},
+{
+"id": "ES2004a.D.asr.39",
+"speaker": "D",
+"start": 554.86,
+"end": 556.5,
+"text": "I hope that pen's gonna be okay.",
+"own_db": 58.62,
+"best_other_db": 29.93
+},
+{
+"id": "ES2004a.B.asr.63",
+"speaker": "B",
+"start": 565.99,
+"end": 569.99,
+"text": "Finance-wise, we've got a selling price at 25 euros,",
+"own_db": 45.03,
+"best_other_db": 40.46
+},
+{
+"id": "ES2004a.B.asr.64",
+"speaker": "B",
+"start": 569.99,
+"end": 573.99,
+"text": "which I don't actually know what that is in pounds at all.",
+"own_db": 37.35,
+"best_other_db": 32.51
+},
+{
+"id": "ES2004a.C.asr.9",
+"speaker": "C",
+"start": 574.99,
+"end": 587.09,
+"text": "it's about yeah yeah yeah something like that so that yeah about 17 17 pounds something like that",
+"own_db": 47.66,
+"best_other_db": 46.09
+},
+{
+"id": "ES2004a.A.asr.21",
+"speaker": "A",
+"start": 578.78,
+"end": 582.66,
+"text": "1.4 euro would make a pound or something like that.",
+"own_db": 42.24,
+"best_other_db": 45.16
+},
+{
+"id": "ES2004a.B.asr.69",
+"speaker": "B",
+"start": 587.44,
+"end": 588.44,
+"text": "That's expensive.",
+"own_db": 31.09,
+"best_other_db": 32.42
+},
+{
+"id": "ES2004a.D.asr.40",
+"speaker": "D",
+"start": 588.46,
+"end": 589.62,
+"text": "Should we be making notes of this?",
+"own_db": 59.77,
+"best_other_db": 37.99
+},
+{
+"id": "ES2004a.D.asr.41",
+"speaker": "D",
+"start": 589.62,
+"end": 591.82,
+"text": "We can just refer to this later, can't we?",
+"own_db": 51.74,
+"best_other_db": 47.3
+},
+{
+"id": "ES2004a.C.asr.10",
+"speaker": "C",
+"start": 590.75,
+"end": 598.82,
+"text": "but having said that though if you want to get one of those the the ones on the",
+"own_db": 48.12,
+"best_other_db": 44.28
+},
+{
+"id": "ES2004a.B.asr.71",
+"speaker": "B",
+"start": 591.62,
+"end": 592.62,
+"text": "I think so.",
+"own_db": 46.97,
+"best_other_db": 47.8
+},
+{
+"id": "ES2004a.C.asr.11",
+"speaker": "C",
+"start": 598.82,
+"end": 606.24,
+"text": "market at the moment that's they're about 20 pounds anyway so yeah we have to buy one",
+"own_db": 49.12,
+"best_other_db": 42.48
+},
+{
+"id": "ES2004a.D.asr.43",
+"speaker": "D",
+"start": 608.15,
+"end": 609.35,
+"text": "So I suppose later it depends",
+"own_db": 62.38,
+"best_other_db": 45.16
+},
+{
+"id": "ES2004a.D.asr.44",
+"speaker": "D",
+"start": 609.35,
+"end": 611.23,
+"text": "if we want to undercut the price,",
+"own_db": 59.1,
+"best_other_db": 27.69
+},
+{
+"id": "ES2004a.D.asr.45",
+"speaker": "D",
+"start": 611.23,
+"end": 612.75,
+"text": "or is it going to make our product look",
+"own_db": 58.11,
+"best_other_db": 22.62
+},
+{
+"id": "ES2004a.D.asr.46",
+"speaker": "D",
+"start": 612.75,
+"end": 638.14,
+"text": "a cheapy-cheapy option in our first year.",
+"own_db": 45.8,
+"best_other_db": 42.09
+},
+{
+"id": "ES2004a.B.asr.74",
+"speaker": "B",
+"start": 617.55,
+"end": 625.13,
+"text": "So half of the selling price is taken out by building it.",
+"own_db": 40.14,
+"best_other_db": 35.95
+},
+{
+"id": "ES2004a.B.asr.76",
+"speaker": "B",
+"start": 631.18,
+"end": 633.18,
+"text": "Yes.",
+"own_db": 40.27,
+"best_other_db": 28.89
+},
+{
+"id": "ES2004a.B.asr.77",
+"speaker": "B",
+"start": 633.18,
+"end": 634.31,
+"text": "Yeah.",
+"own_db": 43.35,
+"best_other_db": 32.53
+},
+{
+"id": "ES2004a.D.asr.47",
+"speaker": "D",
+"start": 638.14,
+"end": 639.82,
+"text": "You've got Market Range International,",
+"own_db": 57.76,
+"best_other_db": 24.35
+},
+{
+"id": "ES2004a.D.asr.48",
+"speaker": "D",
+"start": 639.82,
+"end": 642.7,
+"text": "and you did say earlier it's got to be accessible",
+"own_db": 55.64,
+"best_other_db": 12.14
+},
+{
+"id": "ES2004a.D.asr.49",
+"speaker": "D",
+"start": 642.7,
+"end": 645.26,
+"text": "and usable by sort of all age groups.",
+"own_db": 57.01,
+"best_other_db": 29.43
+},
+{
+"id": "ES2004a.D.asr.50",
+"speaker": "D",
+"start": 645.26,
+"end": 648.3,
+"text": "Just, we're not focusing on business market,",
+"own_db": 54.71,
+"best_other_db": 35.99
+},
+{
+"id": "ES2004a.D.asr.51",
+"speaker": "D",
+"start": 648.3,
+"end": 649.74,
+"text": "any particular thing, it's everyone,",
+"own_db": 56.39,
+"best_other_db": 39.0
+},
+{
+"id": "ES2004a.D.asr.52",
+"speaker": "D",
+"start": 649.74,
+"end": 651.74,
+"text": "user-friendly to everyone, okay.",
+"own_db": 51.96,
+"best_other_db": 45.52
+},
+{
+"id": "ES2004a.D.asr.53",
+"speaker": "D",
+"start": 653.44,
+"end": 654.44,
+"text": "Big target group.",
+"own_db": 75.35,
+"best_other_db": 34.59
+},
+{
+"id": "ES2004a.B.asr.83",
+"speaker": "B",
+"start": 656.32,
+"end": 657.32,
+"text": "We have to...",
+"own_db": 51.22,
+"best_other_db": 38.21
+},
+{
+"id": "ES2004a.B.asr.84",
+"speaker": "B",
+"start": 657.32,
+"end": 662.35,
+"text": "I don't think it's a case of worrying about different languages and things like that,",
+"own_db": 45.9,
+"best_other_db": 39.01
+},
+{
+"id": "ES2004a.B.asr.85",
+"speaker": "B",
+"start": 662.35,
+"end": 664.35,
+"text": "making that key point.",
+"own_db": 40.63,
+"best_other_db": 13.89
+},
+{
+"id": "ES2004a.B.asr.86",
+"speaker": "B",
+"start": 664.35,
+"end": 666.35,
+"text": "Just that it's going to be in the international market,",
+"own_db": 42.75,
+"best_other_db": 31.51
+},
+{
+"id": "ES2004a.B.asr.87",
+"speaker": "B",
+"start": 666.35,
+"end": 669.54,
+"text": "like Australia, America, things like that.",
+"own_db": 37.81,
+"best_other_db": 34.92
+},
+{
+"id": "ES2004a.B.asr.88",
+"speaker": "B",
+"start": 669.54,
+"end": 670.54,
+"text": "Okay.",
+"own_db": 37.83,
+"best_other_db": 38.9
+},
+{
+"id": "ES2004a.B.asr.89",
+"speaker": "B",
+"start": 670.54,
+"end": 679.09,
+"text": "What are your experiences with remote controls?",
+"own_db": 33.78,
+"best_other_db": 27.74
+},
+{
+"id": "ES2004a.B.asr.90",
+"speaker": "B",
+"start": 679.09,
+"end": 680.09,
+"text": "I mean, I've got...",
+"own_db": 43.79,
+"best_other_db": 44.99
+},
+{
+"id": "ES2004a.B.asr.91",
+"speaker": "B",
+"start": 680.09,
+"end": 682.18,
+"text": "We got...",
+"own_db": 40.6,
+"best_other_db": 30.79
+},
+{
+"id": "ES2004a.B.asr.92",
+"speaker": "B",
+"start": 682.18,
+"end": 688.18,
+"text": "We had three videos, a TV and a sort of amp thing all set up.",
+"own_db": 42.54,
+"best_other_db": 33.99
+},
+{
+"id": "ES2004a.B.asr.94",
+"speaker": "B",
+"start": 694.18,
+"end": 697.18,
+"text": "but that kept losing the signals.",
+"own_db": 41.26,
+"best_other_db": 30.22
+},
+{
+"id": "ES2004a.B.asr.95",
+"speaker": "B",
+"start": 697.18,
+"end": 699.18,
+"text": "So we'd have to reprogram it every now and again.",
+"own_db": 40.81,
+"best_other_db": 38.75
+},
+{
+"id": "ES2004a.D.asr.54",
+"speaker": "D",
+"start": 708.12,
+"end": 714.84,
+"text": "Right, my experience has only been given",
+"own_db": 56.24,
+"best_other_db": 47.08
+},
+{
+"id": "ES2004a.D.asr.55",
+"speaker": "D",
+"start": 714.84,
+"end": 717.24,
+"text": "the remote control with the object I buy,",
+"own_db": 60.28,
+"best_other_db": 18.63
+},
+{
+"id": "ES2004a.D.asr.56",
+"speaker": "D",
+"start": 717.24,
+"end": 719.32,
+"text": "not doing any tampering with it and programming,",
+"own_db": 60.13,
+"best_other_db": 43.46
+},
+{
+"id": "ES2004a.D.asr.57",
+"speaker": "D",
+"start": 719.32,
+"end": 722.48,
+"text": "using it to program TV videos and things.",
+"own_db": 57.97,
+"best_other_db": 42.83
+},
+{
+"id": "ES2004a.D.asr.58",
+"speaker": "D",
+"start": 722.48,
+"end": 725.28,
+"text": "But basically on, off, volume, up and down,",
+"own_db": 62.45,
+"best_other_db": 17.88
+},
+{
+"id": "ES2004a.D.asr.59",
+"speaker": "D",
+"start": 725.28,
+"end": 727.8,
+"text": "channel one to that basic function,",
+"own_db": 62.94,
+"best_other_db": 34.81
+},
+{
+"id": "ES2004a.D.asr.60",
+"speaker": "D",
+"start": 727.8,
+"end": 731.32,
+"text": "I don't think I could go any further with it than that,",
+"own_db": 52.82,
+"best_other_db": 28.62
+},
+{
+"id": "ES2004a.D.asr.61",
+"speaker": "D",
+"start": 731.32,
+"end": 733.92,
+"text": "so I suppose it's got to be something usable",
+"own_db": 58.44,
+"best_other_db": 37.98
+},
+{
+"id": "ES2004a.D.asr.62",
+"speaker": "D",
+"start": 733.92,
+"end": 735.28,
+"text": "by someone like me as well.",
+"own_db": 55.79,
+"best_other_db": 47.7
+},
+{
+"id": "ES2004a.B.asr.100",
+"speaker": "B",
+"start": 734.72,
+"end": 735.72,
+"text": "Yeah, the main...",
+"own_db": 51.39,
+"best_other_db": 50.53
+},
+{
+"id": "ES2004a.B.asr.101",
+"speaker": "B",
+"start": 735.72,
+"end": 737.72,
+"text": "That's the main stuff anyway.",
+"own_db": 45.06,
+"best_other_db": 42.35
+},
+{
+"id": "ES2004a.B.asr.102",
+"speaker": "B",
+"start": 737.72,
+"end": 739.75,
+"text": "I mean, and you don't want to...",
+"own_db": 47.95,
+"best_other_db": 43.1
+},
+{
+"id": "ES2004a.B.asr.103",
+"speaker": "B",
+"start": 739.75,
+"end": 740.75,
+"text": "I hate...",
+"own_db": 49.84,
+"best_other_db": 35.53
+},
+{
+"id": "ES2004a.B.asr.104",
+"speaker": "B",
+"start": 740.75,
+"end": 747.75,
+"text": "I hate looking at a control and seeing a million tiny little buttons with tiny little words saying what they all do",
+"own_db": 45.72,
+"best_other_db": 46.41
+},
+{
+"id": "ES2004a.D.asr.63",
+"speaker": "D",
+"start": 750.9,
+"end": 753.5,
+"text": "And symbols that you don't necessarily understand,",
+"own_db": 57.89,
+"best_other_db": 40.35
+},
+{
+"id": "ES2004a.D.asr.64",
+"speaker": "D",
+"start": 753.5,
+"end": 779.88,
+"text": "symbols you're meant to understand that you don't.",
+"own_db": 43.34,
+"best_other_db": 42.65
+},
+{
+"id": "ES2004a.B.asr.107",
+"speaker": "B",
+"start": 757.57,
+"end": 758.76,
+"text": "When they're...",
+"own_db": 44.1,
+"best_other_db": 41.36
+},
+{
+"id": "ES2004a.B.asr.108",
+"speaker": "B",
+"start": 758.76,
+"end": 764.76,
+"text": "When you've got the main things on the front of it and a section opens up or something,",
+"own_db": 44.88,
+"best_other_db": 44.19
+},
+{
+"id": "ES2004a.B.asr.109",
+"speaker": "B",
+"start": 764.76,
+"end": 770.76,
+"text": "to the other functions when you can do sound or options kind of recording,",
+"own_db": 42.14,
+"best_other_db": 44.44
+},
+{
+"id": "ES2004a.B.asr.110",
+"speaker": "B",
+"start": 770.76,
+"end": 772.76,
+"text": "things like that inside it.",
+"own_db": 43.69,
+"best_other_db": 41.26
+},
+{
+"id": "ES2004a.B.asr.111",
+"speaker": "B",
+"start": 772.76,
+"end": 773.76,
+"text": "Because it doesn't make...",
+"own_db": 45.87,
+"best_other_db": 35.11
+},
+{
+"id": "ES2004a.B.asr.112",
+"speaker": "B",
+"start": 773.76,
+"end": 776.79,
+"text": "When you pick it up, it doesn't make it really complicated to look at.",
+"own_db": 40.9,
+"best_other_db": 34.54
+},
+{
+"id": "ES2004a.D.asr.65",
+"speaker": "D",
+"start": 779.88,
+"end": 781.16,
+"text": "Actually, that just raises a point.",
+"own_db": 61.4,
+"best_other_db": 44.92
+},
+{
+"id": "ES2004a.D.asr.66",
+"speaker": "D",
+"start": 781.16,
+"end": 783.32,
+"text": "I wonder what our design people think.",
+"own_db": 58.18,
+"best_other_db": 45.28
+},
+{
+"id": "ES2004a.D.asr.67",
+"speaker": "D",
+"start": 783.32,
+"end": 786.16,
+"text": "But you know on a mobile phone, you can press a key",
+"own_db": 62.33,
+"best_other_db": 41.41
+},
+{
+"id": "ES2004a.D.asr.68",
+"speaker": "D",
+"start": 786.16,
+"end": 788.28,
+"text": "and it gives you a menu, it's got a menu display.",
+"own_db": 57.49,
+"best_other_db": 39.65
+},
+{
+"id": "ES2004a.D.asr.69",
+"speaker": "D",
+"start": 788.28,
+"end": 790.88,
+"text": "I wonder if incorporating that into the design",
+"own_db": 58.0,
+"best_other_db": 41.28
+},
+{
+"id": "ES2004a.D.asr.70",
+"speaker": "D",
+"start": 790.88,
+"end": 792.6,
+"text": "of a remote control might be useful.",
+"own_db": 59.0,
+"best_other_db": 50.14
+},
+{
+"id": "ES2004a.D.asr.71",
+"speaker": "D",
+"start": 792.6,
+"end": 806.3,
+"text": "You've got a little LCD display with menus, yeah, yeah.",
+"own_db": 49.51,
+"best_other_db": 46.82
+},
+{
+"id": "ES2004a.A.asr.32",
+"speaker": "A",
+"start": 794.9,
+"end": 796.74,
+"text": "I was thinking on the same lines.",
+"own_db": 46.77,
+"best_other_db": 40.33
+},
+{
+"id": "ES2004a.A.asr.33",
+"speaker": "A",
+"start": 796.74,
+"end": 798.38,
+"text": "Instead of having too many buttons",
+"own_db": 50.01,
+"best_other_db": 21.1
+},
+{
+"id": "ES2004a.A.asr.34",
+"speaker": "A",
+"start": 798.38,
+"end": 800.74,
+"text": "and make it complicated for the user,",
+"own_db": 47.15,
+"best_other_db": 35.04
+},
+{
+"id": "ES2004a.A.asr.35",
+"speaker": "A",
+"start": 800.74,
+"end": 802.9,
+"text": "maybe have an LCD display or something like that,",
+"own_db": 49.34,
+"best_other_db": 18.84
+},
+{
+"id": "ES2004a.A.asr.37",
+"speaker": "A",
+"start": 806.08,
+"end": 808.44,
+"text": "And if it's somewhat similar to what you have on mobile phone,",
+"own_db": 49.44,
+"best_other_db": 44.13
+},
+{
+"id": "ES2004a.A.asr.38",
+"speaker": "A",
+"start": 808.44,
+"end": 811.87,
+"text": "people might find it easier to browse and navigate also.",
+"own_db": 45.75,
+"best_other_db": 43.69
+},
+{
+"id": "ES2004a.D.asr.72",
+"speaker": "D",
+"start": 823.83,
+"end": 825.75,
+"text": "Can he program his remote control,",
+"own_db": 63.73,
+"best_other_db": 44.57
+},
+{
+"id": "ES2004a.D.asr.73",
+"speaker": "D",
+"start": 825.75,
+"end": 834.67,
+"text": "or is he basic with that too?",
+"own_db": 52.32,
+"best_other_db": 51.74
+},
+{
+"id": "ES2004a.D.asr.74",
+"speaker": "D",
+"start": 834.67,
+"end": 837.67,
+"text": "So that's a problem regardless of any design modifications",
+"own_db": 60.54,
+"best_other_db": 34.63
+},
+{
+"id": "ES2004a.D.asr.75",
+"speaker": "D",
+"start": 837.67,
+"end": 839.31,
+"text": "you come up with.",
+"own_db": 57.43,
+"best_other_db": 50.04
+},
+{
+"id": "ES2004a.D.asr.76",
+"speaker": "D",
+"start": 839.31,
+"end": 840.47,
+"text": "That's going to be a problem anyway",
+"own_db": 64.71,
+"best_other_db": 14.74
+},
+{
+"id": "ES2004a.D.asr.77",
+"speaker": "D",
+"start": 840.47,
+"end": 842.51,
+"text": "with the older generation perhaps.",
+"own_db": 59.49,
+"best_other_db": 46.83
+},
+{
+"id": "ES2004a.C.asr.15",
+"speaker": "C",
+"start": 848.69,
+"end": 857.52,
+"text": "can work out why everything's doing because i mean menus on sort of new phones now they're",
+"own_db": 51.49,
+"best_other_db": 19.52
+},
+{
+"id": "ES2004a.C.asr.16",
+"speaker": "C",
+"start": 857.52,
+"end": 861.84,
+"text": "sort of got all these pictures and stuff which makes it fairly obvious what you're trying to do",
+"own_db": 49.89,
+"best_other_db": 18.29
+},
+{
+"id": "ES2004a.C.asr.17",
+"speaker": "C",
+"start": 864.53,
+"end": 891.41,
+"text": "but i don't know how oh yeah yeah i don't i don't know how for 25 or 12 euros 50 how much of a",
+"own_db": 48.52,
+"best_other_db": 44.23
+},
+{
+"id": "ES2004a.B.asr.120",
+"speaker": "B",
+"start": 864.73,
+"end": 872.66,
+"text": "I don't like the new phones that kind of got a windows-based running system.",
+"own_db": 44.7,
+"best_other_db": 43.66
+},
+{
+"id": "ES2004a.B.asr.121",
+"speaker": "B",
+"start": 872.66,
+"end": 874.66,
+"text": "I find it really confusing.",
+"own_db": 47.66,
+"best_other_db": 19.65
+},
+{
+"id": "ES2004a.B.asr.122",
+"speaker": "B",
+"start": 874.66,
+"end": 876.66,
+"text": "I kept getting lost in the phone.",
+"own_db": 47.25,
+"best_other_db": 37.85
+},
+{
+"id": "ES2004a.B.asr.123",
+"speaker": "B",
+"start": 876.66,
+"end": 881.66,
+"text": "I have not got a new one, but my friend got a new one and I was trying to do things with it.",
+"own_db": 45.67,
+"best_other_db": 48.1
+},
+{
+"id": "ES2004a.C.asr.18",
+"speaker": "C",
+"start": 892.21,
+"end": 898.05,
+"text": "excellent screen you could get you'd you'd have to sort of keep it down to a black and white lcd",
+"own_db": 49.86,
+"best_other_db": 38.32
+},
+{
+"id": "ES2004a.D.asr.79",
+"speaker": "D",
+"start": 898.71,
+"end": 900.95,
+"text": "Is it possible that for the older generation",
+"own_db": 59.35,
+"best_other_db": 38.28
+},
+{
+"id": "ES2004a.D.asr.80",
+"speaker": "D",
+"start": 900.95,
+"end": 902.43,
+"text": "you could have like an extra button",
+"own_db": 58.37,
+"best_other_db": 23.1
+},
+{
+"id": "ES2004a.D.asr.81",
+"speaker": "D",
+"start": 902.43,
+"end": 903.55,
+"text": "that you press for large print,",
+"own_db": 61.52,
+"best_other_db": 25.27
+},
+{
+"id": "ES2004a.D.asr.82",
+"speaker": "D",
+"start": 903.55,
+"end": 905.67,
+"text": "like you do in large print books?",
+"own_db": 54.02,
+"best_other_db": 26.81
+},
+{
+"id": "ES2004a.D.asr.83",
+"speaker": "D",
+"start": 905.67,
+"end": 908.31,
+"text": "Obviously it displays less on the screen.",
+"own_db": 58.84,
+"best_other_db": 43.37
+},
+{
+"id": "ES2004a.D.asr.84",
+"speaker": "D",
+"start": 908.43,
+"end": 909.55,
+"text": "It displays less on the screen,",
+"own_db": 58.76,
+"best_other_db": 56.31
+},
+{
+"id": "ES2004a.D.asr.85",
+"speaker": "D",
+"start": 909.55,
+"end": 935.25,
+"text": "but as long as they can read it, that's the main thing.",
+"own_db": 45.09,
+"best_other_db": 45.72
+},
+{
+"id": "ES2004a.B.asr.127",
+"speaker": "B",
+"start": 914.01,
+"end": 920.01,
+"text": "What about kind of a dual function in that you've got the basic buttons",
+"own_db": 46.05,
+"best_other_db": 47.22
+},
+{
+"id": "ES2004a.B.asr.129",
+"speaker": "B",
+"start": 924.01,
+"end": 931.07,
+"text": "And also, and then a menu to go into with obvious pictures, obvious symbols,",
+"own_db": 44.37,
+"best_other_db": 42.07
+},
+{
+"id": "ES2004a.D.asr.86",
+"speaker": "D",
+"start": 935.25,
+"end": 936.25,
+"text": "The other thing is,",
+"own_db": 56.62,
+"best_other_db": 55.39
+},
+{
+"id": "ES2004a.D.asr.87",
+"speaker": "D",
+"start": 936.25,
+"end": 940.21,
+"text": "just tacking into mobile phone design features again,",
+"own_db": 59.05,
+"best_other_db": 52.2
+},
+{
+"id": "ES2004a.D.asr.88",
+"speaker": "D",
+"start": 940.21,
+"end": 941.89,
+"text": "you could have a flip top remote control",
+"own_db": 59.38,
+"best_other_db": 52.99
+},
+{
+"id": "ES2004a.D.asr.89",
+"speaker": "D",
+"start": 941.89,
+"end": 943.61,
+"text": "so that when you flip over the top,",
+"own_db": 62.68,
+"best_other_db": 39.09
+},
+{
+"id": "ES2004a.D.asr.90",
+"speaker": "D",
+"start": 943.61,
+"end": 951.12,
+"text": "your screen is, you can have a bigger screen in the flip over.",
+"own_db": 56.41,
+"best_other_db": 46.8
+},
+{
+"id": "ES2004a.D.asr.91",
+"speaker": "D",
+"start": 951.12,
+"end": 961.6,
+"text": "Yeah, and there's no reason we need to make it look",
+"own_db": 54.16,
+"best_other_db": 46.17
+},
+{
+"id": "ES2004a.D.asr.92",
+"speaker": "D",
+"start": 961.6,
+"end": 963.8,
+"text": "as fashionable and stylish as a mobile phone.",
+"own_db": 58.88,
+"best_other_db": 50.6
+},
+{
+"id": "ES2004a.D.asr.93",
+"speaker": "D",
+"start": 963.8,
+"end": 966.4,
+"text": "It can still be lightweight plastic, you know,",
+"own_db": 58.76,
+"best_other_db": 33.65
+},
+{
+"id": "ES2004a.D.asr.94",
+"speaker": "D",
+"start": 966.4,
+"end": 969.24,
+"text": "something that's easily molded and produced.",
+"own_db": 52.2,
+"best_other_db": 32.81
+},
+{
+"id": "ES2004a.D.asr.95",
+"speaker": "D",
+"start": 969.24,
+"end": 971.24,
+"text": "Sorry, I'm treading on your territory guys.",
+"own_db": 59.45,
+"best_other_db": 50.58
+},
+{
+"id": "ES2004a.B.asr.136",
+"speaker": "B",
+"start": 972.71,
+"end": 974.71,
+"text": "Right. Okay.",
+"own_db": 49.8,
+"best_other_db": 49.66
+},
+{
+"id": "ES2004a.B.asr.138",
+"speaker": "B",
+"start": 976.71,
+"end": 979.71,
+"text": "so we're all going to go off and do our individual things.",
+"own_db": 43.5,
+"best_other_db": 30.69
+},
+{
+"id": "ES2004a.C.asr.20",
+"speaker": "C",
+"start": 992.85,
+"end": 997.17,
+"text": "what you're saying about the doesn't doesn't need to be fashionable the",
+"own_db": 53.12,
+"best_other_db": 31.96
+},
+{
+"id": "ES2004a.C.asr.21",
+"speaker": "C",
+"start": 997.17,
+"end": 1003.25,
+"text": "so if i i had a quick look at the company website and it's like the the uh we put the",
+"own_db": 51.61,
+"best_other_db": 22.2
+},
+{
+"id": "ES2004a.D.asr.96",
+"speaker": "D",
+"start": 1005.23,
+"end": 1015.36,
+"text": "All right, sure, yeah, yeah.",
+"own_db": 56.18,
+"best_other_db": 51.16
+},
+{
+"id": "ES2004a.D.asr.97",
+"speaker": "D",
+"start": 1015.36,
+"end": 1017.72,
+"text": "I mean, it doesn't have to be that, you know,",
+"own_db": 56.38,
+"best_other_db": 21.1
+},
+{
+"id": "ES2004a.D.asr.98",
+"speaker": "D",
+"start": 1017.72,
+"end": 1018.68,
+"text": "that that was my main point.",
+"own_db": 60.89,
+"best_other_db": 39.01
+},
+{
+"id": "ES2004a.D.asr.99",
+"speaker": "D",
+"start": 1018.68,
+"end": 1019.68,
+"text": "We don't have to use metal.",
+"own_db": 57.6,
+"best_other_db": 55.64
+},
+{
+"id": "ES2004a.D.asr.100",
+"speaker": "D",
+"start": 1019.68,
+"end": 1020.56,
+"text": "I don't know if using plastic",
+"own_db": 58.04,
+"best_other_db": 41.71
+},
+{
+"id": "ES2004a.D.asr.101",
+"speaker": "D",
+"start": 1020.56,
+"end": 1046.44,
+"text": "does make it cheaper, I presume it would, yeah.",
+"own_db": 44.22,
+"best_other_db": 44.64
+},
+{
+"id": "ES2004a.B.asr.146",
+"speaker": "B",
+"start": 1029.27,
+"end": 1032.27,
+"text": "and the tele-west remote controls are silver plastic,",
+"own_db": 41.17,
+"best_other_db": 37.39
+},
+{
+"id": "ES2004a.B.asr.149",
+"speaker": "B",
+"start": 1038.43,
+"end": 1042.43,
+"text": "Okay. So let's break it up there.",
+"own_db": 40.39,
+"best_other_db": 42.78
+},
+{
+"id": "ES2004a.D.asr.102",
+"speaker": "D",
+"start": 1046.44,
+"end": 1048.32,
+"text": "Do we go back to our room?",
+"own_db": 55.3,
+"best_other_db": 40.06
+},
+{
+"id": "ES2004a.A.asr.47",
+"speaker": "A",
+"start": 1048.11,
+"end": 1048.61,
+"text": "Yeah.",
+"own_db": 43.54,
+"best_other_db": 45.13
+}
+]

@@ -1,0 +1,2657 @@
+[
+{
+"id": "TS3003d.A.asr.0",
+"speaker": "A",
+"start": 11.66,
+"end": 36.43,
+"text": "so hello no problem okay it's possible this time of day starts at three o'clock",
+"own_db": 51.54,
+"best_other_db": 43.58
+},
+{
+"id": "TS3003d.A.asr.1",
+"speaker": "A",
+"start": 40.91,
+"end": 56.83,
+"text": "let me see our fourth and last meeting there he is yes okay this is our last meeting",
+"own_db": 55.67,
+"best_other_db": 33.22
+},
+{
+"id": "TS3003d.A.asr.2",
+"speaker": "A",
+"start": 57.78,
+"end": 64.67,
+"text": "in this meeting we will discuss our final design and we will do some evaluation about",
+"own_db": 61.51,
+"best_other_db": 31.95
+},
+{
+"id": "TS3003d.A.asr.3",
+"speaker": "A",
+"start": 64.99,
+"end": 72.93,
+"text": "the not only the product but also the project and then we're going to close the project today as",
+"own_db": 60.14,
+"best_other_db": 31.91
+},
+{
+"id": "TS3003d.A.asr.4",
+"speaker": "A",
+"start": 72.93,
+"end": 83.71,
+"text": "well so after that you'll be free to go and spend all your money and this design detailed design",
+"own_db": 60.15,
+"best_other_db": 42.07
+},
+{
+"id": "TS3003d.A.asr.5",
+"speaker": "A",
+"start": 83.71,
+"end": 93.23,
+"text": "meeting we will discuss the look and feel of the design the usability interface design and we will",
+"own_db": 59.9,
+"best_other_db": 32.17
+},
+{
+"id": "TS3003d.A.asr.6",
+"speaker": "A",
+"start": 93.23,
+"end": 102.93,
+"text": "do the product evaluation in order to do that we have this agenda we will have the prototype",
+"own_db": 58.87,
+"best_other_db": 30.67
+},
+{
+"id": "TS3003d.A.asr.7",
+"speaker": "A",
+"start": 102.93,
+"end": 110.3,
+"text": "presentation first then we will set up some evaluation criteria then we will look at the finance",
+"own_db": 59.1,
+"best_other_db": 34.75
+},
+{
+"id": "TS3003d.A.asr.8",
+"speaker": "A",
+"start": 111.46,
+"end": 117.62,
+"text": "we will have to see if everything we want to do is also possible within our budget",
+"own_db": 60.85,
+"best_other_db": 32.14
+},
+{
+"id": "TS3003d.A.asr.9",
+"speaker": "A",
+"start": 118.35,
+"end": 122.11,
+"text": "because everything costs money and the more functions you want to have the more money it",
+"own_db": 57.81,
+"best_other_db": 28.69
+},
+{
+"id": "TS3003d.A.asr.10",
+"speaker": "A",
+"start": 122.11,
+"end": 130.34,
+"text": "will cost so we have to see if it fits within the 12.5 euro per remote but we will see that later",
+"own_db": 58.61,
+"best_other_db": 29.94
+},
+{
+"id": "TS3003d.A.asr.11",
+"speaker": "A",
+"start": 130.9,
+"end": 139.01,
+"text": "then we will do the project evaluation and the closing after that we've got 40 minutes so we",
+"own_db": 60.05,
+"best_other_db": 32.28
+},
+{
+"id": "TS3003d.A.asr.12",
+"speaker": "A",
+"start": 139.01,
+"end": 150.82,
+"text": "will be finished at half past three but first we will do the prototype presentation so",
+"own_db": 57.91,
+"best_other_db": 28.11
+},
+{
+"id": "TS3003d.C.asr.7",
+"speaker": "C",
+"start": 150.59,
+"end": 164.99,
+"text": "Okay, well this is what me and Richard came up with. The default spot for the on-off button,",
+"own_db": 56.96,
+"best_other_db": 47.71
+},
+{
+"id": "TS3003d.C.asr.8",
+"speaker": "C",
+"start": 164.99,
+"end": 173.3,
+"text": "the mute button just below that. Then there's the volume and channel selectors. Simple plus",
+"own_db": 57.98,
+"best_other_db": 26.58
+},
+{
+"id": "TS3003d.C.asr.9",
+"speaker": "C",
+"start": 173.3,
+"end": 181.01,
+"text": "minus button. We thought of a help button. If you hold it and you press another button,",
+"own_db": 59.1,
+"best_other_db": 27.43
+},
+{
+"id": "TS3003d.C.asr.10",
+"speaker": "C",
+"start": 181.01,
+"end": 189.97,
+"text": "the help goes to the LCD screen. Then there's the zero to one to zero buttons, a button",
+"own_db": 58.42,
+"best_other_db": 26.23
+},
+{
+"id": "TS3003d.C.asr.11",
+"speaker": "C",
+"start": 189.97,
+"end": 198.61,
+"text": "for teletext, a button for the subtitles and the company logo. So it's rather a simple",
+"own_db": 57.63,
+"best_other_db": 26.19
+},
+{
+"id": "TS3003d.C.asr.12",
+"speaker": "C",
+"start": 198.61,
+"end": 215.38,
+"text": "prototype and we will have to see from testing how the users take it. Sure, just pop in at",
+"own_db": 55.39,
+"best_other_db": 43.99
+},
+{
+"id": "TS3003d.D.asr.13",
+"speaker": "D",
+"start": 205.7,
+"end": 213.17,
+"text": "Is this the moment where we can ask questions about the functionality?",
+"own_db": 47.35,
+"best_other_db": 37.17
+},
+{
+"id": "TS3003d.D.asr.15",
+"speaker": "D",
+"start": 216.65,
+"end": 228.46,
+"text": "When you're in teletext, there usually are buttons where you just press it and you go to the next teletext page.",
+"own_db": 49.24,
+"best_other_db": 38.46
+},
+{
+"id": "TS3003d.B.asr.46",
+"speaker": "B",
+"start": 227.26,
+"end": 234.42,
+"text": "That's just the normal remote controls.",
+"own_db": 48.14,
+"best_other_db": 31.94
+},
+{
+"id": "TS3003d.B.asr.47",
+"speaker": "B",
+"start": 234.42,
+"end": 236.71,
+"text": "So you push it.",
+"own_db": 45.08,
+"best_other_db": 27.86
+},
+{
+"id": "TS3003d.B.asr.48",
+"speaker": "B",
+"start": 236.71,
+"end": 240.71,
+"text": "You came in page 100.",
+"own_db": 48.54,
+"best_other_db": 31.93
+},
+{
+"id": "TS3003d.B.asr.49",
+"speaker": "B",
+"start": 240.71,
+"end": 244.71,
+"text": "You can use the normal 1 to 0 buttons.",
+"own_db": 49.12,
+"best_other_db": 37.87
+},
+{
+"id": "TS3003d.B.asr.50",
+"speaker": "B",
+"start": 244.71,
+"end": 252.71,
+"text": "But you can also use the button for changing the channel.",
+"own_db": 49.2,
+"best_other_db": 32.95
+},
+{
+"id": "TS3003d.B.asr.51",
+"speaker": "B",
+"start": 252.71,
+"end": 255.9,
+"text": "So the shifting button.",
+"own_db": 45.91,
+"best_other_db": 33.48
+},
+{
+"id": "TS3003d.B.asr.52",
+"speaker": "B",
+"start": 255.9,
+"end": 261.9,
+"text": "For shifting up on teletext and shifting down.",
+"own_db": 47.91,
+"best_other_db": 30.58
+},
+{
+"id": "TS3003d.A.asr.14",
+"speaker": "A",
+"start": 269.1,
+"end": 281.84,
+"text": "okay but I thought in a few meetings earlier we tried to keep it simple just a few buttons and",
+"own_db": 57.34,
+"best_other_db": 33.8
+},
+{
+"id": "TS3003d.A.asr.15",
+"speaker": "A",
+"start": 281.84,
+"end": 291.94,
+"text": "large buttons but I think these are all together quite a quite a few buttons so I'm wondering if we",
+"own_db": 55.81,
+"best_other_db": 27.04
+},
+{
+"id": "TS3003d.C.asr.14",
+"speaker": "C",
+"start": 304.75,
+"end": 311.75,
+"text": "button is a necessity. You can't drop that one. The volume and channel buttons you obviously",
+"own_db": 58.38,
+"best_other_db": 42.86
+},
+{
+"id": "TS3003d.C.asr.15",
+"speaker": "C",
+"start": 311.75,
+"end": 319.3,
+"text": "need those. The mute button could be replaced by pressing the volume down button twice. So",
+"own_db": 59.76,
+"best_other_db": 43.32
+},
+{
+"id": "TS3003d.C.asr.16",
+"speaker": "C",
+"start": 319.3,
+"end": 327.87,
+"text": "we could cancel that one. I think the help button really is necessary because there's",
+"own_db": 58.15,
+"best_other_db": 34.45
+},
+{
+"id": "TS3003d.C.asr.17",
+"speaker": "C",
+"start": 327.87,
+"end": 359.26,
+"text": "no other way to know when someone wants to know what a button does. Well, you can't leave out",
+"own_db": 52.59,
+"best_other_db": 47.35
+},
+{
+"id": "TS3003d.B.asr.65",
+"speaker": "B",
+"start": 341.16,
+"end": 345.16,
+"text": "We discussed that already.",
+"own_db": 47.5,
+"best_other_db": 31.84
+},
+{
+"id": "TS3003d.B.asr.66",
+"speaker": "B",
+"start": 345.16,
+"end": 349.16,
+"text": "But we think all people don't know that option.",
+"own_db": 47.35,
+"best_other_db": 30.82
+},
+{
+"id": "TS3003d.A.asr.17",
+"speaker": "A",
+"start": 355.58,
+"end": 379.92,
+"text": "okay yeah I'm gonna take some subtitles or yeah that's sorry okay so you had somebody about",
+"own_db": 50.46,
+"best_other_db": 52.12
+},
+{
+"id": "TS3003d.C.asr.18",
+"speaker": "C",
+"start": 359.26,
+"end": 385.93,
+"text": "the number buttons, I guess. So it's rather basic already. It's rather hard to draw on",
+"own_db": 53.46,
+"best_other_db": 52.19
+},
+{
+"id": "TS3003d.D.asr.28",
+"speaker": "D",
+"start": 368.3,
+"end": 375.3,
+"text": "That's what I pointed out earlier. If you just make a control for just the TV, there's just not much to gain here.",
+"own_db": 49.36,
+"best_other_db": 28.54
+},
+{
+"id": "TS3003d.C.asr.19",
+"speaker": "C",
+"start": 385.93,
+"end": 394.09,
+"text": "the whiteboard, but they're supposed to be equal sized round with a little logo on it",
+"own_db": 59.3,
+"best_other_db": 40.7
+},
+{
+"id": "TS3003d.C.asr.20",
+"speaker": "C",
+"start": 394.09,
+"end": 415.78,
+"text": "for the volume, the triangle and stuff, just for recognition. For the materials we've just",
+"own_db": 52.2,
+"best_other_db": 47.7
+},
+{
+"id": "TS3003d.B.asr.76",
+"speaker": "B",
+"start": 399.83,
+"end": 407.83,
+"text": "Yeah, and we don't need LEDs or some remote controls to have so.",
+"own_db": 49.78,
+"best_other_db": 41.41
+},
+{
+"id": "TS3003d.B.asr.77",
+"speaker": "B",
+"start": 407.83,
+"end": 413.83,
+"text": "But because we use the little display, we don't have to use it.",
+"own_db": 47.47,
+"best_other_db": 39.73
+},
+{
+"id": "TS3003d.C.asr.21",
+"speaker": "C",
+"start": 415.78,
+"end": 425.06,
+"text": "chosen for rubber buttons with a different color than the case, so they jump out. And",
+"own_db": 55.84,
+"best_other_db": 40.52
+},
+{
+"id": "TS3003d.A.asr.19",
+"speaker": "A",
+"start": 418.67,
+"end": 434.74,
+"text": "yep okay that's nice then because we only have 30 minutes left I will move on to the finance part",
+"own_db": 57.06,
+"best_other_db": 51.89
+},
+{
+"id": "TS3003d.C.asr.22",
+"speaker": "C",
+"start": 425.06,
+"end": 427.06,
+"text": "that's about it.",
+"own_db": 51.04,
+"best_other_db": 48.82
+},
+{
+"id": "TS3003d.A.asr.20",
+"speaker": "A",
+"start": 435.68,
+"end": 442.98,
+"text": "which is pretty exciting to see if it's all possible what we want to do and I can tell you",
+"own_db": 58.92,
+"best_other_db": 28.08
+},
+{
+"id": "TS3003d.A.asr.21",
+"speaker": "A",
+"start": 445.01,
+"end": 455.52,
+"text": "that we're going to have a pretty hard time producing this for 12.5 euros if we see I don't",
+"own_db": 59.61,
+"best_other_db": 31.95
+},
+{
+"id": "TS3003d.A.asr.22",
+"speaker": "A",
+"start": 455.52,
+"end": 462.66,
+"text": "know if I filled in correctly so just correct me if you see something wrong I counted two batteries",
+"own_db": 62.45,
+"best_other_db": 31.76
+},
+{
+"id": "TS3003d.A.asr.23",
+"speaker": "A",
+"start": 462.66,
+"end": 468.13,
+"text": "but maybe we can also use one I don't know if it's possible it's rechargeable that's right",
+"own_db": 57.55,
+"best_other_db": 41.41
+},
+{
+"id": "TS3003d.A.asr.24",
+"speaker": "A",
+"start": 471.47,
+"end": 478.64,
+"text": "okay that's two euros off we need the advanced chip so there's not much to",
+"own_db": 56.84,
+"best_other_db": 36.79
+},
+{
+"id": "TS3003d.A.asr.25",
+"speaker": "A",
+"start": 481.98,
+"end": 489.79,
+"text": "to save there here we have the single curved we can see that the difference between uncurved and",
+"own_db": 57.9,
+"best_other_db": 28.75
+},
+{
+"id": "TS3003d.A.asr.26",
+"speaker": "A",
+"start": 489.79,
+"end": 499.95,
+"text": "the single curved is one euro I don't know but I think the single curved is good for the design",
+"own_db": 58.85,
+"best_other_db": 31.32
+},
+{
+"id": "TS3003d.A.asr.27",
+"speaker": "A",
+"start": 500.67,
+"end": 506.99,
+"text": "and also for the display to have a prominent place on the remote control I think we have to",
+"own_db": 58.97,
+"best_other_db": 35.65
+},
+{
+"id": "TS3003d.A.asr.28",
+"speaker": "A",
+"start": 506.99,
+"end": 514.42,
+"text": "keep that then we have the case material supplements it's plastic it's the cheapest one we need",
+"own_db": 61.41,
+"best_other_db": 32.67
+},
+{
+"id": "TS3003d.A.asr.29",
+"speaker": "A",
+"start": 515.38,
+"end": 521.7,
+"text": "so that's not much to save either but then the biggest costs are the buttons",
+"own_db": 61.22,
+"best_other_db": 30.54
+},
+{
+"id": "TS3003d.A.asr.30",
+"speaker": "A",
+"start": 523.04,
+"end": 530.21,
+"text": "so maybe we really should try to discard some buttons to keep our costs low",
+"own_db": 60.5,
+"best_other_db": 34.53
+},
+{
+"id": "TS3003d.A.asr.31",
+"speaker": "A",
+"start": 531.06,
+"end": 536.42,
+"text": "because we will have to we will have to get the 12.5 euros at the end",
+"own_db": 58.27,
+"best_other_db": 30.41
+},
+{
+"id": "TS3003d.A.asr.32",
+"speaker": "A",
+"start": 540.83,
+"end": 549.01,
+"text": "so if we let's first count the buttons we have now because I 16 now that will be even more than",
+"own_db": 57.33,
+"best_other_db": 36.27
+},
+{
+"id": "TS3003d.A.asr.33",
+"speaker": "A",
+"start": 551.58,
+"end": 569.62,
+"text": "18 euros so 17 okay including the help yeah 17 I think we can discard the help and the mute button",
+"own_db": 56.81,
+"best_other_db": 37.66
+},
+{
+"id": "TS3003d.A.asr.34",
+"speaker": "A",
+"start": 571.23,
+"end": 580.29,
+"text": "by pressing down volume long or pressing down a number long that saves us one euro already",
+"own_db": 57.92,
+"best_other_db": 38.4
+},
+{
+"id": "TS3003d.A.asr.35",
+"speaker": "A",
+"start": 581.39,
+"end": 614.69,
+"text": "because then we have got 15 I think 15 buttons and this is no those are one I think yeah but",
+"own_db": 50.26,
+"best_other_db": 44.69
+},
+{
+"id": "TS3003d.D.asr.58",
+"speaker": "D",
+"start": 584.86,
+"end": 588.89,
+"text": "Wouldn't, yeah, no, there wouldn't be an option.",
+"own_db": 43.74,
+"best_other_db": 42.8
+},
+{
+"id": "TS3003d.B.asr.113",
+"speaker": "B",
+"start": 596.3,
+"end": 600.0,
+"text": "I think you can get two buttons.",
+"own_db": 43.66,
+"best_other_db": 44.44
+},
+{
+"id": "TS3003d.D.asr.60",
+"speaker": "D",
+"start": 597.51,
+"end": 600.51,
+"text": "Well, I think actually there are two buttons, aren't they?",
+"own_db": 45.5,
+"best_other_db": 44.78
+},
+{
+"id": "TS3003d.B.asr.114",
+"speaker": "B",
+"start": 600.0,
+"end": 606.38,
+"text": "It's just one button.",
+"own_db": 46.41,
+"best_other_db": 38.71
+},
+{
+"id": "TS3003d.B.asr.115",
+"speaker": "B",
+"start": 606.38,
+"end": 614.25,
+"text": "One big button, but they are more expensive than the small ones.",
+"own_db": 48.72,
+"best_other_db": 31.1
+},
+{
+"id": "TS3003d.A.asr.36",
+"speaker": "A",
+"start": 614.69,
+"end": 622.88,
+"text": "it's not stated in this file so maybe we can we can even make one button with the volume in the channel",
+"own_db": 61.06,
+"best_other_db": 46.15
+},
+{
+"id": "TS3003d.A.asr.37",
+"speaker": "A",
+"start": 623.6,
+"end": 637.84,
+"text": "in one by pressing that's a possibility as well so and it's good for the design as well so you can",
+"own_db": 57.11,
+"best_other_db": 46.56
+},
+{
+"id": "TS3003d.A.asr.38",
+"speaker": "A",
+"start": 637.84,
+"end": 685.82,
+"text": "make uh let's see if you make this looks a bit like a cross this min it's yeah yeah I think they",
+"own_db": 51.87,
+"best_other_db": 44.45
+},
+{
+"id": "TS3003d.A.asr.39",
+"speaker": "A",
+"start": 685.82,
+"end": 699.94,
+"text": "count the the materials yeah on the chip there yeah that's right that's right but I think because we",
+"own_db": 57.34,
+"best_other_db": 51.48
+},
+{
+"id": "TS3003d.A.asr.40",
+"speaker": "A",
+"start": 699.94,
+"end": 713.84,
+"text": "have the advanced chip we can just count this as one button but no but I think yeah maybe",
+"own_db": 57.84,
+"best_other_db": 46.54
+},
+{
+"id": "TS3003d.A.asr.41",
+"speaker": "A",
+"start": 713.84,
+"end": 724.5,
+"text": "it is but then it seems to me that it's impossible to get the 12.5 euros also the LC display I think",
+"own_db": 59.82,
+"best_other_db": 43.19
+},
+{
+"id": "TS3003d.A.asr.42",
+"speaker": "A",
+"start": 724.5,
+"end": 738.78,
+"text": "it's I think it's too expensive for the display we use I think they uh tried that's right but",
+"own_db": 57.16,
+"best_other_db": 54.69
+},
+{
+"id": "TS3003d.C.asr.39",
+"speaker": "C",
+"start": 731.53,
+"end": 750.81,
+"text": "If we leave out the display, we can also save money on the chip, which isn't...",
+"own_db": 53.39,
+"best_other_db": 53.0
+},
+{
+"id": "TS3003d.A.asr.43",
+"speaker": "A",
+"start": 738.78,
+"end": 759.81,
+"text": "what's the big advantage of our remote then yeah no that's extra that's extra that's right",
+"own_db": 52.65,
+"best_other_db": 50.82
+},
+{
+"id": "TS3003d.A.asr.44",
+"speaker": "A",
+"start": 764.02,
+"end": 775.52,
+"text": "that's an option Poland something Polish player don't you think we can if we can count this as",
+"own_db": 55.84,
+"best_other_db": 33.29
+},
+{
+"id": "TS3003d.A.asr.45",
+"speaker": "A",
+"start": 775.52,
+"end": 796.69,
+"text": "one button and integrate these buttons in three then we save a lot of money as well yeah that's a",
+"own_db": 53.13,
+"best_other_db": 54.29
+},
+{
+"id": "TS3003d.C.asr.41",
+"speaker": "C",
+"start": 782.9,
+"end": 791.66,
+"text": "We could save money on it, but would it make the remote more usable for elderly people?",
+"own_db": 55.84,
+"best_other_db": 36.78
+},
+{
+"id": "TS3003d.B.asr.136",
+"speaker": "B",
+"start": 789.13,
+"end": 790.13,
+"text": "No.",
+"own_db": 39.72,
+"best_other_db": 37.68
+},
+{
+"id": "TS3003d.C.asr.42",
+"speaker": "C",
+"start": 791.66,
+"end": 796.2,
+"text": "My mother can't even send an SMS message, so...",
+"own_db": 57.08,
+"best_other_db": 45.73
+},
+{
+"id": "TS3003d.B.asr.138",
+"speaker": "B",
+"start": 796.06,
+"end": 803.82,
+"text": "We can buy a remote control when you can use it.",
+"own_db": 49.36,
+"best_other_db": 45.75
+},
+{
+"id": "TS3003d.A.asr.46",
+"speaker": "A",
+"start": 796.69,
+"end": 843.58,
+"text": "point yeah yeah but uh we have to stick to the 12.5 euros we don't have any more budget",
+"own_db": 49.98,
+"best_other_db": 45.73
+},
+{
+"id": "TS3003d.B.asr.139",
+"speaker": "B",
+"start": 803.82,
+"end": 819.44,
+"text": "We must stay below 12.50.",
+"own_db": 48.37,
+"best_other_db": 36.22
+},
+{
+"id": "TS3003d.D.asr.94",
+"speaker": "D",
+"start": 828.8,
+"end": 834.8,
+"text": "more easy, maybe it's feasible to just put the price of the remote up a little,",
+"own_db": 46.25,
+"best_other_db": 28.86
+},
+{
+"id": "TS3003d.C.asr.43",
+"speaker": "C",
+"start": 842.99,
+"end": 847.72,
+"text": "The margin will get too small.",
+"own_db": 52.49,
+"best_other_db": 51.96
+},
+{
+"id": "TS3003d.A.asr.47",
+"speaker": "A",
+"start": 843.58,
+"end": 863.31,
+"text": "to develop it yeah it is if you leave out the LC display and if you use less buttons say",
+"own_db": 53.05,
+"best_other_db": 46.35
+},
+{
+"id": "TS3003d.B.asr.145",
+"speaker": "B",
+"start": 849.84,
+"end": 854.13,
+"text": "It's possible to make one for 12.50.",
+"own_db": 47.13,
+"best_other_db": 34.73
+},
+{
+"id": "TS3003d.A.asr.48",
+"speaker": "A",
+"start": 865.25,
+"end": 897.52,
+"text": "oh you can take the single chip there it is but then good looking yeah I think it's difficult",
+"own_db": 50.03,
+"best_other_db": 45.71
+},
+{
+"id": "TS3003d.B.asr.150",
+"speaker": "B",
+"start": 891.0,
+"end": 895.61,
+"text": "So you can stay below 12.50.",
+"own_db": 48.68,
+"best_other_db": 30.8
+},
+{
+"id": "TS3003d.D.asr.102",
+"speaker": "D",
+"start": 896.81,
+"end": 898.81,
+"text": "I think it's difficult as well.",
+"own_db": 51.49,
+"best_other_db": 50.88
+},
+{
+"id": "TS3003d.A.asr.49",
+"speaker": "A",
+"start": 897.52,
+"end": 915.94,
+"text": "as well but we can leave out the 10 buttons and take one scroll wheel for the program numbers",
+"own_db": 54.49,
+"best_other_db": 49.77
+},
+{
+"id": "TS3003d.C.asr.46",
+"speaker": "C",
+"start": 906.78,
+"end": 911.02,
+"text": "No remote.",
+"own_db": 50.56,
+"best_other_db": 53.06
+},
+{
+"id": "TS3003d.A.asr.50",
+"speaker": "A",
+"start": 918.8,
+"end": 929.28,
+"text": "because then we save 10 buttons then we have five and one and let's see if we have this one and we've",
+"own_db": 54.93,
+"best_other_db": 43.52
+},
+{
+"id": "TS3003d.A.asr.51",
+"speaker": "A",
+"start": 929.28,
+"end": 955.3,
+"text": "got the advanced we can enclose then you will or maybe you can scroll if you scroll you will",
+"own_db": 52.68,
+"best_other_db": 41.52
+},
+{
+"id": "TS3003d.A.asr.52",
+"speaker": "A",
+"start": 955.3,
+"end": 965.84,
+"text": "see the numbers on the lcd display until you've got the right number then you push it all right",
+"own_db": 57.98,
+"best_other_db": 44.04
+},
+{
+"id": "TS3003d.D.asr.106",
+"speaker": "D",
+"start": 961.19,
+"end": 965.61,
+"text": "That would bring up the price of the scroll wheel also.",
+"own_db": 43.61,
+"best_other_db": 41.55
+},
+{
+"id": "TS3003d.A.asr.53",
+"speaker": "A",
+"start": 965.84,
+"end": 976.8,
+"text": "let's go to scroll and push okay but then you you can push some other button as well yeah",
+"own_db": 53.95,
+"best_other_db": 49.11
+},
+{
+"id": "TS3003d.A.asr.54",
+"speaker": "A",
+"start": 977.52,
+"end": 982.32,
+"text": "that's right so if you scroll to a number and then you wait a half second then it turns to that",
+"own_db": 59.63,
+"best_other_db": 48.94
+},
+{
+"id": "TS3003d.A.asr.55",
+"speaker": "A",
+"start": 982.32,
+"end": 1003.12,
+"text": "channel but it would definitely drop cost a lot we need the battery and the regular chip is not",
+"own_db": 53.89,
+"best_other_db": 41.88
+},
+{
+"id": "TS3003d.A.asr.56",
+"speaker": "A",
+"start": 1003.12,
+"end": 1015.28,
+"text": "possible it has to be advanced you have to be advanced yeah and we can save a euro by a flat",
+"own_db": 55.62,
+"best_other_db": 51.57
+},
+{
+"id": "TS3003d.C.asr.50",
+"speaker": "C",
+"start": 1006.74,
+"end": 1010.74,
+"text": "If you want to use an LCD screen, you need an advanced chip, yes.",
+"own_db": 56.4,
+"best_other_db": 45.78
+},
+{
+"id": "TS3003d.A.asr.57",
+"speaker": "A",
+"start": 1016.08,
+"end": 1037.81,
+"text": "design that's an option we can then we're almost there yeah so if we yeah but I think that's",
+"own_db": 52.94,
+"best_other_db": 48.47
+},
+{
+"id": "TS3003d.B.asr.169",
+"speaker": "B",
+"start": 1021.69,
+"end": 1024.0,
+"text": "Yeah.",
+"own_db": 34.61,
+"best_other_db": 27.44
+},
+{
+"id": "TS3003d.C.asr.52",
+"speaker": "C",
+"start": 1026.85,
+"end": 1029.85,
+"text": "If you could just leave out one more button.",
+"own_db": 55.56,
+"best_other_db": 31.25
+},
+{
+"id": "TS3003d.B.asr.173",
+"speaker": "B",
+"start": 1032.34,
+"end": 1036.34,
+"text": "Yeah, or we have to skip the subtitle button.",
+"own_db": 48.57,
+"best_other_db": 49.99
+},
+{
+"id": "TS3003d.A.asr.58",
+"speaker": "A",
+"start": 1038.53,
+"end": 1047.15,
+"text": "that is a big advantage for but can we use can't we integrate the data text and the subtitles in",
+"own_db": 58.1,
+"best_other_db": 47.02
+},
+{
+"id": "TS3003d.A.asr.59",
+"speaker": "A",
+"start": 1047.15,
+"end": 1104.22,
+"text": "one button if you push it three times yeah yeah that's not really nice I think if you make a good",
+"own_db": 50.27,
+"best_other_db": 50.16
+},
+{
+"id": "TS3003d.D.asr.122",
+"speaker": "D",
+"start": 1053.01,
+"end": 1061.01,
+"text": "Right now you just push the teletext button, go to page 888, and teletext disappears, but the subtitles stay there.",
+"own_db": 47.45,
+"best_other_db": 47.79
+},
+{
+"id": "TS3003d.B.asr.184",
+"speaker": "B",
+"start": 1060.54,
+"end": 1064.9,
+"text": "But if you push the subtitle text button twice...",
+"own_db": 46.89,
+"best_other_db": 41.47
+},
+{
+"id": "TS3003d.C.asr.57",
+"speaker": "C",
+"start": 1064.7,
+"end": 1070.27,
+"text": "What if you have to scroll to page 888? 888.",
+"own_db": 55.76,
+"best_other_db": 51.53
+},
+{
+"id": "TS3003d.D.asr.124",
+"speaker": "D",
+"start": 1069.51,
+"end": 1076.7,
+"text": "Well, that could be just like the scroll to 8 click, scroll to 8 click, scroll to 8 click.",
+"own_db": 54.41,
+"best_other_db": 48.94
+},
+{
+"id": "TS3003d.D.asr.125",
+"speaker": "D",
+"start": 1076.7,
+"end": 1081.7,
+"text": "But then again, that would be just pretty much not an option for older people.",
+"own_db": 53.25,
+"best_other_db": 42.2
+},
+{
+"id": "TS3003d.D.asr.126",
+"speaker": "D",
+"start": 1081.7,
+"end": 1093.55,
+"text": "Who don't even know what a scroll wheel is holding a remote which they expect to have like 10 buttons for the numbers 1 to 0.",
+"own_db": 51.64,
+"best_other_db": 45.15
+},
+{
+"id": "TS3003d.D.asr.127",
+"speaker": "D",
+"start": 1093.55,
+"end": 1097.7,
+"text": "With only 5 buttons on it.",
+"own_db": 47.28,
+"best_other_db": 36.49
+},
+{
+"id": "TS3003d.A.asr.60",
+"speaker": "A",
+"start": 1104.22,
+"end": 1113.79,
+"text": "advertisement on television and in the in the guide you can explain to the people how to use",
+"own_db": 56.57,
+"best_other_db": 27.31
+},
+{
+"id": "TS3003d.A.asr.61",
+"speaker": "A",
+"start": 1113.79,
+"end": 1122.9,
+"text": "the scroll wheel you just make it real simple because it saves it saves a lot of money and we",
+"own_db": 56.02,
+"best_other_db": 28.07
+},
+{
+"id": "TS3003d.A.asr.62",
+"speaker": "A",
+"start": 1122.9,
+"end": 1128.18,
+"text": "can keep our lcd screen which can provide extra information how to use the scroll wheel how to",
+"own_db": 57.48,
+"best_other_db": 28.26
+},
+{
+"id": "TS3003d.A.asr.63",
+"speaker": "A",
+"start": 1128.18,
+"end": 1139.07,
+"text": "use the other buttons as subtitles and it's good for the innovative design as well if you would",
+"own_db": 56.36,
+"best_other_db": 35.63
+},
+{
+"id": "TS3003d.A.asr.64",
+"speaker": "A",
+"start": 1139.07,
+"end": 1196.9,
+"text": "erase these erasers it looks a bit odd maybe something like that then yeah we've got the scroll",
+"own_db": 48.57,
+"best_other_db": 37.58
+},
+{
+"id": "TS3003d.C.asr.64",
+"speaker": "C",
+"start": 1170.96,
+"end": 1232.9,
+"text": "We could wake two buttons out of that, and just...",
+"own_db": 44.65,
+"best_other_db": 47.43
+},
+{
+"id": "TS3003d.A.asr.65",
+"speaker": "A",
+"start": 1196.9,
+"end": 1236.32,
+"text": "wheel one two three four five buttons if we erase this one these are two buttons then yeah",
+"own_db": 47.88,
+"best_other_db": 49.67
+},
+{
+"id": "TS3003d.C.asr.65",
+"speaker": "C",
+"start": 1232.9,
+"end": 1239.62,
+"text": "If you press the volume button, you can control the volume with the scroll wheel.",
+"own_db": 56.67,
+"best_other_db": 46.51
+},
+{
+"id": "TS3003d.C.asr.66",
+"speaker": "C",
+"start": 1239.62,
+"end": 1241.62,
+"text": "So that would save two buttons.",
+"own_db": 54.15,
+"best_other_db": 27.2
+},
+{
+"id": "TS3003d.A.asr.66",
+"speaker": "A",
+"start": 1241.76,
+"end": 1254.5,
+"text": "yeah that's really a good good idea I think and that will make the use of the scroll wheel",
+"own_db": 56.83,
+"best_other_db": 46.85
+},
+{
+"id": "TS3003d.A.asr.67",
+"speaker": "A",
+"start": 1256.16,
+"end": 1276.0,
+"text": "more obvious indeed so we make one for the volume one for the channel plus scroll that's right",
+"own_db": 51.25,
+"best_other_db": 41.81
+},
+{
+"id": "TS3003d.C.asr.68",
+"speaker": "C",
+"start": 1274.93,
+"end": 1291.7,
+"text": "So if we leave out all those buttons, perhaps you can go with the flat case",
+"own_db": 53.92,
+"best_other_db": 54.17
+},
+{
+"id": "TS3003d.A.asr.68",
+"speaker": "A",
+"start": 1276.0,
+"end": 1284.5,
+"text": "so we've got one two three yeah we can leave the data text in if we want that's that's better",
+"own_db": 56.61,
+"best_other_db": 41.26
+},
+{
+"id": "TS3003d.C.asr.69",
+"speaker": "C",
+"start": 1291.7,
+"end": 1293.7,
+"text": "and make it smaller overall.",
+"own_db": 58.39,
+"best_other_db": 29.9
+},
+{
+"id": "TS3003d.C.asr.70",
+"speaker": "C",
+"start": 1293.7,
+"end": 1301.66,
+"text": "So if you put the volume and channel buttons on the same height as the on-off button,",
+"own_db": 56.69,
+"best_other_db": 44.09
+},
+{
+"id": "TS3003d.C.asr.71",
+"speaker": "C",
+"start": 1301.66,
+"end": 1308.24,
+"text": "the screen right behind, under that, then the scroll button, you get a much smaller remote.",
+"own_db": 57.36,
+"best_other_db": 50.1
+},
+{
+"id": "TS3003d.B.asr.220",
+"speaker": "B",
+"start": 1318.74,
+"end": 1326.74,
+"text": "You can make quite a big remote control for just the same price as a small one.",
+"own_db": 51.26,
+"best_other_db": 33.71
+},
+{
+"id": "TS3003d.A.asr.70",
+"speaker": "A",
+"start": 1327.02,
+"end": 1338.16,
+"text": "yeah that's no problem yeah it's uh it's more the moles in which they are being made I think",
+"own_db": 56.91,
+"best_other_db": 48.4
+},
+{
+"id": "TS3003d.B.asr.222",
+"speaker": "B",
+"start": 1327.74,
+"end": 1331.74,
+"text": "You only have to pay for the double curved or single curved.",
+"own_db": 52.07,
+"best_other_db": 46.38
+},
+{
+"id": "TS3003d.A.asr.71",
+"speaker": "A",
+"start": 1338.88,
+"end": 1345.04,
+"text": "single curves is really easy to just fill in and cases come right out of the machine and",
+"own_db": 55.7,
+"best_other_db": 34.9
+},
+{
+"id": "TS3003d.A.asr.72",
+"speaker": "A",
+"start": 1345.04,
+"end": 1351.34,
+"text": "single curves you have to have a different different machine than a flat one I think this",
+"own_db": 53.16,
+"best_other_db": 23.86
+},
+{
+"id": "TS3003d.A.asr.73",
+"speaker": "A",
+"start": 1351.34,
+"end": 1359.82,
+"text": "is a really easy one um what does everybody think about a flat or a single curved design",
+"own_db": 57.6,
+"best_other_db": 27.74
+},
+{
+"id": "TS3003d.A.asr.74",
+"speaker": "A",
+"start": 1362.0,
+"end": 1385.39,
+"text": "Frank what do you think yeah yeah we have to cut costs yeah yeah I'm asked for more money",
+"own_db": 53.77,
+"best_other_db": 46.81
+},
+{
+"id": "TS3003d.D.asr.170",
+"speaker": "D",
+"start": 1363.02,
+"end": 1367.98,
+"text": "Well, I still think we should go for the single curved design.",
+"own_db": 43.25,
+"best_other_db": 39.35
+},
+{
+"id": "TS3003d.D.asr.171",
+"speaker": "D",
+"start": 1367.98,
+"end": 1374.68,
+"text": "But then again, I mean, all these changes are not really okay with me.",
+"own_db": 49.32,
+"best_other_db": 52.2
+},
+{
+"id": "TS3003d.A.asr.75",
+"speaker": "A",
+"start": 1386.86,
+"end": 1397.44,
+"text": "yeah yeah I'm agreeing with the usability yeah but um I think we can then keep the",
+"own_db": 56.03,
+"best_other_db": 44.99
+},
+{
+"id": "TS3003d.D.asr.175",
+"speaker": "D",
+"start": 1389.46,
+"end": 1392.46,
+"text": "Or do some market research and see what the options are.",
+"own_db": 49.38,
+"best_other_db": 52.02
+},
+{
+"id": "TS3003d.A.asr.76",
+"speaker": "A",
+"start": 1397.44,
+"end": 1406.69,
+"text": "single curved one just to express our LCD screen a bit more so people will use it more and especially",
+"own_db": 57.77,
+"best_other_db": 37.81
+},
+{
+"id": "TS3003d.A.asr.77",
+"speaker": "A",
+"start": 1406.69,
+"end": 1413.33,
+"text": "for the help functions it will be good if we have scroll bar scroll button it will be necessary",
+"own_db": 60.21,
+"best_other_db": 29.95
+},
+{
+"id": "TS3003d.A.asr.78",
+"speaker": "A",
+"start": 1413.33,
+"end": 1437.74,
+"text": "to have a good help function as well so this is scroll I think it was better to have this",
+"own_db": 54.42,
+"best_other_db": 28.3
+},
+{
+"id": "TS3003d.A.asr.79",
+"speaker": "A",
+"start": 1437.74,
+"end": 1448.03,
+"text": "priced this a bit earlier before we went on to the to the whole design but I'm glad we could make a",
+"own_db": 56.45,
+"best_other_db": 43.81
+},
+{
+"id": "TS3003d.A.asr.80",
+"speaker": "A",
+"start": 1448.03,
+"end": 1476.51,
+"text": "bit it's pretty different if you saw the last one maybe and this one yeah it will no but I think",
+"own_db": 53.15,
+"best_other_db": 50.75
+},
+{
+"id": "TS3003d.D.asr.186",
+"speaker": "D",
+"start": 1459.7,
+"end": 1468.06,
+"text": "This will really require a lot of marketing to get this to sell.",
+"own_db": 50.75,
+"best_other_db": 47.14
+},
+{
+"id": "TS3003d.D.asr.187",
+"speaker": "D",
+"start": 1468.06,
+"end": 1476.14,
+"text": "Because if older people like familiar forms and familiar stuff, this is not familiar for them.",
+"own_db": 51.73,
+"best_other_db": 50.53
+},
+{
+"id": "TS3003d.A.asr.81",
+"speaker": "A",
+"start": 1478.21,
+"end": 1491.94,
+"text": "I think the most that's right we can let we can stick it out a bit like an old old button",
+"own_db": 56.06,
+"best_other_db": 48.86
+},
+{
+"id": "TS3003d.B.asr.248",
+"speaker": "B",
+"start": 1478.59,
+"end": 1482.59,
+"text": "But they know the scroll buttons from old radios.",
+"own_db": 50.35,
+"best_other_db": 53.0
+},
+{
+"id": "TS3003d.A.asr.82",
+"speaker": "A",
+"start": 1494.67,
+"end": 1502.14,
+"text": "maybe that's recognizable for them as well yeah that's a good one so I'm afraid we have to move on",
+"own_db": 55.39,
+"best_other_db": 34.17
+},
+{
+"id": "TS3003d.A.asr.83",
+"speaker": "A",
+"start": 1503.68,
+"end": 1509.36,
+"text": "and it's uh it's less frightening I think if they see this design they think oh",
+"own_db": 59.34,
+"best_other_db": 31.4
+},
+{
+"id": "TS3003d.A.asr.84",
+"speaker": "A",
+"start": 1510.24,
+"end": 1528.13,
+"text": "there are only five buttons and but we will see yeah that's definitely right yeah I would buy it",
+"own_db": 52.11,
+"best_other_db": 44.71
+},
+{
+"id": "TS3003d.D.asr.197",
+"speaker": "D",
+"start": 1515.21,
+"end": 1516.21,
+"text": "It might be confusing too.",
+"own_db": 47.14,
+"best_other_db": 37.22
+},
+{
+"id": "TS3003d.D.asr.199",
+"speaker": "D",
+"start": 1517.78,
+"end": 1522.02,
+"text": "Only five buttons?",
+"own_db": 41.74,
+"best_other_db": 44.07
+},
+{
+"id": "TS3003d.C.asr.90",
+"speaker": "C",
+"start": 1523.34,
+"end": 1529.82,
+"text": "Yeah.",
+"own_db": 46.9,
+"best_other_db": 49.81
+},
+{
+"id": "TS3003d.D.asr.201",
+"speaker": "D",
+"start": 1526.78,
+"end": 1529.71,
+"text": "Yeah, but you're not 60.",
+"own_db": 48.91,
+"best_other_db": 46.15
+},
+{
+"id": "TS3003d.A.asr.85",
+"speaker": "A",
+"start": 1528.13,
+"end": 1535.84,
+"text": "that's right I would buy it if I was six no I don't know are the costs under 12 and a half euros",
+"own_db": 57.46,
+"best_other_db": 32.04
+},
+{
+"id": "TS3003d.A.asr.86",
+"speaker": "A",
+"start": 1535.84,
+"end": 1551.73,
+"text": "no uh yes they are now but we can go on with the project evaluation let's see I can sit down I think",
+"own_db": 54.45,
+"best_other_db": 42.64
+},
+{
+"id": "TS3003d.A.asr.87",
+"speaker": "A",
+"start": 1551.73,
+"end": 1559.86,
+"text": "we still have 15 minutes left so we're nice on schedule um the project process",
+"own_db": 57.93,
+"best_other_db": 36.48
+},
+{
+"id": "TS3003d.A.asr.88",
+"speaker": "A",
+"start": 1564.56,
+"end": 1573.47,
+"text": "evaluation criteria that's right that was the point I forgot shoot there we are",
+"own_db": 59.48,
+"best_other_db": 52.17
+},
+{
+"id": "TS3003d.A.asr.89",
+"speaker": "A",
+"start": 1574.03,
+"end": 1582.14,
+"text": "evaluation criteria go ahead we've got five minutes I think for this criteria",
+"own_db": 53.97,
+"best_other_db": 45.01
+},
+{
+"id": "TS3003d.D.asr.210",
+"speaker": "D",
+"start": 1575.67,
+"end": 1576.67,
+"text": "Thank you.",
+"own_db": 50.6,
+"best_other_db": 51.07
+},
+{
+"id": "TS3003d.A.asr.90",
+"speaker": "A",
+"start": 1583.94,
+"end": 1585.54,
+"text": "no we've got 15 minutes but",
+"own_db": 61.06,
+"best_other_db": 33.56
+},
+{
+"id": "TS3003d.D.asr.213",
+"speaker": "D",
+"start": 1603.06,
+"end": 1606.06,
+"text": "Okay, so I did some literature study.",
+"own_db": 51.75,
+"best_other_db": 26.79
+},
+{
+"id": "TS3003d.D.asr.214",
+"speaker": "D",
+"start": 1606.06,
+"end": 1609.06,
+"text": "Analysis of the requirements we set up earlier.",
+"own_db": 53.0,
+"best_other_db": 30.72
+},
+{
+"id": "TS3003d.D.asr.215",
+"speaker": "D",
+"start": 1609.06,
+"end": 1614.48,
+"text": "Translated it into criteria, which would be these.",
+"own_db": 52.66,
+"best_other_db": 41.15
+},
+{
+"id": "TS3003d.D.asr.216",
+"speaker": "D",
+"start": 1614.48,
+"end": 1615.48,
+"text": "Is the remote fancy?",
+"own_db": 54.67,
+"best_other_db": 29.74
+},
+{
+"id": "TS3003d.D.asr.217",
+"speaker": "D",
+"start": 1615.48,
+"end": 1617.48,
+"text": "The shape, look, and feel.",
+"own_db": 52.05,
+"best_other_db": 27.39
+},
+{
+"id": "TS3003d.D.asr.218",
+"speaker": "D",
+"start": 1617.48,
+"end": 1618.48,
+"text": "Innovative.",
+"own_db": 56.14,
+"best_other_db": 31.11
+},
+{
+"id": "TS3003d.D.asr.219",
+"speaker": "D",
+"start": 1618.48,
+"end": 1620.48,
+"text": "What new functions are there?",
+"own_db": 53.64,
+"best_other_db": 30.06
+},
+{
+"id": "TS3003d.D.asr.220",
+"speaker": "D",
+"start": 1620.48,
+"end": 1622.83,
+"text": "Easy to use.",
+"own_db": 54.64,
+"best_other_db": 29.06
+},
+{
+"id": "TS3003d.D.asr.221",
+"speaker": "D",
+"start": 1622.83,
+"end": 1626.15,
+"text": "Learnability is a very important factor here.",
+"own_db": 55.8,
+"best_other_db": 30.41
+},
+{
+"id": "TS3003d.D.asr.222",
+"speaker": "D",
+"start": 1626.15,
+"end": 1628.79,
+"text": "Is it functional?",
+"own_db": 54.57,
+"best_other_db": 27.52
+},
+{
+"id": "TS3003d.D.asr.223",
+"speaker": "D",
+"start": 1628.79,
+"end": 1631.86,
+"text": "Are there not too many functions?",
+"own_db": 54.73,
+"best_other_db": 28.49
+},
+{
+"id": "TS3003d.D.asr.224",
+"speaker": "D",
+"start": 1631.86,
+"end": 1637.56,
+"text": "Amount of functions, and are those functions that are there, are they useful?",
+"own_db": 52.7,
+"best_other_db": 27.07
+},
+{
+"id": "TS3003d.D.asr.225",
+"speaker": "D",
+"start": 1637.56,
+"end": 1638.56,
+"text": "The cost.",
+"own_db": 58.88,
+"best_other_db": 32.85
+},
+{
+"id": "TS3003d.D.asr.226",
+"speaker": "D",
+"start": 1638.56,
+"end": 1645.93,
+"text": "The target group is the remote really for the group we're making it for.",
+"own_db": 54.02,
+"best_other_db": 33.96
+},
+{
+"id": "TS3003d.D.asr.227",
+"speaker": "D",
+"start": 1645.93,
+"end": 1649.79,
+"text": "And great cognitive ability.",
+"own_db": 53.06,
+"best_other_db": 27.37
+},
+{
+"id": "TS3003d.D.asr.228",
+"speaker": "D",
+"start": 1649.79,
+"end": 1657.66,
+"text": "If our company is, if it is easily recognizable, their company made it.",
+"own_db": 51.78,
+"best_other_db": 25.69
+},
+{
+"id": "TS3003d.D.asr.229",
+"speaker": "D",
+"start": 1657.66,
+"end": 1664.21,
+"text": "So we're supposed to evaluate it right now.",
+"own_db": 46.37,
+"best_other_db": 34.4
+},
+{
+"id": "TS3003d.A.asr.91",
+"speaker": "A",
+"start": 1661.68,
+"end": 1662.16,
+"text": "okay",
+"own_db": 45.49,
+"best_other_db": 21.68
+},
+{
+"id": "TS3003d.D.asr.230",
+"speaker": "D",
+"start": 1664.21,
+"end": 1667.1,
+"text": "Let's see.",
+"own_db": 34.31,
+"best_other_db": 24.81
+},
+{
+"id": "TS3003d.A.asr.92",
+"speaker": "A",
+"start": 1674.05,
+"end": 1682.69,
+"text": "yeah that's because my pen failed to upload his data I try to but it's uh it's giving errors",
+"own_db": 57.4,
+"best_other_db": 41.87
+},
+{
+"id": "TS3003d.D.asr.232",
+"speaker": "D",
+"start": 1678.23,
+"end": 1679.49,
+"text": "Okay.",
+"own_db": 45.08,
+"best_other_db": 40.38
+},
+{
+"id": "TS3003d.D.asr.234",
+"speaker": "D",
+"start": 1683.05,
+"end": 1694.35,
+"text": "So, is the design fancy on a scale of one to seven?",
+"own_db": 50.56,
+"best_other_db": 44.32
+},
+{
+"id": "TS3003d.D.asr.235",
+"speaker": "D",
+"start": 1694.35,
+"end": 1696.61,
+"text": "We'll go for six.",
+"own_db": 47.95,
+"best_other_db": 35.34
+},
+{
+"id": "TS3003d.D.asr.236",
+"speaker": "D",
+"start": 1696.61,
+"end": 1702.61,
+"text": "Good.",
+"own_db": 47.42,
+"best_other_db": 23.14
+},
+{
+"id": "TS3003d.D.asr.237",
+"speaker": "D",
+"start": 1702.61,
+"end": 1705.09,
+"text": "Is the design innovative?",
+"own_db": 51.36,
+"best_other_db": 54.26
+},
+{
+"id": "TS3003d.A.asr.94",
+"speaker": "A",
+"start": 1706.86,
+"end": 1714.82,
+"text": "subtitles buttons yeah seven yeah so we've got 20 cents for our docking station",
+"own_db": 54.25,
+"best_other_db": 46.89
+},
+{
+"id": "TS3003d.A.asr.95",
+"speaker": "A",
+"start": 1715.14,
+"end": 1734.85,
+"text": "yeah that's right that's a bit torchy I would say four four or five between between four",
+"own_db": 51.68,
+"best_other_db": 46.78
+},
+{
+"id": "TS3003d.D.asr.240",
+"speaker": "D",
+"start": 1719.96,
+"end": 1721.96,
+"text": "Is the design easy to use?",
+"own_db": 55.24,
+"best_other_db": 36.84
+},
+{
+"id": "TS3003d.D.asr.242",
+"speaker": "D",
+"start": 1742.66,
+"end": 1744.66,
+"text": "Is the design functional?",
+"own_db": 50.18,
+"best_other_db": 38.97
+},
+{
+"id": "TS3003d.D.asr.243",
+"speaker": "D",
+"start": 1744.66,
+"end": 1748.4,
+"text": "Do we have all functions that we want to include?",
+"own_db": 52.58,
+"best_other_db": 41.78
+},
+{
+"id": "TS3003d.D.asr.244",
+"speaker": "D",
+"start": 1748.4,
+"end": 1749.4,
+"text": "I think we do.",
+"own_db": 48.95,
+"best_other_db": 35.54
+},
+{
+"id": "TS3003d.D.asr.245",
+"speaker": "D",
+"start": 1749.4,
+"end": 1751.53,
+"text": "Do we have too many functions?",
+"own_db": 52.5,
+"best_other_db": 44.62
+},
+{
+"id": "TS3003d.D.asr.246",
+"speaker": "D",
+"start": 1751.53,
+"end": 1752.53,
+"text": "I don't think so.",
+"own_db": 44.16,
+"best_other_db": 44.55
+},
+{
+"id": "TS3003d.D.asr.248",
+"speaker": "D",
+"start": 1755.38,
+"end": 1756.38,
+"text": "Seven.",
+"own_db": 46.68,
+"best_other_db": 22.29
+},
+{
+"id": "TS3003d.D.asr.249",
+"speaker": "D",
+"start": 1756.38,
+"end": 1766.33,
+"text": "Oh, and do we take care of the biggest frustrations of the remote control?",
+"own_db": 52.82,
+"best_other_db": 26.58
+},
+{
+"id": "TS3003d.D.asr.250",
+"speaker": "D",
+"start": 1766.33,
+"end": 1772.26,
+"text": "Like it getting lost and RSI influences.",
+"own_db": 48.1,
+"best_other_db": 50.75
+},
+{
+"id": "TS3003d.C.asr.147",
+"speaker": "C",
+"start": 1769.73,
+"end": 1774.42,
+"text": "We haven't thought of that one",
+"own_db": 51.77,
+"best_other_db": 48.03
+},
+{
+"id": "TS3003d.A.asr.97",
+"speaker": "A",
+"start": 1772.26,
+"end": 1782.27,
+"text": "it was I had them worked out there are ugly not very functional and getting",
+"own_db": 53.23,
+"best_other_db": 39.29
+},
+{
+"id": "TS3003d.A.asr.98",
+"speaker": "A",
+"start": 1782.27,
+"end": 1811.82,
+"text": "lost now I think with our new radio button I think it's uh I think it's better I think",
+"own_db": 53.99,
+"best_other_db": 47.67
+},
+{
+"id": "TS3003d.D.asr.253",
+"speaker": "D",
+"start": 1787.39,
+"end": 1788.39,
+"text": "Well, they are now.",
+"own_db": 51.18,
+"best_other_db": 26.84
+},
+{
+"id": "TS3003d.D.asr.254",
+"speaker": "D",
+"start": 1788.39,
+"end": 1797.22,
+"text": "Does the design fit the group of focus?",
+"own_db": 47.47,
+"best_other_db": 31.99
+},
+{
+"id": "TS3003d.C.asr.149",
+"speaker": "C",
+"start": 1798.28,
+"end": 1801.21,
+"text": "Think that's a free",
+"own_db": 50.99,
+"best_other_db": 49.22
+},
+{
+"id": "TS3003d.C.asr.150",
+"speaker": "C",
+"start": 1809.2,
+"end": 1815.59,
+"text": "I still I think it's too fancy to to flashy",
+"own_db": 53.02,
+"best_other_db": 45.78
+},
+{
+"id": "TS3003d.D.asr.258",
+"speaker": "D",
+"start": 1810.72,
+"end": 1819.95,
+"text": "I think a radio button is not exactly what older people expect of remote control.",
+"own_db": 51.08,
+"best_other_db": 49.73
+},
+{
+"id": "TS3003d.A.asr.99",
+"speaker": "A",
+"start": 1811.82,
+"end": 1853.38,
+"text": "it I would give it a four then we have to do the three yes it is yeah and they want to put",
+"own_db": 45.23,
+"best_other_db": 46.4
+},
+{
+"id": "TS3003d.D.asr.262",
+"speaker": "D",
+"start": 1843.25,
+"end": 1845.25,
+"text": "Is the company recognizable?",
+"own_db": 52.25,
+"best_other_db": 26.19
+},
+{
+"id": "TS3003d.D.asr.263",
+"speaker": "D",
+"start": 1845.25,
+"end": 1847.28,
+"text": "Well, we have the logo there.",
+"own_db": 49.41,
+"best_other_db": 48.27
+},
+{
+"id": "TS3003d.A.asr.100",
+"speaker": "A",
+"start": 1853.38,
+"end": 1861.62,
+"text": "fashion in their products in the slogan of the company and we have the removable front cases",
+"own_db": 56.91,
+"best_other_db": 27.75
+},
+{
+"id": "TS3003d.A.asr.101",
+"speaker": "A",
+"start": 1862.42,
+"end": 1890.59,
+"text": "so I think it's very recognizable yeah we've got a calculator we've got a we're going to",
+"own_db": 45.82,
+"best_other_db": 47.24
+},
+{
+"id": "TS3003d.D.asr.265",
+"speaker": "D",
+"start": 1871.33,
+"end": 1876.69,
+"text": "I was also supposed to calculate the score,",
+"own_db": 46.24,
+"best_other_db": 21.16
+},
+{
+"id": "TS3003d.D.asr.266",
+"speaker": "D",
+"start": 1876.69,
+"end": 1883.35,
+"text": "but thought we would have another private thingy after this.",
+"own_db": 48.63,
+"best_other_db": 42.77
+},
+{
+"id": "TS3003d.D.asr.267",
+"speaker": "D",
+"start": 1883.35,
+"end": 1891.07,
+"text": "Is this like after this are we done or we're going to go to our other room again?",
+"own_db": 50.08,
+"best_other_db": 50.58
+},
+{
+"id": "TS3003d.A.asr.102",
+"speaker": "A",
+"start": 1890.59,
+"end": 1943.7,
+"text": "evaluate it nine and a fifth 49 41 that's around 80 percent that's 84 percent I think that's a",
+"own_db": 46.62,
+"best_other_db": 42.1
+},
+{
+"id": "TS3003d.D.asr.268",
+"speaker": "D",
+"start": 1891.07,
+"end": 1898.48,
+"text": "Well, anyhow, these are seven factors times seven is 40 something two.",
+"own_db": 46.34,
+"best_other_db": 38.3
+},
+{
+"id": "TS3003d.D.asr.269",
+"speaker": "D",
+"start": 1898.48,
+"end": 1911.7,
+"text": "No, nine minus one minus three minus four minus four.",
+"own_db": 41.29,
+"best_other_db": 43.35
+},
+{
+"id": "TS3003d.D.asr.270",
+"speaker": "D",
+"start": 1911.7,
+"end": 1918.49,
+"text": "So that would be minus eight 41 out of 49.",
+"own_db": 45.08,
+"best_other_db": 40.8
+},
+{
+"id": "TS3003d.D.asr.272",
+"speaker": "D",
+"start": 1926.59,
+"end": 1930.87,
+"text": "Guess I'll just type that in the bottom here.",
+"own_db": 43.69,
+"best_other_db": 38.13
+},
+{
+"id": "TS3003d.B.asr.345",
+"speaker": "B",
+"start": 1945.98,
+"end": 1970.28,
+"text": "Yeah.",
+"own_db": 54.98,
+"best_other_db": 43.53
+},
+{
+"id": "TS3003d.D.asr.274",
+"speaker": "D",
+"start": 1959.42,
+"end": 1961.52,
+"text": "So that will be the evaluation.",
+"own_db": 43.38,
+"best_other_db": 20.72
+},
+{
+"id": "TS3003d.A.asr.104",
+"speaker": "A",
+"start": 1974.94,
+"end": 1981.94,
+"text": "yeah thank you project process did we move through the right phases you think",
+"own_db": 54.51,
+"best_other_db": 44.89
+},
+{
+"id": "TS3003d.A.asr.105",
+"speaker": "A",
+"start": 1982.74,
+"end": 2012.18,
+"text": "along the process that's right so lack of information about prices okay okay satisfaction",
+"own_db": 44.17,
+"best_other_db": 41.77
+},
+{
+"id": "TS3003d.C.asr.153",
+"speaker": "C",
+"start": 1984.5,
+"end": 1989.61,
+"text": "Yes",
+"own_db": 44.0,
+"best_other_db": 46.57
+},
+{
+"id": "TS3003d.A.asr.106",
+"speaker": "A",
+"start": 2013.09,
+"end": 2044.96,
+"text": "was there room for creativity no it's because of the finance sheet the room was yeah restrictions",
+"own_db": 48.97,
+"best_other_db": 49.84
+},
+{
+"id": "TS3003d.D.asr.280",
+"speaker": "D",
+"start": 2014.51,
+"end": 2015.51,
+"text": "No.",
+"own_db": 35.19,
+"best_other_db": 37.51
+},
+{
+"id": "TS3003d.D.asr.282",
+"speaker": "D",
+"start": 2017.54,
+"end": 2018.54,
+"text": "Not too much.",
+"own_db": 55.47,
+"best_other_db": 45.4
+},
+{
+"id": "TS3003d.C.asr.155",
+"speaker": "C",
+"start": 2021.4,
+"end": 2024.4,
+"text": "Yeah, there wasn't enough room, but the finance...",
+"own_db": 60.08,
+"best_other_db": 51.57
+},
+{
+"id": "TS3003d.D.asr.286",
+"speaker": "D",
+"start": 2023.11,
+"end": 2041.3,
+"text": "But then I would have liked to go for the younger users also and just to be able to access internet and get something of your own.",
+"own_db": 47.0,
+"best_other_db": 48.03
+},
+{
+"id": "TS3003d.A.asr.107",
+"speaker": "A",
+"start": 2049.7,
+"end": 2058.11,
+"text": "internet access okay leadership was it clear what everybody had to do",
+"own_db": 47.92,
+"best_other_db": 28.41
+},
+{
+"id": "TS3003d.A.asr.108",
+"speaker": "A",
+"start": 2059.39,
+"end": 2069.1,
+"text": "according to their roles and functions yeah teamwork did it work out working together",
+"own_db": 49.4,
+"best_other_db": 37.57
+},
+{
+"id": "TS3003d.A.asr.109",
+"speaker": "A",
+"start": 2069.1,
+"end": 2074.94,
+"text": "also you two of you with the last phase nice",
+"own_db": 49.58,
+"best_other_db": 45.14
+},
+{
+"id": "TS3003d.C.asr.157",
+"speaker": "C",
+"start": 2071.26,
+"end": 2072.26,
+"text": "Yes, it was okay.",
+"own_db": 52.76,
+"best_other_db": 44.67
+},
+{
+"id": "TS3003d.C.asr.158",
+"speaker": "C",
+"start": 2081.26,
+"end": 2086.42,
+"text": "The tasks are very structured, so you can just do step-by-step, and it's very easy.",
+"own_db": 54.62,
+"best_other_db": 33.03
+},
+{
+"id": "TS3003d.C.asr.159",
+"speaker": "C",
+"start": 2086.42,
+"end": 2107.18,
+"text": "The smart board, the drawing is just a pain in the ass, but the digital pen is very nice.",
+"own_db": 52.62,
+"best_other_db": 48.19
+},
+{
+"id": "TS3003d.A.asr.111",
+"speaker": "A",
+"start": 2086.91,
+"end": 2097.17,
+"text": "search your tasks okay were the main sufficient for the tasks that we had to do or were they",
+"own_db": 49.47,
+"best_other_db": 31.26
+},
+{
+"id": "TS3003d.A.asr.112",
+"speaker": "A",
+"start": 2097.89,
+"end": 2133.65,
+"text": "too much smart board if it wants to download this data smart board was irritating so you",
+"own_db": 49.56,
+"best_other_db": 50.36
+},
+{
+"id": "TS3003d.C.asr.160",
+"speaker": "C",
+"start": 2110.32,
+"end": 2111.32,
+"text": "Yes.",
+"own_db": 47.17,
+"best_other_db": 48.62
+},
+{
+"id": "TS3003d.A.asr.113",
+"speaker": "A",
+"start": 2133.65,
+"end": 2144.14,
+"text": "rather wanted to have a flip over or something else faster as well I think yeah",
+"own_db": 52.97,
+"best_other_db": 54.41
+},
+{
+"id": "TS3003d.C.asr.161",
+"speaker": "C",
+"start": 2137.43,
+"end": 2140.59,
+"text": "A flip-over or a more precise...",
+"own_db": 59.28,
+"best_other_db": 47.58
+},
+{
+"id": "TS3003d.B.asr.377",
+"speaker": "B",
+"start": 2150.62,
+"end": 2152.62,
+"text": "But if you want to share...",
+"own_db": 47.42,
+"best_other_db": 30.62
+},
+{
+"id": "TS3003d.B.asr.378",
+"speaker": "B",
+"start": 2152.62,
+"end": 2156.85,
+"text": "of when you make a...",
+"own_db": 48.11,
+"best_other_db": 31.2
+},
+{
+"id": "TS3003d.B.asr.379",
+"speaker": "B",
+"start": 2156.85,
+"end": 2159.85,
+"text": "a picture like this on the presentation,",
+"own_db": 48.55,
+"best_other_db": 30.92
+},
+{
+"id": "TS3003d.B.asr.380",
+"speaker": "B",
+"start": 2159.85,
+"end": 2162.85,
+"text": "it's easier to share it with other people,",
+"own_db": 49.18,
+"best_other_db": 30.63
+},
+{
+"id": "TS3003d.B.asr.381",
+"speaker": "B",
+"start": 2162.85,
+"end": 2164.85,
+"text": "so you can save it",
+"own_db": 48.75,
+"best_other_db": 46.3
+},
+{
+"id": "TS3003d.B.asr.382",
+"speaker": "B",
+"start": 2164.85,
+"end": 2166.85,
+"text": "and put it on the Internet",
+"own_db": 48.4,
+"best_other_db": 31.26
+},
+{
+"id": "TS3003d.B.asr.383",
+"speaker": "B",
+"start": 2166.85,
+"end": 2171.01,
+"text": "or in shared folder",
+"own_db": 49.41,
+"best_other_db": 30.05
+},
+{
+"id": "TS3003d.A.asr.115",
+"speaker": "A",
+"start": 2167.17,
+"end": 2178.0,
+"text": "in shares for or share it there I'm trying to open the file on my laptop but no you need the",
+"own_db": 46.96,
+"best_other_db": 49.16
+},
+{
+"id": "TS3003d.D.asr.306",
+"speaker": "D",
+"start": 2172.78,
+"end": 2177.78,
+"text": "Yeah, I tried to open the file on my laptop, but not possible.",
+"own_db": 52.43,
+"best_other_db": 49.15
+},
+{
+"id": "TS3003d.A.asr.116",
+"speaker": "A",
+"start": 2178.0,
+"end": 2186.46,
+"text": "smart board application I think but I think you can yeah it should be possible yeah you can",
+"own_db": 56.24,
+"best_other_db": 48.11
+},
+{
+"id": "TS3003d.A.asr.117",
+"speaker": "A",
+"start": 2186.46,
+"end": 2196.5,
+"text": "export this image must yeah it must be so the sharing of information was was okay",
+"own_db": 51.77,
+"best_other_db": 35.7
+},
+{
+"id": "TS3003d.C.asr.164",
+"speaker": "C",
+"start": 2198.18,
+"end": 2199.18,
+"text": "Yes.",
+"own_db": 49.66,
+"best_other_db": 44.55
+},
+{
+"id": "TS3003d.A.asr.118",
+"speaker": "A",
+"start": 2198.78,
+"end": 2222.61,
+"text": "network yeah pen is here on the table yeah JPEG WMP it's possible okay that's nice we found new",
+"own_db": 47.98,
+"best_other_db": 38.06
+},
+{
+"id": "TS3003d.D.asr.315",
+"speaker": "D",
+"start": 2200.59,
+"end": 2212.73,
+"text": "It's possible.",
+"own_db": 40.64,
+"best_other_db": 41.25
+},
+{
+"id": "TS3003d.B.asr.391",
+"speaker": "B",
+"start": 2219.54,
+"end": 2232.48,
+"text": "Yeah, maybe...",
+"own_db": 47.8,
+"best_other_db": 50.61
+},
+{
+"id": "TS3003d.A.asr.119",
+"speaker": "A",
+"start": 2222.61,
+"end": 2258.83,
+"text": "ideas for having this kind of meetings or yeah yeah so yeah so everybody puts his own score and then",
+"own_db": 50.05,
+"best_other_db": 48.2
+},
+{
+"id": "TS3003d.B.asr.392",
+"speaker": "B",
+"start": 2232.48,
+"end": 2236.15,
+"text": "when we just gave the...",
+"own_db": 49.86,
+"best_other_db": 34.7
+},
+{
+"id": "TS3003d.B.asr.393",
+"speaker": "B",
+"start": 2236.15,
+"end": 2239.15,
+"text": "numbers of...",
+"own_db": 49.2,
+"best_other_db": 33.17
+},
+{
+"id": "TS3003d.B.asr.394",
+"speaker": "B",
+"start": 2239.15,
+"end": 2243.95,
+"text": "one out of seven...",
+"own_db": 47.94,
+"best_other_db": 44.31
+},
+{
+"id": "TS3003d.B.asr.395",
+"speaker": "B",
+"start": 2243.95,
+"end": 2245.95,
+"text": "it's easier to...",
+"own_db": 50.14,
+"best_other_db": 33.94
+},
+{
+"id": "TS3003d.B.asr.396",
+"speaker": "B",
+"start": 2245.95,
+"end": 2247.95,
+"text": "to do things",
+"own_db": 46.9,
+"best_other_db": 29.81
+},
+{
+"id": "TS3003d.B.asr.397",
+"speaker": "B",
+"start": 2247.95,
+"end": 2249.95,
+"text": "like that on the computer.",
+"own_db": 46.49,
+"best_other_db": 32.08
+},
+{
+"id": "TS3003d.B.asr.400",
+"speaker": "B",
+"start": 2253.95,
+"end": 2255.95,
+"text": "at the university.",
+"own_db": 45.3,
+"best_other_db": 28.5
+},
+{
+"id": "TS3003d.A.asr.120",
+"speaker": "A",
+"start": 2260.29,
+"end": 2269.54,
+"text": "it mediates the score and you can get one yeah that's better so it's how do we call",
+"own_db": 52.48,
+"best_other_db": 35.09
+},
+{
+"id": "TS3003d.A.asr.121",
+"speaker": "A",
+"start": 2294.61,
+"end": 2309.66,
+"text": "okay any more ideas or questions about the project or about the product I think",
+"own_db": 48.86,
+"best_other_db": 37.05
+},
+{
+"id": "TS3003d.A.asr.122",
+"speaker": "A",
+"start": 2316.88,
+"end": 2332.53,
+"text": "get to our last sheet articles within the budget yeah do we docking station that's a good point",
+"own_db": 54.17,
+"best_other_db": 51.33
+},
+{
+"id": "TS3003d.A.asr.123",
+"speaker": "A",
+"start": 2333.09,
+"end": 2339.23,
+"text": "but maybe because of the docking station the price of the remote can also be a little bit higher",
+"own_db": 58.86,
+"best_other_db": 28.92
+},
+{
+"id": "TS3003d.A.asr.124",
+"speaker": "A",
+"start": 2342.14,
+"end": 2348.0,
+"text": "and I think you can compensate that as well so I think that shouldn't be the biggest problem",
+"own_db": 55.76,
+"best_other_db": 33.83
+},
+{
+"id": "TS3003d.A.asr.125",
+"speaker": "A",
+"start": 2348.0,
+"end": 2355.22,
+"text": "because it's very cheap to make as well do we think we're gonna get the 12 and a half million",
+"own_db": 56.01,
+"best_other_db": 40.31
+},
+{
+"id": "TS3003d.C.asr.174",
+"speaker": "C",
+"start": 2350.67,
+"end": 2351.67,
+"text": "Mm-hmm.",
+"own_db": 47.8,
+"best_other_db": 27.23
+},
+{
+"id": "TS3003d.A.asr.126",
+"speaker": "A",
+"start": 2355.22,
+"end": 2365.38,
+"text": "or what was it 15 15 million I think we will if we're gonna export this product it's in over to",
+"own_db": 55.59,
+"best_other_db": 38.0
+},
+{
+"id": "TS3003d.A.asr.127",
+"speaker": "A",
+"start": 2366.16,
+"end": 2385.66,
+"text": "especially in America people are pretty take a dent sometimes you can do more yeah just put it on",
+"own_db": 50.54,
+"best_other_db": 47.25
+},
+{
+"id": "TS3003d.D.asr.337",
+"speaker": "D",
+"start": 2372.28,
+"end": 2380.22,
+"text": "Yeah, still I think I mean if we're gonna make a scroll button anyway, it would be more for the younger people and for the older people",
+"own_db": 50.81,
+"best_other_db": 45.57
+},
+{
+"id": "TS3003d.A.asr.128",
+"speaker": "A",
+"start": 2385.66,
+"end": 2394.53,
+"text": "the market for everybody you can you can change markets by changing the front cover that's one",
+"own_db": 58.0,
+"best_other_db": 44.59
+},
+{
+"id": "TS3003d.A.asr.129",
+"speaker": "A",
+"start": 2394.53,
+"end": 2402.53,
+"text": "thing you can change it with so you can also try to reach the younger people by putting fancy",
+"own_db": 56.12,
+"best_other_db": 35.65
+},
+{
+"id": "TS3003d.A.asr.130",
+"speaker": "A",
+"start": 2402.53,
+"end": 2420.5,
+"text": "covers on on the market just as a test see how it works that's I think a good advantage yeah",
+"own_db": 51.01,
+"best_other_db": 46.22
+},
+{
+"id": "TS3003d.D.asr.340",
+"speaker": "D",
+"start": 2408.86,
+"end": 2412.03,
+"text": "Yeah, I think then it would be way more",
+"own_db": 49.36,
+"best_other_db": 47.79
+},
+{
+"id": "TS3003d.D.asr.341",
+"speaker": "D",
+"start": 2414.24,
+"end": 2419.6,
+"text": "Popular with younger people than it is then we'll be with older people",
+"own_db": 49.22,
+"best_other_db": 30.12
+},
+{
+"id": "TS3003d.A.asr.131",
+"speaker": "A",
+"start": 2425.5,
+"end": 2433.07,
+"text": "then I think we can have our little celebration right now that's it I think we still have to fill",
+"own_db": 58.71,
+"best_other_db": 42.96
+},
+{
+"id": "TS3003d.A.asr.132",
+"speaker": "A",
+"start": 2433.07,
+"end": 2443.9,
+"text": "in one more questionnaire I think I don't know I didn't get a message from the from ending of the",
+"own_db": 55.61,
+"best_other_db": 36.53
+},
+{
+"id": "TS3003d.A.asr.133",
+"speaker": "A",
+"start": 2444.54,
+"end": 2454.75,
+"text": "oh I think I have one five more minutes that's nice then we still have some questions somebody",
+"own_db": 53.01,
+"best_other_db": 36.91
+},
+{
+"id": "TS3003d.A.asr.134",
+"speaker": "A",
+"start": 2454.75,
+"end": 2461.01,
+"text": "has some questions they can ask them now we can put these in the project folder as well",
+"own_db": 53.38,
+"best_other_db": 30.57
+},
+{
+"id": "TS3003d.A.asr.135",
+"speaker": "A",
+"start": 2461.33,
+"end": 2511.62,
+"text": "let's export this picture I think this is another network I guess somebody see the project folder",
+"own_db": 49.76,
+"best_other_db": 36.07
+},
+{
+"id": "TS3003d.A.asr.136",
+"speaker": "A",
+"start": 2513.68,
+"end": 2548.37,
+"text": "I don't yeah I'll just put it in my documents and that's okay okay I think I'm going to make our",
+"own_db": 48.83,
+"best_other_db": 35.26
+},
+{
+"id": "TS3003d.A.asr.137",
+"speaker": "A",
+"start": 2549.09,
+"end": 2557.92,
+"text": "final presentation now and then I will be back in about 10 minutes to show you the",
+"own_db": 57.3,
+"best_other_db": 44.49
+},
+{
+"id": "TS3003d.A.asr.138",
+"speaker": "A",
+"start": 2558.8,
+"end": 2571.66,
+"text": "final presentation summary of the project yeah questionnaire I think you will get the questionnaire",
+"own_db": 51.28,
+"best_other_db": 41.41
+},
+{
+"id": "TS3003d.C.asr.192",
+"speaker": "C",
+"start": 2560.0,
+"end": 2561.0,
+"text": "Okay.",
+"own_db": 46.84,
+"best_other_db": 36.28
+},
+{
+"id": "TS3003d.D.asr.347",
+"speaker": "D",
+"start": 2563.05,
+"end": 2566.83,
+"text": "Are we supposed to go into our own rooms again",
+"own_db": 46.15,
+"best_other_db": 26.62
+},
+{
+"id": "TS3003d.A.asr.139",
+"speaker": "A",
+"start": 2571.66,
+"end": 2579.89,
+"text": "in in your room and then I'll meet you in I think about 10 minutes or something okay thank you",
+"own_db": 53.75,
+"best_other_db": 45.28
+},
+{
+"id": "TS3003d.C.asr.200",
+"speaker": "C",
+"start": 2575.88,
+"end": 2578.35,
+"text": "Okay.",
+"own_db": 50.21,
+"best_other_db": 52.57
+},
+{
+"id": "TS3003d.A.asr.140",
+"speaker": "A",
+"start": 2579.89,
+"end": 2589.02,
+"text": "hopefully my pen will download this software or data",
+"own_db": 53.07,
+"best_other_db": 46.94
+},
+{
+"id": "TS3003d.D.asr.348",
+"speaker": "D",
+"start": 2586.72,
+"end": 2591.14,
+"text": "Yeah, that would be nice",
+"own_db": 50.71,
+"best_other_db": 48.94
+}
+]
