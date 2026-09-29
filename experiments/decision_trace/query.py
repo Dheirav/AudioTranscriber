@@ -61,6 +61,19 @@ changed, rejected or deferred about the topic asked. For each event give:
 If the passages do not discuss the topic of the question, return an empty list. Do not use
 knowledge from outside the passages and do not guess."""
 
+# r6: same reader as r4, with rules on how statements are written. On dev a third of r4's events
+# were not supported by their own lines, mostly "the team agreed/decided" where one person had only
+# proposed something, plus wrong speakers and details that were not in the lines.
+READ_SYSTEM_R6 = READ_SYSTEM + """
+
+How to write each statement:
+- Report what the lines say, as speech: "C proposed ...", "B said ...", "A and D agreed that ...".
+- Name speakers only by the letter shown on the line they spoke.
+- Keep specifics exactly as the lines give them; do not add details that are not in the lines.
+- Do not write that the team or group agreed, decided, deferred or changed something unless the
+  lines themselves show several people agreeing or someone saying it was decided. Whether it was
+  agreed is worked out separately from the transcript."""
+
 READ_SCHEMA = {
     "type": "object",
     "properties": {"events": {"type": "array", "items": {
@@ -350,6 +363,28 @@ def trace_r5(index, question):
             "not_found": not events, "retrieval_scores": scores}
 
 
+# r7: r4's events, with each statement rewritten in a separate call that sees only that event's
+# cited lines. On dev, telling the reader how to write statements (r6) was followed about half the
+# time by the 7B model; a factored rewrite cannot describe more than the lines it is given.
+REWRITE_SYSTEM = """Rewrite one finding from a meeting so it says only what these transcript lines
+show, as reported speech with the speaker letter: "C proposed ...", "B said ...", "A and D agreed
+that ...". Keep the specifics exactly as the lines give them. Do not say the team or group agreed,
+decided, deferred or changed something unless the lines show several people agreeing or someone
+saying it was decided. Return JSON {"statement": "..."}."""
+
+REWRITE_SCHEMA = {"type": "object", "properties": {"statement": {"type": "string"}}, "required": ["statement"]}
+
+
+def rewrite_statement(question, statement, cited_acts):
+    lines = "\n".join(f"{a.speaker}: {a.text}" for a in cited_acts)
+    try:
+        out = _chat(REWRITE_SYSTEM, f"QUESTION: {question}\nFINDING: {statement}\nLINES:\n{lines}",
+                    REWRITE_SCHEMA, num_predict=160)["statement"].strip()
+        return out or statement
+    except TruncatedOutput:
+        return statement
+
+
 def trace(index, question):
     picked = index.search(question)
     events, dropped, off_topic, retrieved_acts = [], 0, 0, set()
@@ -361,7 +396,8 @@ def trace(index, question):
         retrieved_acts.update(back[s] for s in shown)
         user = f"QUESTION: {question}\n\nMEETING {pos + 1} of {len(index.meetings)} ({m.id}):\n{passages}"
         try:
-            found = _chat(READ_SYSTEM, user, READ_SCHEMA, num_predict=1024)["events"]
+            system = READ_SYSTEM_R6 if READER_VERSION == "r6" else READ_SYSTEM
+            found = _chat(system, user, READ_SCHEMA, num_predict=1024)["events"]
         except TruncatedOutput:
             found = []
             dropped += 1
@@ -477,8 +513,10 @@ def main():
     ap.add_argument("--split", choices=["dev", "test"], required=True)
     ap.add_argument("--model", default="qwen2.5:7b")
     ap.add_argument("--num-ctx", type=int, default=8192)
-    ap.add_argument("--reader", choices=["r4", "r5"], default=READER_VERSION)
+    ap.add_argument("--reader", choices=["r4", "r5", "r6"], default=READER_VERSION)
     ap.add_argument("--transcript", choices=["human", "asr", "asr_dedup"], default="human")
+    ap.add_argument("--rep", type=int, default=1,
+                    help="repeat number; the reader is not reproducible, so repeats need their own files")
     ap.add_argument("--until", default=None, help="stop cleanly at this IST time, e.g. 04:30")
     ap.add_argument("--gate", type=float, default=None,
                     help="answer only if the best reranker score reaches this (chosen on dev: -5.0)")
@@ -489,6 +527,8 @@ def main():
     tag = f"{args.model.replace(':', '_')}.{READER_VERSION}" + (f".gate{args.gate}" if args.gate is not None else "")
     if args.transcript != "human":
         tag += f".{args.transcript}"
+    if args.rep > 1:
+        tag += f".rep{args.rep}"
     gate_scores = {}
     out_dir = HERE / "results" / "query" / args.split
     (out_dir / "traces").mkdir(parents=True, exist_ok=True)

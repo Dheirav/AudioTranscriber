@@ -1,0 +1,11 @@
+{
+ "events": [],
+ "dropped": 0,
+ "retrieved_acts": [],
+ "not_found": true,
+ "gated": true,
+ "gate_score": -7.0039,
+ "question": "How was the wrist strap decided?",
+ "series": "ES2011",
+ "seconds": 0.0
+}

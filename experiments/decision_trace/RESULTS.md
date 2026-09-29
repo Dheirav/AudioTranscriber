@@ -440,3 +440,73 @@ The practical conclusion for the product is that per-person capture needs this k
 that with it, Whisper `small` is good enough for the decision trace on this kind of meeting. It is
 still one run on one corpus of scripted remote-control meetings with close headset microphones;
 laptop microphones in a real room will bleed differently.
+
+## Repeat runs: how stable the headline numbers are
+
+Because the reader is not reproducible, the test configuration (r4 reader, reranker gate at -5.0)
+was run three times each on human and on bleed-cleaned transcripts (`repeats_summary.json` in
+`results/query/test/`). Mean, with the range over three runs in brackets:
+
+| Test | Human transcript | Cleaned ASR transcript |
+|---|---|---|
+| Steps found, within 60 s | 0.70 (0.70 to 0.70) | 0.71 (0.70 to 0.72) |
+| Steps found, exact line | 0.46 (0.44 to 0.50) | 0.51 (0.50 to 0.52) |
+| Complete traces, of 21 | 9.3 (9 to 10) | 9.0 (9 to 9) |
+| Lookup steps found | 0.62 (all runs) | 0.62 (all runs) |
+| Invented answers, of 48 never-discussed | 2 (all runs) | 3 (all runs) |
+| Real questions wrongly gated | 0 | 0 |
+
+On test the numbers are much steadier than the two dev runs suggested (0.62 against 0.69): the
+wording of events changes from run to run, but which gold steps are found hardly does, and the
+gate's decisions are identical every time. These are the figures to quote, with the caveat that
+they come from one corpus of scripted meetings and one 7B reader.
+
+## Fixing "the team agreed": two attempts, neither kept
+
+About a third of r4's dev events are not supported by the lines they cite (25 of 76, hand
+labelled), and the most common reason is overstatement: a proposal from one person written up as
+"the team agreed" or "the team decided". `overclaim.py` flags these with a regex for group
+agreement wording, checked against `status_from_code`, which only calls something agreed when the
+transcript shows a strong cue or two other speakers assenting.
+
+**r6, rules in the reader prompt.** The reader was told to write in reported speech ("C proposed
+that...") and to claim agreement only when others assent in the cited lines. On dev the flagged
+rate went up, not down (0.21 and 0.22 over two runs, against 0.18 for r4), and only 39 of 85
+statements used the reported form. A 7B model does not hold a style rule while also doing the
+retrieval reading, so this was dropped.
+
+**r7, a separate rewrite step.** Each r4 statement was rewritten by the same 7B model in a second,
+narrow call that sees only the question, the statement and the cited lines, and is asked to say who
+said what. Events, times and cited lines are untouched, so recall cannot change. On the 76 dev
+events group-agreement claims fell from 27 to 6 and flagged overclaims from 14 to 5 (18.4 to 6.6
+percent), in 84 s.
+
+The proxy only counts one kind of error, so the r7 statements were hand labelled for support
+(`support_labels_r7.dev.json`), blind: shuffled with 20 already-labelled r4 statements under
+anonymous ids. All 20 r4 items got the same label as before, so the labelling is consistent.
+
+| Dev, same 76 events | r4 | r7 |
+|---|---|---|
+| Supported by the cited lines | 51 | 51 |
+| Unsupported statements fixed by the rewrite | | 14 |
+| Supported statements broken by the rewrite | | 14 |
+
+Support did not move, because the rewrite swaps one error for others:
+
+- **Wrong speaker.** Most of the 14 breaks keep r4's content but pin it on the wrong person ("C
+  proposed that the case be made of plastic" when C was not the one). Naming a speaker is exactly
+  what a 7B model gets wrong, and r4's vaguer "the case was agreed to be made of plastic" was at
+  least true. Checked in code, 13 of the 76 rewrites open with a speaker who does not appear in
+  any of the cited lines.
+- **Agreement comes back.** A few rewrites still add "A and D agreed" or "the team decided" that
+  the lines do not show.
+- **Hollow fixes.** About five of the 14 fixes are supported only because they became trivial or
+  drifted off the question ("C said yeah that's true", "D said that now they have to come up with
+  a decision"). A true but empty step is not an improvement for a person reading the trace.
+
+So the agreement overclaim is fixed and the overall error rate is not. r7 is not run on test and
+the demo keeps r4 wording. The useful lesson is where the fix has to live: the demo already takes
+speakers and the agreed or stated badge from the transcript in code, and the next thing to try is
+to go further, so that the model writes only the content ("use a radio signal for the locator")
+while code prefixes the speaker and the status. That removes both of r7's failure modes by
+construction, because the model is never asked who said it.

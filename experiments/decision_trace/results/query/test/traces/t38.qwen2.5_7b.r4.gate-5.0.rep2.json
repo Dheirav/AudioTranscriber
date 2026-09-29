@@ -1,0 +1,11 @@
+{
+ "events": [],
+ "dropped": 0,
+ "retrieved_acts": [],
+ "not_found": true,
+ "gated": true,
+ "gate_score": -6.5781,
+ "question": "What games were decided for the remote?",
+ "series": "TS3003",
+ "seconds": 0.0
+}

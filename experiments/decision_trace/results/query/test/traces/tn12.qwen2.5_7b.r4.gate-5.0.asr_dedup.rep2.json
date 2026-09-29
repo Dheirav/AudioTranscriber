@@ -1,0 +1,11 @@
+{
+ "events": [],
+ "dropped": 0,
+ "retrieved_acts": [],
+ "not_found": true,
+ "gated": true,
+ "gate_score": -7.3516,
+ "question": "How was USB charging decided?",
+ "series": "IS1009",
+ "seconds": 0.0
+}

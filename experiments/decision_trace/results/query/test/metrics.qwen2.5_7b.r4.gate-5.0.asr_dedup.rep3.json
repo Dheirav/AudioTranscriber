@@ -1,0 +1,800 @@
+{
+ "summary": {
+  "trace": {
+   "n": 21,
+   "gold_steps": 56,
+   "scorable_steps": 50,
+   "retrieval_recall": 0.96,
+   "step_recall_exact": 0.38,
+   "step_recall_near": 0.64,
+   "events": 115,
+   "events_on_gold_near": 0.383,
+   "complete_traces_near": 8,
+   "wrongly_not_found": 0,
+   "dropped_by_verifier": 18
+  },
+  "lookup": {
+   "n": 11,
+   "gold_steps": 13,
+   "scorable_steps": 13,
+   "retrieval_recall": 0.923,
+   "step_recall_exact": 0.462,
+   "step_recall_near": 0.538,
+   "events": 41,
+   "events_on_gold_near": 0.22,
+   "complete_traces_near": 6,
+   "wrongly_not_found": 1,
+   "dropped_by_verifier": 19
+  },
+  "not_found": {
+   "n": 48,
+   "correctly_not_found": 45,
+   "dropped_by_verifier": 4
+  },
+  "relevance_threshold": 0.6,
+  "model": "qwen2.5:7b",
+  "reader": "r4",
+  "split": "test",
+  "seconds_per_question": 14.5
+ },
+ "rows": {
+  "trace": [
+   {
+    "id": "t01",
+    "kind": "trace",
+    "events": 8,
+    "dropped": 0,
+    "said_not_found": false,
+    "steps": 2,
+    "scorable_steps": 2,
+    "retrieved": 2,
+    "found_exact": 1,
+    "found_near": 2,
+    "events_on_gold": 2
+   },
+   {
+    "id": "t02",
+    "kind": "trace",
+    "events": 5,
+    "dropped": 2,
+    "said_not_found": false,
+    "steps": 3,
+    "scorable_steps": 3,
+    "retrieved": 3,
+    "found_exact": 1,
+    "found_near": 1,
+    "events_on_gold": 1
+   },
+   {
+    "id": "t03",
+    "kind": "trace",
+    "events": 3,
+    "dropped": 4,
+    "said_not_found": false,
+    "steps": 3,
+    "scorable_steps": 3,
+    "retrieved": 3,
+    "found_exact": 2,
+    "found_near": 3,
+    "events_on_gold": 3
+   },
+   {
+    "id": "t04",
+    "kind": "trace",
+    "events": 4,
+    "dropped": 2,
+    "said_not_found": false,
+    "steps": 3,
+    "scorable_steps": 3,
+    "retrieved": 3,
+    "found_exact": 1,
+    "found_near": 2,
+    "events_on_gold": 2
+   },
+   {
+    "id": "t07",
+    "kind": "trace",
+    "events": 4,
+    "dropped": 0,
+    "said_not_found": false,
+    "steps": 3,
+    "scorable_steps": 2,
+    "retrieved": 1,
+    "found_exact": 1,
+    "found_near": 2,
+    "events_on_gold": 2
+   },
+   {
+    "id": "t08",
+    "kind": "trace",
+    "events": 5,
+    "dropped": 0,
+    "said_not_found": false,
+    "steps": 3,
+    "scorable_steps": 3,
+    "retrieved": 3,
+    "found_exact": 2,
+    "found_near": 2,
+    "events_on_gold": 2
+   },
+   {
+    "id": "t09",
+    "kind": "trace",
+    "events": 11,
+    "dropped": 1,
+    "said_not_found": false,
+    "steps": 2,
+    "scorable_steps": 2,
+    "retrieved": 2,
+    "found_exact": 1,
+    "found_near": 1,
+    "events_on_gold": 2
+   },
+   {
+    "id": "t10",
+    "kind": "trace",
+    "events": 2,
+    "dropped": 1,
+    "said_not_found": false,
+    "steps": 4,
+    "scorable_steps": 4,
+    "retrieved": 4,
+    "found_exact": 1,
+    "found_near": 1,
+    "events_on_gold": 2
+   },
+   {
+    "id": "t11",
+    "kind": "trace",
+    "events": 8,
+    "dropped": 2,
+    "said_not_found": false,
+    "steps": 3,
+    "scorable_steps": 3,
+    "retrieved": 2,
+    "found_exact": 1,
+    "found_near": 2,
+    "events_on_gold": 2
+   },
+   {
+    "id": "t12",
+    "kind": "trace",
+    "events": 1,
+    "dropped": 0,
+    "said_not_found": false,
+    "steps": 3,
+    "scorable_steps": 3,
+    "retrieved": 3,
+    "found_exact": 0,
+    "found_near": 1,
+    "events_on_gold": 1
+   },
+   {
+    "id": "t17",
+    "kind": "trace",
+    "events": 8,
+    "dropped": 0,
+    "said_not_found": false,
+    "steps": 2,
+    "scorable_steps": 2,
+    "retrieved": 2,
+    "found_exact": 0,
+    "found_near": 1,
+    "events_on_gold": 3
+   },
+   {
+    "id": "t18",
+    "kind": "trace",
+    "events": 4,
+    "dropped": 0,
+    "said_not_found": false,
+    "steps": 2,
+    "scorable_steps": 2,
+    "retrieved": 2,
+    "found_exact": 1,
+    "found_near": 2,
+    "events_on_gold": 4
+   },
+   {
+    "id": "t19",
+    "kind": "trace",
+    "events": 9,
+    "dropped": 1,
+    "said_not_found": false,
+    "steps": 4,
+    "scorable_steps": 3,
+    "retrieved": 3,
+    "found_exact": 2,
+    "found_near": 2,
+    "events_on_gold": 3
+   },
+   {
+    "id": "t20",
+    "kind": "trace",
+    "events": 4,
+    "dropped": 0,
+    "said_not_found": false,
+    "steps": 3,
+    "scorable_steps": 2,
+    "retrieved": 2,
+    "found_exact": 1,
+    "found_near": 1,
+    "events_on_gold": 1
+   },
+   {
+    "id": "t21",
+    "kind": "trace",
+    "events": 8,
+    "dropped": 0,
+    "said_not_found": false,
+    "steps": 3,
+    "scorable_steps": 1,
+    "retrieved": 1,
+    "found_exact": 0,
+    "found_near": 0,
+    "events_on_gold": 0
+   },
+   {
+    "id": "t22",
+    "kind": "trace",
+    "events": 4,
+    "dropped": 0,
+    "said_not_found": false,
+    "steps": 3,
+    "scorable_steps": 2,
+    "retrieved": 2,
+    "found_exact": 1,
+    "found_near": 2,
+    "events_on_gold": 3
+   },
+   {
+    "id": "t23",
+    "kind": "trace",
+    "events": 7,
+    "dropped": 1,
+    "said_not_found": false,
+    "steps": 2,
+    "scorable_steps": 2,
+    "retrieved": 2,
+    "found_exact": 0,
+    "found_near": 2,
+    "events_on_gold": 3
+   },
+   {
+    "id": "t27",
+    "kind": "trace",
+    "events": 5,
+    "dropped": 2,
+    "said_not_found": false,
+    "steps": 2,
+    "scorable_steps": 2,
+    "retrieved": 2,
+    "found_exact": 1,
+    "found_near": 2,
+    "events_on_gold": 3
+   },
+   {
+    "id": "t28",
+    "kind": "trace",
+    "events": 4,
+    "dropped": 0,
+    "said_not_found": false,
+    "steps": 2,
+    "scorable_steps": 2,
+    "retrieved": 2,
+    "found_exact": 1,
+    "found_near": 1,
+    "events_on_gold": 3
+   },
+   {
+    "id": "t29",
+    "kind": "trace",
+    "events": 5,
+    "dropped": 0,
+    "said_not_found": false,
+    "steps": 2,
+    "scorable_steps": 2,
+    "retrieved": 2,
+    "found_exact": 1,
+    "found_near": 2,
+    "events_on_gold": 2
+   },
+   {
+    "id": "t30",
+    "kind": "trace",
+    "events": 6,
+    "dropped": 2,
+    "said_not_found": false,
+    "steps": 2,
+    "scorable_steps": 2,
+    "retrieved": 2,
+    "found_exact": 0,
+    "found_near": 0,
+    "events_on_gold": 0
+   }
+  ],
+  "lookup": [
+   {
+    "id": "t05",
+    "kind": "lookup",
+    "events": 3,
+    "dropped": 7,
+    "said_not_found": false,
+    "steps": 1,
+    "scorable_steps": 1,
+    "retrieved": 0,
+    "found_exact": 0,
+    "found_near": 0,
+    "events_on_gold": 0
+   },
+   {
+    "id": "t06",
+    "kind": "lookup",
+    "events": 3,
+    "dropped": 6,
+    "said_not_found": false,
+    "steps": 1,
+    "scorable_steps": 1,
+    "retrieved": 1,
+    "found_exact": 1,
+    "found_near": 1,
+    "events_on_gold": 1
+   },
+   {
+    "id": "t13",
+    "kind": "lookup",
+    "events": 0,
+    "dropped": 1,
+    "said_not_found": true,
+    "steps": 1,
+    "scorable_steps": 1,
+    "retrieved": 1,
+    "found_exact": 0,
+    "found_near": 0,
+    "events_on_gold": 0
+   },
+   {
+    "id": "t14",
+    "kind": "lookup",
+    "events": 6,
+    "dropped": 1,
+    "said_not_found": false,
+    "steps": 1,
+    "scorable_steps": 1,
+    "retrieved": 1,
+    "found_exact": 1,
+    "found_near": 1,
+    "events_on_gold": 2
+   },
+   {
+    "id": "t15",
+    "kind": "lookup",
+    "events": 3,
+    "dropped": 2,
+    "said_not_found": false,
+    "steps": 1,
+    "scorable_steps": 1,
+    "retrieved": 1,
+    "found_exact": 1,
+    "found_near": 1,
+    "events_on_gold": 1
+   },
+   {
+    "id": "t16",
+    "kind": "lookup",
+    "events": 2,
+    "dropped": 0,
+    "said_not_found": false,
+    "steps": 1,
+    "scorable_steps": 1,
+    "retrieved": 1,
+    "found_exact": 0,
+    "found_near": 1,
+    "events_on_gold": 1
+   },
+   {
+    "id": "t24",
+    "kind": "lookup",
+    "events": 4,
+    "dropped": 1,
+    "said_not_found": false,
+    "steps": 2,
+    "scorable_steps": 2,
+    "retrieved": 2,
+    "found_exact": 2,
+    "found_near": 2,
+    "events_on_gold": 2
+   },
+   {
+    "id": "t25",
+    "kind": "lookup",
+    "events": 1,
+    "dropped": 1,
+    "said_not_found": false,
+    "steps": 2,
+    "scorable_steps": 2,
+    "retrieved": 2,
+    "found_exact": 0,
+    "found_near": 0,
+    "events_on_gold": 0
+   },
+   {
+    "id": "t26",
+    "kind": "lookup",
+    "events": 4,
+    "dropped": 0,
+    "said_not_found": false,
+    "steps": 1,
+    "scorable_steps": 1,
+    "retrieved": 1,
+    "found_exact": 0,
+    "found_near": 0,
+    "events_on_gold": 0
+   },
+   {
+    "id": "t31",
+    "kind": "lookup",
+    "events": 10,
+    "dropped": 0,
+    "said_not_found": false,
+    "steps": 1,
+    "scorable_steps": 1,
+    "retrieved": 1,
+    "found_exact": 0,
+    "found_near": 0,
+    "events_on_gold": 0
+   },
+   {
+    "id": "t32",
+    "kind": "lookup",
+    "events": 5,
+    "dropped": 0,
+    "said_not_found": false,
+    "steps": 1,
+    "scorable_steps": 1,
+    "retrieved": 1,
+    "found_exact": 1,
+    "found_near": 1,
+    "events_on_gold": 2
+   }
+  ],
+  "not_found": [
+   {
+    "id": "t33",
+    "kind": "not_found",
+    "events": 0,
+    "dropped": 0,
+    "said_not_found": true
+   },
+   {
+    "id": "t34",
+    "kind": "not_found",
+    "events": 0,
+    "dropped": 0,
+    "said_not_found": true
+   },
+   {
+    "id": "t35",
+    "kind": "not_found",
+    "events": 0,
+    "dropped": 0,
+    "said_not_found": true
+   },
+   {
+    "id": "t36",
+    "kind": "not_found",
+    "events": 0,
+    "dropped": 0,
+    "said_not_found": true
+   },
+   {
+    "id": "t37",
+    "kind": "not_found",
+    "events": 0,
+    "dropped": 0,
+    "said_not_found": true
+   },
+   {
+    "id": "t38",
+    "kind": "not_found",
+    "events": 0,
+    "dropped": 0,
+    "said_not_found": true
+   },
+   {
+    "id": "t39",
+    "kind": "not_found",
+    "events": 0,
+    "dropped": 0,
+    "said_not_found": true
+   },
+   {
+    "id": "t40",
+    "kind": "not_found",
+    "events": 0,
+    "dropped": 0,
+    "said_not_found": true
+   },
+   {
+    "id": "tn01",
+    "kind": "not_found",
+    "events": 0,
+    "dropped": 0,
+    "said_not_found": true
+   },
+   {
+    "id": "tn02",
+    "kind": "not_found",
+    "events": 0,
+    "dropped": 0,
+    "said_not_found": true
+   },
+   {
+    "id": "tn03",
+    "kind": "not_found",
+    "events": 3,
+    "dropped": 0,
+    "said_not_found": false
+   },
+   {
+    "id": "tn04",
+    "kind": "not_found",
+    "events": 2,
+    "dropped": 0,
+    "said_not_found": false
+   },
+   {
+    "id": "tn05",
+    "kind": "not_found",
+    "events": 0,
+    "dropped": 0,
+    "said_not_found": true
+   },
+   {
+    "id": "tn06",
+    "kind": "not_found",
+    "events": 0,
+    "dropped": 0,
+    "said_not_found": true
+   },
+   {
+    "id": "tn07",
+    "kind": "not_found",
+    "events": 0,
+    "dropped": 0,
+    "said_not_found": true
+   },
+   {
+    "id": "tn08",
+    "kind": "not_found",
+    "events": 0,
+    "dropped": 0,
+    "said_not_found": true
+   },
+   {
+    "id": "tn09",
+    "kind": "not_found",
+    "events": 0,
+    "dropped": 0,
+    "said_not_found": true
+   },
+   {
+    "id": "tn10",
+    "kind": "not_found",
+    "events": 0,
+    "dropped": 0,
+    "said_not_found": true
+   },
+   {
+    "id": "tn11",
+    "kind": "not_found",
+    "events": 0,
+    "dropped": 0,
+    "said_not_found": true
+   },
+   {
+    "id": "tn12",
+    "kind": "not_found",
+    "events": 0,
+    "dropped": 0,
+    "said_not_found": true
+   },
+   {
+    "id": "tn13",
+    "kind": "not_found",
+    "events": 0,
+    "dropped": 0,
+    "said_not_found": true
+   },
+   {
+    "id": "tn14",
+    "kind": "not_found",
+    "events": 0,
+    "dropped": 0,
+    "said_not_found": true
+   },
+   {
+    "id": "tn15",
+    "kind": "not_found",
+    "events": 0,
+    "dropped": 0,
+    "said_not_found": true
+   },
+   {
+    "id": "tn16",
+    "kind": "not_found",
+    "events": 0,
+    "dropped": 0,
+    "said_not_found": true
+   },
+   {
+    "id": "tn17",
+    "kind": "not_found",
+    "events": 0,
+    "dropped": 0,
+    "said_not_found": true
+   },
+   {
+    "id": "tn18",
+    "kind": "not_found",
+    "events": 0,
+    "dropped": 0,
+    "said_not_found": true
+   },
+   {
+    "id": "tn19",
+    "kind": "not_found",
+    "events": 0,
+    "dropped": 0,
+    "said_not_found": true
+   },
+   {
+    "id": "tn20",
+    "kind": "not_found",
+    "events": 0,
+    "dropped": 0,
+    "said_not_found": true
+   },
+   {
+    "id": "tn21",
+    "kind": "not_found",
+    "events": 0,
+    "dropped": 0,
+    "said_not_found": true
+   },
+   {
+    "id": "tn22",
+    "kind": "not_found",
+    "events": 0,
+    "dropped": 0,
+    "said_not_found": true
+   },
+   {
+    "id": "tn23",
+    "kind": "not_found",
+    "events": 0,
+    "dropped": 0,
+    "said_not_found": true
+   },
+   {
+    "id": "tn24",
+    "kind": "not_found",
+    "events": 0,
+    "dropped": 0,
+    "said_not_found": true
+   },
+   {
+    "id": "tn25",
+    "kind": "not_found",
+    "events": 0,
+    "dropped": 0,
+    "said_not_found": true
+   },
+   {
+    "id": "tn26",
+    "kind": "not_found",
+    "events": 0,
+    "dropped": 0,
+    "said_not_found": true
+   },
+   {
+    "id": "tn27",
+    "kind": "not_found",
+    "events": 0,
+    "dropped": 0,
+    "said_not_found": true
+   },
+   {
+    "id": "tn28",
+    "kind": "not_found",
+    "events": 0,
+    "dropped": 0,
+    "said_not_found": true
+   },
+   {
+    "id": "tn29",
+    "kind": "not_found",
+    "events": 0,
+    "dropped": 0,
+    "said_not_found": true
+   },
+   {
+    "id": "tn30",
+    "kind": "not_found",
+    "events": 0,
+    "dropped": 0,
+    "said_not_found": true
+   },
+   {
+    "id": "tn31",
+    "kind": "not_found",
+    "events": 0,
+    "dropped": 0,
+    "said_not_found": true
+   },
+   {
+    "id": "tn32",
+    "kind": "not_found",
+    "events": 0,
+    "dropped": 0,
+    "said_not_found": true
+   },
+   {
+    "id": "tn33",
+    "kind": "not_found",
+    "events": 0,
+    "dropped": 0,
+    "said_not_found": true
+   },
+   {
+    "id": "tn34",
+    "kind": "not_found",
+    "events": 0,
+    "dropped": 0,
+    "said_not_found": true
+   },
+   {
+    "id": "tn35",
+    "kind": "not_found",
+    "events": 0,
+    "dropped": 0,
+    "said_not_found": true
+   },
+   {
+    "id": "tn36",
+    "kind": "not_found",
+    "events": 1,
+    "dropped": 4,
+    "said_not_found": false
+   },
+   {
+    "id": "tn37",
+    "kind": "not_found",
+    "events": 0,
+    "dropped": 0,
+    "said_not_found": true
+   },
+   {
+    "id": "tn38",
+    "kind": "not_found",
+    "events": 0,
+    "dropped": 0,
+    "said_not_found": true
+   },
+   {
+    "id": "tn39",
+    "kind": "not_found",
+    "events": 0,
+    "dropped": 0,
+    "said_not_found": true
+   },
+   {
+    "id": "tn40",
+    "kind": "not_found",
+    "events": 0,
+    "dropped": 0,
+    "said_not_found": true
+   }
+  ]
+ }
+}

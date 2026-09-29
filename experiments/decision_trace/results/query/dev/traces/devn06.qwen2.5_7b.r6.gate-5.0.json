@@ -1,0 +1,11 @@
+{
+ "events": [],
+ "dropped": 0,
+ "retrieved_acts": [],
+ "not_found": true,
+ "gated": true,
+ "gate_score": -6.8984,
+ "question": "How was the leather casing decided?",
+ "series": "ES2011",
+ "seconds": 0.0
+}

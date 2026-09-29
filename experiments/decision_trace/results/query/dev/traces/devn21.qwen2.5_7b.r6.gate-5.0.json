@@ -1,0 +1,11 @@
+{
+ "events": [],
+ "dropped": 0,
+ "retrieved_acts": [],
+ "not_found": true,
+ "gated": true,
+ "gate_score": -7.8281,
+ "question": "How was the wooden casing decided?",
+ "series": "TS3004",
+ "seconds": 0.0
+}

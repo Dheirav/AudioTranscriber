@@ -1,0 +1,11 @@
+{
+ "events": [],
+ "dropped": 0,
+ "retrieved_acts": [],
+ "not_found": true,
+ "gated": true,
+ "gate_score": -8.8438,
+ "question": "How was the keyring attachment decided?",
+ "series": "IS1009",
+ "seconds": 0.0
+}
