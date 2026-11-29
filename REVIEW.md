@@ -4,7 +4,32 @@ Reviewed on 27 September 2026 against commit `c47b563`. Every file in the repo w
 two most serious findings were reproduced, not just inferred, and the commands are listed in
 the evidence section at the end.
 
-## Status (27 September 2026, uncommitted)
+## Status on 29 November 2026
+
+This review was written against `c47b563` and the sections below it are kept as the record
+of what was found at the time, so they still describe the old code. Read this block for the
+current state. `NEXT.md` has the wider picture.
+
+All of 1.1 to 1.5, 2.1, 2.3 and 2.5 are fixed on `master` and `main`, and the README items
+in section 4 are fixed too: the clone URL, the project structure, the faster-whisper link and
+the "~2-3 second delay" claim, which was replaced by a statement that latency is not
+measured. The legacy `transcribe_system.py` and `windows_transcriber.py` are now thin
+front ends over the shared engine in `realtime_transcriber.py`, so they use the same
+pause-based chunking with a 6 s cap and not fixed 3 s chunks.
+
+Still open:
+
+- **Latency is unmeasured.** Text arrives at a pause or after `--max-chunk` (6 s) of unbroken
+  speech. `benchmarks/RESULTS.md` measures accuracy and compute only.
+- **2.6, recommendation thresholds.** `hardware_utils.recommend_settings` still sends 6 to
+  10 GB cards to `medium`, although large-v3 peaked at about 5.1 GB in the benchmark.
+- **2.2, true WASAPI loopback** on Windows, and the silent overwrite of existing transcripts
+  (1.6).
+- **2.4, loudnorm** is only settled for clean, well-levelled speech.
+
+The rest of this block is the log from 27 September 2026, kept for the figures it quotes.
+
+### Log from 27 September 2026
 
 **Done:** 1.1 to 1.5, most of 1.6, 2.1, 2.3, 2.5, the Windows docstring half of 2.2, tests,
 language option, SRT/VTT output, `requirements.lock`, `.gitignore`/`.gitkeep`, run.sh and

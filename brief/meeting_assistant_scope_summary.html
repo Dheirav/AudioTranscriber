@@ -1,0 +1,172 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Meeting Memory: the plan in plain words</title>
+<style>
+  :root {
+    --ink: #1c2330;
+    --muted: #5a6475;
+    --accent: #1f4e79;
+    --accent-soft: #e8eff7;
+    --line: #d5dbe3;
+    --good: #2e6b3a;
+    --warn: #8a5a00;
+    --paper: #ffffff;
+  }
+  @page { size: A4; margin: 18mm 17mm 18mm 17mm; }
+  * { box-sizing: border-box; }
+  html { background: var(--paper); }
+  body {
+    margin: 0 auto; max-width: 780px; padding: 28px 16px 40px;
+    background: var(--paper); color: var(--ink);
+    font: 10.5pt/1.5 "Segoe UI", "Helvetica Neue", Arial, sans-serif;
+  }
+  @media print { body { padding: 0; max-width: none; } }
+  h1 { font-size: 22pt; margin: 0 0 2px; color: var(--accent); letter-spacing: -0.01em; }
+  .subtitle { font-size: 12pt; color: var(--muted); margin: 0 0 4px; }
+  .meta { font-size: 9.5pt; color: var(--muted); margin: 0 0 18px; padding-bottom: 12px; border-bottom: 2px solid var(--accent); }
+  h2 { font-size: 13.5pt; color: var(--accent); margin: 22px 0 8px; break-after: avoid; }
+  p { margin: 0 0 9px; }
+  ul { margin: 0 0 10px; padding-left: 20px; }
+  li { margin: 0 0 5px; }
+  strong { color: #111827; }
+  .summary { background: var(--accent-soft); border-left: 4px solid var(--accent); padding: 10px 14px; margin: 0 0 8px; break-inside: avoid; }
+  .summary p:last-child { margin: 0; }
+
+  .flow { display: grid; grid-template-columns: repeat(4, 1fr); gap: 10px; margin: 10px 0 12px; break-inside: avoid; }
+  .step { border: 1px solid var(--line); border-top: 4px solid var(--accent); border-radius: 4px; padding: 8px 10px; position: relative; font-size: 9.5pt; line-height: 1.4; }
+  .step .n { font-weight: 700; color: var(--accent); font-size: 10.5pt; display: block; margin-bottom: 3px; }
+  .step:not(:last-child)::after { content: "\25B6"; position: absolute; right: -10px; top: 38%; color: var(--accent); font-size: 9pt; }
+  .where { font-size: 8.5pt; color: var(--muted); margin-top: 5px; display: block; }
+  @media (max-width: 620px) {
+    .flow { grid-template-columns: 1fr 1fr; }
+    .step:not(:last-child)::after { display: none; }
+  }
+
+  table { border-collapse: collapse; width: 100%; margin: 6px 0 12px; font-size: 9.8pt; break-inside: avoid; }
+  th, td { border-bottom: 1px solid var(--line); padding: 5px 8px; text-align: left; vertical-align: top; }
+  th { background: var(--accent-soft); color: var(--accent); font-weight: 600; }
+  td.k { white-space: nowrap; font-weight: 600; }
+
+  .two { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; margin: 6px 0 12px; }
+  @media (max-width: 620px) { .two { grid-template-columns: 1fr; } }
+  .box { border: 1px solid var(--line); border-radius: 6px; padding: 8px 12px; break-inside: avoid; }
+  .box h3 { font-size: 11pt; margin: 2px 0 6px; }
+  .box ul { margin-bottom: 4px; }
+  .small { font-size: 9pt; color: var(--muted); }
+</style>
+</head>
+<body>
+
+<h1>Meeting Memory</h1>
+<p class="subtitle">The plan in plain words: a private record of what was decided in meetings, and why</p>
+<p class="meta">A short summary of the scope document, written for readers who are not technical. 1 November 2026.</p>
+
+<div class="summary">
+  <p><strong>In short.</strong> The idea is software that listens to a company's meetings, writes them down, and keeps a searchable record of what was decided and why, all on the company's own computers so that nothing goes to an outside company. Plenty of tools already write meeting notes, and many are free, so notes alone are not worth building. What almost nobody offers is a private record that can answer "how did we end up with this decision?" across many meetings, and that is the product. The main risks are that the AI sometimes gets decisions wrong and that recording people carries legal duties. The suggested next step is a small, paid pilot with one team.</p>
+</div>
+
+<h2>1. The problem it solves</h2>
+<p>Important decisions are usually reached over several meetings. A few months later it is hard to say how a choice was made, who raised the concern that changed it, and which alternatives were rejected. Minutes record the outcome but rarely the reasoning, while a recording is far too long to search. So the reasoning lives in people's heads and leaves when they do.</p>
+<p>This matters most where records are a formal requirement. In engineering firms working to quality standards such as AS9100, design reviews and the actions that follow them have to be documented, and auditors typically pick one part and follow its paper trail backwards. A record that links each decision to the discussion behind it matches the question auditors already ask.</p>
+
+<h2>2. Why not just use an existing note-taker?</h2>
+<p>The research found that the basic version already exists, so the plan has to be narrower and deeper than "a local meeting summariser".</p>
+<table>
+  <tr><th>Kind of tool</th><th>Examples</th><th>Why it does not fit a confidentiality-minded company</th></tr>
+  <tr><td>Cloud note-takers</td><td>Otter, Fireflies, Granola</td><td>Recordings sit with the vendor. Several have been sued for recording people who were not told.</td></tr>
+  <tr><td>Built into the meeting app</td><td>Teams Copilot, Zoom, Google Meet</td><td>Only work inside that one app, and the data stays in the vendor's cloud.</td></tr>
+  <tr><td>Free desktop tools</td><td>Meetily, Anarlog</td><td>Built for one person. No company server, no controls over who can see what.</td></tr>
+  <tr><td>Self-hosted collaboration suites</td><td>Mattermost, Nextcloud</td><td>Can already transcribe and summarise on the company's own servers, but one meeting at a time, with no memory across meetings.</td></tr>
+</table>
+<p>The gap is the combination of four things: it runs on the company's own servers, it works with any meeting app, it knows who said what, and it keeps a searchable history of how decisions changed. The summary of each meeting is only the input. The decision record is the product.</p>
+
+<h2>3. How it would work</h2>
+<div class="flow">
+  <div class="step"><span class="n">1. Capture</span>A small app on each person's laptop records their own microphone and the meeting audio, and sends it to the company's server.<span class="where">Employees' laptops</span></div>
+  <div class="step"><span class="n">2. Transcribe</span>The server turns speech into text. The audio is held only until this is done, then deleted.<span class="where">Company server</span></div>
+  <div class="step"><span class="n">3. Extract</span>The AI drafts the decisions and action items, each tied to the exact moment it came from. A person approves the draft.<span class="where">Company server</span></div>
+  <div class="step"><span class="n">4. Ask</span>Anyone with access can ask how a decision changed over time and see each step with the words behind it.<span class="where">Inside the company network</span></div>
+</div>
+<p>Because each person's laptop records their own microphone, the system knows who spoke from who is logged in, rather than guessing from the sound of a voice. This avoids storing "voiceprints", which are treated as sensitive biometric data in several countries. Where people share one microphone, such as a conference room speakerphone, the system labels speakers "Speaker 1", "Speaker 2" and the organiser names them afterwards in about thirty seconds.</p>
+<p><strong>A draft is not a record.</strong> The AI only drafts. For a record that an auditor would accept, an engineer reviews and signs the minutes, and only the signed version counts. The longer-term idea is to feed approved decisions into the product-lifecycle software the company already uses, rather than replace it.</p>
+
+<h2>4. Privacy and the law</h2>
+<p>Keeping everything on the company's own servers removes the strongest fact in the lawsuits against cloud tools, which is that a vendor holds and learns from other people's recordings. It does not remove the duty to tell people they are being recorded. One note-taker that deletes its audio straight after transcribing was still sued, because the court treated the live transcript itself as the recording. So the plan builds in:</p>
+<div class="two">
+  <div class="box">
+    <h3>Before and during a meeting</h3>
+    <ul>
+      <li>Company policy decides which meetings may be transcribed. HR, legal and export-controlled meetings can be blocked entirely.</li>
+      <li>The invite says the meeting will be transcribed, and every device shows a clear recording indicator.</li>
+      <li>Anyone can press pause, and pausing stops capture for everyone.</li>
+    </ul>
+  </div>
+  <div class="box">
+    <h3>After a meeting</h3>
+    <ul>
+      <li>Transcripts delete automatically after a period the company sets, unless a legal hold applies.</li>
+      <li>People can ask for their own words to be removed.</li>
+      <li>Every pause, deletion and search is written to an audit log.</li>
+    </ul>
+  </div>
+</div>
+<p>Three other points matter. First, there is deliberately <strong>no scoring of people</strong>, such as talk time or mood from tone of voice. The EU bans emotion detection at work, and it adds nothing to recall. Second, for defence-related work, what a person is allowed to see depends on their nationality and authorisation as well as their job, and the vendor's own support staff must never be able to view the content. Third, a perfect memory of every meeting is also a store of evidence that can be demanded in a lawsuit, so short default retention and legal holds are core features, not extras.</p>
+<p><strong>What it does not do about Teams.</strong> While a company still holds its calls on Teams, the call itself travels through Microsoft's servers. The tool makes sure the transcript and everything built from it stay in-house, but it cannot make the Teams call private. The company also has to switch off Teams' own transcription and Copilot, otherwise Microsoft makes a transcript in parallel. This should be said plainly to any customer.</p>
+
+<h2>5. Who would buy it</h2>
+<ul>
+  <li><strong>Engineering and aerospace firms.</strong> These have formal decision records, often cut-off networks where cloud tools are banned, and an existing wish to reduce dependence on Teams. There is one concrete lead so far, which is a promising sign and not proof of demand.</li>
+  <li><strong>Indian law firms and legal or compliance teams in banks.</strong> For lawyers confidentiality is a professional duty, many client meetings happen in person, and India's new data protection rules take full effect from May 2027. There is no credible data yet on what they spend on AI.</li>
+  <li><strong>To avoid:</strong> general note-takers for office workers (crowded and bundled free into meeting apps) and sales call analysis (a large, well-funded field).</li>
+</ul>
+<p>Many companies say data privacy is very important, but only about one in ten has a budget for it. So the interest is wide while the funded demand is narrow, which is why the plan aims at buyers for whom confidentiality is a duty rather than a preference.</p>
+
+<h2>6. What the first version would and would not include</h2>
+<div class="two">
+  <div class="box">
+    <h3>In the first version</h3>
+    <ul>
+      <li>Company server plus a small app on each laptop</li>
+      <li>Transcription with no audio stored and no voiceprints</li>
+      <li>Drafted decisions and actions, each linked to the words behind it, approved by a person</li>
+      <li>A history of how a decision changed across meetings</li>
+      <li>The consent, retention, legal hold and audit controls above</li>
+      <li>An installer that works with no internet connection, with all AI models included</li>
+    </ul>
+  </div>
+  <div class="box">
+    <h3>Left for later</h3>
+    <ul>
+      <li>Bots that join calls. They are fragile, and Zoom, Meet and Teams all restricted them in 2026.</li>
+      <li>Recognising people by voice. This is the biggest legal risk, so it would be opt-in, with written consent.</li>
+      <li>Capturing what is on a shared screen, which is valuable for design reviews but very sensitive for export-controlled drawings.</li>
+      <li>Meeting-room microphones, Hindi and mixed-language support, and links into engineering record systems.</li>
+    </ul>
+  </div>
+</div>
+<p>The consent and retention features come first because adding them to a finished product later is much harder than building them in.</p>
+
+<h2>7. The honest limits</h2>
+<ul>
+  <li><strong>The core feature is the hardest one.</strong> A 2026 study of AI meeting assistants found made-up or unsupported answers in 5 percent of cases for a top-tier AI model and 15 percent for a smaller one. The common mistakes are overstating how final a decision was, crediting the wrong person, and getting the order of events wrong, which are exactly the things a decision record depends on. That is why every item is a draft with its supporting quotes until a person approves it.</li>
+  <li><strong>Shared microphones are weaker.</strong> When voices arrive mixed together, the system can attribute roughly four words in five to the right person in a hard meeting.</li>
+  <li><strong>The competition is real.</strong> Mattermost, Nextcloud and Microsoft already cover part of this, and note-taking is being absorbed into bigger assistants.</li>
+  <li><strong>Self-hosted software is slower to sell and harder to support</strong>, because the vendor cannot see inside the customer's system. The plan limits the supported setups and supports customers through diagnostic reports that contain no meeting content.</li>
+  <li><strong>The evidence on willingness to pay is thin.</strong> One interested company is a lead, not a market.</li>
+</ul>
+
+<h2>8. What to do next</h2>
+<p>The research points to two questions that should be answered cheaply before anything else is built:</p>
+<ol>
+  <li><strong>Can the decision record be made trustworthy?</strong> Test it on public recordings of design meetings, which come with human-marked decisions, so no customer's data is needed.</li>
+  <li><strong>Will a customer pay for it?</strong> A small paid pilot with one team answers this far better than a survey, because whether a company pays at all is the best early signal.</li>
+</ol>
+<p>Questions worth asking a first customer include: which meetings would be recorded and which are forbidden today, whether microphones are allowed in review rooms, what the official record of a design review is and who signs it, whether a small app on employees' laptops would be allowed, what replaces Teams, and who in security or quality holds a veto on the purchase.</p>
+
+<p class="small">This summary covers the plan and the research behind it only. The scope document itself, which links a source for every claim, is MEETING_ASSISTANT_SCOPE.md in the project folder. Where a point there rests on a single source, it is marked as unverified, and a list of what could not be checked is in section 13.</p>
+
+</body>
+</html>
