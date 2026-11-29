@@ -1,0 +1,9 @@
+{
+ "written": "2026-09-29, before any test-series evaluation of the agreement classifier",
+ "detector": "agreement_model.py: logistic regression, reply words plus timing features, trained on 107 AMI meetings outside the dev and test series",
+ "threshold": 0.8,
+ "rule": "Chosen on dev: the threshold whose proposal-level recall is closest to the current rule's (0.424) while maximising the share of named agreers who agreed. A named agreement is a claim about people, so precision of names is the priority.",
+ "dev_at_0.8": {"precision": 0.735, "recall": 0.401, "named_agreers_right": "289/512"},
+ "dev_current_rule": {"precision": 0.719, "recall": 0.424, "named_agreers_right": "407/1025"},
+ "test_metric": "agreement_eval.evaluate(..., TEST_SERIES, episode=True), run once"
+}

@@ -155,3 +155,52 @@ with the current pipeline would mostly measure the pipeline's weaknesses. So the
 make changes 1 to 7 and the evaluation changes locally on dev, run test once, and then rent a GPU
 to test model size with the improved pipeline, where the result will say something about the model
 rather than the pipeline.
+
+## 8. Second round, 29 September: exact lines and agreement
+
+Two narrower reviews after the r6, r7 and r8 attempts (RESULTS.md) showed the remaining errors
+come from citing the line next to the right one and from a loose agreement check. Numbers were
+checked against the papers where marked; the rest is [unverified].
+
+**Choosing the exact line.**
+
+- Selecting numbered line ids beats generating a quote. LongCite's fine step numbers every sentence
+  in the cited chunk and has the model output span ids; LongCite-8B reaches citation F1 72.0
+  against 65.6 for GPT-4o, judged by GPT-4o ([LongCite](https://arxiv.org/abs/2409.02897)). A June
+  2026 meeting paper turned timestamp generation into selection among candidates and raised
+  Recall@5 from 31.9 to 50.0 percent with Mistral-7B ([2606.20890](https://arxiv.org/abs/2606.20890)).
+- A small scorer can pick the line after the fact. MiniCheck-FT5 (770M) scores 74.7 balanced
+  accuracy on LLM-AggreFact against 75.3 for GPT-4 ([MiniCheck](https://arxiv.org/abs/2404.10774)),
+  but even strong checkers miss fine-grained differences ([AttributionBench](https://arxiv.org/abs/2402.15089)),
+  so a checker should be combined with rules such as skipping backchannels.
+- SelfCite and ContextCite score lines by deleting them and watching the model's own probability
+  of the statement; the most faithful signal, but it needs log-probabilities that Ollama's chat API
+  does not give, and 10 to 32 extra passes per event.
+- Speaker errors are a known small-model weakness: Llama-3.1-8B matched utterances to speakers
+  57.9 percent of the time on M3-SLU, which includes AMI ([2510.19358](https://arxiv.org/html/2510.19358v1)).
+  Taking the speaker from the cited line in code is right; our remaining speaker errors are
+  citation errors.
+- ExplainMeetSum annotates which transcript sentences support QMSum summary sentences, including
+  AMI product meetings ([ExplainMeetSum](https://github.com/hkim-etri/ExplainMeetSum)). It is the
+  nearest ready-made gold for tuning a line selector.
+
+**Detecting agreement.**
+
+- AMI's manual annotations, which we already have, link each reply to the utterance it answers and
+  type it positive, negative, partial or uncertain; backchannels are tagged as a dialogue act and
+  deliberately not linked. 139 of 171 meetings have them, including all 32 of our dev and test
+  meetings. This is ready-made gold for an agreement detector.
+- Backchannels are the known trap. Galley et al. excluded them from agreement because listeners use
+  them "to indicate they are following along, while not necessarily indicating agreement"; with
+  backchannel as its own class they reach 84.1 percent on four classes against a 58.1 percent
+  majority baseline, mostly from word features ([Galley 2004](https://aclanthology.org/P04-1085.pdf)).
+  Picking the most recent other speaker's substantive turn as the thing being answered was right
+  79.8 percent of the time.
+- Rejections are hard and signalled by "yeah, but", a turn-initial "well" and longer replies.
+  Classifying a reply against the proposal it answers on AMI reached rejection F1 59.8
+  ([Schlöder and Fernández 2014](https://aclanthology.org/W14-4321.pdf)).
+- Decision-detection work on AMI gets only 0.39 F1 on the Agreement class (Fernández 2008) and does
+  not link agreement to a specific proposal. No LLM-era work evaluates agreement on AMI or ICSI.
+- Small taggers: RoBERTa reaches about 91 percent on MRDA's five dialogue-act classes, which include
+  backchannel ([2109.05056](https://arxiv.org/abs/2109.05056)); no public tagger trained on AMI
+  was found.

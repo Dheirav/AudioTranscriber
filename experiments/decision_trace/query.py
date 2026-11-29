@@ -297,20 +297,27 @@ def relevant(question, statement):
         return False
 
 
-def status_from_code(meeting, cited):
-    """'agreed' if someone other than the cited speakers agrees within the next few turns."""
+def agreement_from_code(meeting, cited):
+    """('agreed', who) if someone other than the cited speakers agrees within the next few turns:
+    one strong cue, or weak cues from two people. Otherwise ('stated', [])."""
     pos = {a.id: k for k, a in enumerate(meeting.acts)}
     last = max(pos[a.id] for a in cited)
     speakers = {a.speaker for a in cited}
-    weak = set()
+    strong, weak = set(), set()
     for a in meeting.acts[last + 1:last + 1 + AGREE_WINDOW]:
         if a.speaker in speakers:
             continue
         if STRONG_AGREE.search(a.text):
-            return "agreed"
-        if WEAK_AGREE.search(a.text):
+            strong.add(a.speaker)
+        elif WEAK_AGREE.search(a.text):
             weak.add(a.speaker)
-    return "agreed" if len(weak) >= 2 else "stated"
+    if strong or len(weak) >= 2:
+        return "agreed", sorted(strong | weak)
+    return "stated", []
+
+
+def status_from_code(meeting, cited):
+    return agreement_from_code(meeting, cited)[0]
 
 
 def trace_r5(index, question):
@@ -383,6 +390,39 @@ def rewrite_statement(question, statement, cited_acts):
         return out or statement
     except TruncatedOutput:
         return statement
+
+
+# r8: r7 asked the model who said what, and it named the wrong person in 13 of 76 dev events while
+# still adding agreement the lines do not show. Here the model writes only the content, and code
+# attaches the speakers of the cited lines and, from agreement_from_code, who agreed.
+CONTENT_SYSTEM = """You are given transcript lines from a meeting and a finding drawn from them.
+Write what the lines put forward, as one short phrase with the specifics exactly as the lines give
+them, e.g. "use a radio signal for the locator instead of infrared". Do not say who said it. Do not
+say anyone agreed, decided, rejected or changed anything. Return JSON {"content": "..."}."""
+
+CONTENT_SCHEMA = {"type": "object", "properties": {"content": {"type": "string"}}, "required": ["content"]}
+
+
+def join_names(names):
+    names = list(names)
+    return names[0] if len(names) == 1 else ", ".join(names[:-1]) + " and " + names[-1]
+
+
+def compose_statement(meeting, cited, content):
+    """Speakers and agreement come from the transcript; only the content comes from the model."""
+    status, agreed_by = agreement_from_code(meeting, cited)
+    said = join_names(sorted({a.speaker for a in cited}))
+    tail = f" ({join_names(agreed_by)} agreed)" if status == "agreed" else ""
+    return f"{said}: {content.rstrip('.')}{tail}.", status
+
+
+def restate_content(question, statement, cited_acts):
+    lines = "\n".join(f"{a.speaker}: {a.text}" for a in cited_acts)
+    try:
+        return _chat(CONTENT_SYSTEM, f"QUESTION: {question}\nFINDING: {statement}\nLINES:\n{lines}",
+                     CONTENT_SCHEMA, num_predict=120)["content"].strip()
+    except TruncatedOutput:
+        return ""
 
 
 def trace(index, question):

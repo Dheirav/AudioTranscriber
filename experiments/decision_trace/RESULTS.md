@@ -461,7 +461,7 @@ wording of events changes from run to run, but which gold steps are found hardly
 gate's decisions are identical every time. These are the figures to quote, with the caveat that
 they come from one corpus of scripted meetings and one 7B reader.
 
-## Fixing "the team agreed": two attempts, neither kept
+## Fixing "the team agreed": three attempts, none kept
 
 About a third of r4's dev events are not supported by the lines they cite (25 of 76, hand
 labelled), and the most common reason is overstatement: a proposal from one person written up as
@@ -510,3 +510,130 @@ speakers and the agreed or stated badge from the transcript in code, and the nex
 to go further, so that the model writes only the content ("use a radio signal for the locator")
 while code prefixes the speaker and the status. That removes both of r7's failure modes by
 construction, because the model is never asked who said it.
+
+### r8: speakers and agreement from code, content from the model
+
+The r7 result suggested taking the attribution away from the model altogether. `restate.py` keeps
+r4's events and asks the 7B model only for the content of each one, as a short phrase with no
+speaker and no agreement. Code then writes the statement as "C: use a radio signal for the locator
+(A and D agreed)". The speakers come from the cited lines, and the agreement tail comes from
+`agreement_from_code`, the same check behind the agreed badge, extended to return who agreed. The
+mechanical overclaim count fell to 2 of 76, against 14 for r4 and 5 for r7. It took 197 s for all
+54 dev traces.
+
+Blind hand labels, done the same way as for r7 with 20 fresh r4 items mixed in:
+
+| Dev, same 76 events | r4 | r7 | r8 |
+|---|---|---|---|
+| Supported by the cited lines | 51 | 51 | 37 |
+
+This labelling pass was stricter than the earlier ones: 4 of the 20 hidden r4 items got 0 this
+time after getting 1 before (all four overstate finality, e.g. "the LCD screen design was
+rejected"). Scaled for that, r4 would score about 41 under this pass, so r8 is somewhat worse,
+not better. Of the 23 statements r8 broke, the reasons are:
+
+- **The agreement tail, about 10.** `agreement_from_code` counts a "yeah" from two people anywhere
+  in the next six turns. As a stated or agreed badge that looseness was tolerable, but printed as
+  "(A and D agreed)" it becomes a named claim, and it is often wrong: the "yeah" answers a
+  different point, or the next speaker says "No".
+- **The citation, about 7.** Code credits whoever spoke the cited lines, and r4 often cites the
+  line next to the right one, such as a listener's "yeah" or the turn after the proposal. r4's
+  vague "the team proposed..." hid that. Naming the speaker exposes it. This is the same weakness
+  as the exact-line figure on test (0.46): the reader finds the right moment but not the right
+  line.
+- **The content, the rest.** The model still wrote "the team agreed" or "was changed" inside the
+  content in 6 of the 76, despite the instruction.
+
+### What the three attempts show
+
+The unsupported third of r4's statements does not come mainly from wording that a rewrite can
+fix. Each attempt removed the overclaim it targeted and exposed another error that r4's vague
+wording had been covering, because a 7B reader's citations are only approximately right. Naming
+people more precisely makes the statement more checkable, and on this reader it therefore fails
+more often. None of r6, r7 or r8 goes to test. The demo keeps the r4 wording with the agreed
+badge, and it shows the cited lines under every step, which is the actual safeguard.
+
+Two things would move this, and neither is a prompt. The first is more precise citations: a
+second pass that picks, within the cited window, the line that actually carries the proposal, or a
+bigger reader. The second is a stricter agreement check before anyone's name is printed next to
+it: the reply has to come right after the proposal and must not be followed by a "no" or a
+counter-proposal.
+
+### The agreement check measured against AMI's own annotations
+
+AMI's manual annotations link replies to the utterance they answer and type them as agreement or
+objection. On dev, every act AMI tags as Suggest or Offer (1,348 proposals, 478 of them with an
+agreeing reply from someone else) was run through `agreement_from_code`:
+
+| | |
+|---|---|
+| Precision of "agreed" | 0.51 |
+| Recall of "agreed" | 0.49 |
+| Proposals with a marked objection that code calls agreed | 26 of 60 |
+| People named as agreeing who did agree | 292 of 981 (30 percent) |
+
+The annotators may not link every agreeing reply, so precision may be somewhat understated, but
+the check is close to a coin flip. That is the direct reason r8's "(A and D agreed)" tails failed,
+and it means the demo's agreed badge is not yet reliable either. The same annotations exist for
+about 130 meetings outside dev and test, which is enough to train and test a replacement.
+
+## Re-citing events to the exact line: no gain
+
+`refine.py` takes each r4 event (gate at -5.0), scores the lines around its citation against the
+statement with the bge cross-encoder, skips backchannels, and moves the citation to the best line.
+No language model runs, so which events exist cannot change. `per_event.py` measures, for events
+within 60 s of a gold step, whether the cited line is a gold line and whether its speaker spoke one.
+
+| Dev, 30 or 31 events near a gold step | Cites a gold line | Speaker of a gold line | Steps found exactly |
+|---|---|---|---|
+| Reader's own citation | 0.467 | 0.90 | 0.414 |
+| Best line within 3, keep reader's unless 1 logit worse | 0.484 | 0.84 | 0.483 |
+| Best line within 1, keep reader's unless 1 logit worse | 0.484 | 0.90 | 0.448 |
+| Question plus statement as the query, within 1 | 0.500 | 0.90 | 0.448 |
+
+Every setting is within one event of the reader's own citations, and the wider windows make the
+speaker worse. The lines around a citation are all on the topic, so a relevance scorer cannot tell
+the proposal from the reply to it. The reader's speaker is also already that of a gold line 90
+percent of the time for events near a gold step, which leaves little to gain, and 30 events cannot
+show a small gain. Not run on test. Separating a proposal from its replies is a dialogue-act
+question, which is where the agreement work below goes.
+
+### Rules and a trained detector for agreement
+
+`agreement_eval.py` now scores at two levels. On a single proposal line, the current check looks
+worse than it is, because people make one proposal over several lines and AMI links the reply to
+the last of them. The fair unit is the proposal plus the proposer's next lines, which is also what
+the pipeline passes (the cited span), so the figures below use that.
+
+**Word rules** (`agreement_rules.py`): an objection veto ("no", "yeah but", a leading "well"),
+skipping backchannels, and stopping at the first substantive reply. On dev each rule cut the
+objections called agreed (45 of 110 down to 4) but also cut recall (0.42 down to 0.07), with
+precision flat at 0.70 to 0.74. The words cannot separate an agreeing "Yeah." from a backchannel
+"Yeah.": AMI tags the same word both ways, and most of its agreeing replies are a bare "Okay." or
+"Yeah." tagged Assess.
+
+**A trained detector** (`agreement_model.py`): logistic regression over the reply's words plus its
+length, distance from the proposal, overlap with the proposer and shared content words, trained on
+AMI's reply links in the 107 annotated meetings outside dev and test (32,558 replies, 2,672
+agreeing). On dev it separates agreeing replies with AUC 0.84. Its highest-scoring mistakes are
+mostly replies AMI tags Backchannel ("Okay.", "Yeah."), the case text and timing cannot settle; a
+few look like agreements AMI did not link. The threshold was fixed on dev before test
+(`results/agreement_preregistered.json`): match the current rule's recall and maximise the share of
+named agreers who agreed, because a name printed next to "agreed" is a claim about a person.
+
+| Proposal level | Dev, current | Dev, detector 0.8 | Test, current | Test, detector 0.8 |
+|---|---|---|---|---|
+| Proposals (gold agreed) | 1,348 (801) | 1,348 (801) | 1,266 (607) | 1,266 (607) |
+| Precision of "agreed" | 0.72 | 0.74 | 0.70 | 0.66 |
+| Recall of "agreed" | 0.42 | 0.40 | 0.37 | 0.38 |
+| Objections called agreed | 45 of 110 | 41 of 110 | 26 of 62 | 11 of 62 |
+| Named agreers who agreed | 40 percent | 56 percent | 43 percent | 54 percent |
+
+On test the detector does what it was chosen for, with less than it promised on dev: names are
+right 54 percent of the time against 43, and objections called agreed fall from 26 to 11 of 62,
+while the plain agreed or stated call is no better (precision 0.66 against 0.70, recall the same).
+So it is better at the part that matters most, and still not good enough to print names: one named
+agreer in two is wrong. The demo keeps its agreed or stated badge without names. Separating the
+two kinds of "yeah" most likely needs the audio (a backchannel is said quietly and overlaps the
+speaker), which the transcript does not keep; with the audio deleted after transcription, that
+would have to be measured at transcription time and stored as a feature.

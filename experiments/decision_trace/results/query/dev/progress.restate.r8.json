@@ -1,0 +1,17 @@
+{
+ "started": 1790683071.7661605,
+ "current": "restate dev r8",
+ "stages": [
+  {
+   "name": "restate dev r8",
+   "status": "done",
+   "done": 54,
+   "total": 54,
+   "unit": "traces",
+   "started": 1790683071.7668386,
+   "done_at_start": 0,
+   "finished": 1790683268.9085302
+  }
+ ],
+ "updated": 1790683268.9085417
+}

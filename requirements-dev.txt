@@ -3,3 +3,4 @@ jiwer>=4.0
 whisper-normalizer>=0.1.12
 transformers>=4.44
 accelerate
+scikit-learn>=1.5            # agreement classifier (experiments/decision_trace/agreement_model.py)
