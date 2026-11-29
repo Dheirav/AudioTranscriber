@@ -1,0 +1,22 @@
+{
+ "meeting": "IS1008b",
+ "decisions": [
+  {
+   "statement": "The group should take the decision about which features to include as an action item for after the meeting.",
+   "status": "agreed",
+   "evidence": [
+    "d582",
+    "d591"
+   ],
+   "id": "IS1008b.1",
+   "evidence_acts": [
+    "IS1008b.C.dialog-act.vkaraisk.133",
+    "IS1008b.D.dialog-act.vkaraisk.104"
+   ],
+   "time": "28:03"
+  }
+ ],
+ "dropped_unsupported": 0,
+ "raw_count": 1,
+ "seconds": 10.2
+}

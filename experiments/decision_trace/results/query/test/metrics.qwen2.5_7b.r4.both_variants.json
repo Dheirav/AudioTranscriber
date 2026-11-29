@@ -1,0 +1,68 @@
+{
+ "without_grounding_check": {
+  "trace": {
+   "n": 21,
+   "gold_steps": 56,
+   "scorable_steps": 50,
+   "retrieval_recall": 0.9,
+   "step_recall_exact": 0.46,
+   "step_recall_near": 0.68,
+   "events": 120,
+   "events_on_gold_near": 0.375,
+   "complete_traces_near": 10,
+   "wrongly_not_found": 0,
+   "dropped_by_verifier": 25
+  },
+  "lookup": {
+   "n": 11,
+   "gold_steps": 13,
+   "scorable_steps": 13,
+   "retrieval_recall": 0.923,
+   "step_recall_exact": 0.308,
+   "step_recall_near": 0.615,
+   "events": 53,
+   "events_on_gold_near": 0.264,
+   "complete_traces_near": 7,
+   "wrongly_not_found": 0,
+   "dropped_by_verifier": 8
+  },
+  "not_found": {
+   "n": 8,
+   "correctly_not_found": 2,
+   "dropped_by_verifier": 3
+  }
+ },
+ "with_grounding_check": {
+  "trace": {
+   "n": 21,
+   "gold_steps": 56,
+   "scorable_steps": 50,
+   "retrieval_recall": 0.9,
+   "step_recall_exact": 0.42,
+   "step_recall_near": 0.6,
+   "events": 97,
+   "events_on_gold_near": 0.381,
+   "complete_traces_near": 7,
+   "wrongly_not_found": 0,
+   "dropped_by_verifier": 25
+  },
+  "lookup": {
+   "n": 11,
+   "gold_steps": 13,
+   "scorable_steps": 13,
+   "retrieval_recall": 0.923,
+   "step_recall_exact": 0.308,
+   "step_recall_near": 0.615,
+   "events": 47,
+   "events_on_gold_near": 0.277,
+   "complete_traces_near": 7,
+   "wrongly_not_found": 0,
+   "dropped_by_verifier": 8
+  },
+  "not_found": {
+   "n": 8,
+   "correctly_not_found": 4,
+   "dropped_by_verifier": 3
+  }
+ }
+}

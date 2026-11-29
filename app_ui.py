@@ -5,9 +5,16 @@ from pathlib import Path
 import tempfile
 import time
 
-from hardware_utils import get_gpu_info, get_cpu_info, get_ram_gb, recommend_settings
-from audio_utils import extract_and_normalize_audio
-from transcriber import load_model, segments_to_text
+import hardware_utils
+from audio_utils import prepared_audio
+from transcriber import FORMATTERS, load_model, segments_to_text, transcribe_audio
+
+# Hardware does not change between reruns; without caching, every widget
+# interaction ran nvidia-smi twice.
+get_gpu_info = st.cache_resource(hardware_utils.get_gpu_info)
+get_cpu_info = st.cache_resource(hardware_utils.get_cpu_info)
+get_ram_gb = st.cache_resource(hardware_utils.get_ram_gb)
+recommend_settings = st.cache_resource(hardware_utils.recommend_settings)
 
 
 # Page config
@@ -76,35 +83,20 @@ def get_model_options():
     }
 
 
-def transcribe_with_progress(model, audio_path, fast_mode, progress_bar, status_text):
+def transcribe_with_progress(model, audio_path, fast_mode, language, progress_bar, status_text):
     """Transcribe audio with visual progress updates."""
-    
     status_text.text("🔄 Starting transcription...")
-    
-    # Get segments iterator
-    beam = 1 if fast_mode else 5
-    segments_iter, info = model.transcribe(
-        str(audio_path),
-        beam_size=beam,
-        vad_filter=True,
-        vad_parameters=dict(min_silence_duration_ms=500),
+
+    def on_progress(done, total):
+        progress_bar.progress(min(done / total, 1.0) if total > 0 else 0.0)
+        status_text.text(f"🎙️ Transcribing... {done:.1f}s / {total:.1f}s")
+
+    segments, info = transcribe_audio(
+        model, audio_path, fast_mode=fast_mode, language=language, on_progress=on_progress
     )
-    
-    # Process segments with progress
-    collected = []
-    duration = info.duration
-    
-    for seg in segments_iter:
-        collected.append(seg)
-        # Update progress based on segment end time
-        progress = min(seg.end / duration, 1.0) if duration > 0 else 0
-        progress_bar.progress(progress)
-        status_text.text(f"🎙️ Transcribing... {seg.end:.1f}s / {duration:.1f}s")
-    
     progress_bar.progress(1.0)
     status_text.text("✅ Transcription complete!")
-    
-    return collected
+    return segments, info
 
 
 def main():
@@ -205,6 +197,11 @@ def main():
             help="Faster but slightly less accurate"
         )
         
+        language = st.text_input(
+            "Language code (blank = auto-detect)", value="",
+            help="e.g. en, hi, ta. Setting it skips detection and avoids misdetection"
+        ).strip() or None
+
         # Compute type (auto based on device)
         compute_type = "float16" if device_choice == "cuda" else "int8"
         st.caption(f"Compute type: `{compute_type}`")
@@ -241,29 +238,27 @@ def main():
         status_text = st.empty()
         
         try:
-            # Step 1: Process audio
-            status_text.text("🔊 Processing audio...")
-            progress_bar.progress(0.1)
-            audio_path = extract_and_normalize_audio(input_path)
-            progress_bar.progress(0.2)
-            
-            # Step 2: Load model
+            # Step 1: Load model
             status_text.text(f"🧠 Loading {model_choice} model...")
-            progress_bar.progress(0.3)
+            progress_bar.progress(0.1)
             model = load_model(model_choice, device_choice, compute_type)
-            progress_bar.progress(0.4)
-            
-            # Step 3: Transcribe
-            status_text.text("🎙️ Transcribing...")
-            
-            # Create a sub-progress for transcription
-            transcription_progress = st.progress(0)
-            transcription_status = st.empty()
-            
-            segments = transcribe_with_progress(
-                model, audio_path, fast_mode,
-                transcription_progress, transcription_status
-            )
+            progress_bar.progress(0.2)
+
+            # Step 2: Process audio and transcribe
+            status_text.text("🔊 Processing audio...")
+            progress_bar.progress(0.3)
+            with prepared_audio(input_path) as audio_path:
+                progress_bar.progress(0.4)
+                status_text.text("🎙️ Transcribing...")
+
+                # Create a sub-progress for transcription
+                transcription_progress = st.progress(0)
+                transcription_status = st.empty()
+
+                segments, info = transcribe_with_progress(
+                    model, audio_path, fast_mode, language,
+                    transcription_progress, transcription_status
+                )
             
             progress_bar.progress(0.9)
             
@@ -296,19 +291,22 @@ def main():
                     duration = segments[-1].end
                     st.metric("Duration", f"{duration:.1f}s")
             with col_stat3:
-                st.metric("Words", len(text.split()))
+                st.metric("Words", sum(len(s.text.split()) for s in segments))
+            st.caption(f"Language: `{info.language}` ({info.language_probability:.0%})")
             
             # Transcript text
             st.text_area("Transcript output", text, height=400, label_visibility="collapsed")
             
-            # Download button
-            st.download_button(
-                "📥 Download Transcript",
-                text,
-                file_name=f"{output_name}.txt",
-                mime="text/plain",
-                use_container_width=True
-            )
+            # Download buttons, one per format
+            for fmt_col, fmt in zip(st.columns(len(FORMATTERS)), FORMATTERS):
+                with fmt_col:
+                    st.download_button(
+                        f"📥 Download .{fmt}",
+                        FORMATTERS[fmt](segments),
+                        file_name=f"{output_name}.{fmt}",
+                        mime="text/plain",
+                        use_container_width=True
+                    )
             
         except Exception as e:
             st.error(f"❌ Error: {str(e)}")

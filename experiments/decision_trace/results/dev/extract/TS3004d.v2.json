@@ -1,0 +1,277 @@
+{
+ "meeting": "TS3004d",
+ "decisions": [
+  {
+   "statement": "The remote control will have a slide open function.",
+   "status": "agreed",
+   "evidence": [
+    "d42",
+    "d46",
+    "d49",
+    "d50",
+    "d51",
+    "d53",
+    "d54",
+    "d55",
+    "d56",
+    "d57",
+    "d58"
+   ],
+   "id": "TS3004d.1",
+   "evidence_acts": [
+    "TS3004d.A.dialog-act.dharshi.19",
+    "TS3004d.B.dialog-act.dharshi.13",
+    "TS3004d.A.dialog-act.dharshi.24",
+    "TS3004d.C.dialog-act.dharshi.12",
+    "TS3004d.A.dialog-act.dharshi.25",
+    "TS3004d.A.dialog-act.dharshi.27",
+    "TS3004d.C.dialog-act.dharshi.13",
+    "TS3004d.A.dialog-act.dharshi.28",
+    "TS3004d.A.dialog-act.dharshi.29",
+    "TS3004d.B.dialog-act.dharshi.15",
+    "TS3004d.C.dialog-act.dharshi.14"
+   ],
+   "time": "02:02"
+  },
+  {
+   "statement": "The remote control will use an advanced chip for speech recognition.",
+   "status": "agreed",
+   "evidence": [
+    "d41",
+    "d42",
+    "d43",
+    "d44",
+    "d45",
+    "d46",
+    "d47",
+    "d48",
+    "d49",
+    "d50",
+    "d51",
+    "d52",
+    "d53",
+    "d54",
+    "d55"
+   ],
+   "id": "TS3004d.2",
+   "evidence_acts": [
+    "TS3004d.B.dialog-act.dharshi.11",
+    "TS3004d.A.dialog-act.dharshi.19",
+    "TS3004d.A.dialog-act.dharshi.20",
+    "TS3004d.A.dialog-act.dharshi.21",
+    "TS3004d.B.dialog-act.dharshi.12",
+    "TS3004d.B.dialog-act.dharshi.13",
+    "TS3004d.A.dialog-act.dharshi.22",
+    "TS3004d.A.dialog-act.dharshi.23",
+    "TS3004d.A.dialog-act.dharshi.24",
+    "TS3004d.C.dialog-act.dharshi.12",
+    "TS3004d.A.dialog-act.dharshi.25",
+    "TS3004d.B.dialog-act.dharshi.14",
+    "TS3004d.A.dialog-act.dharshi.27",
+    "TS3004d.C.dialog-act.dharshi.13",
+    "TS3004d.A.dialog-act.dharshi.28"
+   ],
+   "time": "01:59"
+  },
+  {
+   "statement": "The remote control will be square with round corners.",
+   "status": "agreed",
+   "evidence": [
+    "d70",
+    "d71",
+    "d72",
+    "d260",
+    "d261",
+    "d262",
+    "d263",
+    "d264",
+    "d265",
+    "d266",
+    "d267",
+    "d268",
+    "d269",
+    "d270",
+    "d271",
+    "d272",
+    "d274",
+    "d289"
+   ],
+   "id": "TS3004d.3",
+   "evidence_acts": [
+    "TS3004d.C.dialog-act.dharshi.20",
+    "TS3004d.C.dialog-act.dharshi.21",
+    "TS3004d.C.dialog-act.dharshi.22",
+    "TS3004d.B.dialog-act.dharshi.101",
+    "TS3004d.B.dialog-act.dharshi.102",
+    "TS3004d.C.dialog-act.dharshi.76",
+    "TS3004d.D.dialog-act.dharshi.31",
+    "TS3004d.C.dialog-act.dharshi.77",
+    "TS3004d.B.dialog-act.dharshi.103",
+    "TS3004d.B.dialog-act.dharshi.104",
+    "TS3004d.B.dialog-act.dharshi.105",
+    "TS3004d.B.dialog-act.dharshi.106",
+    "TS3004d.C.dialog-act.dharshi.78",
+    "TS3004d.B.dialog-act.dharshi.107",
+    "TS3004d.C.dialog-act.dharshi.79",
+    "TS3004d.B.dialog-act.dharshi.108",
+    "TS3004d.B.dialog-act.dharshi.109",
+    "TS3004d.C.dialog-act.dharshi.81"
+   ],
+   "time": "03:05"
+  },
+  {
+   "statement": "The remote control will have a hard plastic material, and the buttons can change color and be transparent.",
+   "status": "agreed",
+   "evidence": [
+    "d73",
+    "d74",
+    "d75",
+    "d76",
+    "d140",
+    "d141",
+    "d142",
+    "d143",
+    "d144",
+    "d145",
+    "d280",
+    "d283",
+    "d290",
+    "d295",
+    "d316",
+    "d347",
+    "d380",
+    "d382",
+    "d395",
+    "d401",
+    "d493",
+    "d501",
+    "d502"
+   ],
+   "id": "TS3004d.4",
+   "evidence_acts": [
+    "TS3004d.C.dialog-act.dharshi.23",
+    "TS3004d.D.dialog-act.dharshi.2",
+    "TS3004d.C.dialog-act.dharshi.24",
+    "TS3004d.C.dialog-act.dharshi.25",
+    "TS3004d.B.dialog-act.dharshi.45",
+    "TS3004d.D.dialog-act.dharshi.10",
+    "TS3004d.C.dialog-act.dharshi.49",
+    "TS3004d.B.dialog-act.dharshi.46",
+    "TS3004d.B.dialog-act.dharshi.47",
+    "TS3004d.C.dialog-act.dharshi.50",
+    "TS3004d.D.dialog-act.dharshi.35",
+    "TS3004d.B.dialog-act.dharshi.111",
+    "TS3004d.A.dialog-act.dharshi.73",
+    "TS3004d.D.dialog-act.dharshi.42",
+    "TS3004d.C.dialog-act.dharshi.87",
+    "TS3004d.A.dialog-act.dharshi.84",
+    "TS3004d.A.dialog-act.dharshi.94",
+    "TS3004d.D.dialog-act.dharshi.64",
+    "TS3004d.D.dialog-act.dharshi.70",
+    "TS3004d.D.dialog-act.dharshi.73",
+    "TS3004d.A.dialog-act.dharshi.126",
+    "TS3004d.B.dialog-act.dharshi.154",
+    "TS3004d.A.dialog-act.dharshi.128"
+   ],
+   "time": "03:16"
+  },
+  {
+   "statement": "The product is targeted at a young group under forty years old.",
+   "status": "agreed",
+   "evidence": [
+    "d716",
+    "d718",
+    "d720",
+    "d723"
+   ],
+   "id": "TS3004d.5",
+   "evidence_acts": [
+    "TS3004d.D.dialog-act.dharshi.185",
+    "TS3004d.A.dialog-act.dharshi.208",
+    "TS3004d.A.dialog-act.dharshi.209",
+    "TS3004d.A.dialog-act.dharshi.210"
+   ],
+   "time": "23:15"
+  },
+  {
+   "statement": "The product will have a fancy look-and-feel with changeable fronts and backlighting.",
+   "status": "agreed",
+   "evidence": [
+    "d504",
+    "d509",
+    "d561",
+    "d572",
+    "d725",
+    "d736"
+   ],
+   "id": "TS3004d.6",
+   "evidence_acts": [
+    "TS3004d.A.dialog-act.dharshi.130",
+    "TS3004d.D.dialog-act.dharshi.120",
+    "TS3004d.D.dialog-act.dharshi.135",
+    "TS3004d.D.dialog-act.dharshi.139",
+    "TS3004d.C.dialog-act.dharshi.155",
+    "TS3004d.C.dialog-act.dharshi.160"
+   ],
+   "time": "17:35"
+  },
+  {
+   "statement": "The product is given a score of 3 for being innovative with new features like speech function, scrollwheel, and slide.",
+   "status": "agreed",
+   "evidence": [
+    "d640",
+    "d648",
+    "d651",
+    "d739"
+   ],
+   "id": "TS3004d.7",
+   "evidence_acts": [
+    "TS3004d.A.dialog-act.dharshi.176",
+    "TS3004d.D.dialog-act.dharshi.168",
+    "TS3004d.A.dialog-act.dharshi.181",
+    "TS3004d.C.dialog-act.dharshi.162"
+   ],
+   "time": "21:31"
+  },
+  {
+   "statement": "The production cost of the remote control is twelve point three Euros, including a regular chip and sample speaker.",
+   "status": "agreed",
+   "evidence": [
+    "d804",
+    "d810",
+    "d826",
+    "d837"
+   ],
+   "id": "TS3004d.8",
+   "evidence_acts": [
+    "TS3004d.D.dialog-act.dharshi.215",
+    "TS3004d.B.dialog-act.dharshi.223",
+    "TS3004d.A.dialog-act.dharshi.251",
+    "TS3004d.C.dialog-act.dharshi.184"
+   ],
+   "time": "26:23"
+  },
+  {
+   "statement": "The project will proceed with evaluation after production.",
+   "status": "proposed",
+   "evidence": [
+    "d965",
+    "d966",
+    "d967",
+    "d968"
+   ],
+   "id": "TS3004d.9",
+   "evidence_acts": [
+    "TS3004d.A.dialog-act.dharshi.300",
+    "TS3004d.A.dialog-act.dharshi.301",
+    "TS3004d.B.dialog-act.dharshi.263",
+    "TS3004d.A.dialog-act.dharshi.303"
+   ],
+   "time": "32:09"
+  }
+ ],
+ "dropped_unsupported": 0,
+ "raw_count": 19,
+ "split_retries": 0,
+ "seconds": 73.2
+}

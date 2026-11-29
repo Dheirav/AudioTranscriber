@@ -1,0 +1,4412 @@
+[
+{
+"id": "IS1009a.D.asr.0",
+"speaker": "D",
+"start": 22.99,
+"end": 24.99,
+"text": "The microphone is supposed to be to your right."
+},
+{
+"id": "IS1009a.D.asr.1",
+"speaker": "D",
+"start": 24.99,
+"end": 57.83,
+"text": "I think so."
+},
+{
+"id": "IS1009a.A.asr.0",
+"speaker": "A",
+"start": 28.11,
+"end": 59.63,
+"text": "and then where's the other one? Oh, here. Okay. Everybody ready? I think the first thing we do is"
+},
+{
+"id": "IS1009a.D.asr.2",
+"speaker": "D",
+"start": 57.83,
+"end": 60.83,
+"text": "I think the first thing we do is introduce ourselves."
+},
+{
+"id": "IS1009a.A.asr.1",
+"speaker": "A",
+"start": 59.63,
+"end": 67.25,
+"text": "introduce ourselves and misname and what your function is. So maybe we start with you."
+},
+{
+"id": "IS1009a.D.asr.3",
+"speaker": "D",
+"start": 60.83,
+"end": 63.5,
+"text": "Yeah, that's a good plan."
+},
+{
+"id": "IS1009a.B.asr.0",
+"speaker": "B",
+"start": 61.23,
+"end": 62.15,
+"text": "That's a good point."
+},
+{
+"id": "IS1009a.C.asr.0",
+"speaker": "C",
+"start": 61.42,
+"end": 65.42,
+"text": "What's your name and what your function is?"
+},
+{
+"id": "IS1009a.B.asr.1",
+"speaker": "B",
+"start": 62.15,
+"end": 66.65,
+"text": "And your name and what your function is, so maybe."
+},
+{
+"id": "IS1009a.D.asr.4",
+"speaker": "D",
+"start": 63.5,
+"end": 66.53,
+"text": "Name and what your function is."
+},
+{
+"id": "IS1009a.C.asr.1",
+"speaker": "C",
+"start": 65.42,
+"end": 71.42,
+"text": "My name is Fransana and I'm a user interface."
+},
+{
+"id": "IS1009a.D.asr.5",
+"speaker": "D",
+"start": 66.53,
+"end": 67.53,
+"text": "Okay, thank you."
+},
+{
+"id": "IS1009a.B.asr.2",
+"speaker": "B",
+"start": 66.65,
+"end": 67.45,
+"text": "OK."
+},
+{
+"id": "IS1009a.A.asr.2",
+"speaker": "A",
+"start": 67.25,
+"end": 75.92,
+"text": "Yeah, my name is Fransena and user interface. My role is main responsibility is user interface"
+},
+{
+"id": "IS1009a.B.asr.3",
+"speaker": "B",
+"start": 67.45,
+"end": 71.45,
+"text": "Yeah, my name is Fransana, and I'm a user interface."
+},
+{
+"id": "IS1009a.D.asr.6",
+"speaker": "D",
+"start": 67.53,
+"end": 71.53,
+"text": "Yeah, my name is Transana and I'm a user interface."
+},
+{
+"id": "IS1009a.C.asr.2",
+"speaker": "C",
+"start": 71.42,
+"end": 75.97,
+"text": "My main responsibility is user interface."
+},
+{
+"id": "IS1009a.B.asr.4",
+"speaker": "B",
+"start": 71.45,
+"end": 76.65,
+"text": "My role is the main responsibility is user interface,"
+},
+{
+"id": "IS1009a.D.asr.7",
+"speaker": "D",
+"start": 71.53,
+"end": 76.39,
+"text": "My role is, main responsibility is user interface."
+},
+{
+"id": "IS1009a.C.asr.3",
+"speaker": "C",
+"start": 75.97,
+"end": 88.87,
+"text": "And my role is to design a television remote control."
+},
+{
+"id": "IS1009a.D.asr.8",
+"speaker": "D",
+"start": 76.39,
+"end": 81.68,
+"text": "And my role is to design a television remote control."
+},
+{
+"id": "IS1009a.A.asr.3",
+"speaker": "A",
+"start": 76.56,
+"end": 80.72,
+"text": "and my role is to design a television remote control."
+},
+{
+"id": "IS1009a.B.asr.5",
+"speaker": "B",
+"start": 76.65,
+"end": 103.82,
+"text": "and my role is to design a television remote control."
+},
+{
+"id": "IS1009a.A.asr.4",
+"speaker": "A",
+"start": 81.68,
+"end": 97.57,
+"text": "Okay. And your name is? And my responsibilities are"
+},
+{
+"id": "IS1009a.D.asr.9",
+"speaker": "D",
+"start": 81.68,
+"end": 83.13,
+"text": "Okay."
+},
+{
+"id": "IS1009a.D.asr.10",
+"speaker": "D",
+"start": 83.13,
+"end": 85.13,
+"text": "And I'm a marketing person."
+},
+{
+"id": "IS1009a.D.asr.11",
+"speaker": "D",
+"start": 85.13,
+"end": 87.13,
+"text": "I want to figure out how to sell them."
+},
+{
+"id": "IS1009a.D.asr.12",
+"speaker": "D",
+"start": 87.13,
+"end": 100.71,
+"text": "My name is Eileen."
+},
+{
+"id": "IS1009a.C.asr.4",
+"speaker": "C",
+"start": 88.87,
+"end": 89.87,
+"text": "My name is Aileen."
+},
+{
+"id": "IS1009a.C.asr.5",
+"speaker": "C",
+"start": 89.87,
+"end": 92.8,
+"text": "I'm Janvi."
+},
+{
+"id": "IS1009a.C.asr.6",
+"speaker": "C",
+"start": 92.8,
+"end": 95.8,
+"text": "My role is industrial designer."
+},
+{
+"id": "IS1009a.C.asr.7",
+"speaker": "C",
+"start": 95.8,
+"end": 102.9,
+"text": "And my responsibilities are deal with the technical functional designs"
+},
+{
+"id": "IS1009a.A.asr.5",
+"speaker": "A",
+"start": 100.34,
+"end": 105.94,
+"text": "deal with the technical functional designs and specifications of user interface and dealing"
+},
+{
+"id": "IS1009a.D.asr.13",
+"speaker": "D",
+"start": 100.71,
+"end": 105.71,
+"text": "I deal with the technical functional designs and the specifications of user interface"
+},
+{
+"id": "IS1009a.C.asr.8",
+"speaker": "C",
+"start": 102.9,
+"end": 117.37,
+"text": "and specifications of user interface and dealing with user interface design."
+},
+{
+"id": "IS1009a.B.asr.6",
+"speaker": "B",
+"start": 103.82,
+"end": 106.05,
+"text": "Specifications of user interface,"
+},
+{
+"id": "IS1009a.D.asr.14",
+"speaker": "D",
+"start": 105.71,
+"end": 107.74,
+"text": "and dealing with user interface design."
+},
+{
+"id": "IS1009a.A.asr.6",
+"speaker": "A",
+"start": 105.94,
+"end": 111.38,
+"text": "with user interface design. Very good. And as you already know, I'm Betsy. I'm the project"
+},
+{
+"id": "IS1009a.B.asr.7",
+"speaker": "B",
+"start": 106.05,
+"end": 114.7,
+"text": "and with user interface."
+},
+{
+"id": "IS1009a.D.asr.15",
+"speaker": "D",
+"start": 107.74,
+"end": 108.74,
+"text": "Very good."
+},
+{
+"id": "IS1009a.D.asr.16",
+"speaker": "D",
+"start": 108.74,
+"end": 110.74,
+"text": "And as you already know, I'm Betsy."
+},
+{
+"id": "IS1009a.D.asr.17",
+"speaker": "D",
+"start": 110.74,
+"end": 112.74,
+"text": "I'm the project manager for today."
+},
+{
+"id": "IS1009a.A.asr.7",
+"speaker": "A",
+"start": 111.38,
+"end": 117.7,
+"text": "manager for today. So why don't we look at the presentation to see what we really are supposed"
+},
+{
+"id": "IS1009a.D.asr.18",
+"speaker": "D",
+"start": 112.74,
+"end": 118.74,
+"text": "So why don't we look at the presentation to see what you really are supposed to do."
+},
+{
+"id": "IS1009a.B.asr.8",
+"speaker": "B",
+"start": 114.7,
+"end": 117.34,
+"text": "Presentation, to see what we really"
+},
+{
+"id": "IS1009a.B.asr.9",
+"speaker": "B",
+"start": 117.34,
+"end": 134.57,
+"text": "are supposed to do when we get each of us,"
+},
+{
+"id": "IS1009a.C.asr.9",
+"speaker": "C",
+"start": 117.37,
+"end": 134.14,
+"text": "We're supposed to do."
+},
+{
+"id": "IS1009a.A.asr.8",
+"speaker": "A",
+"start": 117.7,
+"end": 129.54,
+"text": "to do. Yes, opening, quaintance, tool training. Well, the tools, I think we already, I guess the tool"
+},
+{
+"id": "IS1009a.D.asr.19",
+"speaker": "D",
+"start": 118.74,
+"end": 123.52,
+"text": "Okay."
+},
+{
+"id": "IS1009a.D.asr.20",
+"speaker": "D",
+"start": 123.52,
+"end": 125.52,
+"text": "I think Quentin's tool training."
+},
+{
+"id": "IS1009a.D.asr.21",
+"speaker": "D",
+"start": 125.52,
+"end": 131.52,
+"text": "Well, the tools, I think we already, I guess the tools really are with the computer."
+},
+{
+"id": "IS1009a.A.asr.9",
+"speaker": "A",
+"start": 129.54,
+"end": 136.26,
+"text": "is really our the computer, as far as I can see. We get each of us will get instructions and we'll"
+},
+{
+"id": "IS1009a.D.asr.22",
+"speaker": "D",
+"start": 131.52,
+"end": 137.52,
+"text": "As far as I can see, each of us will get instructions and we'll take it from their"
+},
+{
+"id": "IS1009a.C.asr.10",
+"speaker": "C",
+"start": 134.14,
+"end": 150.45,
+"text": "Two of us will get instructions."
+},
+{
+"id": "IS1009a.B.asr.10",
+"speaker": "B",
+"start": 134.57,
+"end": 138.82,
+"text": "we'll get instructions from their project plan"
+},
+{
+"id": "IS1009a.A.asr.10",
+"speaker": "A",
+"start": 136.26,
+"end": 142.66,
+"text": "take it from their project plan that falls under the same heading pretty much. I don't think we"
+},
+{
+"id": "IS1009a.D.asr.23",
+"speaker": "D",
+"start": 137.52,
+"end": 141.52,
+"text": "project plan that falls under the same heading pretty much."
+},
+{
+"id": "IS1009a.B.asr.11",
+"speaker": "B",
+"start": 138.82,
+"end": 141.99,
+"text": "that falls under the same heading, pretty much."
+},
+{
+"id": "IS1009a.D.asr.24",
+"speaker": "D",
+"start": 141.52,
+"end": 145.52,
+"text": "I don't think we have any great discussion at this point."
+},
+{
+"id": "IS1009a.B.asr.12",
+"speaker": "B",
+"start": 141.99,
+"end": 149.55,
+"text": "I don't think we have any great discussion."
+},
+{
+"id": "IS1009a.A.asr.11",
+"speaker": "A",
+"start": 142.66,
+"end": 152.43,
+"text": "have any great discussion at this point. Here is what this thing should be. This thing we are going"
+},
+{
+"id": "IS1009a.D.asr.25",
+"speaker": "D",
+"start": 145.52,
+"end": 149.53,
+"text": "No."
+},
+{
+"id": "IS1009a.D.asr.26",
+"speaker": "D",
+"start": 149.53,
+"end": 151.53,
+"text": "Here is what this thing should be."
+},
+{
+"id": "IS1009a.B.asr.13",
+"speaker": "B",
+"start": 149.55,
+"end": 151.79,
+"text": "Here is what this thing should be."
+},
+{
+"id": "IS1009a.C.asr.11",
+"speaker": "C",
+"start": 150.45,
+"end": 155.41,
+"text": "And this thing should be the same way of design."
+},
+{
+"id": "IS1009a.D.asr.27",
+"speaker": "D",
+"start": 151.53,
+"end": 160.56,
+"text": "This thing we are going to design as a new remote control, should be original, trendy."
+},
+{
+"id": "IS1009a.B.asr.14",
+"speaker": "B",
+"start": 151.79,
+"end": 155.32,
+"text": "This thing we are going to design."
+},
+{
+"id": "IS1009a.A.asr.12",
+"speaker": "A",
+"start": 152.43,
+"end": 162.19,
+"text": "to design is a new remote control should be original, trendy, and of course user friendly."
+},
+{
+"id": "IS1009a.B.asr.15",
+"speaker": "B",
+"start": 155.32,
+"end": 160.86,
+"text": "It's a new remote control, should be original, trendy,"
+},
+{
+"id": "IS1009a.C.asr.12",
+"speaker": "C",
+"start": 155.41,
+"end": 157.5,
+"text": "There's a new remote control."
+},
+{
+"id": "IS1009a.C.asr.13",
+"speaker": "C",
+"start": 157.5,
+"end": 159.5,
+"text": "Two people original."
+},
+{
+"id": "IS1009a.C.asr.14",
+"speaker": "C",
+"start": 159.5,
+"end": 160.5,
+"text": "We trained it."
+},
+{
+"id": "IS1009a.C.asr.15",
+"speaker": "C",
+"start": 160.5,
+"end": 167.18,
+"text": "And of course you just want to make some notes about"
+},
+{
+"id": "IS1009a.D.asr.28",
+"speaker": "D",
+"start": 160.56,
+"end": 195.02,
+"text": "And of course, maybe I'm going to make some notes of that."
+},
+{
+"id": "IS1009a.B.asr.16",
+"speaker": "B",
+"start": 160.86,
+"end": 165.26,
+"text": "and of course, users."
+},
+{
+"id": "IS1009a.A.asr.13",
+"speaker": "A",
+"start": 165.02,
+"end": 198.8,
+"text": "So maybe you want to make some notes of that. Okay. All right. Here is what the functional"
+},
+{
+"id": "IS1009a.B.asr.17",
+"speaker": "B",
+"start": 165.26,
+"end": 197.5,
+"text": "So maybe I'll make some notes of that."
+},
+{
+"id": "IS1009a.D.asr.29",
+"speaker": "D",
+"start": 195.02,
+"end": 197.5,
+"text": "Okay."
+},
+{
+"id": "IS1009a.B.asr.18",
+"speaker": "B",
+"start": 197.5,
+"end": 204.38,
+"text": "Here is what the functional design is supposed to achieve."
+},
+{
+"id": "IS1009a.D.asr.30",
+"speaker": "D",
+"start": 197.5,
+"end": 201.5,
+"text": "Here is what the functional design is supposed to achieve."
+},
+{
+"id": "IS1009a.C.asr.16",
+"speaker": "C",
+"start": 197.55,
+"end": 202.55,
+"text": "here is what the functional design is supposed to achieve."
+},
+{
+"id": "IS1009a.A.asr.14",
+"speaker": "A",
+"start": 198.8,
+"end": 206.4,
+"text": "design is supposed to achieve. That is, it's going to be individual work. And then at the meeting,"
+},
+{
+"id": "IS1009a.D.asr.31",
+"speaker": "D",
+"start": 201.5,
+"end": 208.14,
+"text": "That is, it's going to be individual work and then at the meeting we'll discuss what"
+},
+{
+"id": "IS1009a.C.asr.17",
+"speaker": "C",
+"start": 202.55,
+"end": 205.45,
+"text": "That is, it can be individual work."
+},
+{
+"id": "IS1009a.B.asr.19",
+"speaker": "B",
+"start": 204.38,
+"end": 206.54,
+"text": "It can be individual work, and then at the meeting"
+},
+{
+"id": "IS1009a.C.asr.18",
+"speaker": "C",
+"start": 205.45,
+"end": 211.54,
+"text": "And then at the meeting we'll discuss what we have come up with."
+},
+{
+"id": "IS1009a.A.asr.15",
+"speaker": "A",
+"start": 206.4,
+"end": 213.52,
+"text": "we'll discuss what we have come up with. The same goes for the conceptual design."
+},
+{
+"id": "IS1009a.B.asr.20",
+"speaker": "B",
+"start": 206.54,
+"end": 211.58,
+"text": "we'll discuss what we have come up with."
+},
+{
+"id": "IS1009a.D.asr.32",
+"speaker": "D",
+"start": 208.14,
+"end": 211.14,
+"text": "we have come up with."
+},
+{
+"id": "IS1009a.D.asr.33",
+"speaker": "D",
+"start": 211.14,
+"end": 214.14,
+"text": "The same goes for the conceptual design."
+},
+{
+"id": "IS1009a.C.asr.19",
+"speaker": "C",
+"start": 211.54,
+"end": 214.54,
+"text": "The same goes for the conceptual design."
+},
+{
+"id": "IS1009a.B.asr.21",
+"speaker": "B",
+"start": 211.58,
+"end": 214.34,
+"text": "The same goes for the conceptual design."
+},
+{
+"id": "IS1009a.D.asr.34",
+"speaker": "D",
+"start": 214.14,
+"end": 218.14,
+"text": "There will be individual work and then discussion afterwards."
+},
+{
+"id": "IS1009a.A.asr.16",
+"speaker": "A",
+"start": 214.16,
+"end": 221.46,
+"text": "There will be individual work, which and then discussion afterwards, detail design. Same thing,"
+},
+{
+"id": "IS1009a.B.asr.22",
+"speaker": "B",
+"start": 214.34,
+"end": 217.5,
+"text": "There will be individual work, and then discussion"
+},
+{
+"id": "IS1009a.C.asr.20",
+"speaker": "C",
+"start": 214.54,
+"end": 216.83,
+"text": "There will be individual work."
+},
+{
+"id": "IS1009a.C.asr.21",
+"speaker": "C",
+"start": 216.83,
+"end": 222.99,
+"text": "And then discussion afterwards."
+},
+{
+"id": "IS1009a.B.asr.23",
+"speaker": "B",
+"start": 217.5,
+"end": 220.98,
+"text": "afterwards, detailed design."
+},
+{
+"id": "IS1009a.D.asr.35",
+"speaker": "D",
+"start": 218.14,
+"end": 220.71,
+"text": "Detailed design."
+},
+{
+"id": "IS1009a.D.asr.36",
+"speaker": "D",
+"start": 220.71,
+"end": 236.19,
+"text": "Okay, so three different types of design that we're going to be concerned about."
+},
+{
+"id": "IS1009a.B.asr.24",
+"speaker": "B",
+"start": 220.98,
+"end": 222.71,
+"text": "Same thing, basically."
+},
+{
+"id": "IS1009a.A.asr.17",
+"speaker": "A",
+"start": 221.54,
+"end": 262.4,
+"text": "basically. You can't write this thing. Yes. Then tool training, try the whiteboard,"
+},
+{
+"id": "IS1009a.B.asr.25",
+"speaker": "B",
+"start": 222.71,
+"end": 226.75,
+"text": "Three different types of design that we're going to be concerned with."
+},
+{
+"id": "IS1009a.C.asr.22",
+"speaker": "C",
+"start": 222.99,
+"end": 248.76,
+"text": "Three different types of design that we could be concerned about."
+},
+{
+"id": "IS1009a.B.asr.26",
+"speaker": "B",
+"start": 226.75,
+"end": 251.77,
+"text": "We should redesign it."
+},
+{
+"id": "IS1009a.D.asr.37",
+"speaker": "D",
+"start": 236.19,
+"end": 238.35,
+"text": "Function, conceptual."
+},
+{
+"id": "IS1009a.D.asr.38",
+"speaker": "D",
+"start": 238.35,
+"end": 252.73,
+"text": "Maybe we should redesign it."
+},
+{
+"id": "IS1009a.C.asr.23",
+"speaker": "C",
+"start": 248.76,
+"end": 252.76,
+"text": "We should redesign it."
+},
+{
+"id": "IS1009a.B.asr.27",
+"speaker": "B",
+"start": 251.77,
+"end": 252.77,
+"text": "Yes."
+},
+{
+"id": "IS1009a.D.asr.39",
+"speaker": "D",
+"start": 252.73,
+"end": 260.62,
+"text": "After we finish the remote control, we'll get to that."
+},
+{
+"id": "IS1009a.C.asr.24",
+"speaker": "C",
+"start": 252.76,
+"end": 260.5,
+"text": "After we finish the remote control, we'll get to that."
+},
+{
+"id": "IS1009a.B.asr.28",
+"speaker": "B",
+"start": 252.77,
+"end": 256.69,
+"text": "After we finish the remote control, we'll get to that."
+},
+{
+"id": "IS1009a.B.asr.29",
+"speaker": "B",
+"start": 256.69,
+"end": 262.6,
+"text": "Then tool training, try out the whiteboard."
+},
+{
+"id": "IS1009a.C.asr.25",
+"speaker": "C",
+"start": 260.5,
+"end": 262.5,
+"text": "Two training, try the whiteboard."
+},
+{
+"id": "IS1009a.D.asr.40",
+"speaker": "D",
+"start": 260.62,
+"end": 262.62,
+"text": "Tool training, try out the whiteboard."
+},
+{
+"id": "IS1009a.A.asr.18",
+"speaker": "A",
+"start": 262.4,
+"end": 267.84,
+"text": "participant control, their favorite animal. Does anybody want to go and see how the whiteboard"
+},
+{
+"id": "IS1009a.C.asr.26",
+"speaker": "C",
+"start": 262.5,
+"end": 264.5,
+"text": "That's the control of the favorite animal."
+},
+{
+"id": "IS1009a.B.asr.30",
+"speaker": "B",
+"start": 262.6,
+"end": 264.72,
+"text": "It's in control of the favorite animal."
+},
+{
+"id": "IS1009a.D.asr.41",
+"speaker": "D",
+"start": 262.62,
+"end": 264.62,
+"text": "What's in the control, the favorite animal."
+},
+{
+"id": "IS1009a.C.asr.27",
+"speaker": "C",
+"start": 264.5,
+"end": 268.5,
+"text": "Does anybody want to go and see how the whiteboard works?"
+},
+{
+"id": "IS1009a.D.asr.42",
+"speaker": "D",
+"start": 264.62,
+"end": 270.62,
+"text": "Does anybody want to go and see how the whiteboard works so that in case we have to, in the next"
+},
+{
+"id": "IS1009a.B.asr.31",
+"speaker": "B",
+"start": 264.72,
+"end": 268.76,
+"text": "Does anybody want to go and see how the whiteboard works,"
+},
+{
+"id": "IS1009a.A.asr.19",
+"speaker": "A",
+"start": 267.84,
+"end": 272.4,
+"text": "works so that in case we have to in the next meeting present something on the whiteboard,"
+},
+{
+"id": "IS1009a.C.asr.28",
+"speaker": "C",
+"start": 268.5,
+"end": 272.5,
+"text": "So that in case we have to in the next meeting present something on the whiteboard,"
+},
+{
+"id": "IS1009a.B.asr.32",
+"speaker": "B",
+"start": 268.76,
+"end": 271.08,
+"text": "so that in case we have to win the next mission,"
+},
+{
+"id": "IS1009a.D.asr.43",
+"speaker": "D",
+"start": 270.62,
+"end": 272.62,
+"text": "meeting, present something on the whiteboard."
+},
+{
+"id": "IS1009a.B.asr.33",
+"speaker": "B",
+"start": 271.08,
+"end": 274.67,
+"text": "present something on the whiteboard,"
+},
+{
+"id": "IS1009a.C.asr.29",
+"speaker": "C",
+"start": 272.5,
+"end": 277.94,
+"text": "you want to go Aileen and see what I can do."
+},
+{
+"id": "IS1009a.A.asr.20",
+"speaker": "A",
+"start": 274.43,
+"end": 289.46,
+"text": "you want to go Eileen and whether you, without hanging yourself. And remember you have to press"
+},
+{
+"id": "IS1009a.B.asr.34",
+"speaker": "B",
+"start": 274.67,
+"end": 276.11,
+"text": "you want to go high-leaning."
+},
+{
+"id": "IS1009a.D.asr.44",
+"speaker": "D",
+"start": 274.97,
+"end": 277.97,
+"text": "Okay, I'll see what I can do."
+},
+{
+"id": "IS1009a.B.asr.35",
+"speaker": "B",
+"start": 276.11,
+"end": 276.61,
+"text": "OK."
+},
+{
+"id": "IS1009a.B.asr.36",
+"speaker": "B",
+"start": 276.61,
+"end": 277.55,
+"text": "See what I can do."
+},
+{
+"id": "IS1009a.B.asr.37",
+"speaker": "B",
+"start": 277.55,
+"end": 278.67,
+"text": "Winning you."
+},
+{
+"id": "IS1009a.C.asr.30",
+"speaker": "C",
+"start": 277.94,
+"end": 279.94,
+"text": "Without hanging yourself."
+},
+{
+"id": "IS1009a.D.asr.45",
+"speaker": "D",
+"start": 277.97,
+"end": 284.97,
+"text": "See if I remember how to draw a kitty cat or a rabbit or something."
+},
+{
+"id": "IS1009a.B.asr.38",
+"speaker": "B",
+"start": 278.67,
+"end": 280.07,
+"text": "Without hanging yourself."
+},
+{
+"id": "IS1009a.C.asr.31",
+"speaker": "C",
+"start": 279.94,
+"end": 284.94,
+"text": "See if I remember how to draw a kitty cat or a rabbit."
+},
+{
+"id": "IS1009a.B.asr.39",
+"speaker": "B",
+"start": 280.07,
+"end": 288.06,
+"text": "See if I remember how to draw a kitty cat or a rabbit or something."
+},
+{
+"id": "IS1009a.C.asr.32",
+"speaker": "C",
+"start": 284.94,
+"end": 290.75,
+"text": "And remember you have to press so it works."
+},
+{
+"id": "IS1009a.D.asr.46",
+"speaker": "D",
+"start": 284.97,
+"end": 295.17,
+"text": "And remember you have to press so that it will record, okay."
+},
+{
+"id": "IS1009a.B.asr.40",
+"speaker": "B",
+"start": 288.06,
+"end": 290.18,
+"text": "And remember, you have to press so it works."
+},
+{
+"id": "IS1009a.A.asr.21",
+"speaker": "A",
+"start": 289.46,
+"end": 326.42,
+"text": "so it works. Okay. And you're Francine, right? Would you like just to see how it feels so that you"
+},
+{
+"id": "IS1009a.B.asr.41",
+"speaker": "B",
+"start": 290.18,
+"end": 308.38,
+"text": "So that it will work."
+},
+{
+"id": "IS1009a.D.asr.47",
+"speaker": "D",
+"start": 295.17,
+"end": 310.95,
+"text": "Traditional kitty cat."
+},
+{
+"id": "IS1009a.C.asr.33",
+"speaker": "C",
+"start": 295.32,
+"end": 310.98,
+"text": "That's exactly it."
+},
+{
+"id": "IS1009a.B.asr.42",
+"speaker": "B",
+"start": 308.38,
+"end": 311.18,
+"text": "That's a fact."
+},
+{
+"id": "IS1009a.D.asr.48",
+"speaker": "D",
+"start": 310.95,
+"end": 313.95,
+"text": "I have a very fat cat."
+},
+{
+"id": "IS1009a.C.asr.34",
+"speaker": "C",
+"start": 310.98,
+"end": 313.05,
+"text": "I'm very sad."
+},
+{
+"id": "IS1009a.B.asr.43",
+"speaker": "B",
+"start": 312.21,
+"end": 317.34,
+"text": "OK."
+},
+{
+"id": "IS1009a.C.asr.35",
+"speaker": "C",
+"start": 313.05,
+"end": 322.31,
+"text": "You were fronting."
+},
+{
+"id": "IS1009a.D.asr.49",
+"speaker": "D",
+"start": 313.95,
+"end": 318.52,
+"text": "And it likes to sit like that."
+},
+{
+"id": "IS1009a.B.asr.44",
+"speaker": "B",
+"start": 317.34,
+"end": 318.34,
+"text": "OK."
+},
+{
+"id": "IS1009a.B.asr.45",
+"speaker": "B",
+"start": 318.34,
+"end": 321.48,
+"text": "And you're Francine."
+},
+{
+"id": "IS1009a.B.asr.46",
+"speaker": "B",
+"start": 321.48,
+"end": 322.48,
+"text": "Yes."
+},
+{
+"id": "IS1009a.C.asr.36",
+"speaker": "C",
+"start": 322.31,
+"end": 327.31,
+"text": "Would you like just to see how it feels so that you have a little idea?"
+},
+{
+"id": "IS1009a.B.asr.47",
+"speaker": "B",
+"start": 322.48,
+"end": 323.48,
+"text": "I'm Francine."
+},
+{
+"id": "IS1009a.D.asr.50",
+"speaker": "D",
+"start": 322.98,
+"end": 327.81,
+"text": "Like just to see how it feels so that you have a little idea."
+},
+{
+"id": "IS1009a.B.asr.48",
+"speaker": "B",
+"start": 323.48,
+"end": 327.48,
+"text": "Just to see how it feels, so that you have a little idea."
+},
+{
+"id": "IS1009a.A.asr.22",
+"speaker": "A",
+"start": 326.42,
+"end": 335.39,
+"text": "have a little idea? No, no, no, that's okay. I don't know. Get to that later."
+},
+{
+"id": "IS1009a.C.asr.37",
+"speaker": "C",
+"start": 327.31,
+"end": 330.02,
+"text": "Am I supposed to work on that?"
+},
+{
+"id": "IS1009a.B.asr.49",
+"speaker": "B",
+"start": 327.48,
+"end": 329.93,
+"text": "Am I supposed to wipe off?"
+},
+{
+"id": "IS1009a.D.asr.51",
+"speaker": "D",
+"start": 327.81,
+"end": 330.35,
+"text": "Am I supposed to wipe off that?"
+},
+{
+"id": "IS1009a.B.asr.50",
+"speaker": "B",
+"start": 329.93,
+"end": 330.93,
+"text": "No, no."
+},
+{
+"id": "IS1009a.C.asr.38",
+"speaker": "C",
+"start": 330.02,
+"end": 332.02,
+"text": "No, no, that's okay."
+},
+{
+"id": "IS1009a.D.asr.52",
+"speaker": "D",
+"start": 330.35,
+"end": 332.35,
+"text": "No, that's okay."
+},
+{
+"id": "IS1009a.B.asr.51",
+"speaker": "B",
+"start": 330.93,
+"end": 331.93,
+"text": "No, that's OK."
+},
+{
+"id": "IS1009a.B.asr.52",
+"speaker": "B",
+"start": 331.93,
+"end": 334.82,
+"text": "No?"
+},
+{
+"id": "IS1009a.C.asr.39",
+"speaker": "C",
+"start": 332.02,
+"end": 338.18,
+"text": "Don't you?"
+},
+{
+"id": "IS1009a.D.asr.53",
+"speaker": "D",
+"start": 332.35,
+"end": 335.89,
+"text": "Get to that way."
+},
+{
+"id": "IS1009a.B.asr.53",
+"speaker": "B",
+"start": 334.82,
+"end": 337.48,
+"text": "OK."
+},
+{
+"id": "IS1009a.D.asr.54",
+"speaker": "D",
+"start": 335.89,
+"end": 338.91,
+"text": "Okay."
+},
+{
+"id": "IS1009a.B.asr.54",
+"speaker": "B",
+"start": 337.48,
+"end": 339.48,
+"text": "What should I draw?"
+},
+{
+"id": "IS1009a.D.asr.55",
+"speaker": "D",
+"start": 338.91,
+"end": 356.73,
+"text": "I see you could draw a snake."
+},
+{
+"id": "IS1009a.C.asr.40",
+"speaker": "C",
+"start": 339.18,
+"end": 348.6,
+"text": "He's a snake."
+},
+{
+"id": "IS1009a.B.asr.55",
+"speaker": "B",
+"start": 339.48,
+"end": 349.64,
+"text": "I'm going to draw a snake."
+},
+{
+"id": "IS1009a.C.asr.41",
+"speaker": "C",
+"start": 348.6,
+"end": 356.74,
+"text": "A snake?"
+},
+{
+"id": "IS1009a.B.asr.56",
+"speaker": "B",
+"start": 349.64,
+"end": 357.34,
+"text": "How does it look like?"
+},
+{
+"id": "IS1009a.D.asr.56",
+"speaker": "D",
+"start": 356.73,
+"end": 359.76,
+"text": "Oh, okay."
+},
+{
+"id": "IS1009a.B.asr.57",
+"speaker": "B",
+"start": 357.34,
+"end": 358.34,
+"text": "OK."
+},
+{
+"id": "IS1009a.C.asr.42",
+"speaker": "C",
+"start": 357.74,
+"end": 360.0,
+"text": "Okay."
+},
+{
+"id": "IS1009a.D.asr.57",
+"speaker": "D",
+"start": 359.76,
+"end": 364.76,
+"text": "I hope the kitty cat is hungry because I don't like snakes."
+},
+{
+"id": "IS1009a.C.asr.43",
+"speaker": "C",
+"start": 360.0,
+"end": 367.05,
+"text": "I hope the kitty cat is hungry because I don't like snakes."
+},
+{
+"id": "IS1009a.B.asr.58",
+"speaker": "B",
+"start": 364.65,
+"end": 369.82,
+"text": "Here's a project finance, which, of course,"
+},
+{
+"id": "IS1009a.D.asr.58",
+"speaker": "D",
+"start": 364.76,
+"end": 373.68,
+"text": "Here's a project finance, which of course we all have to think about when we design this thing."
+},
+{
+"id": "IS1009a.C.asr.44",
+"speaker": "C",
+"start": 367.05,
+"end": 373.05,
+"text": "He's a project finance, which of course we all have to think about when we design this thing."
+},
+{
+"id": "IS1009a.A.asr.23",
+"speaker": "A",
+"start": 367.2,
+"end": 371.92,
+"text": "Here's a project finance, which of course we all have to think about when we design this thing."
+},
+{
+"id": "IS1009a.B.asr.59",
+"speaker": "B",
+"start": 369.82,
+"end": 372.82,
+"text": "we all have to think about when we design this thing."
+},
+{
+"id": "IS1009a.B.asr.60",
+"speaker": "B",
+"start": 372.82,
+"end": 377.18,
+"text": "Selling price is supposed to be 25 euro."
+},
+{
+"id": "IS1009a.C.asr.45",
+"speaker": "C",
+"start": 373.05,
+"end": 377.56,
+"text": "Selling price is supposed to be 25 euro."
+},
+{
+"id": "IS1009a.A.asr.24",
+"speaker": "A",
+"start": 373.44,
+"end": 381.23,
+"text": "Selling price is supposed to be 25 euro. Profit aim for the company is 50 million euro."
+},
+{
+"id": "IS1009a.D.asr.59",
+"speaker": "D",
+"start": 373.68,
+"end": 377.13,
+"text": "Selling price is supposed to be 25 euro."
+},
+{
+"id": "IS1009a.D.asr.60",
+"speaker": "D",
+"start": 377.13,
+"end": 382.67,
+"text": "The profit aimed for the company is 50 million euro."
+},
+{
+"id": "IS1009a.B.asr.61",
+"speaker": "B",
+"start": 377.18,
+"end": 382.78,
+"text": "Profit aim for the company is 50 million euro."
+},
+{
+"id": "IS1009a.C.asr.46",
+"speaker": "C",
+"start": 377.56,
+"end": 381.56,
+"text": "Profit aim for the company is 50 million euro."
+},
+{
+"id": "IS1009a.C.asr.47",
+"speaker": "C",
+"start": 381.56,
+"end": 387.17,
+"text": "The market range unlimited, meaning international."
+},
+{
+"id": "IS1009a.A.asr.25",
+"speaker": "A",
+"start": 382.61,
+"end": 390.21,
+"text": "The market range unlimited, meaning international. And production cost should not exceed,"
+},
+{
+"id": "IS1009a.D.asr.61",
+"speaker": "D",
+"start": 382.67,
+"end": 386.67,
+"text": "The market range unlimited, meaning international."
+},
+{
+"id": "IS1009a.B.asr.62",
+"speaker": "B",
+"start": 382.78,
+"end": 385.78,
+"text": "The market range unlimited, meaning international."
+},
+{
+"id": "IS1009a.B.asr.63",
+"speaker": "B",
+"start": 385.78,
+"end": 386.78,
+"text": "OK."
+},
+{
+"id": "IS1009a.D.asr.62",
+"speaker": "D",
+"start": 386.67,
+"end": 387.67,
+"text": "Okay."
+},
+{
+"id": "IS1009a.B.asr.64",
+"speaker": "B",
+"start": 386.78,
+"end": 389.78,
+"text": "And the production cost should not exceed."
+},
+{
+"id": "IS1009a.C.asr.48",
+"speaker": "C",
+"start": 387.17,
+"end": 390.17,
+"text": "And production costs should not exceed."
+},
+{
+"id": "IS1009a.D.asr.63",
+"speaker": "D",
+"start": 387.67,
+"end": 395.41,
+"text": "And the production cost should not exceed, hopefully should be less than 1250 euro."
+},
+{
+"id": "IS1009a.B.asr.65",
+"speaker": "B",
+"start": 389.78,
+"end": 393.78,
+"text": "Hopefully, it should be less than 1250 euro."
+},
+{
+"id": "IS1009a.C.asr.49",
+"speaker": "C",
+"start": 390.17,
+"end": 396.25,
+"text": "Hopefully should be less than 12, 15 euro."
+},
+{
+"id": "IS1009a.A.asr.26",
+"speaker": "A",
+"start": 390.21,
+"end": 405.97,
+"text": "hopefully should be less than 1250 euro. So these are all things, of course,"
+},
+{
+"id": "IS1009a.B.asr.66",
+"speaker": "B",
+"start": 393.78,
+"end": 398.9,
+"text": "To keep everybody on their toes unchallenged."
+},
+{
+"id": "IS1009a.D.asr.64",
+"speaker": "D",
+"start": 395.41,
+"end": 399.41,
+"text": "Okay, that should keep everybody on their toes and challenged."
+},
+{
+"id": "IS1009a.C.asr.50",
+"speaker": "C",
+"start": 396.25,
+"end": 399.25,
+"text": "Keep everybody on their toes unchallenged."
+},
+{
+"id": "IS1009a.B.asr.67",
+"speaker": "B",
+"start": 398.9,
+"end": 406.64,
+"text": "So these are all the things, of course,"
+},
+{
+"id": "IS1009a.C.asr.51",
+"speaker": "C",
+"start": 399.25,
+"end": 412.93,
+"text": "So these are all things, of course, to remember with the budget and when you design materials, costs, etc."
+},
+{
+"id": "IS1009a.D.asr.65",
+"speaker": "D",
+"start": 399.41,
+"end": 405.5,
+"text": "Profit M is 50."
+},
+{
+"id": "IS1009a.D.asr.66",
+"speaker": "D",
+"start": 405.5,
+"end": 419.42,
+"text": "So these are all things, of course, to remember with the budget when you design materials, etc."
+},
+{
+"id": "IS1009a.B.asr.68",
+"speaker": "B",
+"start": 406.64,
+"end": 412.64,
+"text": "to remember with the budget and when you design materials, costs, etc."
+},
+{
+"id": "IS1009a.A.asr.27",
+"speaker": "A",
+"start": 406.93,
+"end": 420.9,
+"text": "to remember with a budget and when you design to materials, cost, etc. Now, the discussion,"
+},
+{
+"id": "IS1009a.B.asr.69",
+"speaker": "B",
+"start": 412.64,
+"end": 424.3,
+"text": "The discussion, I guess, is does any one of you"
+},
+{
+"id": "IS1009a.C.asr.52",
+"speaker": "C",
+"start": 412.93,
+"end": 427.91,
+"text": "Now the discussion I guess is, does any one of you have experience with remote control?"
+},
+{
+"id": "IS1009a.D.asr.67",
+"speaker": "D",
+"start": 419.42,
+"end": 429.02,
+"text": "Now, discussion I guess is, does any one of you have experience with remote control?"
+},
+{
+"id": "IS1009a.A.asr.28",
+"speaker": "A",
+"start": 420.9,
+"end": 431.23,
+"text": "I guess, is does any one of you have experience with remote control? I guess we use them, we use"
+},
+{
+"id": "IS1009a.B.asr.70",
+"speaker": "B",
+"start": 424.3,
+"end": 428.9,
+"text": "have experience with remote control?"
+},
+{
+"id": "IS1009a.C.asr.53",
+"speaker": "C",
+"start": 427.91,
+"end": 431.17,
+"text": "Of course, using remote control."
+},
+{
+"id": "IS1009a.B.asr.71",
+"speaker": "B",
+"start": 428.9,
+"end": 429.9,
+"text": "Yes."
+},
+{
+"id": "IS1009a.D.asr.68",
+"speaker": "D",
+"start": 429.02,
+"end": 433.02,
+"text": "We use them every day."
+},
+{
+"id": "IS1009a.B.asr.72",
+"speaker": "B",
+"start": 429.9,
+"end": 431.9,
+"text": "We use them, right?"
+},
+{
+"id": "IS1009a.C.asr.54",
+"speaker": "C",
+"start": 431.17,
+"end": 433.17,
+"text": "We use it every day."
+},
+{
+"id": "IS1009a.A.asr.29",
+"speaker": "A",
+"start": 431.23,
+"end": 440.64,
+"text": "them, right? Every day. And now, having used the remote control for years, does anybody already"
+},
+{
+"id": "IS1009a.B.asr.73",
+"speaker": "B",
+"start": 431.9,
+"end": 432.9,
+"text": "Every day."
+},
+{
+"id": "IS1009a.B.asr.74",
+"speaker": "B",
+"start": 432.9,
+"end": 438.99,
+"text": "And now, having used the remote control for years,"
+},
+{
+"id": "IS1009a.D.asr.69",
+"speaker": "D",
+"start": 433.02,
+"end": 442.02,
+"text": "And now, having used the remote control for years, does anybody already have like an idea,"
+},
+{
+"id": "IS1009a.C.asr.55",
+"speaker": "C",
+"start": 433.17,
+"end": 442.13,
+"text": "And now having used remote control for years, does anybody already have an idea?"
+},
+{
+"id": "IS1009a.B.asr.75",
+"speaker": "B",
+"start": 438.99,
+"end": 441.99,
+"text": "does anybody already have like an idea,"
+},
+{
+"id": "IS1009a.A.asr.30",
+"speaker": "A",
+"start": 440.64,
+"end": 445.68,
+"text": "have like an idea, like things you didn't like with it, things you would like to change,"
+},
+{
+"id": "IS1009a.B.asr.76",
+"speaker": "B",
+"start": 441.99,
+"end": 443.99,
+"text": "like things you didn't like with it,"
+},
+{
+"id": "IS1009a.D.asr.70",
+"speaker": "D",
+"start": 442.02,
+"end": 448.02,
+"text": "like things you didn't like with it, things you would like to change, things you would like to improve with this thing?"
+},
+{
+"id": "IS1009a.C.asr.56",
+"speaker": "C",
+"start": 442.13,
+"end": 444.13,
+"text": "Like things you didn't like with it?"
+},
+{
+"id": "IS1009a.B.asr.77",
+"speaker": "B",
+"start": 443.99,
+"end": 445.99,
+"text": "things you would like to change,"
+},
+{
+"id": "IS1009a.C.asr.57",
+"speaker": "C",
+"start": 444.13,
+"end": 446.13,
+"text": "Things you would like to change?"
+},
+{
+"id": "IS1009a.A.asr.31",
+"speaker": "A",
+"start": 445.68,
+"end": 451.65,
+"text": "things you would like to improve with this thing? Any first ideas? Would you like it to be smaller,"
+},
+{
+"id": "IS1009a.B.asr.78",
+"speaker": "B",
+"start": 445.99,
+"end": 447.99,
+"text": "things you would like to improve with the thing,"
+},
+{
+"id": "IS1009a.C.asr.58",
+"speaker": "C",
+"start": 446.13,
+"end": 448.13,
+"text": "Things you would like to improve with this thing?"
+},
+{
+"id": "IS1009a.B.asr.79",
+"speaker": "B",
+"start": 447.99,
+"end": 450.66,
+"text": "any first ideas?"
+},
+{
+"id": "IS1009a.D.asr.71",
+"speaker": "D",
+"start": 448.02,
+"end": 450.69,
+"text": "Any first ideas?"
+},
+{
+"id": "IS1009a.C.asr.59",
+"speaker": "C",
+"start": 448.13,
+"end": 450.74,
+"text": "Any first ideas?"
+},
+{
+"id": "IS1009a.B.asr.80",
+"speaker": "B",
+"start": 450.66,
+"end": 453.66,
+"text": "You like to be smaller, bigger,"
+},
+{
+"id": "IS1009a.D.asr.72",
+"speaker": "D",
+"start": 450.69,
+"end": 459.69,
+"text": "Like you'd be smaller, bigger, have more buttons on it, or maybe clearly better marked buttons, you know, things like that."
+},
+{
+"id": "IS1009a.C.asr.60",
+"speaker": "C",
+"start": 450.74,
+"end": 461.74,
+"text": "Smaller, bigger, have more buttons on it, or maybe clearly better marked buttons, things like that?"
+},
+{
+"id": "IS1009a.A.asr.32",
+"speaker": "A",
+"start": 452.45,
+"end": 459.73,
+"text": "bigger, have more, have more buttons on it, or maybe clearly better marked buttons, you know,"
+},
+{
+"id": "IS1009a.B.asr.81",
+"speaker": "B",
+"start": 453.66,
+"end": 455.66,
+"text": "or have more buttons on it,"
+},
+{
+"id": "IS1009a.B.asr.82",
+"speaker": "B",
+"start": 455.66,
+"end": 458.66,
+"text": "or maybe clearly better marked buttons,"
+},
+{
+"id": "IS1009a.B.asr.83",
+"speaker": "B",
+"start": 458.66,
+"end": 460.66,
+"text": "you know, things like that?"
+},
+{
+"id": "IS1009a.D.asr.73",
+"speaker": "D",
+"start": 459.69,
+"end": 464.69,
+"text": "Yes, I feel that all the remote should be very compact."
+},
+{
+"id": "IS1009a.A.asr.33",
+"speaker": "A",
+"start": 459.73,
+"end": 467.62,
+"text": "things like that? That all the remote should be very small, right? Those which we get, you know,"
+},
+{
+"id": "IS1009a.B.asr.84",
+"speaker": "B",
+"start": 460.66,
+"end": 461.66,
+"text": "Yes."
+},
+{
+"id": "IS1009a.B.asr.85",
+"speaker": "B",
+"start": 461.66,
+"end": 465.66,
+"text": "I feel that all the remote should be very compact."
+},
+{
+"id": "IS1009a.C.asr.61",
+"speaker": "C",
+"start": 461.74,
+"end": 465.74,
+"text": "I feel that all the remote should be very compact."
+},
+{
+"id": "IS1009a.D.asr.74",
+"speaker": "D",
+"start": 464.69,
+"end": 468.69,
+"text": "Those which we get here nowadays, it's very long."
+},
+{
+"id": "IS1009a.B.asr.86",
+"speaker": "B",
+"start": 465.66,
+"end": 469.66,
+"text": "Those which we get here nowadays, it's very long."
+},
+{
+"id": "IS1009a.C.asr.62",
+"speaker": "C",
+"start": 465.74,
+"end": 469.74,
+"text": "Those which we get here nowadays, it's very long."
+},
+{
+"id": "IS1009a.A.asr.34",
+"speaker": "A",
+"start": 468.0,
+"end": 475.9,
+"text": "it's very long. And it should have multipurpose, like the remote control which we use for TV,"
+},
+{
+"id": "IS1009a.D.asr.75",
+"speaker": "D",
+"start": 468.69,
+"end": 471.69,
+"text": "And it should have multipurpose."
+},
+{
+"id": "IS1009a.B.asr.87",
+"speaker": "B",
+"start": 469.66,
+"end": 472.66,
+"text": "And it should have multipurpose,"
+},
+{
+"id": "IS1009a.C.asr.63",
+"speaker": "C",
+"start": 469.74,
+"end": 472.74,
+"text": "And it should have multipurpose."
+},
+{
+"id": "IS1009a.D.asr.76",
+"speaker": "D",
+"start": 471.69,
+"end": 485.69,
+"text": "Like the remote control which we use for TV, it should be used for some other purpose also, like controlling the temperature inside the house, for air conditioners, for heating systems."
+},
+{
+"id": "IS1009a.B.asr.88",
+"speaker": "B",
+"start": 472.66,
+"end": 475.66,
+"text": "like the remote control which we use for TV,"
+},
+{
+"id": "IS1009a.C.asr.64",
+"speaker": "C",
+"start": 472.74,
+"end": 479.74,
+"text": "Like the remote control which we use for TV, it should be used for some other purpose also."
+},
+{
+"id": "IS1009a.B.asr.89",
+"speaker": "B",
+"start": 475.66,
+"end": 478.66,
+"text": "it should be used for some other purpose also,"
+},
+{
+"id": "IS1009a.A.asr.35",
+"speaker": "A",
+"start": 475.9,
+"end": 483.58,
+"text": "it should be used for some other purpose also, like controlling the temperature inside the house"
+},
+{
+"id": "IS1009a.B.asr.90",
+"speaker": "B",
+"start": 478.66,
+"end": 483.66,
+"text": "like controlling the temperature inside the house,"
+},
+{
+"id": "IS1009a.C.asr.65",
+"speaker": "C",
+"start": 479.74,
+"end": 486.74,
+"text": "Controlling the temperature inside the house, for air conditioners, for heating systems."
+},
+{
+"id": "IS1009a.A.asr.36",
+"speaker": "A",
+"start": 483.58,
+"end": 490.22,
+"text": "of the air conditioners for heating systems. So it should be a multifunctional gadget that would"
+},
+{
+"id": "IS1009a.B.asr.91",
+"speaker": "B",
+"start": 483.66,
+"end": 486.66,
+"text": "or for air conditioners, or for heating system."
+},
+{
+"id": "IS1009a.D.asr.77",
+"speaker": "D",
+"start": 485.69,
+"end": 496.78,
+"text": "So it should be a multi-functional gadget that would control all your household machines basically."
+},
+{
+"id": "IS1009a.B.asr.92",
+"speaker": "B",
+"start": 486.66,
+"end": 488.66,
+"text": "So it should be a multifunctional."
+},
+{
+"id": "IS1009a.C.asr.66",
+"speaker": "C",
+"start": 486.74,
+"end": 495.74,
+"text": "So it should be a multifunctional gadget that would control all your household machines basically."
+},
+{
+"id": "IS1009a.B.asr.93",
+"speaker": "B",
+"start": 488.66,
+"end": 489.66,
+"text": "Yes."
+},
+{
+"id": "IS1009a.B.asr.94",
+"speaker": "B",
+"start": 489.66,
+"end": 490.66,
+"text": "Exactly."
+},
+{
+"id": "IS1009a.B.asr.95",
+"speaker": "B",
+"start": 490.66,
+"end": 491.66,
+"text": "Yes."
+},
+{
+"id": "IS1009a.A.asr.37",
+"speaker": "A",
+"start": 491.02,
+"end": 495.02,
+"text": "control all your household machines, basically."
+},
+{
+"id": "IS1009a.B.asr.96",
+"speaker": "B",
+"start": 491.66,
+"end": 494.66,
+"text": "Control all your household and machines basically."
+},
+{
+"id": "IS1009a.B.asr.97",
+"speaker": "B",
+"start": 494.66,
+"end": 498.52,
+"text": "Yes, exactly."
+},
+{
+"id": "IS1009a.C.asr.67",
+"speaker": "C",
+"start": 495.74,
+"end": 506.99,
+"text": "Well, I don't think that would get a really good decision."
+},
+{
+"id": "IS1009a.D.asr.78",
+"speaker": "D",
+"start": 496.78,
+"end": 502.78,
+"text": "12.50 euros per."
+},
+{
+"id": "IS1009a.B.asr.98",
+"speaker": "B",
+"start": 498.52,
+"end": 501.78,
+"text": "12.50 euros per."
+},
+{
+"id": "IS1009a.B.asr.99",
+"speaker": "B",
+"start": 501.78,
+"end": 505.78,
+"text": "Well, it's probably enough to get a really good side,"
+},
+{
+"id": "IS1009a.A.asr.38",
+"speaker": "A",
+"start": 502.64,
+"end": 503.04,
+"text": "Well,"
+},
+{
+"id": "IS1009a.D.asr.79",
+"speaker": "D",
+"start": 502.78,
+"end": 507.04,
+"text": "Well, who knows if we get a really good designer, maybe we can do that."
+},
+{
+"id": "IS1009a.B.asr.100",
+"speaker": "B",
+"start": 505.78,
+"end": 509.99,
+"text": "or maybe we can do, we certainly can try to,"
+},
+{
+"id": "IS1009a.C.asr.68",
+"speaker": "C",
+"start": 506.99,
+"end": 513.73,
+"text": "We certainly can try to, I agree with her that to market something successfully it should do some more things."
+},
+{
+"id": "IS1009a.D.asr.80",
+"speaker": "D",
+"start": 507.04,
+"end": 512.68,
+"text": "We certainly can try to, I agree with her, that to market something successfully, it should do some more things."
+},
+{
+"id": "IS1009a.B.asr.101",
+"speaker": "B",
+"start": 509.99,
+"end": 511.99,
+"text": "I agree with her that to market something successfully,"
+},
+{
+"id": "IS1009a.B.asr.102",
+"speaker": "B",
+"start": 511.99,
+"end": 512.99,
+"text": "it should do some more things."
+},
+{
+"id": "IS1009a.D.asr.81",
+"speaker": "D",
+"start": 512.68,
+"end": 516.68,
+"text": "It should be something new, it should do something different than just that."
+},
+{
+"id": "IS1009a.B.asr.103",
+"speaker": "B",
+"start": 512.99,
+"end": 514.99,
+"text": "It should be something new,"
+},
+{
+"id": "IS1009a.A.asr.39",
+"speaker": "A",
+"start": 513.01,
+"end": 517.97,
+"text": "it should be something new, it should do something different than just what we have."
+},
+{
+"id": "IS1009a.C.asr.69",
+"speaker": "C",
+"start": 513.73,
+"end": 517.73,
+"text": "It should do something different than just what we have."
+},
+{
+"id": "IS1009a.B.asr.104",
+"speaker": "B",
+"start": 514.99,
+"end": 517.99,
+"text": "it should do something different than just what we have."
+},
+{
+"id": "IS1009a.D.asr.82",
+"speaker": "D",
+"start": 516.68,
+"end": 517.68,
+"text": "That's right."
+},
+{
+"id": "IS1009a.D.asr.83",
+"speaker": "D",
+"start": 517.68,
+"end": 520.68,
+"text": "Now of course the other thing to think there is maybe the design."
+},
+{
+"id": "IS1009a.C.asr.70",
+"speaker": "C",
+"start": 517.73,
+"end": 520.73,
+"text": "Now of course the other thing to think there is maybe the design."
+},
+{
+"id": "IS1009a.A.asr.40",
+"speaker": "A",
+"start": 517.97,
+"end": 520.85,
+"text": "Now, of course, the other thing to think there is maybe the design."
+},
+{
+"id": "IS1009a.B.asr.105",
+"speaker": "B",
+"start": 517.99,
+"end": 520.99,
+"text": "Now of course the other thing to think there is maybe the design."
+},
+{
+"id": "IS1009a.D.asr.84",
+"speaker": "D",
+"start": 520.68,
+"end": 523.68,
+"text": "Yeah, design should be, yeah, it should be different, almost all the..."
+},
+{
+"id": "IS1009a.C.asr.71",
+"speaker": "C",
+"start": 520.73,
+"end": 524.73,
+"text": "Yeah, design should be different, almost all the remote."
+},
+{
+"id": "IS1009a.B.asr.106",
+"speaker": "B",
+"start": 520.99,
+"end": 523.99,
+"text": "Yeah, design should be, yeah, it should be different."
+},
+{
+"id": "IS1009a.A.asr.41",
+"speaker": "A",
+"start": 521.81,
+"end": 524.13,
+"text": "Yeah, design should be, yeah, it should be different all the, almost all the,"
+},
+{
+"id": "IS1009a.D.asr.85",
+"speaker": "D",
+"start": 523.68,
+"end": 533.68,
+"text": "Like the trend, you know, like earlier we saw maybe it should be something trendy, you know, maybe in different colors, or materials, or, you know."
+},
+{
+"id": "IS1009a.B.asr.107",
+"speaker": "B",
+"start": 523.99,
+"end": 525.99,
+"text": "Almost all the remote."
+},
+{
+"id": "IS1009a.A.asr.42",
+"speaker": "A",
+"start": 524.13,
+"end": 528.21,
+"text": "like trendy, you know, like earlier we saw maybe it should be something trendy, you know,"
+},
+{
+"id": "IS1009a.C.asr.72",
+"speaker": "C",
+"start": 524.73,
+"end": 527.73,
+"text": "Like early every so maybe it should be something trendy."
+},
+{
+"id": "IS1009a.B.asr.108",
+"speaker": "B",
+"start": 525.99,
+"end": 527.99,
+"text": "So maybe it should be something trendy, you know."
+},
+{
+"id": "IS1009a.C.asr.73",
+"speaker": "C",
+"start": 527.73,
+"end": 532.73,
+"text": "Yeah, maybe thin colors or shapes also."
+},
+{
+"id": "IS1009a.B.asr.109",
+"speaker": "B",
+"start": 527.99,
+"end": 528.99,
+"text": "Yes, exactly."
+},
+{
+"id": "IS1009a.A.asr.43",
+"speaker": "A",
+"start": 528.21,
+"end": 535.89,
+"text": "maybe different colors or materials, or, you know, so yeah, shapes, right? You know,"
+},
+{
+"id": "IS1009a.B.asr.110",
+"speaker": "B",
+"start": 528.99,
+"end": 529.99,
+"text": "Maybe different colors."
+},
+{
+"id": "IS1009a.B.asr.111",
+"speaker": "B",
+"start": 529.99,
+"end": 531.99,
+"text": "Or different shapes."
+},
+{
+"id": "IS1009a.B.asr.112",
+"speaker": "B",
+"start": 531.99,
+"end": 532.99,
+"text": "Yes."
+},
+{
+"id": "IS1009a.C.asr.74",
+"speaker": "C",
+"start": 532.73,
+"end": 538.73,
+"text": "So yeah, shapes, right? Like kidney shape feels better in your hand or something."
+},
+{
+"id": "IS1009a.B.asr.113",
+"speaker": "B",
+"start": 532.99,
+"end": 534.99,
+"text": "So yeah, shapes, right?"
+},
+{
+"id": "IS1009a.D.asr.86",
+"speaker": "D",
+"start": 533.68,
+"end": 537.68,
+"text": "So yeah, shapes, right, you know, like kidney shape, because it's better in your hand or something."
+},
+{
+"id": "IS1009a.B.asr.114",
+"speaker": "B",
+"start": 534.99,
+"end": 536.99,
+"text": "You know, like kidney shape."
+},
+{
+"id": "IS1009a.A.asr.44",
+"speaker": "A",
+"start": 535.89,
+"end": 538.37,
+"text": "like kidney shape feels better in your hand or something, you know."
+},
+{
+"id": "IS1009a.B.asr.115",
+"speaker": "B",
+"start": 536.99,
+"end": 537.99,
+"text": "Yes."
+},
+{
+"id": "IS1009a.D.asr.87",
+"speaker": "D",
+"start": 537.68,
+"end": 541.68,
+"text": "Oh, okay, friendly shape, that would help."
+},
+{
+"id": "IS1009a.B.asr.116",
+"speaker": "B",
+"start": 537.99,
+"end": 538.99,
+"text": "Your hand or something."
+},
+{
+"id": "IS1009a.C.asr.75",
+"speaker": "C",
+"start": 538.73,
+"end": 542.05,
+"text": "Friendly shape, that would help."
+},
+{
+"id": "IS1009a.B.asr.117",
+"speaker": "B",
+"start": 538.99,
+"end": 539.99,
+"text": "Yeah."
+},
+{
+"id": "IS1009a.A.asr.45",
+"speaker": "A",
+"start": 539.89,
+"end": 548.35,
+"text": "Yeah, I think another thing that would help is if it beeps when you clap, because I think one of"
+},
+{
+"id": "IS1009a.B.asr.118",
+"speaker": "B",
+"start": 539.99,
+"end": 540.99,
+"text": "Yeah."
+},
+{
+"id": "IS1009a.B.asr.119",
+"speaker": "B",
+"start": 540.99,
+"end": 542.38,
+"text": "That would help."
+},
+{
+"id": "IS1009a.D.asr.88",
+"speaker": "D",
+"start": 541.68,
+"end": 549.9,
+"text": "I think another thing that would help is if it beeps when you clap, because I think one of the big things that happens is people lose them."
+},
+{
+"id": "IS1009a.C.asr.76",
+"speaker": "C",
+"start": 542.05,
+"end": 547.05,
+"text": "I think another thing that would help is if it beeps when you clap."
+},
+{
+"id": "IS1009a.B.asr.120",
+"speaker": "B",
+"start": 542.38,
+"end": 544.38,
+"text": "I think another thing that would help is,"
+},
+{
+"id": "IS1009a.B.asr.121",
+"speaker": "B",
+"start": 544.38,
+"end": 547.38,
+"text": "if it beeps when you clap,"
+},
+{
+"id": "IS1009a.C.asr.77",
+"speaker": "C",
+"start": 547.05,
+"end": 552.05,
+"text": "Because I think one of the big things that happens is people lose them, they can't find it."
+},
+{
+"id": "IS1009a.B.asr.122",
+"speaker": "B",
+"start": 547.38,
+"end": 549.38,
+"text": "because I think one of the big things that happens"
+},
+{
+"id": "IS1009a.A.asr.46",
+"speaker": "A",
+"start": 548.43,
+"end": 551.07,
+"text": "the big things that happens is people lose them, they can't find it."
+},
+{
+"id": "IS1009a.B.asr.123",
+"speaker": "B",
+"start": 549.38,
+"end": 550.38,
+"text": "is you don't lose them."
+},
+{
+"id": "IS1009a.D.asr.89",
+"speaker": "D",
+"start": 549.9,
+"end": 551.9,
+"text": "They can't find it."
+},
+{
+"id": "IS1009a.B.asr.124",
+"speaker": "B",
+"start": 550.38,
+"end": 552.38,
+"text": "They can't find it."
+},
+{
+"id": "IS1009a.D.asr.90",
+"speaker": "D",
+"start": 551.9,
+"end": 552.9,
+"text": "That is true."
+},
+{
+"id": "IS1009a.C.asr.78",
+"speaker": "C",
+"start": 552.05,
+"end": 558.05,
+"text": "That is true because they put the newspaper or they put it behind the plant or whatever."
+},
+{
+"id": "IS1009a.A.asr.47",
+"speaker": "A",
+"start": 552.38,
+"end": 558.14,
+"text": "That is true, because they put a newspaper or they put it behind a plant or, you know, whatever,"
+},
+{
+"id": "IS1009a.B.asr.125",
+"speaker": "B",
+"start": 552.38,
+"end": 553.38,
+"text": "That is true."
+},
+{
+"id": "IS1009a.D.asr.91",
+"speaker": "D",
+"start": 552.9,
+"end": 561.9,
+"text": "They put the newspaper, or they put it behind the plant, or we are whatever, and then suddenly the phone rings and they want to turn the TV off and say,"
+},
+{
+"id": "IS1009a.B.asr.126",
+"speaker": "B",
+"start": 553.38,
+"end": 555.38,
+"text": "Because they put a newspaper,"
+},
+{
+"id": "IS1009a.B.asr.127",
+"speaker": "B",
+"start": 555.38,
+"end": 558.38,
+"text": "or they put it behind a plant, or whatever,"
+},
+{
+"id": "IS1009a.C.asr.79",
+"speaker": "C",
+"start": 558.05,
+"end": 562.05,
+"text": "And some of the phone rings and they want to turn the TV off and they say,"
+},
+{
+"id": "IS1009a.A.asr.48",
+"speaker": "A",
+"start": 558.14,
+"end": 562.22,
+"text": "and suddenly the phone rings and they want to turn the TV off and they say,"
+},
+{
+"id": "IS1009a.B.asr.128",
+"speaker": "B",
+"start": 558.38,
+"end": 560.38,
+"text": "and suddenly the phone rings,"
+},
+{
+"id": "IS1009a.B.asr.129",
+"speaker": "B",
+"start": 560.38,
+"end": 562.38,
+"text": "and they want to turn the TV off,"
+},
+{
+"id": "IS1009a.D.asr.92",
+"speaker": "D",
+"start": 561.9,
+"end": 565.9,
+"text": "where the hell is my remote control, yeah."
+},
+{
+"id": "IS1009a.A.asr.49",
+"speaker": "A",
+"start": 562.22,
+"end": 567.66,
+"text": "oh yeah, the hell is my remote control, yeah. Well, or yeah, or if it's really,"
+},
+{
+"id": "IS1009a.B.asr.130",
+"speaker": "B",
+"start": 562.38,
+"end": 566.3,
+"text": "and say, oh yeah, my remote control, yeah."
+},
+{
+"id": "IS1009a.C.asr.80",
+"speaker": "C",
+"start": 563.24,
+"end": 566.24,
+"text": "My remote control, yeah."
+},
+{
+"id": "IS1009a.D.asr.93",
+"speaker": "D",
+"start": 565.9,
+"end": 572.9,
+"text": "Or if it's really in a dark spot, that it keeps out a sense or a signal."
+},
+{
+"id": "IS1009a.C.asr.81",
+"speaker": "C",
+"start": 566.24,
+"end": 572.24,
+"text": "Or if it's really in a dark spot that it gives out a sound or a signal."
+},
+{
+"id": "IS1009a.B.asr.131",
+"speaker": "B",
+"start": 566.3,
+"end": 570.3,
+"text": "Well, or if it's really in a dark spot,"
+},
+{
+"id": "IS1009a.A.asr.50",
+"speaker": "A",
+"start": 568.38,
+"end": 573.42,
+"text": "if it's really in a dark spot that it gives out a sound or a signal, yeah."
+},
+{
+"id": "IS1009a.B.asr.132",
+"speaker": "B",
+"start": 570.3,
+"end": 573.3,
+"text": "that it keeps out a sound or a signal."
+},
+{
+"id": "IS1009a.C.asr.82",
+"speaker": "C",
+"start": 572.24,
+"end": 575.24,
+"text": "Yeah, some beep or something like that so that we can go."
+},
+{
+"id": "IS1009a.D.asr.94",
+"speaker": "D",
+"start": 572.9,
+"end": 576.9,
+"text": "So it should either beep or a light should blink."
+},
+{
+"id": "IS1009a.B.asr.133",
+"speaker": "B",
+"start": 573.3,
+"end": 574.3,
+"text": "Or a beep."
+},
+{
+"id": "IS1009a.B.asr.134",
+"speaker": "B",
+"start": 574.3,
+"end": 577.3,
+"text": "So if lost, a light should blink."
+},
+{
+"id": "IS1009a.A.asr.51",
+"speaker": "A",
+"start": 574.38,
+"end": 581.26,
+"text": "So if lost, if lost signal, throw signal, you know."
+},
+{
+"id": "IS1009a.C.asr.83",
+"speaker": "C",
+"start": 575.24,
+"end": 581.24,
+"text": "If lost, signal, throw signal, you know."
+},
+{
+"id": "IS1009a.D.asr.95",
+"speaker": "D",
+"start": 576.9,
+"end": 580.9,
+"text": "It should be a lost signal, you know."
+},
+{
+"id": "IS1009a.B.asr.135",
+"speaker": "B",
+"start": 578.3,
+"end": 579.3,
+"text": "A signal."
+},
+{
+"id": "IS1009a.B.asr.136",
+"speaker": "B",
+"start": 579.3,
+"end": 580.3,
+"text": "A signal."
+},
+{
+"id": "IS1009a.B.asr.137",
+"speaker": "B",
+"start": 580.3,
+"end": 581.3,
+"text": "Yeah."
+},
+{
+"id": "IS1009a.D.asr.96",
+"speaker": "D",
+"start": 580.9,
+"end": 584.9,
+"text": "Maybe it should have a light so that we can just recognize where it is."
+},
+{
+"id": "IS1009a.C.asr.84",
+"speaker": "C",
+"start": 581.24,
+"end": 585.24,
+"text": "Yeah, maybe it should have a light so that we can just recognize where it is."
+},
+{
+"id": "IS1009a.B.asr.138",
+"speaker": "B",
+"start": 581.3,
+"end": 582.3,
+"text": "Throw signal, you know."
+},
+{
+"id": "IS1009a.B.asr.139",
+"speaker": "B",
+"start": 582.3,
+"end": 583.3,
+"text": "Yeah, maybe it should have a light"
+},
+{
+"id": "IS1009a.B.asr.140",
+"speaker": "B",
+"start": 583.3,
+"end": 585.3,
+"text": "so that we can just recognize where it is."
+},
+{
+"id": "IS1009a.D.asr.97",
+"speaker": "D",
+"start": 584.9,
+"end": 585.9,
+"text": "Exactly."
+},
+{
+"id": "IS1009a.C.asr.85",
+"speaker": "C",
+"start": 585.24,
+"end": 591.24,
+"text": "Exactly, I mean, just throw signal meaning just whether it's a beep or a light."
+},
+{
+"id": "IS1009a.B.asr.141",
+"speaker": "B",
+"start": 585.3,
+"end": 586.3,
+"text": "Exactly."
+},
+{
+"id": "IS1009a.A.asr.52",
+"speaker": "A",
+"start": 585.58,
+"end": 589.9,
+"text": "Exactly, I mean, just, that's why I'm saying, I'm just saying throw signal meaning just whether"
+},
+{
+"id": "IS1009a.D.asr.98",
+"speaker": "D",
+"start": 585.9,
+"end": 591.9,
+"text": "I mean, that's why I'm just saying throw a signal, meaning just whether it's a beep or a light."
+},
+{
+"id": "IS1009a.B.asr.142",
+"speaker": "B",
+"start": 586.3,
+"end": 588.3,
+"text": "I mean, just, you know, that's what I'm saying."
+},
+{
+"id": "IS1009a.B.asr.143",
+"speaker": "B",
+"start": 588.3,
+"end": 589.3,
+"text": "I'm just saying throw signal,"
+},
+{
+"id": "IS1009a.B.asr.144",
+"speaker": "B",
+"start": 589.3,
+"end": 592.3,
+"text": "meaning just whether it's a beep or a light."
+},
+{
+"id": "IS1009a.A.asr.53",
+"speaker": "A",
+"start": 589.9,
+"end": 592.22,
+"text": "it's a beep or whether a light or."
+},
+{
+"id": "IS1009a.C.asr.86",
+"speaker": "C",
+"start": 591.24,
+"end": 598.43,
+"text": "Or if it's a good clue for that is that it would respond to a clap,"
+},
+{
+"id": "IS1009a.D.asr.99",
+"speaker": "D",
+"start": 591.9,
+"end": 602.9,
+"text": "And do you think a good clue for that is that it would respond to a clap, or it would respond to your voice, or it would respond."
+},
+{
+"id": "IS1009a.B.asr.145",
+"speaker": "B",
+"start": 592.3,
+"end": 597.3,
+"text": "And do you think a good clue for that is"
+},
+{
+"id": "IS1009a.A.asr.54",
+"speaker": "A",
+"start": 592.54,
+"end": 601.25,
+"text": "Do you think a good clue would respond to a clap, would respond to your voice,"
+},
+{
+"id": "IS1009a.B.asr.146",
+"speaker": "B",
+"start": 597.3,
+"end": 599.3,
+"text": "that it would respond to a clap,"
+},
+{
+"id": "IS1009a.C.asr.87",
+"speaker": "C",
+"start": 598.43,
+"end": 603.43,
+"text": "or it would respond to your voice, or it would respond."
+},
+{
+"id": "IS1009a.B.asr.147",
+"speaker": "B",
+"start": 599.3,
+"end": 602.3,
+"text": "or it would respond to your voice,"
+},
+{
+"id": "IS1009a.A.asr.55",
+"speaker": "A",
+"start": 602.02,
+"end": 605.62,
+"text": "or would respond, what should you have to do to make it beep or blink?"
+},
+{
+"id": "IS1009a.B.asr.148",
+"speaker": "B",
+"start": 602.3,
+"end": 603.3,
+"text": "or it would respond,"
+},
+{
+"id": "IS1009a.D.asr.100",
+"speaker": "D",
+"start": 602.9,
+"end": 605.9,
+"text": "What should you have to do to make it beep or blink?"
+},
+{
+"id": "IS1009a.B.asr.149",
+"speaker": "B",
+"start": 603.3,
+"end": 606.3,
+"text": "what should you have to do to make it beep or blink?"
+},
+{
+"id": "IS1009a.C.asr.88",
+"speaker": "C",
+"start": 603.43,
+"end": 605.43,
+"text": "What should you have to do to make it beep or blink?"
+},
+{
+"id": "IS1009a.C.asr.89",
+"speaker": "C",
+"start": 605.43,
+"end": 609.43,
+"text": "Okay, my idea is maybe that the minute it's really hidden."
+},
+{
+"id": "IS1009a.A.asr.56",
+"speaker": "A",
+"start": 605.62,
+"end": 611.46,
+"text": "Okay, my idea is maybe that the minute it's really hidden, in other words, if it's like"
+},
+{
+"id": "IS1009a.D.asr.101",
+"speaker": "D",
+"start": 605.9,
+"end": 609.9,
+"text": "Okay, my idea is maybe that the minute it's really hidden."
+},
+{
+"id": "IS1009a.B.asr.150",
+"speaker": "B",
+"start": 606.3,
+"end": 609.3,
+"text": "My idea is maybe that the minute it's really hidden,"
+},
+{
+"id": "IS1009a.B.asr.151",
+"speaker": "B",
+"start": 609.3,
+"end": 614.3,
+"text": "in other words, if it's like in a dark spot,"
+},
+{
+"id": "IS1009a.C.asr.90",
+"speaker": "C",
+"start": 609.43,
+"end": 613.43,
+"text": "In other words, if it's like in a dark spot."
+},
+{
+"id": "IS1009a.D.asr.102",
+"speaker": "D",
+"start": 609.9,
+"end": 619.9,
+"text": "In other words, if it's like in a dark spot, meaning your newspaper is on top, the sweater is on top, behind the plant."
+},
+{
+"id": "IS1009a.A.asr.57",
+"speaker": "A",
+"start": 612.18,
+"end": 617.78,
+"text": "in a dark spot, meaning, you know, like newspaper is on top, a sweater is on top,"
+},
+{
+"id": "IS1009a.C.asr.91",
+"speaker": "C",
+"start": 613.43,
+"end": 619.43,
+"text": "Meaning your newspaper is on top, the sweater is on top, or it's behind a plant."
+},
+{
+"id": "IS1009a.B.asr.152",
+"speaker": "B",
+"start": 614.3,
+"end": 616.3,
+"text": "meaning your newspaper is on top,"
+},
+{
+"id": "IS1009a.B.asr.153",
+"speaker": "B",
+"start": 616.3,
+"end": 620.3,
+"text": "the sweater is on top, or it's behind a plant."
+},
+{
+"id": "IS1009a.A.asr.58",
+"speaker": "A",
+"start": 617.78,
+"end": 624.9,
+"text": "or it's behind a plant, at that moment, it's like, what do you call it, the light sensors,"
+},
+{
+"id": "IS1009a.C.asr.92",
+"speaker": "C",
+"start": 619.43,
+"end": 625.43,
+"text": "At that moment, it's like, what do you call it, the light sensors, you know."
+},
+{
+"id": "IS1009a.D.asr.103",
+"speaker": "D",
+"start": 619.9,
+"end": 624.9,
+"text": "At that moment, it's like, what do you call it, the light sensors."
+},
+{
+"id": "IS1009a.B.asr.154",
+"speaker": "B",
+"start": 620.3,
+"end": 623.3,
+"text": "At that moment, it's like, what do you call it,"
+},
+{
+"id": "IS1009a.B.asr.155",
+"speaker": "B",
+"start": 623.3,
+"end": 625.3,
+"text": "the light sensors, you know."
+},
+{
+"id": "IS1009a.A.asr.59",
+"speaker": "A",
+"start": 624.9,
+"end": 631.3,
+"text": "you know, in that moment, it has a sensor, it gets a certain darkness, it has a sensor and it"
+},
+{
+"id": "IS1009a.D.asr.104",
+"speaker": "D",
+"start": 624.9,
+"end": 627.9,
+"text": "In that moment it has a sensor."
+},
+{
+"id": "IS1009a.B.asr.156",
+"speaker": "B",
+"start": 625.3,
+"end": 627.3,
+"text": "In that moment, it has a sensor."
+},
+{
+"id": "IS1009a.C.asr.93",
+"speaker": "C",
+"start": 625.43,
+"end": 627.43,
+"text": "In that moment, it has a sensor."
+},
+{
+"id": "IS1009a.B.asr.157",
+"speaker": "B",
+"start": 627.3,
+"end": 628.3,
+"text": "Yes."
+},
+{
+"id": "IS1009a.C.asr.94",
+"speaker": "C",
+"start": 627.43,
+"end": 632.43,
+"text": "It gets a certain darkness, it has a sensor and it gives out a signal."
+},
+{
+"id": "IS1009a.D.asr.105",
+"speaker": "D",
+"start": 627.9,
+"end": 632.9,
+"text": "If it gets a certain darkness, it has a sensor and it gives out a signal."
+},
+{
+"id": "IS1009a.B.asr.158",
+"speaker": "B",
+"start": 628.3,
+"end": 630.3,
+"text": "It gets a certain darkness, it has a sensor,"
+},
+{
+"id": "IS1009a.B.asr.159",
+"speaker": "B",
+"start": 630.3,
+"end": 632.3,
+"text": "and it gives out a signal."
+},
+{
+"id": "IS1009a.A.asr.60",
+"speaker": "A",
+"start": 631.3,
+"end": 636.66,
+"text": "gives out a signal, whether that be a light signal or a beep, I mean, that we can discuss that later,"
+},
+{
+"id": "IS1009a.B.asr.160",
+"speaker": "B",
+"start": 632.3,
+"end": 634.3,
+"text": "Whether that be a light signal or a beep,"
+},
+{
+"id": "IS1009a.C.asr.95",
+"speaker": "C",
+"start": 632.43,
+"end": 634.43,
+"text": "Whether that be a light signal or..."
+},
+{
+"id": "IS1009a.D.asr.106",
+"speaker": "D",
+"start": 632.9,
+"end": 638.42,
+"text": "Whether that be a light signal or a beep, we can discuss that later."
+},
+{
+"id": "IS1009a.B.asr.161",
+"speaker": "B",
+"start": 634.3,
+"end": 637.3,
+"text": "I mean, that we can discuss that later, you know."
+},
+{
+"id": "IS1009a.C.asr.96",
+"speaker": "C",
+"start": 634.43,
+"end": 636.43,
+"text": "Yeah, probably."
+},
+{
+"id": "IS1009a.C.asr.97",
+"speaker": "C",
+"start": 636.43,
+"end": 641.17,
+"text": "So the light sensor would activate the signal."
+},
+{
+"id": "IS1009a.A.asr.61",
+"speaker": "A",
+"start": 636.66,
+"end": 641.22,
+"text": "you know. So the light sensor would activate the signal."
+},
+{
+"id": "IS1009a.B.asr.162",
+"speaker": "B",
+"start": 637.3,
+"end": 641.4,
+"text": "So the light sensor would activate the signal."
+},
+{
+"id": "IS1009a.D.asr.107",
+"speaker": "D",
+"start": 638.42,
+"end": 641.42,
+"text": "So the light sensor would activate the signal."
+},
+{
+"id": "IS1009a.C.asr.98",
+"speaker": "C",
+"start": 641.17,
+"end": 642.17,
+"text": "That's right."
+},
+{
+"id": "IS1009a.A.asr.62",
+"speaker": "A",
+"start": 641.22,
+"end": 645.46,
+"text": "That's right, you know, that would be, right, you have to have some kind of sensor."
+},
+{
+"id": "IS1009a.B.asr.163",
+"speaker": "B",
+"start": 641.4,
+"end": 642.4,
+"text": "That's right."
+},
+{
+"id": "IS1009a.D.asr.108",
+"speaker": "D",
+"start": 641.42,
+"end": 642.42,
+"text": "That's right."
+},
+{
+"id": "IS1009a.C.asr.99",
+"speaker": "C",
+"start": 642.17,
+"end": 645.17,
+"text": "You have to have some kind of sensor."
+},
+{
+"id": "IS1009a.B.asr.164",
+"speaker": "B",
+"start": 642.4,
+"end": 645.4,
+"text": "You have to have some kind of sensor."
+},
+{
+"id": "IS1009a.D.asr.109",
+"speaker": "D",
+"start": 642.42,
+"end": 645.42,
+"text": "You have to have some kind of sensor."
+},
+{
+"id": "IS1009a.C.asr.100",
+"speaker": "C",
+"start": 645.17,
+"end": 650.17,
+"text": "And I think voice or clapping, that's not specific enough."
+},
+{
+"id": "IS1009a.B.asr.165",
+"speaker": "B",
+"start": 645.4,
+"end": 648.4,
+"text": "And I think voice or clapping,"
+},
+{
+"id": "IS1009a.D.asr.110",
+"speaker": "D",
+"start": 645.42,
+"end": 650.42,
+"text": "And I think voice or clapping, it's not specific, you know."
+},
+{
+"id": "IS1009a.A.asr.63",
+"speaker": "A",
+"start": 645.46,
+"end": 652.1,
+"text": "And I think voice or clapping, that's not specific enough. I know there are the lamps"
+},
+{
+"id": "IS1009a.B.asr.166",
+"speaker": "B",
+"start": 648.4,
+"end": 650.4,
+"text": "that's not specific, you know."
+},
+{
+"id": "IS1009a.C.asr.101",
+"speaker": "C",
+"start": 650.17,
+"end": 654.17,
+"text": "I know there are the lamps and stuff, you know, you can clap on and off."
+},
+{
+"id": "IS1009a.B.asr.167",
+"speaker": "B",
+"start": 650.4,
+"end": 652.4,
+"text": "I know there are the lamps and stuff,"
+},
+{
+"id": "IS1009a.D.asr.111",
+"speaker": "D",
+"start": 650.42,
+"end": 657.42,
+"text": "I know there are the lamps and stuff, you know, you can clap on and off, but I think they only work to a certain degree."
+},
+{
+"id": "IS1009a.A.asr.64",
+"speaker": "A",
+"start": 652.1,
+"end": 657.06,
+"text": "and stuff, you know, you can clap on and off, but I think they only work to a certain degree."
+},
+{
+"id": "IS1009a.B.asr.168",
+"speaker": "B",
+"start": 652.4,
+"end": 654.4,
+"text": "you know, you can clap on and off."
+},
+{
+"id": "IS1009a.C.asr.102",
+"speaker": "C",
+"start": 654.17,
+"end": 657.17,
+"text": "But I think they only work to a certain degree."
+},
+{
+"id": "IS1009a.B.asr.169",
+"speaker": "B",
+"start": 654.4,
+"end": 657.4,
+"text": "But I think they only work to a certain degree."
+},
+{
+"id": "IS1009a.C.asr.103",
+"speaker": "C",
+"start": 657.17,
+"end": 663.67,
+"text": "It could be some place really obvious and you still wouldn't be able to find it."
+},
+{
+"id": "IS1009a.B.asr.170",
+"speaker": "B",
+"start": 657.4,
+"end": 659.46,
+"text": "But it could be someplace really obvious"
+},
+{
+"id": "IS1009a.D.asr.112",
+"speaker": "D",
+"start": 657.42,
+"end": 663.92,
+"text": "But it could be someplace really obvious and you still wouldn't be able to find it."
+},
+{
+"id": "IS1009a.A.asr.65",
+"speaker": "A",
+"start": 658.08,
+"end": 667.62,
+"text": "And what with, because you're silly, because people are silly."
+},
+{
+"id": "IS1009a.B.asr.171",
+"speaker": "B",
+"start": 659.46,
+"end": 664.03,
+"text": "that you still wouldn't be able to find it."
+},
+{
+"id": "IS1009a.C.asr.104",
+"speaker": "C",
+"start": 663.67,
+"end": 665.67,
+"text": "Yeah, of course they didn't."
+},
+{
+"id": "IS1009a.D.asr.113",
+"speaker": "D",
+"start": 663.92,
+"end": 664.92,
+"text": "What?"
+},
+{
+"id": "IS1009a.D.asr.114",
+"speaker": "D",
+"start": 664.92,
+"end": 667.92,
+"text": "Well, because you're silly, because people are silly."
+},
+{
+"id": "IS1009a.B.asr.172",
+"speaker": "B",
+"start": 665.03,
+"end": 666.03,
+"text": "Then in that case?"
+},
+{
+"id": "IS1009a.C.asr.105",
+"speaker": "C",
+"start": 665.67,
+"end": 667.67,
+"text": "Because people are so..."
+},
+{
+"id": "IS1009a.B.asr.173",
+"speaker": "B",
+"start": 666.03,
+"end": 668.03,
+"text": "Because you're silly, because people are silly."
+},
+{
+"id": "IS1009a.A.asr.66",
+"speaker": "A",
+"start": 667.62,
+"end": 670.5,
+"text": "Oh yeah, well, but then those people, we can't help everybody."
+},
+{
+"id": "IS1009a.C.asr.106",
+"speaker": "C",
+"start": 667.67,
+"end": 670.67,
+"text": "Oh yeah, well, but then those people, we can't help everybody."
+},
+{
+"id": "IS1009a.D.asr.115",
+"speaker": "D",
+"start": 667.92,
+"end": 670.92,
+"text": "Yeah, well, but they can't help everybody."
+},
+{
+"id": "IS1009a.B.asr.174",
+"speaker": "B",
+"start": 668.03,
+"end": 670.03,
+"text": "Oh yeah, well, but then those people,"
+},
+{
+"id": "IS1009a.B.asr.175",
+"speaker": "B",
+"start": 670.03,
+"end": 671.03,
+"text": "we can't help everybody."
+},
+{
+"id": "IS1009a.C.asr.107",
+"speaker": "C",
+"start": 670.67,
+"end": 675.67,
+"text": "Well, if you were like on top of your bookcase and you usually kept it on the coffee table."
+},
+{
+"id": "IS1009a.D.asr.116",
+"speaker": "D",
+"start": 670.92,
+"end": 680.66,
+"text": "Well, if we're like on top of your bookcase and you usually kept it on the coffee table, you know, maybe we have to move along, okay."
+},
+{
+"id": "IS1009a.B.asr.176",
+"speaker": "B",
+"start": 671.03,
+"end": 673.03,
+"text": "Well, if we're on top of your bookcase,"
+},
+{
+"id": "IS1009a.B.asr.177",
+"speaker": "B",
+"start": 673.03,
+"end": 675.03,
+"text": "and you usually kept it on the coffee table,"
+},
+{
+"id": "IS1009a.B.asr.178",
+"speaker": "B",
+"start": 675.03,
+"end": 679.28,
+"text": "you know, maybe we have to move along."
+},
+{
+"id": "IS1009a.A.asr.67",
+"speaker": "A",
+"start": 677.97,
+"end": 682.13,
+"text": "Okay, we have, yeah, we have to move along, but I think we have some good,"
+},
+{
+"id": "IS1009a.C.asr.108",
+"speaker": "C",
+"start": 678.69,
+"end": 680.69,
+"text": "We're going to move along."
+},
+{
+"id": "IS1009a.B.asr.179",
+"speaker": "B",
+"start": 679.28,
+"end": 681.28,
+"text": "Yeah, we have to move along,"
+},
+{
+"id": "IS1009a.D.asr.117",
+"speaker": "D",
+"start": 680.66,
+"end": 685.71,
+"text": "I think we have some good points to start with here."
+},
+{
+"id": "IS1009a.C.asr.109",
+"speaker": "C",
+"start": 680.69,
+"end": 685.78,
+"text": "But I think we have some good points to start with here."
+},
+{
+"id": "IS1009a.B.asr.180",
+"speaker": "B",
+"start": 681.28,
+"end": 684.28,
+"text": "but I think we have some good points to start with here."
+},
+{
+"id": "IS1009a.A.asr.68",
+"speaker": "A",
+"start": 682.13,
+"end": 688.38,
+"text": "good points to start with here. Okay, the next meeting will be in 30 minutes."
+},
+{
+"id": "IS1009a.B.asr.181",
+"speaker": "B",
+"start": 684.28,
+"end": 688.37,
+"text": "Okay, the next meeting will be in 30 minutes."
+},
+{
+"id": "IS1009a.D.asr.118",
+"speaker": "D",
+"start": 685.71,
+"end": 688.71,
+"text": "Okay, the next meeting will be in 30 minutes."
+},
+{
+"id": "IS1009a.C.asr.110",
+"speaker": "C",
+"start": 685.78,
+"end": 688.78,
+"text": "Okay, the next meeting will be in 30 minutes."
+},
+{
+"id": "IS1009a.B.asr.182",
+"speaker": "B",
+"start": 688.37,
+"end": 692.37,
+"text": "I think you'll get the notices on your computer for this."
+},
+{
+"id": "IS1009a.A.asr.69",
+"speaker": "A",
+"start": 688.38,
+"end": 692.06,
+"text": "I think you all, did you get the notices on your computer for this?"
+},
+{
+"id": "IS1009a.D.asr.119",
+"speaker": "D",
+"start": 688.71,
+"end": 691.71,
+"text": "I think you all, did you get the notices on your computer for this?"
+},
+{
+"id": "IS1009a.C.asr.111",
+"speaker": "C",
+"start": 688.78,
+"end": 689.78,
+"text": "I think you'll..."
+},
+{
+"id": "IS1009a.C.asr.112",
+"speaker": "C",
+"start": 689.78,
+"end": 691.78,
+"text": "Do you get notices on your computer for this?"
+},
+{
+"id": "IS1009a.D.asr.120",
+"speaker": "D",
+"start": 691.71,
+"end": 692.71,
+"text": "Yes."
+},
+{
+"id": "IS1009a.C.asr.113",
+"speaker": "C",
+"start": 691.78,
+"end": 692.78,
+"text": "Yeah."
+},
+{
+"id": "IS1009a.A.asr.70",
+"speaker": "A",
+"start": 692.06,
+"end": 693.58,
+"text": "Okay, so we'll, you'll get the notice."
+},
+{
+"id": "IS1009a.B.asr.183",
+"speaker": "B",
+"start": 692.37,
+"end": 694.37,
+"text": "Okay, so you'll get the notice."
+},
+{
+"id": "IS1009a.D.asr.121",
+"speaker": "D",
+"start": 692.71,
+"end": 697.06,
+"text": "Okay, so you got the notice."
+},
+{
+"id": "IS1009a.C.asr.114",
+"speaker": "C",
+"start": 692.78,
+"end": 696.84,
+"text": "Okay, so you'll get the notice."
+},
+{
+"id": "IS1009a.B.asr.184",
+"speaker": "B",
+"start": 696.43,
+"end": 700.43,
+"text": "The working design, I guess that's the function ID."
+},
+{
+"id": "IS1009a.C.asr.115",
+"speaker": "C",
+"start": 696.84,
+"end": 699.84,
+"text": "The working design, I guess that's the function."
+},
+{
+"id": "IS1009a.A.asr.71",
+"speaker": "A",
+"start": 696.94,
+"end": 702.54,
+"text": "The working design, I guess that's the function ID, who is this, the industrial designer?"
+},
+{
+"id": "IS1009a.D.asr.122",
+"speaker": "D",
+"start": 697.06,
+"end": 701.06,
+"text": "The working design, I guess that's the function ID."
+},
+{
+"id": "IS1009a.C.asr.116",
+"speaker": "C",
+"start": 699.84,
+"end": 701.84,
+"text": "ID, who is this?"
+},
+{
+"id": "IS1009a.B.asr.185",
+"speaker": "B",
+"start": 700.43,
+"end": 701.43,
+"text": "Who's this?"
+},
+{
+"id": "IS1009a.D.asr.123",
+"speaker": "D",
+"start": 701.06,
+"end": 703.06,
+"text": "Who is this industrial designer?"
+},
+{
+"id": "IS1009a.B.asr.186",
+"speaker": "B",
+"start": 701.43,
+"end": 702.43,
+"text": "The industrial designer?"
+},
+{
+"id": "IS1009a.C.asr.117",
+"speaker": "C",
+"start": 701.84,
+"end": 702.84,
+"text": "Industrial designer?"
+},
+{
+"id": "IS1009a.B.asr.187",
+"speaker": "B",
+"start": 702.43,
+"end": 703.43,
+"text": "Yeah."
+},
+{
+"id": "IS1009a.C.asr.118",
+"speaker": "C",
+"start": 702.84,
+"end": 703.84,
+"text": "Yeah."
+},
+{
+"id": "IS1009a.D.asr.124",
+"speaker": "D",
+"start": 703.06,
+"end": 704.06,
+"text": "Yeah."
+},
+{
+"id": "IS1009a.A.asr.72",
+"speaker": "A",
+"start": 703.42,
+"end": 710.91,
+"text": "That's you? Okay, so we're looking for a working design when we come back."
+},
+{
+"id": "IS1009a.B.asr.188",
+"speaker": "B",
+"start": 703.43,
+"end": 704.43,
+"text": "That's you?"
+},
+{
+"id": "IS1009a.C.asr.119",
+"speaker": "C",
+"start": 703.84,
+"end": 704.84,
+"text": "That's you?"
+},
+{
+"id": "IS1009a.D.asr.125",
+"speaker": "D",
+"start": 704.06,
+"end": 705.06,
+"text": "That's you?"
+},
+{
+"id": "IS1009a.B.asr.189",
+"speaker": "B",
+"start": 704.43,
+"end": 705.43,
+"text": "Yeah, it's functional."
+},
+{
+"id": "IS1009a.C.asr.120",
+"speaker": "C",
+"start": 704.84,
+"end": 705.84,
+"text": "Yeah, it's a function."
+},
+{
+"id": "IS1009a.D.asr.126",
+"speaker": "D",
+"start": 705.06,
+"end": 706.06,
+"text": "Yeah."
+},
+{
+"id": "IS1009a.B.asr.190",
+"speaker": "B",
+"start": 705.43,
+"end": 706.43,
+"text": "Yeah, totally."
+},
+{
+"id": "IS1009a.C.asr.121",
+"speaker": "C",
+"start": 705.84,
+"end": 707.84,
+"text": "Yeah, exactly, technically."
+},
+{
+"id": "IS1009a.D.asr.127",
+"speaker": "D",
+"start": 706.06,
+"end": 707.06,
+"text": "It's functional."
+},
+{
+"id": "IS1009a.B.asr.191",
+"speaker": "B",
+"start": 706.43,
+"end": 711.43,
+"text": "Okay, so we're looking for a working design when we come back."
+},
+{
+"id": "IS1009a.D.asr.128",
+"speaker": "D",
+"start": 707.06,
+"end": 708.06,
+"text": "Yeah."
+},
+{
+"id": "IS1009a.C.asr.122",
+"speaker": "C",
+"start": 707.84,
+"end": 709.84,
+"text": "We're looking for a working design."
+},
+{
+"id": "IS1009a.D.asr.129",
+"speaker": "D",
+"start": 708.06,
+"end": 712.06,
+"text": "Okay, so we're looking for a working design when we come back."
+},
+{
+"id": "IS1009a.C.asr.123",
+"speaker": "C",
+"start": 709.84,
+"end": 710.84,
+"text": "Yeah."
+},
+{
+"id": "IS1009a.C.asr.124",
+"speaker": "C",
+"start": 710.84,
+"end": 711.84,
+"text": "When we come back."
+},
+{
+"id": "IS1009a.B.asr.192",
+"speaker": "B",
+"start": 711.43,
+"end": 713.43,
+"text": "Working design, yeah."
+},
+{
+"id": "IS1009a.C.asr.125",
+"speaker": "C",
+"start": 711.84,
+"end": 712.84,
+"text": "Working design, yeah."
+},
+{
+"id": "IS1009a.D.asr.130",
+"speaker": "D",
+"start": 712.06,
+"end": 713.06,
+"text": "Working design, yeah."
+},
+{
+"id": "IS1009a.C.asr.126",
+"speaker": "C",
+"start": 712.84,
+"end": 715.84,
+"text": "It's mainly technical functional design."
+},
+{
+"id": "IS1009a.D.asr.131",
+"speaker": "D",
+"start": 713.06,
+"end": 716.06,
+"text": "It's maybe a typical functional design."
+},
+{
+"id": "IS1009a.B.asr.193",
+"speaker": "B",
+"start": 713.43,
+"end": 715.43,
+"text": "It's a really technical functional design."
+},
+{
+"id": "IS1009a.B.asr.194",
+"speaker": "B",
+"start": 715.43,
+"end": 716.43,
+"text": "And then the technical function,"
+},
+{
+"id": "IS1009a.A.asr.73",
+"speaker": "A",
+"start": 715.55,
+"end": 718.51,
+"text": "And then the technical function, you're the technical function. So,"
+},
+{
+"id": "IS1009a.C.asr.127",
+"speaker": "C",
+"start": 715.84,
+"end": 716.84,
+"text": "And then the technical function."
+},
+{
+"id": "IS1009a.D.asr.132",
+"speaker": "D",
+"start": 716.06,
+"end": 720.06,
+"text": "And then the technical function, so you are the working design."
+},
+{
+"id": "IS1009a.B.asr.195",
+"speaker": "B",
+"start": 716.43,
+"end": 717.43,
+"text": "you're the technical function,"
+},
+{
+"id": "IS1009a.C.asr.128",
+"speaker": "C",
+"start": 716.84,
+"end": 717.84,
+"text": "You're the technical function."
+},
+{
+"id": "IS1009a.B.asr.196",
+"speaker": "B",
+"start": 717.43,
+"end": 719.43,
+"text": "so you are the working design."
+},
+{
+"id": "IS1009a.C.asr.129",
+"speaker": "C",
+"start": 717.84,
+"end": 718.84,
+"text": "Yeah, functional design."
+},
+{
+"id": "IS1009a.A.asr.74",
+"speaker": "A",
+"start": 718.59,
+"end": 723.23,
+"text": "so you're the working design. So you have a working design and then a functional design."
+},
+{
+"id": "IS1009a.C.asr.130",
+"speaker": "C",
+"start": 718.84,
+"end": 719.84,
+"text": "So you're the working design."
+},
+{
+"id": "IS1009a.B.asr.197",
+"speaker": "B",
+"start": 719.43,
+"end": 720.43,
+"text": "Okay."
+},
+{
+"id": "IS1009a.C.asr.131",
+"speaker": "C",
+"start": 719.84,
+"end": 723.84,
+"text": "So you have a working design and then a functional design."
+},
+{
+"id": "IS1009a.D.asr.133",
+"speaker": "D",
+"start": 720.06,
+"end": 724.16,
+"text": "So you have a working design and then a functional design."
+},
+{
+"id": "IS1009a.B.asr.198",
+"speaker": "B",
+"start": 720.43,
+"end": 721.43,
+"text": "So you're the working design,"
+},
+{
+"id": "IS1009a.B.asr.199",
+"speaker": "B",
+"start": 721.43,
+"end": 723.43,
+"text": "and then the functional design."
+},
+{
+"id": "IS1009a.C.asr.132",
+"speaker": "C",
+"start": 723.84,
+"end": 728.97,
+"text": "And the marketing manager is coming up with some new requirements,"
+},
+{
+"id": "IS1009a.D.asr.134",
+"speaker": "D",
+"start": 724.16,
+"end": 734.16,
+"text": "And the marketing manager is coming up with some user requirement specification, like friendliness and what we just discussed in general."
+},
+{
+"id": "IS1009a.A.asr.75",
+"speaker": "A",
+"start": 724.35,
+"end": 730.35,
+"text": "And the marketing manager is coming up with some user requirement specification,"
+},
+{
+"id": "IS1009a.B.asr.200",
+"speaker": "B",
+"start": 724.59,
+"end": 727.59,
+"text": "And the marketing manager is coming up"
+},
+{
+"id": "IS1009a.B.asr.201",
+"speaker": "B",
+"start": 727.59,
+"end": 730.59,
+"text": "with some user requirement specification,"
+},
+{
+"id": "IS1009a.C.asr.133",
+"speaker": "C",
+"start": 728.97,
+"end": 733.97,
+"text": "specification like friendliness and what we just discussed in general."
+},
+{
+"id": "IS1009a.A.asr.76",
+"speaker": "A",
+"start": 730.35,
+"end": 736.83,
+"text": "like friendliness and what we just discussed in general. That would be your idea. And of course,"
+},
+{
+"id": "IS1009a.B.asr.202",
+"speaker": "B",
+"start": 730.59,
+"end": 731.59,
+"text": "like friendliness,"
+},
+{
+"id": "IS1009a.B.asr.203",
+"speaker": "B",
+"start": 731.59,
+"end": 734.59,
+"text": "and what we just discussed in general."
+},
+{
+"id": "IS1009a.C.asr.134",
+"speaker": "C",
+"start": 733.97,
+"end": 735.97,
+"text": "That would be your idea."
+},
+{
+"id": "IS1009a.D.asr.135",
+"speaker": "D",
+"start": 734.16,
+"end": 736.16,
+"text": "That would be your idea."
+},
+{
+"id": "IS1009a.B.asr.204",
+"speaker": "B",
+"start": 734.59,
+"end": 736.59,
+"text": "That would be your idea."
+},
+{
+"id": "IS1009a.C.asr.135",
+"speaker": "C",
+"start": 735.97,
+"end": 738.06,
+"text": "And of course, price."
+},
+{
+"id": "IS1009a.D.asr.136",
+"speaker": "D",
+"start": 736.16,
+"end": 738.29,
+"text": "And of course, price."
+},
+{
+"id": "IS1009a.B.asr.205",
+"speaker": "B",
+"start": 736.59,
+"end": 738.75,
+"text": "And of course, price."
+},
+{
+"id": "IS1009a.A.asr.77",
+"speaker": "A",
+"start": 736.83,
+"end": 742.83,
+"text": "price. That did, that did, that the price is a good price. I mean, the price is given, but"
+},
+{
+"id": "IS1009a.C.asr.136",
+"speaker": "C",
+"start": 738.06,
+"end": 741.06,
+"text": "That the price is a good price."
+},
+{
+"id": "IS1009a.D.asr.137",
+"speaker": "D",
+"start": 738.29,
+"end": 741.29,
+"text": "The price is a good price."
+},
+{
+"id": "IS1009a.B.asr.206",
+"speaker": "B",
+"start": 738.75,
+"end": 741.75,
+"text": "That the price is a good price."
+},
+{
+"id": "IS1009a.C.asr.137",
+"speaker": "C",
+"start": 741.06,
+"end": 745.06,
+"text": "I mean, the price is given, but that was..."
+},
+{
+"id": "IS1009a.D.asr.138",
+"speaker": "D",
+"start": 741.29,
+"end": 745.29,
+"text": "I mean, the price is given, but that was..."
+},
+{
+"id": "IS1009a.B.asr.207",
+"speaker": "B",
+"start": 741.75,
+"end": 744.75,
+"text": "I mean, the price is given, but that was..."
+},
+{
+"id": "IS1009a.A.asr.78",
+"speaker": "A",
+"start": 743.63,
+"end": 746.75,
+"text": "that was, we have to justify that. That's right."
+},
+{
+"id": "IS1009a.B.asr.208",
+"speaker": "B",
+"start": 744.75,
+"end": 746.75,
+"text": "We have to justify that price"
+},
+{
+"id": "IS1009a.C.asr.138",
+"speaker": "C",
+"start": 745.06,
+"end": 746.06,
+"text": "We have to justify that."
+},
+{
+"id": "IS1009a.D.asr.139",
+"speaker": "D",
+"start": 745.29,
+"end": 750.29,
+"text": "We have to justify that price by having sufficient features to make it sell at that price."
+},
+{
+"id": "IS1009a.C.asr.139",
+"speaker": "C",
+"start": 746.06,
+"end": 747.06,
+"text": "That's right."
+},
+{
+"id": "IS1009a.B.asr.209",
+"speaker": "B",
+"start": 746.75,
+"end": 749.75,
+"text": "by having sufficient features to make it sell at that price."
+},
+{
+"id": "IS1009a.C.asr.140",
+"speaker": "C",
+"start": 747.06,
+"end": 750.06,
+"text": "By having sufficient features to make it sell at that price."
+},
+{
+"id": "IS1009a.A.asr.79",
+"speaker": "A",
+"start": 749.39,
+"end": 756.51,
+"text": "That's right. And, you know, you will get specific instructions for that. I think that's"
+},
+{
+"id": "IS1009a.B.asr.210",
+"speaker": "B",
+"start": 749.75,
+"end": 750.75,
+"text": "That's right."
+},
+{
+"id": "IS1009a.C.asr.141",
+"speaker": "C",
+"start": 750.06,
+"end": 751.67,
+"text": "That's right."
+},
+{
+"id": "IS1009a.B.asr.211",
+"speaker": "B",
+"start": 750.75,
+"end": 755.75,
+"text": "And you will get specific instructions for that."
+},
+{
+"id": "IS1009a.D.asr.140",
+"speaker": "D",
+"start": 751.02,
+"end": 756.02,
+"text": "And, you know, you will get specific instructions for that."
+},
+{
+"id": "IS1009a.C.asr.142",
+"speaker": "C",
+"start": 751.67,
+"end": 755.67,
+"text": "And you will get specific instructions for that."
+},
+{
+"id": "IS1009a.C.asr.143",
+"speaker": "C",
+"start": 755.67,
+"end": 757.67,
+"text": "I think that's the end of the show."
+},
+{
+"id": "IS1009a.B.asr.212",
+"speaker": "B",
+"start": 755.75,
+"end": 764.54,
+"text": "I think that's the end of the show."
+},
+{
+"id": "IS1009a.D.asr.141",
+"speaker": "D",
+"start": 756.02,
+"end": 764.78,
+"text": "I think that's the end of the challenge."
+},
+{
+"id": "IS1009a.A.asr.80",
+"speaker": "A",
+"start": 756.51,
+"end": 773.02,
+"text": "the end of the show. Yeah. So we have, well, we have two, three minutes. Any questions at this"
+},
+{
+"id": "IS1009a.C.asr.144",
+"speaker": "C",
+"start": 757.67,
+"end": 767.22,
+"text": "So we have..."
+},
+{
+"id": "IS1009a.B.asr.213",
+"speaker": "B",
+"start": 764.54,
+"end": 771.14,
+"text": "So we have two, three minutes."
+},
+{
+"id": "IS1009a.D.asr.142",
+"speaker": "D",
+"start": 764.78,
+"end": 771.54,
+"text": "So we have, well, we have a time, two, three minutes."
+},
+{
+"id": "IS1009a.C.asr.145",
+"speaker": "C",
+"start": 767.22,
+"end": 771.22,
+"text": "Well, we have two, three minutes."
+},
+{
+"id": "IS1009a.B.asr.214",
+"speaker": "B",
+"start": 771.14,
+"end": 776.27,
+"text": "Any questions at this point or suggestions?"
+},
+{
+"id": "IS1009a.C.asr.146",
+"speaker": "C",
+"start": 771.22,
+"end": 776.22,
+"text": "Any questions at this point or suggestions?"
+},
+{
+"id": "IS1009a.D.asr.143",
+"speaker": "D",
+"start": 771.54,
+"end": 776.99,
+"text": "Any questions at this point or suggestions?"
+},
+{
+"id": "IS1009a.A.asr.81",
+"speaker": "A",
+"start": 773.02,
+"end": 782.99,
+"text": "point or suggestions? I think basically, basically, you will get instructions to work with. And if"
+},
+{
+"id": "IS1009a.C.asr.147",
+"speaker": "C",
+"start": 776.22,
+"end": 782.44,
+"text": "I think basically, basically you will get instructions to work with."
+},
+{
+"id": "IS1009a.B.asr.215",
+"speaker": "B",
+"start": 776.27,
+"end": 782.49,
+"text": "I think basically you will get instructions to work with."
+},
+{
+"id": "IS1009a.D.asr.144",
+"speaker": "D",
+"start": 776.99,
+"end": 782.06,
+"text": "I think basically you will get instructions to work with."
+},
+{
+"id": "IS1009a.D.asr.145",
+"speaker": "D",
+"start": 782.06,
+"end": 787.38,
+"text": "And if you have any questions, I want to get to them."
+},
+{
+"id": "IS1009a.C.asr.148",
+"speaker": "C",
+"start": 782.44,
+"end": 787.27,
+"text": "And if you have any questions, I guess you can..."
+},
+{
+"id": "IS1009a.B.asr.216",
+"speaker": "B",
+"start": 782.49,
+"end": 783.49,
+"text": "Okay."
+},
+{
+"id": "IS1009a.A.asr.82",
+"speaker": "A",
+"start": 782.99,
+"end": 802.56,
+"text": "you have any questions, I guess you can, okay, then we see you in about 30 minutes and see what"
+},
+{
+"id": "IS1009a.B.asr.217",
+"speaker": "B",
+"start": 783.49,
+"end": 784.49,
+"text": "If you have any questions."
+},
+{
+"id": "IS1009a.B.asr.218",
+"speaker": "B",
+"start": 784.49,
+"end": 789.46,
+"text": "I think I have enough to think about"
+},
+{
+"id": "IS1009a.C.asr.149",
+"speaker": "C",
+"start": 787.27,
+"end": 791.59,
+"text": "I think I will have to think about till our next meeting."
+},
+{
+"id": "IS1009a.D.asr.146",
+"speaker": "D",
+"start": 787.38,
+"end": 791.38,
+"text": "I think I have enough to think about till our next meeting."
+},
+{
+"id": "IS1009a.B.asr.219",
+"speaker": "B",
+"start": 789.46,
+"end": 791.46,
+"text": "until our next meeting."
+},
+{
+"id": "IS1009a.D.asr.147",
+"speaker": "D",
+"start": 791.38,
+"end": 795.6,
+"text": "How about you people?"
+},
+{
+"id": "IS1009a.B.asr.220",
+"speaker": "B",
+"start": 791.46,
+"end": 792.46,
+"text": "I love you people."
+},
+{
+"id": "IS1009a.C.asr.150",
+"speaker": "C",
+"start": 791.59,
+"end": 792.59,
+"text": "Yeah, even I have."
+},
+{
+"id": "IS1009a.B.asr.221",
+"speaker": "B",
+"start": 792.46,
+"end": 793.46,
+"text": "Yes."
+},
+{
+"id": "IS1009a.C.asr.151",
+"speaker": "C",
+"start": 792.59,
+"end": 795.39,
+"text": "Yeah, even I have, I think, yeah."
+},
+{
+"id": "IS1009a.B.asr.222",
+"speaker": "B",
+"start": 793.46,
+"end": 795.26,
+"text": "Thank you."
+},
+{
+"id": "IS1009a.B.asr.223",
+"speaker": "B",
+"start": 795.26,
+"end": 796.26,
+"text": "Okay."
+},
+{
+"id": "IS1009a.C.asr.152",
+"speaker": "C",
+"start": 795.39,
+"end": 796.39,
+"text": "Okay."
+},
+{
+"id": "IS1009a.D.asr.148",
+"speaker": "D",
+"start": 795.6,
+"end": 796.6,
+"text": "Okay."
+},
+{
+"id": "IS1009a.B.asr.224",
+"speaker": "B",
+"start": 796.26,
+"end": 797.26,
+"text": "All right."
+},
+{
+"id": "IS1009a.C.asr.153",
+"speaker": "C",
+"start": 796.39,
+"end": 798.39,
+"text": "So let's see."
+},
+{
+"id": "IS1009a.D.asr.149",
+"speaker": "D",
+"start": 796.6,
+"end": 798.6,
+"text": "Alright, well..."
+},
+{
+"id": "IS1009a.B.asr.225",
+"speaker": "B",
+"start": 797.26,
+"end": 801.26,
+"text": "Well, then we see you in about 30 minutes."
+},
+{
+"id": "IS1009a.C.asr.154",
+"speaker": "C",
+"start": 798.39,
+"end": 801.39,
+"text": "Then we see you in about 30 minutes."
+},
+{
+"id": "IS1009a.D.asr.150",
+"speaker": "D",
+"start": 798.6,
+"end": 804.02,
+"text": "Then we see you in about 30 minutes and see what we can come up with."
+},
+{
+"id": "IS1009a.B.asr.226",
+"speaker": "B",
+"start": 801.26,
+"end": 802.39,
+"text": "Yes."
+},
+{
+"id": "IS1009a.C.asr.155",
+"speaker": "C",
+"start": 801.39,
+"end": 803.55,
+"text": "And see what we can come up with."
+},
+{
+"id": "IS1009a.B.asr.227",
+"speaker": "B",
+"start": 802.39,
+"end": 803.39,
+"text": "See what we can come up with."
+},
+{
+"id": "IS1009a.A.asr.83",
+"speaker": "A",
+"start": 802.56,
+"end": 815.3,
+"text": "we can come up with. Okay. So then we have to walk out."
+},
+{
+"id": "IS1009a.B.asr.228",
+"speaker": "B",
+"start": 803.39,
+"end": 804.39,
+"text": "Okay."
+},
+{
+"id": "IS1009a.C.asr.156",
+"speaker": "C",
+"start": 803.55,
+"end": 804.55,
+"text": "Okay, very good."
+},
+{
+"id": "IS1009a.D.asr.151",
+"speaker": "D",
+"start": 804.02,
+"end": 805.02,
+"text": "Okay, very good."
+},
+{
+"id": "IS1009a.B.asr.229",
+"speaker": "B",
+"start": 804.39,
+"end": 805.39,
+"text": "Okay."
+},
+{
+"id": "IS1009a.C.asr.157",
+"speaker": "C",
+"start": 804.55,
+"end": 805.55,
+"text": "Okay."
+},
+{
+"id": "IS1009a.D.asr.152",
+"speaker": "D",
+"start": 805.02,
+"end": 806.02,
+"text": "Okay, yeah, yeah."
+},
+{
+"id": "IS1009a.B.asr.230",
+"speaker": "B",
+"start": 805.39,
+"end": 821.3,
+"text": "Yes."
+},
+{
+"id": "IS1009a.C.asr.158",
+"speaker": "C",
+"start": 805.55,
+"end": 821.08,
+"text": "Yeah."
+},
+{
+"id": "IS1009a.D.asr.153",
+"speaker": "D",
+"start": 806.02,
+"end": 822.83,
+"text": "I think we have to keep it here."
+},
+{
+"id": "IS1009a.C.asr.159",
+"speaker": "C",
+"start": 821.08,
+"end": 823.08,
+"text": "I think we have to keep it here."
+},
+{
+"id": "IS1009a.B.asr.231",
+"speaker": "B",
+"start": 821.3,
+"end": 822.3,
+"text": "I think we have to keep it here."
+}
+]

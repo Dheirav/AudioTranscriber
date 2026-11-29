@@ -1,0 +1,11 @@
+{
+ "events": [],
+ "dropped": 0,
+ "retrieved_acts": [],
+ "not_found": true,
+ "gated": true,
+ "gate_score": -6.6172,
+ "question": "How was GPS tracking decided?",
+ "series": "TS3007",
+ "seconds": 0.0
+}

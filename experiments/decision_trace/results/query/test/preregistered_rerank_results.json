@@ -1,0 +1,101 @@
+{
+ "PRIMARY r4 + reranker gate -5.0": {
+  "trace": {
+   "n": 21,
+   "gold_steps": 56,
+   "scorable_steps": 50,
+   "retrieval_recall": 0.9,
+   "step_recall_exact": 0.5,
+   "step_recall_near": 0.7,
+   "events": 156,
+   "events_on_gold_near": 0.34,
+   "complete_traces_near": 10,
+   "wrongly_not_found": 0,
+   "dropped_by_verifier": 25
+  },
+  "lookup": {
+   "n": 11,
+   "gold_steps": 13,
+   "scorable_steps": 13,
+   "retrieval_recall": 0.923,
+   "step_recall_exact": 0.308,
+   "step_recall_near": 0.615,
+   "events": 70,
+   "events_on_gold_near": 0.229,
+   "complete_traces_near": 7,
+   "wrongly_not_found": 0,
+   "dropped_by_verifier": 8
+  },
+  "not_found": {
+   "n": 48,
+   "correctly_not_found": 46,
+   "dropped_by_verifier": 24
+  }
+ },
+ "ref r5 + reranker gate -5.0": {
+  "trace": {
+   "n": 21,
+   "gold_steps": 56,
+   "scorable_steps": 50,
+   "retrieval_recall": 0.9,
+   "step_recall_exact": 0.14,
+   "step_recall_near": 0.5,
+   "events": 110,
+   "events_on_gold_near": 0.3,
+   "complete_traces_near": 5,
+   "wrongly_not_found": 1,
+   "dropped_by_verifier": 52
+  },
+  "lookup": {
+   "n": 11,
+   "gold_steps": 13,
+   "scorable_steps": 13,
+   "retrieval_recall": 0.923,
+   "step_recall_exact": 0.154,
+   "step_recall_near": 0.385,
+   "events": 43,
+   "events_on_gold_near": 0.093,
+   "complete_traces_near": 4,
+   "wrongly_not_found": 1,
+   "dropped_by_verifier": 24
+  },
+  "not_found": {
+   "n": 48,
+   "correctly_not_found": 47,
+   "dropped_by_verifier": 44
+  }
+ },
+ "ref r4, no gate": {
+  "trace": {
+   "n": 21,
+   "gold_steps": 56,
+   "scorable_steps": 50,
+   "retrieval_recall": 0.9,
+   "step_recall_exact": 0.5,
+   "step_recall_near": 0.7,
+   "events": 156,
+   "events_on_gold_near": 0.34,
+   "complete_traces_near": 10,
+   "wrongly_not_found": 0,
+   "dropped_by_verifier": 25
+  },
+  "lookup": {
+   "n": 11,
+   "gold_steps": 13,
+   "scorable_steps": 13,
+   "retrieval_recall": 0.923,
+   "step_recall_exact": 0.308,
+   "step_recall_near": 0.615,
+   "events": 70,
+   "events_on_gold_near": 0.229,
+   "complete_traces_near": 7,
+   "wrongly_not_found": 0,
+   "dropped_by_verifier": 8
+  },
+  "not_found": {
+   "n": 48,
+   "correctly_not_found": 6,
+   "dropped_by_verifier": 24
+  }
+ }
+}

@@ -33,18 +33,12 @@ ENV/
 *.swo
 *~
 
-# Input files
-input/*.txt
-input/*.wav
-
-# Output files
-output/*.txt
-output/*.wav
-
-# Temporary audio files
-output/audio.wav
-output/audio_norm.wav
-output/audio_processed.wav
+# Media and transcripts: ignore everything in input/ and output/ so a
+# dropped-in mp4 is never picked up by `git add .`, but keep the folders.
+input/*
+!input/.gitkeep
+output/*
+!output/.gitkeep
 
 # Whisper model cache
 *.pt
@@ -60,3 +54,20 @@ Thumbs.db
 # CUDA installers (large files)
 *.run
 cuda-keyring*.deb
+
+# Benchmark data (re-downloadable) and in-progress state
+benchmarks/data/
+benchmarks/results/progress.json
+benchmarks/results/*.tmp
+# Per-utterance benchmark output is large (about 480 KB per run); summary.json is kept
+benchmarks/results/*.jsonl
+
+# AMI corpus download (re-downloadable)
+experiments/decision_trace/data/
+experiments/decision_trace/results/*/progress.json
+experiments/decision_trace/results/*/*.tmp
+experiments/decision_trace/results/query/index/
+experiments/decision_trace/results/**/progress.json
+
+# Meeting-memory demo projects (meeting content, never committed)
+demo_data/

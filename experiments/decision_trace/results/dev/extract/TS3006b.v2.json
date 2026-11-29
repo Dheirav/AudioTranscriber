@@ -1,0 +1,189 @@
+{
+ "meeting": "TS3006b",
+ "decisions": [
+  {
+   "statement": "Teletext can be skipped.",
+   "status": "agreed",
+   "evidence": [
+    "d167",
+    "d182"
+   ],
+   "id": "TS3006b.1",
+   "evidence_acts": [
+    "TS3006b.A.dialog-act.dharshi.41",
+    "TS3006b.A.dialog-act.dharshi.45"
+   ],
+   "time": "06:04"
+  },
+  {
+   "statement": "The new product should reach customers below forty years old.",
+   "status": "agreed",
+   "evidence": [
+    "d195",
+    "d198",
+    "d463",
+    "d479"
+   ],
+   "id": "TS3006b.2",
+   "evidence_acts": [
+    "TS3006b.A.dialog-act.dharshi.49",
+    "TS3006b.D.dialog-act.dharshi.84",
+    "TS3006b.D.dialog-act.dharshi.165",
+    "TS3006b.A.dialog-act.dharshi.144"
+   ],
+   "time": "06:54"
+  },
+  {
+   "statement": "LCD screen and speech recognition will be built into the remote control for users below forty years old.",
+   "status": "agreed",
+   "evidence": [
+    "d206",
+    "d212",
+    "d538",
+    "d539",
+    "d540",
+    "d541",
+    "d542",
+    "d610",
+    "d613",
+    "d614",
+    "d617",
+    "d625",
+    "d671",
+    "d672",
+    "d673",
+    "d674",
+    "d675",
+    "d676",
+    "d680",
+    "d683",
+    "d684",
+    "d687",
+    "d692",
+    "d751",
+    "d832",
+    "d842",
+    "d963",
+    "d971",
+    "d985",
+    "d1059",
+    "d1062",
+    "d1087",
+    "d1103"
+   ],
+   "id": "TS3006b.3",
+   "evidence_acts": [
+    "TS3006b.B.dialog-act.dharshi.32",
+    "TS3006b.D.dialog-act.dharshi.94",
+    "TS3006b.D.dialog-act.dharshi.193",
+    "TS3006b.D.dialog-act.dharshi.194",
+    "TS3006b.B.dialog-act.dharshi.107",
+    "TS3006b.B.dialog-act.dharshi.108",
+    "TS3006b.D.dialog-act.dharshi.195",
+    "TS3006b.A.dialog-act.dharshi.194",
+    "TS3006b.C.dialog-act.dharshi.118",
+    "TS3006b.D.dialog-act.dharshi.226",
+    "TS3006b.A.dialog-act.dharshi.197",
+    "TS3006b.C.dialog-act.dharshi.119",
+    "TS3006b.D.dialog-act.dharshi.255",
+    "TS3006b.C.dialog-act.dharshi.125",
+    "TS3006b.D.dialog-act.dharshi.256",
+    "TS3006b.B.dialog-act.dharshi.128",
+    "TS3006b.B.dialog-act.dharshi.127",
+    "TS3006b.D.dialog-act.dharshi.257",
+    "TS3006b.D.dialog-act.dharshi.260",
+    "TS3006b.C.dialog-act.dharshi.127",
+    "TS3006b.D.dialog-act.dharshi.261",
+    "TS3006b.D.dialog-act.dharshi.262",
+    "TS3006b.A.dialog-act.dharshi.214",
+    "TS3006b.D.dialog-act.dharshi.288",
+    "TS3006b.D.dialog-act.dharshi.316",
+    "TS3006b.D.dialog-act.dharshi.321",
+    "TS3006b.D.dialog-act.dharshi.363",
+    "TS3006b.C.dialog-act.dharshi.179",
+    "TS3006b.D.dialog-act.dharshi.368",
+    "TS3006b.D.dialog-act.dharshi.400",
+    "TS3006b.C.dialog-act.dharshi.191",
+    "TS3006b.D.dialog-act.dharshi.408",
+    "TS3006b.D.dialog-act.dharshi.414"
+   ],
+   "time": "07:10"
+  },
+  {
+   "statement": "The design of the buttons should be user-friendly, including their physical aspect.",
+   "status": "agreed",
+   "evidence": [
+    "d213",
+    "d215",
+    "d220",
+    "d226"
+   ],
+   "id": "TS3006b.4",
+   "evidence_acts": [
+    "TS3006b.D.dialog-act.dharshi.95",
+    "TS3006b.D.dialog-act.dharshi.97",
+    "TS3006b.D.dialog-act.dharshi.101",
+    "TS3006b.D.dialog-act.dharshi.109"
+   ],
+   "time": "07:42"
+  },
+  {
+   "statement": "The remote control should have basic functions for the general public and advanced options for younger people.",
+   "status": "agreed",
+   "evidence": [
+    "d501",
+    "d512"
+   ],
+   "id": "TS3006b.5",
+   "evidence_acts": [
+    "TS3006b.B.dialog-act.dharshi.102",
+    "TS3006b.B.dialog-act.dharshi.105"
+   ],
+   "time": "17:26"
+  },
+  {
+   "statement": "The remote control will have sound options including treble, bass, and mono/stereo.",
+   "status": "agreed",
+   "evidence": [
+    "d747",
+    "d750",
+    "d751",
+    "d753",
+    "d756"
+   ],
+   "id": "TS3006b.6",
+   "evidence_acts": [
+    "TS3006b.D.dialog-act.dharshi.287",
+    "TS3006b.C.dialog-act.dharshi.143",
+    "TS3006b.D.dialog-act.dharshi.288",
+    "TS3006b.C.dialog-act.dharshi.144",
+    "TS3006b.D.dialog-act.dharshi.289"
+   ],
+   "time": "24:44"
+  },
+  {
+   "statement": "The remote control will have a pitch option for sound adjustment.",
+   "status": "agreed",
+   "evidence": [
+    "d754",
+    "d755",
+    "d758",
+    "d759",
+    "d760"
+   ],
+   "id": "TS3006b.7",
+   "evidence_acts": [
+    "TS3006b.C.dialog-act.dharshi.145",
+    "TS3006b.A.dialog-act.dharshi.234",
+    "TS3006b.D.dialog-act.dharshi.291",
+    "TS3006b.A.dialog-act.dharshi.235",
+    "TS3006b.C.dialog-act.dharshi.146"
+   ],
+   "time": "24:58"
+  }
+ ],
+ "dropped_unsupported": 0,
+ "raw_count": 17,
+ "split_retries": 0,
+ "seconds": 56.6
+}

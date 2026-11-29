@@ -1,0 +1,58 @@
+{
+ "split": "test",
+ "prompt_version": "v2",
+ "reference": "hand labels",
+ "unlabelled": 0,
+ "agreed": {
+  "statuses": [
+   "agreed"
+  ],
+  "predicted": 96,
+  "gold": 71,
+  "predictions_matching_gold": 36,
+  "gold_covered": 27,
+  "precision": 0.375,
+  "recall": 0.38,
+  "f1": 0.378,
+  "grounded_exact": 0.306,
+  "grounded_within_60s": 0.75
+ },
+ "agreed_or_tentative": {
+  "statuses": [
+   "agreed",
+   "tentative"
+  ],
+  "predicted": 96,
+  "gold": 71,
+  "predictions_matching_gold": 36,
+  "gold_covered": 27,
+  "precision": 0.375,
+  "recall": 0.38,
+  "f1": 0.378,
+  "grounded_exact": 0.306,
+  "grounded_within_60s": 0.75
+ },
+ "all": {
+  "statuses": [
+   "agreed",
+   "proposed",
+   "tentative"
+  ],
+  "predicted": 103,
+  "gold": 71,
+  "predictions_matching_gold": 38,
+  "gold_covered": 28,
+  "precision": 0.369,
+  "recall": 0.394,
+  "f1": 0.381,
+  "grounded_exact": 0.316,
+  "grounded_within_60s": 0.737
+ },
+ "auto_judge_vs_hand": {
+  "judge_version": "j2",
+  "compared": 103,
+  "match_or_not_agrees": 85,
+  "judge_missed_real_match": 17,
+  "judge_invented_match": 1
+ }
+}

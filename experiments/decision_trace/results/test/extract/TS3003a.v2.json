@@ -1,0 +1,51 @@
+{
+ "meeting": "TS3003a",
+ "decisions": [
+  {
+   "statement": "The remote control will operate multiple devices.",
+   "status": "agreed",
+   "evidence": [
+    "d386",
+    "d417"
+   ],
+   "id": "TS3003a.1",
+   "evidence_acts": [
+    "TS3003a.B.dialog-act.vkaraisk.62",
+    "TS3003a.A.dialog-act.vkaraisk.288"
+   ],
+   "time": "21:25"
+  },
+  {
+   "statement": "The remote control should be shock proof and waterproof.",
+   "status": "agreed",
+   "evidence": [
+    "d429",
+    "d435"
+   ],
+   "id": "TS3003a.2",
+   "evidence_acts": [
+    "TS3003a.D.dialog-act.vkaraisk.97",
+    "TS3003a.B.dialog-act.vkaraisk.74"
+   ],
+   "time": "22:56"
+  },
+  {
+   "statement": "A battery status display or a small LED will be added to the remote control.",
+   "status": "proposed",
+   "evidence": [
+    "d446",
+    "d457"
+   ],
+   "id": "TS3003a.3",
+   "evidence_acts": [
+    "TS3003a.D.dialog-act.vkaraisk.103",
+    "TS3003a.D.dialog-act.vkaraisk.108"
+   ],
+   "time": "23:28"
+  }
+ ],
+ "dropped_unsupported": 0,
+ "raw_count": 3,
+ "split_retries": 0,
+ "seconds": 12.6
+}

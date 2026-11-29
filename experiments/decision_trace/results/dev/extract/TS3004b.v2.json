@@ -1,0 +1,161 @@
+{
+ "meeting": "TS3004b",
+ "decisions": [
+  {
+   "statement": "The product will be a TV remote control only.",
+   "status": "agreed",
+   "evidence": [
+    "d98",
+    "d102"
+   ],
+   "id": "TS3004b.1",
+   "evidence_acts": [
+    "TS3004b.A.dialog-act.vkaraisk.68",
+    "TS3004b.A.dialog-act.vkaraisk.72"
+   ],
+   "time": "03:19"
+  },
+  {
+   "statement": "The target users are people aged forty and above.",
+   "status": "agreed",
+   "evidence": [
+    "d103",
+    "d104",
+    "d937",
+    "d939",
+    "d940",
+    "d941",
+    "d942"
+   ],
+   "id": "TS3004b.2",
+   "evidence_acts": [
+    "TS3004b.A.dialog-act.vkaraisk.73",
+    "TS3004b.A.dialog-act.vkaraisk.74",
+    "TS3004b.A.dialog-act.vkaraisk.294",
+    "TS3004b.A.dialog-act.vkaraisk.297",
+    "TS3004b.A.dialog-act.vkaraisk.298",
+    "TS3004b.D.dialog-act.vkaraisk.201",
+    "TS3004b.C.dialog-act.vkaraisk.219"
+   ],
+   "time": "03:36"
+  },
+  {
+   "statement": "The remote control should have big buttons for elderly users.",
+   "status": "agreed",
+   "evidence": [
+    "d106",
+    "d107",
+    "d309",
+    "d312",
+    "d495",
+    "d508",
+    "d1103",
+    "d1117",
+    "d1124"
+   ],
+   "id": "TS3004b.3",
+   "evidence_acts": [
+    "TS3004b.A.dialog-act.vkaraisk.76",
+    "TS3004b.A.dialog-act.vkaraisk.77",
+    "TS3004b.B.dialog-act.vkaraisk.58",
+    "TS3004b.A.dialog-act.vkaraisk.124",
+    "TS3004b.B.dialog-act.vkaraisk.157",
+    "TS3004b.B.dialog-act.vkaraisk.161",
+    "TS3004b.A.dialog-act.vkaraisk.332",
+    "TS3004b.B.dialog-act.vkaraisk.303",
+    "TS3004b.B.dialog-act.vkaraisk.305"
+   ],
+   "time": "03:45"
+  },
+  {
+   "statement": "The remote control will be rechargeable through a home station or clap system.",
+   "status": "agreed",
+   "evidence": [
+    "d182",
+    "d183",
+    "d639",
+    "d640",
+    "d829",
+    "d830",
+    "d845",
+    "d846"
+   ],
+   "id": "TS3004b.4",
+   "evidence_acts": [
+    "TS3004b.D.dialog-act.vkaraisk.61",
+    "TS3004b.D.dialog-act.vkaraisk.62",
+    "TS3004b.B.dialog-act.vkaraisk.197",
+    "TS3004b.A.dialog-act.vkaraisk.206",
+    "TS3004b.A.dialog-act.vkaraisk.242",
+    "TS3004b.B.dialog-act.vkaraisk.233",
+    "TS3004b.A.dialog-act.vkaraisk.246",
+    "TS3004b.A.dialog-act.vkaraisk.247"
+   ],
+   "time": "07:04"
+  },
+  {
+   "statement": "The remote control should have good usability and stand out by its looks, possibly with different colors or shapes.",
+   "status": "agreed",
+   "evidence": [
+    "d265",
+    "d274"
+   ],
+   "id": "TS3004b.5",
+   "evidence_acts": [
+    "TS3004b.D.dialog-act.vkaraisk.112",
+    "TS3004b.D.dialog-act.vkaraisk.115"
+   ],
+   "time": "10:25"
+  },
+  {
+   "statement": "The remote control will use rechargeable batteries and an automatic search function for each TV.",
+   "status": "agreed",
+   "evidence": [
+    "d628",
+    "d667",
+    "d689"
+   ],
+   "id": "TS3004b.6",
+   "evidence_acts": [
+    "TS3004b.C.dialog-act.vkaraisk.100",
+    "TS3004b.D.dialog-act.vkaraisk.150",
+    "TS3004b.C.dialog-act.vkaraisk.129"
+   ],
+   "time": "21:40"
+  },
+  {
+   "statement": "The remote control will not have an LCD screen.",
+   "status": "agreed",
+   "evidence": [
+    "d963",
+    "d975",
+    "d1022",
+    "d1048",
+    "d1135",
+    "d1149",
+    "d1150",
+    "d1162",
+    "d1178",
+    "d1184"
+   ],
+   "id": "TS3004b.7",
+   "evidence_acts": [
+    "TS3004b.D.dialog-act.vkaraisk.205",
+    "TS3004b.C.dialog-act.vkaraisk.228",
+    "TS3004b.B.dialog-act.vkaraisk.273",
+    "TS3004b.A.dialog-act.vkaraisk.315",
+    "TS3004b.A.dialog-act.vkaraisk.345",
+    "TS3004b.A.dialog-act.vkaraisk.350",
+    "TS3004b.A.dialog-act.vkaraisk.351",
+    "TS3004b.A.dialog-act.vkaraisk.357",
+    "TS3004b.D.dialog-act.vkaraisk.257",
+    "TS3004b.B.dialog-act.vkaraisk.326"
+   ],
+   "time": "30:34"
+  }
+ ],
+ "dropped_unsupported": 1,
+ "raw_count": 15,
+ "split_retries": 0,
+ "seconds": 55.3
+}

@@ -1,0 +1,109 @@
+{
+ "meeting": "IS1008b",
+ "decisions": [
+  {
+   "statement": "The remote control will not have teletext functionality.",
+   "status": "agreed",
+   "evidence": [
+    "d35",
+    "d37"
+   ],
+   "id": "IS1008b.1",
+   "evidence_acts": [
+    "IS1008b.A.dialog-act.vkaraisk.34",
+    "IS1008b.A.dialog-act.vkaraisk.37"
+   ],
+   "time": "02:06"
+  },
+  {
+   "statement": "The remote control should only be used for the TV and not other devices.",
+   "status": "agreed",
+   "evidence": [
+    "d40",
+    "d42"
+   ],
+   "id": "IS1008b.2",
+   "evidence_acts": [
+    "IS1008b.A.dialog-act.vkaraisk.40",
+    "IS1008b.A.dialog-act.vkaraisk.42"
+   ],
+   "time": "02:29"
+  },
+  {
+   "statement": "The product will target users aged 15 to 35 years old.",
+   "status": "agreed",
+   "evidence": [
+    "d262",
+    "d270",
+    "d272",
+    "d273",
+    "d281",
+    "d356"
+   ],
+   "id": "IS1008b.3",
+   "evidence_acts": [
+    "IS1008b.D.dialog-act.vkaraisk.23",
+    "IS1008b.D.dialog-act.vkaraisk.29",
+    "IS1008b.D.dialog-act.vkaraisk.31",
+    "IS1008b.D.dialog-act.vkaraisk.32",
+    "IS1008b.D.dialog-act.vkaraisk.41",
+    "IS1008b.C.dialog-act.vkaraisk.50"
+   ],
+   "time": "13:00"
+  },
+  {
+   "statement": "The remote control should be waterproof and unbreakable.",
+   "status": "agreed",
+   "evidence": [
+    "d158",
+    "d160",
+    "d498",
+    "d501"
+   ],
+   "id": "IS1008b.4",
+   "evidence_acts": [
+    "IS1008b.A.dialog-act.vkaraisk.68",
+    "IS1008b.A.dialog-act.vkaraisk.69",
+    "IS1008b.C.dialog-act.vkaraisk.101",
+    "IS1008b.C.dialog-act.vkaraisk.104"
+   ],
+   "time": "07:59"
+  },
+  {
+   "statement": "The product will aim to sell for 25 Euros with a production cost of 12.5 Euros.",
+   "status": "agreed",
+   "evidence": [
+    "d254",
+    "d255"
+   ],
+   "id": "IS1008b.5",
+   "evidence_acts": [
+    "IS1008b.D.dialog-act.vkaraisk.16",
+    "IS1008b.D.dialog-act.vkaraisk.17"
+   ],
+   "time": "12:27"
+  },
+  {
+   "statement": "Speech recognition might be included as an added feature, even though it costs more.",
+   "status": "proposed",
+   "evidence": [
+    "d273",
+    "d280",
+    "d563",
+    "d572"
+   ],
+   "id": "IS1008b.6",
+   "evidence_acts": [
+    "IS1008b.D.dialog-act.vkaraisk.32",
+    "IS1008b.D.dialog-act.vkaraisk.40",
+    "IS1008b.B.dialog-act.vkaraisk.163",
+    "IS1008b.B.dialog-act.vkaraisk.168"
+   ],
+   "time": "13:36"
+  }
+ ],
+ "dropped_unsupported": 0,
+ "raw_count": 10,
+ "split_retries": 0,
+ "seconds": 34.3
+}

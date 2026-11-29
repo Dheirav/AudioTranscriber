@@ -1,0 +1,131 @@
+{
+ "meeting": "IS1008d",
+ "decisions": [
+  {
+   "statement": "The product will have an ergonomic shape, be made of wood, and allow for customisable colour.",
+   "status": "agreed",
+   "evidence": [
+    "d46",
+    "d47",
+    "d50"
+   ],
+   "id": "IS1008d.1",
+   "evidence_acts": [
+    "IS1008d.C.dialog-act.s9553330.21",
+    "IS1008d.C.dialog-act.s9553330.22",
+    "IS1008d.C.dialog-act.s9553330.25"
+   ],
+   "time": "02:38"
+  },
+  {
+   "statement": "The L_C_D_ screen will be included on the flip panel as part of the design but can be removed if too expensive.",
+   "status": "agreed",
+   "evidence": [
+    "d52",
+    "d61"
+   ],
+   "id": "IS1008d.2",
+   "evidence_acts": [
+    "IS1008d.C.dialog-act.s9553330.27",
+    "IS1008d.C.dialog-act.s9553330.36"
+   ],
+   "time": "02:58"
+  },
+  {
+   "statement": "The microphone will be placed on the side of the remote control, not under the flip panel.",
+   "status": "agreed",
+   "evidence": [
+    "d97",
+    "d104",
+    "d113",
+    "d116"
+   ],
+   "id": "IS1008d.3",
+   "evidence_acts": [
+    "IS1008d.B.dialog-act.s9553330.15",
+    "IS1008d.A.dialog-act.s9553330.33",
+    "IS1008d.A.dialog-act.s9553330.36",
+    "IS1008d.A.dialog-act.s9553330.37"
+   ],
+   "time": "05:38"
+  },
+  {
+   "statement": "The budget for the project is nine point nine five Euro per unit, which is under the initial budget of twelve point five Euro.",
+   "status": "agreed",
+   "evidence": [
+    "d159",
+    "d160",
+    "d162",
+    "d254",
+    "d263",
+    "d265",
+    "d284",
+    "d291"
+   ],
+   "id": "IS1008d.4",
+   "evidence_acts": [
+    "IS1008d.A.dialog-act.s9553330.61",
+    "IS1008d.A.dialog-act.s9553330.62",
+    "IS1008d.A.dialog-act.s9553330.64",
+    "IS1008d.A.dialog-act.s9553330.95",
+    "IS1008d.D.dialog-act.s9553330.69",
+    "IS1008d.A.dialog-act.s9553330.97",
+    "IS1008d.D.dialog-act.s9553330.83",
+    "IS1008d.C.dialog-act.s9553330.93"
+   ],
+   "time": "08:22"
+  },
+  {
+   "statement": "The product evaluation will be done in a place other than the factory.",
+   "status": "agreed",
+   "evidence": [
+    "d376",
+    "d394",
+    "d395",
+    "d398"
+   ],
+   "id": "IS1008d.5",
+   "evidence_acts": [
+    "IS1008d.B.dialog-act.s9553330.70",
+    "IS1008d.A.dialog-act.s9553330.133",
+    "IS1008d.C.dialog-act.s9553330.120",
+    "IS1008d.A.dialog-act.s9553330.135"
+   ],
+   "time": "16:56"
+  },
+  {
+   "statement": "The first model of the product will not undergo further changes after market evaluation.",
+   "status": "agreed",
+   "evidence": [
+    "d414",
+    "d415"
+   ],
+   "id": "IS1008d.6",
+   "evidence_acts": [
+    "IS1008d.A.dialog-act.s9553330.144",
+    "IS1008d.A.dialog-act.s9553330.145"
+   ],
+   "time": "18:31"
+  },
+  {
+   "statement": "The product launch should be synchronized with a major sports event or other special events.",
+   "status": "agreed",
+   "evidence": [
+    "d463",
+    "d472",
+    "d489"
+   ],
+   "id": "IS1008d.7",
+   "evidence_acts": [
+    "IS1008d.B.dialog-act.s9553330.94",
+    "IS1008d.C.dialog-act.s9553330.137",
+    "IS1008d.C.dialog-act.s9553330.142"
+   ],
+   "time": "20:47"
+  }
+ ],
+ "dropped_unsupported": 0,
+ "raw_count": 9,
+ "split_retries": 0,
+ "seconds": 34.8
+}

@@ -1,0 +1,11 @@
+{
+ "events": [],
+ "dropped": 0,
+ "retrieved_acts": [],
+ "not_found": true,
+ "gated": true,
+ "gate_score": -5.6719,
+ "question": "How did the team decide on the touchscreen?",
+ "series": "TS3006",
+ "seconds": 0.0
+}

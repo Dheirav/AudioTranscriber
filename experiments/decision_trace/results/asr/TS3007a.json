@@ -1,0 +1,8395 @@
+[
+{
+"id": "TS3007a.C.asr.0",
+"speaker": "C",
+"start": 14.38,
+"end": 42.72,
+"text": "Good morning."
+},
+{
+"id": "TS3007a.A.asr.0",
+"speaker": "A",
+"start": 15.44,
+"end": 42.4,
+"text": "Hello, good morning"
+},
+{
+"id": "TS3007a.D.asr.0",
+"speaker": "D",
+"start": 16.62,
+"end": 44.22,
+"text": "Good morning."
+},
+{
+"id": "TS3007a.B.asr.0",
+"speaker": "B",
+"start": 17.26,
+"end": 43.82,
+"text": "Good morning."
+},
+{
+"id": "TS3007a.C.asr.1",
+"speaker": "C",
+"start": 42.72,
+"end": 45.36,
+"text": "Good morning."
+},
+{
+"id": "TS3007a.B.asr.1",
+"speaker": "B",
+"start": 43.82,
+"end": 50.71,
+"text": "Before I start with the meeting, I have a few things to tell you about the setting we're in."
+},
+{
+"id": "TS3007a.D.asr.1",
+"speaker": "D",
+"start": 44.22,
+"end": 50.69,
+"text": "With the meeting I have a few things to tell you about the setting we're in."
+},
+{
+"id": "TS3007a.A.asr.1",
+"speaker": "A",
+"start": 45.06,
+"end": 49.94,
+"text": "Before I start with the with the meeting I have a few things to tell you about the setting we're in"
+},
+{
+"id": "TS3007a.C.asr.2",
+"speaker": "C",
+"start": 45.36,
+"end": 50.36,
+"text": "Before I start with the meeting, I have a few things to tell you about the setting we're in."
+},
+{
+"id": "TS3007a.C.asr.3",
+"speaker": "C",
+"start": 50.36,
+"end": 54.36,
+"text": "Because we're being watched by a big brother."
+},
+{
+"id": "TS3007a.D.asr.2",
+"speaker": "D",
+"start": 50.69,
+"end": 53.98,
+"text": "Because we're being watched by Big Brother."
+},
+{
+"id": "TS3007a.B.asr.2",
+"speaker": "B",
+"start": 50.71,
+"end": 54.71,
+"text": "Because we're being watched by a big brother."
+},
+{
+"id": "TS3007a.A.asr.2",
+"speaker": "A",
+"start": 50.74,
+"end": 54.38,
+"text": "because we're being watched by a big brother, so"
+},
+{
+"id": "TS3007a.D.asr.3",
+"speaker": "D",
+"start": 53.98,
+"end": 55.98,
+"text": "By Big Brother?"
+},
+{
+"id": "TS3007a.C.asr.4",
+"speaker": "C",
+"start": 54.36,
+"end": 56.36,
+"text": "A big brother?"
+},
+{
+"id": "TS3007a.B.asr.3",
+"speaker": "B",
+"start": 54.71,
+"end": 56.71,
+"text": "A big brother?"
+},
+{
+"id": "TS3007a.D.asr.4",
+"speaker": "D",
+"start": 55.98,
+"end": 61.29,
+"text": "This is our cameras."
+},
+{
+"id": "TS3007a.A.asr.3",
+"speaker": "A",
+"start": 56.35,
+"end": 58.03,
+"text": "Yeah"
+},
+{
+"id": "TS3007a.C.asr.5",
+"speaker": "C",
+"start": 56.36,
+"end": 58.39,
+"text": "Yes."
+},
+{
+"id": "TS3007a.B.asr.4",
+"speaker": "B",
+"start": 56.71,
+"end": 58.71,
+"text": "Yeah."
+},
+{
+"id": "TS3007a.A.asr.4",
+"speaker": "A",
+"start": 58.19,
+"end": 60.17,
+"text": "this"
+},
+{
+"id": "TS3007a.C.asr.6",
+"speaker": "C",
+"start": 58.39,
+"end": 62.49,
+"text": "This is our camera."
+},
+{
+"id": "TS3007a.B.asr.5",
+"speaker": "B",
+"start": 58.71,
+"end": 62.84,
+"text": "These are cameras."
+},
+{
+"id": "TS3007a.A.asr.5",
+"speaker": "A",
+"start": 60.17,
+"end": 66.13,
+"text": "This are cameras, so are these this thing that looks like a pie are actually all microphones"
+},
+{
+"id": "TS3007a.D.asr.5",
+"speaker": "D",
+"start": 61.29,
+"end": 66.51,
+"text": "This thing that looks like a pie are actually all microphones."
+},
+{
+"id": "TS3007a.C.asr.7",
+"speaker": "C",
+"start": 62.49,
+"end": 67.71,
+"text": "This thing that looks like a pie are actually all microphones."
+},
+{
+"id": "TS3007a.B.asr.6",
+"speaker": "B",
+"start": 62.84,
+"end": 68.06,
+"text": "This thing that looks like a pipe are actually all microphones."
+},
+{
+"id": "TS3007a.D.asr.6",
+"speaker": "D",
+"start": 66.51,
+"end": 70.9,
+"text": "So we must be careful with all this."
+},
+{
+"id": "TS3007a.A.asr.6",
+"speaker": "A",
+"start": 66.69,
+"end": 69.49,
+"text": "So you must be careful with"
+},
+{
+"id": "TS3007a.C.asr.8",
+"speaker": "C",
+"start": 67.71,
+"end": 71.71,
+"text": "So we must be careful with all this."
+},
+{
+"id": "TS3007a.B.asr.7",
+"speaker": "B",
+"start": 68.06,
+"end": 71.06,
+"text": "You must be careful with all this."
+},
+{
+"id": "TS3007a.A.asr.7",
+"speaker": "A",
+"start": 69.69,
+"end": 76.53,
+"text": "With all this and as I can see you you have placed your laptops exactly on the place where it must be and"
+},
+{
+"id": "TS3007a.D.asr.7",
+"speaker": "D",
+"start": 70.9,
+"end": 76.9,
+"text": "And as I can see you have placed your laptops exactly on the place where it must be."
+},
+{
+"id": "TS3007a.B.asr.8",
+"speaker": "B",
+"start": 71.06,
+"end": 77.06,
+"text": "And as I can see, you have placed your laptops exactly on the place where it must be."
+},
+{
+"id": "TS3007a.C.asr.9",
+"speaker": "C",
+"start": 71.71,
+"end": 76.71,
+"text": "And as I can see, you have placed your laptops exactly on the place where it must be."
+},
+{
+"id": "TS3007a.C.asr.10",
+"speaker": "C",
+"start": 76.71,
+"end": 78.71,
+"text": "And that has to do with the camera setting."
+},
+{
+"id": "TS3007a.A.asr.8",
+"speaker": "A",
+"start": 76.85,
+"end": 82.73,
+"text": "That has to do with the camera setting, so we don't have our laptops in front of the cameras and"
+},
+{
+"id": "TS3007a.D.asr.8",
+"speaker": "D",
+"start": 76.9,
+"end": 78.9,
+"text": "And that has to do with the camera setting."
+},
+{
+"id": "TS3007a.B.asr.9",
+"speaker": "B",
+"start": 77.06,
+"end": 79.06,
+"text": "And that has to do with the camera setting."
+},
+{
+"id": "TS3007a.C.asr.11",
+"speaker": "C",
+"start": 78.71,
+"end": 82.71,
+"text": "So we don't have our laptops in front of the cameras."
+},
+{
+"id": "TS3007a.D.asr.9",
+"speaker": "D",
+"start": 78.9,
+"end": 82.9,
+"text": "So we don't have our laptops in front of the cameras."
+},
+{
+"id": "TS3007a.B.asr.10",
+"speaker": "B",
+"start": 79.06,
+"end": 84.35,
+"text": "So we don't have our laptops in front of the cameras or our faces."
+},
+{
+"id": "TS3007a.C.asr.12",
+"speaker": "C",
+"start": 82.71,
+"end": 84.97,
+"text": "What place?"
+},
+{
+"id": "TS3007a.D.asr.10",
+"speaker": "D",
+"start": 82.9,
+"end": 85.06,
+"text": "Of our faces."
+},
+{
+"id": "TS3007a.B.asr.11",
+"speaker": "B",
+"start": 84.35,
+"end": 88.8,
+"text": "And indeed, so they can see our faces."
+},
+{
+"id": "TS3007a.C.asr.13",
+"speaker": "C",
+"start": 84.97,
+"end": 88.64,
+"text": "Indeed, so they can see our place."
+},
+{
+"id": "TS3007a.A.asr.9",
+"speaker": "A",
+"start": 84.98,
+"end": 86.98,
+"text": "Indeed so they can see our faces"
+},
+{
+"id": "TS3007a.D.asr.11",
+"speaker": "D",
+"start": 85.06,
+"end": 87.06,
+"text": "Indeed."
+},
+{
+"id": "TS3007a.D.asr.12",
+"speaker": "D",
+"start": 87.06,
+"end": 107.86,
+"text": "Welcome at the kickoff meeting."
+},
+{
+"id": "TS3007a.A.asr.10",
+"speaker": "A",
+"start": 88.06,
+"end": 109.41,
+"text": "Okay, welcome at the kickoff meeting. My name is Daniel Wolves"
+},
+{
+"id": "TS3007a.C.asr.14",
+"speaker": "C",
+"start": 88.64,
+"end": 108.06,
+"text": "Welcome at the kick-off meeting."
+},
+{
+"id": "TS3007a.B.asr.12",
+"speaker": "B",
+"start": 88.8,
+"end": 108.22,
+"text": "Welcome at the kickoff meeting."
+},
+{
+"id": "TS3007a.D.asr.13",
+"speaker": "D",
+"start": 107.86,
+"end": 109.86,
+"text": "My name is Danny Wolves."
+},
+{
+"id": "TS3007a.C.asr.15",
+"speaker": "C",
+"start": 108.06,
+"end": 110.73,
+"text": "My name is Daniel Wolff."
+},
+{
+"id": "TS3007a.B.asr.13",
+"speaker": "B",
+"start": 108.22,
+"end": 110.89,
+"text": "My name is Daniel Wolves."
+},
+{
+"id": "TS3007a.D.asr.14",
+"speaker": "D",
+"start": 109.86,
+"end": 113.46,
+"text": "This is the agenda for today."
+},
+{
+"id": "TS3007a.C.asr.16",
+"speaker": "C",
+"start": 110.73,
+"end": 113.73,
+"text": "This is the agenda for today."
+},
+{
+"id": "TS3007a.B.asr.14",
+"speaker": "B",
+"start": 110.89,
+"end": 113.89,
+"text": "This is the agenda for today."
+},
+{
+"id": "TS3007a.A.asr.11",
+"speaker": "A",
+"start": 111.14,
+"end": 113.14,
+"text": "This is the agenda for today"
+},
+{
+"id": "TS3007a.D.asr.15",
+"speaker": "D",
+"start": 113.46,
+"end": 115.46,
+"text": "First a little opening."
+},
+{
+"id": "TS3007a.A.asr.12",
+"speaker": "A",
+"start": 113.7,
+"end": 116.74,
+"text": "first a little opening I will introduce myself and"
+},
+{
+"id": "TS3007a.C.asr.17",
+"speaker": "C",
+"start": 113.73,
+"end": 115.73,
+"text": "First a little opening."
+},
+{
+"id": "TS3007a.B.asr.15",
+"speaker": "B",
+"start": 113.89,
+"end": 115.89,
+"text": "First, a little opening."
+},
+{
+"id": "TS3007a.D.asr.16",
+"speaker": "D",
+"start": 115.46,
+"end": 117.46,
+"text": "I will introduce myself."
+},
+{
+"id": "TS3007a.C.asr.18",
+"speaker": "C",
+"start": 115.73,
+"end": 117.73,
+"text": "I will introduce myself."
+},
+{
+"id": "TS3007a.B.asr.16",
+"speaker": "B",
+"start": 115.89,
+"end": 117.89,
+"text": "I will introduce myself."
+},
+{
+"id": "TS3007a.D.asr.17",
+"speaker": "D",
+"start": 117.46,
+"end": 121.62,
+"text": "And I think it's very good to introduce yourself."
+},
+{
+"id": "TS3007a.C.asr.19",
+"speaker": "C",
+"start": 117.73,
+"end": 122.11,
+"text": "And I think it's very good to introduce yourself."
+},
+{
+"id": "TS3007a.B.asr.17",
+"speaker": "B",
+"start": 117.89,
+"end": 122.02,
+"text": "And I think it's very good to introduce yourself."
+},
+{
+"id": "TS3007a.A.asr.13",
+"speaker": "A",
+"start": 118.3,
+"end": 121.26,
+"text": "I think it's very good to introduce yourself"
+},
+{
+"id": "TS3007a.D.asr.18",
+"speaker": "D",
+"start": 121.62,
+"end": 125.62,
+"text": "Then a little bit of acquaintance."
+},
+{
+"id": "TS3007a.B.asr.18",
+"speaker": "B",
+"start": 122.02,
+"end": 127.02,
+"text": "Then a little bit of acquaintance, acquaintance to ourselves."
+},
+{
+"id": "TS3007a.A.asr.14",
+"speaker": "A",
+"start": 122.06,
+"end": 124.72,
+"text": "then a little bit of acquaintance acquaintance to"
+},
+{
+"id": "TS3007a.C.asr.20",
+"speaker": "C",
+"start": 122.11,
+"end": 127.11,
+"text": "Then a little bit of acquaintance, acquaintance to ourselves."
+},
+{
+"id": "TS3007a.D.asr.19",
+"speaker": "D",
+"start": 125.62,
+"end": 127.62,
+"text": "To ourselves."
+},
+{
+"id": "TS3007a.A.asr.15",
+"speaker": "A",
+"start": 125.78,
+"end": 128.3,
+"text": "To ourselves, so we get to know each other"
+},
+{
+"id": "TS3007a.B.asr.19",
+"speaker": "B",
+"start": 127.02,
+"end": 129.02,
+"text": "So we get to know each other."
+},
+{
+"id": "TS3007a.C.asr.21",
+"speaker": "C",
+"start": 127.11,
+"end": 129.11,
+"text": "So we'll get to know each other."
+},
+{
+"id": "TS3007a.D.asr.20",
+"speaker": "D",
+"start": 127.62,
+"end": 129.62,
+"text": "So we get to know each other."
+},
+{
+"id": "TS3007a.B.asr.20",
+"speaker": "B",
+"start": 129.02,
+"end": 135.02,
+"text": "That will be done with a tool training in these two smart boards."
+},
+{
+"id": "TS3007a.A.asr.16",
+"speaker": "A",
+"start": 129.1,
+"end": 133.98,
+"text": "That will be done with a tool training from the just two smart boards"
+},
+{
+"id": "TS3007a.C.asr.22",
+"speaker": "C",
+"start": 129.11,
+"end": 132.11,
+"text": "Then we'll be done with a tool training."
+},
+{
+"id": "TS3007a.D.asr.21",
+"speaker": "D",
+"start": 129.62,
+"end": 132.62,
+"text": "That we'll be done with a tool training."
+},
+{
+"id": "TS3007a.C.asr.23",
+"speaker": "C",
+"start": 132.11,
+"end": 135.11,
+"text": "And we'll be able to respond to it."
+},
+{
+"id": "TS3007a.D.asr.22",
+"speaker": "D",
+"start": 132.62,
+"end": 134.62,
+"text": "This is two smart phones."
+},
+{
+"id": "TS3007a.A.asr.17",
+"speaker": "A",
+"start": 134.42,
+"end": 137.58,
+"text": "Then the project plan what we're going to do and how we're going to do it"
+},
+{
+"id": "TS3007a.D.asr.23",
+"speaker": "D",
+"start": 134.62,
+"end": 136.62,
+"text": "Then the project plan."
+},
+{
+"id": "TS3007a.B.asr.21",
+"speaker": "B",
+"start": 135.02,
+"end": 139.02,
+"text": "Then the project plan, what we're going to do and how we're going to do it."
+},
+{
+"id": "TS3007a.C.asr.24",
+"speaker": "C",
+"start": 135.11,
+"end": 138.11,
+"text": "Then a project plan, what we're going to do and how we're going to do it."
+},
+{
+"id": "TS3007a.D.asr.24",
+"speaker": "D",
+"start": 136.62,
+"end": 138.62,
+"text": "What we're going to do and how we're going to do it."
+},
+{
+"id": "TS3007a.C.asr.25",
+"speaker": "C",
+"start": 138.11,
+"end": 143.07,
+"text": "And discussion about that in a little closer at the end."
+},
+{
+"id": "TS3007a.A.asr.18",
+"speaker": "A",
+"start": 138.3,
+"end": 141.22,
+"text": "And discussion about that and a little closing at the end"
+},
+{
+"id": "TS3007a.D.asr.25",
+"speaker": "D",
+"start": 138.62,
+"end": 140.62,
+"text": "And discussion about that."
+},
+{
+"id": "TS3007a.B.asr.22",
+"speaker": "B",
+"start": 139.02,
+"end": 143.04,
+"text": "And discussion about that in a little closing at the end."
+},
+{
+"id": "TS3007a.D.asr.26",
+"speaker": "D",
+"start": 140.62,
+"end": 143.65,
+"text": "And a little closing at the end."
+},
+{
+"id": "TS3007a.A.asr.19",
+"speaker": "A",
+"start": 142.94,
+"end": 147.7,
+"text": "Okay, my name is Daniel Wolves. I'm the project manager. What's your name?"
+},
+{
+"id": "TS3007a.B.asr.23",
+"speaker": "B",
+"start": 143.04,
+"end": 145.04,
+"text": "Okay, my name is Daniel Wolves."
+},
+{
+"id": "TS3007a.C.asr.26",
+"speaker": "C",
+"start": 143.07,
+"end": 145.07,
+"text": "Okay, my name is Daniel Wolff."
+},
+{
+"id": "TS3007a.D.asr.27",
+"speaker": "D",
+"start": 143.65,
+"end": 145.65,
+"text": "My name is Danny Wolves."
+},
+{
+"id": "TS3007a.B.asr.24",
+"speaker": "B",
+"start": 145.04,
+"end": 147.04,
+"text": "I'm the project manager."
+},
+{
+"id": "TS3007a.C.asr.27",
+"speaker": "C",
+"start": 145.07,
+"end": 147.07,
+"text": "I'm the project manager."
+},
+{
+"id": "TS3007a.D.asr.28",
+"speaker": "D",
+"start": 145.65,
+"end": 147.65,
+"text": "I'm the project manager."
+},
+{
+"id": "TS3007a.B.asr.25",
+"speaker": "B",
+"start": 147.04,
+"end": 148.04,
+"text": "What's your name?"
+},
+{
+"id": "TS3007a.D.asr.29",
+"speaker": "D",
+"start": 147.65,
+"end": 149.65,
+"text": "What's your name?"
+},
+{
+"id": "TS3007a.B.asr.26",
+"speaker": "B",
+"start": 148.04,
+"end": 149.04,
+"text": "I'm Jeroen Tops."
+},
+{
+"id": "TS3007a.B.asr.27",
+"speaker": "B",
+"start": 149.04,
+"end": 151.04,
+"text": "I'm the user interface designer."
+},
+{
+"id": "TS3007a.D.asr.30",
+"speaker": "D",
+"start": 149.65,
+"end": 151.65,
+"text": "My name is Danny Wolves."
+},
+{
+"id": "TS3007a.A.asr.20",
+"speaker": "A",
+"start": 150.58,
+"end": 156.46,
+"text": "user interface, okay"
+},
+{
+"id": "TS3007a.B.asr.28",
+"speaker": "B",
+"start": 151.04,
+"end": 152.04,
+"text": "User interface, okay."
+},
+{
+"id": "TS3007a.D.asr.31",
+"speaker": "D",
+"start": 151.65,
+"end": 153.65,
+"text": "I'm the project manager."
+},
+{
+"id": "TS3007a.B.asr.29",
+"speaker": "B",
+"start": 152.04,
+"end": 154.04,
+"text": "My name is Daniel Valfuren."
+},
+{
+"id": "TS3007a.C.asr.28",
+"speaker": "C",
+"start": 152.07,
+"end": 154.07,
+"text": "My name is Janus van Vuren."
+},
+{
+"id": "TS3007a.D.asr.32",
+"speaker": "D",
+"start": 153.65,
+"end": 155.65,
+"text": "What's your name?"
+},
+{
+"id": "TS3007a.B.asr.30",
+"speaker": "B",
+"start": 154.04,
+"end": 156.04,
+"text": "I'm the industrial designer."
+},
+{
+"id": "TS3007a.C.asr.29",
+"speaker": "C",
+"start": 154.07,
+"end": 160.66,
+"text": "I'm the industrial designer."
+},
+{
+"id": "TS3007a.D.asr.33",
+"speaker": "D",
+"start": 155.65,
+"end": 157.65,
+"text": "My name is Danny Wolves."
+},
+{
+"id": "TS3007a.B.asr.31",
+"speaker": "B",
+"start": 156.04,
+"end": 157.04,
+"text": "Industrial."
+},
+{
+"id": "TS3007a.A.asr.21",
+"speaker": "A",
+"start": 156.58,
+"end": 166.06,
+"text": "Industrial, okay. Thank you. First little about the project aim"
+},
+{
+"id": "TS3007a.B.asr.32",
+"speaker": "B",
+"start": 157.04,
+"end": 160.04,
+"text": "My name is Tim Van Lee."
+},
+{
+"id": "TS3007a.D.asr.34",
+"speaker": "D",
+"start": 157.65,
+"end": 159.65,
+"text": "I'm the project manager."
+},
+{
+"id": "TS3007a.D.asr.35",
+"speaker": "D",
+"start": 159.65,
+"end": 161.65,
+"text": "I'm a ten-fenty."
+},
+{
+"id": "TS3007a.B.asr.33",
+"speaker": "B",
+"start": 160.04,
+"end": 162.04,
+"text": "My function is a marketing expert."
+},
+{
+"id": "TS3007a.D.asr.36",
+"speaker": "D",
+"start": 161.65,
+"end": 164.54,
+"text": "My function is a marketing expert."
+},
+{
+"id": "TS3007a.B.asr.34",
+"speaker": "B",
+"start": 162.04,
+"end": 163.2,
+"text": "Thank you."
+},
+{
+"id": "TS3007a.B.asr.35",
+"speaker": "B",
+"start": 163.2,
+"end": 165.97,
+"text": "First, we're about to project A."
+},
+{
+"id": "TS3007a.D.asr.37",
+"speaker": "D",
+"start": 164.54,
+"end": 166.54,
+"text": "Thank you."
+},
+{
+"id": "TS3007a.C.asr.30",
+"speaker": "C",
+"start": 164.97,
+"end": 166.97,
+"text": "First, we're all about the project N."
+},
+{
+"id": "TS3007a.B.asr.36",
+"speaker": "B",
+"start": 165.97,
+"end": 169.97,
+"text": "The aim is to make a new remote control."
+},
+{
+"id": "TS3007a.D.asr.38",
+"speaker": "D",
+"start": 166.54,
+"end": 168.54,
+"text": "First a little about the project."
+},
+{
+"id": "TS3007a.C.asr.31",
+"speaker": "C",
+"start": 166.97,
+"end": 170.97,
+"text": "The N is to make a new remote control."
+},
+{
+"id": "TS3007a.A.asr.22",
+"speaker": "A",
+"start": 167.5,
+"end": 174.06,
+"text": "The aim is to make a new remote control. Maybe you have read the website. It's a very"
+},
+{
+"id": "TS3007a.D.asr.39",
+"speaker": "D",
+"start": 168.54,
+"end": 171.54,
+"text": "The aim is to make a new remote control."
+},
+{
+"id": "TS3007a.B.asr.37",
+"speaker": "B",
+"start": 169.97,
+"end": 172.97,
+"text": "Maybe you have read the website."
+},
+{
+"id": "TS3007a.C.asr.32",
+"speaker": "C",
+"start": 170.97,
+"end": 173.97,
+"text": "Maybe you have that website."
+},
+{
+"id": "TS3007a.D.asr.40",
+"speaker": "D",
+"start": 171.54,
+"end": 173.54,
+"text": "Maybe you have read the website."
+},
+{
+"id": "TS3007a.B.asr.38",
+"speaker": "B",
+"start": 172.97,
+"end": 178.03,
+"text": "It's a very ambitious company."
+},
+{
+"id": "TS3007a.D.asr.41",
+"speaker": "D",
+"start": 173.54,
+"end": 177.61,
+"text": "It's a very ambitious company."
+},
+{
+"id": "TS3007a.C.asr.33",
+"speaker": "C",
+"start": 173.97,
+"end": 181.91,
+"text": "We have a very ambitious company."
+},
+{
+"id": "TS3007a.A.asr.23",
+"speaker": "A",
+"start": 175.3,
+"end": 177.94,
+"text": "Yeah, very ambitious company"
+},
+{
+"id": "TS3007a.D.asr.42",
+"speaker": "D",
+"start": 177.61,
+"end": 181.12,
+"text": "They want to do something else."
+},
+{
+"id": "TS3007a.B.asr.39",
+"speaker": "B",
+"start": 178.03,
+"end": 181.13,
+"text": "They want to do something else."
+},
+{
+"id": "TS3007a.A.asr.24",
+"speaker": "A",
+"start": 180.02,
+"end": 183.98,
+"text": "They want to do something else so there must be a new remote control"
+},
+{
+"id": "TS3007a.D.asr.43",
+"speaker": "D",
+"start": 181.12,
+"end": 184.12,
+"text": "There must be a new remote control."
+},
+{
+"id": "TS3007a.B.asr.40",
+"speaker": "B",
+"start": 181.13,
+"end": 184.13,
+"text": "So there must be a new remote control."
+},
+{
+"id": "TS3007a.C.asr.34",
+"speaker": "C",
+"start": 181.91,
+"end": 184.91,
+"text": "So that will be a new remote control."
+},
+{
+"id": "TS3007a.D.asr.44",
+"speaker": "D",
+"start": 184.12,
+"end": 187.12,
+"text": "First of all, it must be original."
+},
+{
+"id": "TS3007a.B.asr.41",
+"speaker": "B",
+"start": 184.13,
+"end": 188.13,
+"text": "First of all, it must be original and trendy."
+},
+{
+"id": "TS3007a.A.asr.25",
+"speaker": "A",
+"start": 184.74,
+"end": 187.3,
+"text": "First of all, it must be original"
+},
+{
+"id": "TS3007a.C.asr.35",
+"speaker": "C",
+"start": 184.91,
+"end": 188.91,
+"text": "First of all, it must be original and friendly."
+},
+{
+"id": "TS3007a.D.asr.45",
+"speaker": "D",
+"start": 187.12,
+"end": 189.12,
+"text": "And trendy."
+},
+{
+"id": "TS3007a.A.asr.26",
+"speaker": "A",
+"start": 187.74,
+"end": 189.74,
+"text": "And trendy that's two things"
+},
+{
+"id": "TS3007a.B.asr.42",
+"speaker": "B",
+"start": 188.13,
+"end": 192.19,
+"text": "It's two things really close to each other."
+},
+{
+"id": "TS3007a.C.asr.36",
+"speaker": "C",
+"start": 188.91,
+"end": 191.98,
+"text": "It's a really good design."
+},
+{
+"id": "TS3007a.D.asr.46",
+"speaker": "D",
+"start": 189.12,
+"end": 191.15,
+"text": "Two things."
+},
+{
+"id": "TS3007a.A.asr.27",
+"speaker": "A",
+"start": 190.34,
+"end": 197.78,
+"text": "Really close to each other, but at the same time user friendly and they have yeah, that's very important for them"
+},
+{
+"id": "TS3007a.D.asr.47",
+"speaker": "D",
+"start": 191.15,
+"end": 193.15,
+"text": "Really close each other."
+},
+{
+"id": "TS3007a.C.asr.37",
+"speaker": "C",
+"start": 191.98,
+"end": 194.98,
+"text": "But at the same time, user friendly."
+},
+{
+"id": "TS3007a.B.asr.43",
+"speaker": "B",
+"start": 192.19,
+"end": 194.19,
+"text": "But at the same time, user friendly."
+},
+{
+"id": "TS3007a.D.asr.48",
+"speaker": "D",
+"start": 193.15,
+"end": 195.15,
+"text": "But at the same time, user-friendly."
+},
+{
+"id": "TS3007a.B.asr.44",
+"speaker": "B",
+"start": 194.19,
+"end": 197.99,
+"text": "They have very important stuff."
+},
+{
+"id": "TS3007a.C.asr.38",
+"speaker": "C",
+"start": 194.98,
+"end": 200.02,
+"text": "Very important."
+},
+{
+"id": "TS3007a.D.asr.49",
+"speaker": "D",
+"start": 195.15,
+"end": 200.01,
+"text": "Very important to them."
+},
+{
+"id": "TS3007a.B.asr.45",
+"speaker": "B",
+"start": 197.99,
+"end": 200.95,
+"text": "There are three stages."
+},
+{
+"id": "TS3007a.D.asr.50",
+"speaker": "D",
+"start": 200.01,
+"end": 202.01,
+"text": "There are three stages."
+},
+{
+"id": "TS3007a.C.asr.39",
+"speaker": "C",
+"start": 200.02,
+"end": 202.02,
+"text": "There are three stages."
+},
+{
+"id": "TS3007a.A.asr.28",
+"speaker": "A",
+"start": 200.37,
+"end": 207.85,
+"text": "There are three stages. There's a functional design. So what are we going to do? What are we going to?"
+},
+{
+"id": "TS3007a.B.asr.46",
+"speaker": "B",
+"start": 200.95,
+"end": 202.95,
+"text": "There's functional design."
+},
+{
+"id": "TS3007a.D.asr.51",
+"speaker": "D",
+"start": 202.01,
+"end": 204.01,
+"text": "Functional design."
+},
+{
+"id": "TS3007a.C.asr.40",
+"speaker": "C",
+"start": 202.02,
+"end": 204.02,
+"text": "There's functional design."
+},
+{
+"id": "TS3007a.B.asr.47",
+"speaker": "B",
+"start": 202.95,
+"end": 206.95,
+"text": "So what are we going to do?"
+},
+{
+"id": "TS3007a.D.asr.52",
+"speaker": "D",
+"start": 204.01,
+"end": 207.01,
+"text": "What are we going to do?"
+},
+{
+"id": "TS3007a.C.asr.41",
+"speaker": "C",
+"start": 204.02,
+"end": 207.02,
+"text": "So what are we going to do?"
+},
+{
+"id": "TS3007a.B.asr.48",
+"speaker": "B",
+"start": 206.95,
+"end": 211.95,
+"text": "What are we going to make kind of functions in the remote?"
+},
+{
+"id": "TS3007a.D.asr.53",
+"speaker": "D",
+"start": 207.01,
+"end": 212.1,
+"text": "What are we going to make kind of functions in the remote?"
+},
+{
+"id": "TS3007a.C.asr.42",
+"speaker": "C",
+"start": 207.02,
+"end": 212.18,
+"text": "How are we going to make kind of functions in the remote?"
+},
+{
+"id": "TS3007a.A.asr.29",
+"speaker": "A",
+"start": 209.37,
+"end": 215.41,
+"text": "Make kind of functions in the remote and why are we going to do it then the conceptual design?"
+},
+{
+"id": "TS3007a.B.asr.49",
+"speaker": "B",
+"start": 211.95,
+"end": 213.95,
+"text": "And why are we going to do it?"
+},
+{
+"id": "TS3007a.D.asr.54",
+"speaker": "D",
+"start": 212.1,
+"end": 214.1,
+"text": "And why are we going to do it?"
+},
+{
+"id": "TS3007a.C.asr.43",
+"speaker": "C",
+"start": 212.18,
+"end": 214.18,
+"text": "And why are we going to do that?"
+},
+{
+"id": "TS3007a.B.asr.50",
+"speaker": "B",
+"start": 213.95,
+"end": 215.95,
+"text": "Then the conceptual design."
+},
+{
+"id": "TS3007a.D.asr.55",
+"speaker": "D",
+"start": 214.1,
+"end": 216.1,
+"text": "Then the conceptual design."
+},
+{
+"id": "TS3007a.C.asr.44",
+"speaker": "C",
+"start": 214.18,
+"end": 216.18,
+"text": "Then the conceptual design."
+},
+{
+"id": "TS3007a.A.asr.30",
+"speaker": "A",
+"start": 215.49,
+"end": 220.39,
+"text": "How are we going to do it? And that's a really global"
+},
+{
+"id": "TS3007a.B.asr.51",
+"speaker": "B",
+"start": 215.95,
+"end": 218.4,
+"text": "How are we going to do it?"
+},
+{
+"id": "TS3007a.D.asr.56",
+"speaker": "D",
+"start": 216.1,
+"end": 218.68,
+"text": "How are we going to do it?"
+},
+{
+"id": "TS3007a.C.asr.45",
+"speaker": "C",
+"start": 216.18,
+"end": 218.63,
+"text": "How are we going to do it?"
+},
+{
+"id": "TS3007a.B.asr.52",
+"speaker": "B",
+"start": 218.4,
+"end": 221.4,
+"text": "And that's really global."
+},
+{
+"id": "TS3007a.C.asr.46",
+"speaker": "C",
+"start": 218.63,
+"end": 221.63,
+"text": "And that's really global."
+},
+{
+"id": "TS3007a.D.asr.57",
+"speaker": "D",
+"start": 218.68,
+"end": 221.68,
+"text": "And that's really jovial."
+},
+{
+"id": "TS3007a.A.asr.31",
+"speaker": "A",
+"start": 221.27,
+"end": 228.23,
+"text": "Because at the detailed design how part who we go to dig in really about how the"
+},
+{
+"id": "TS3007a.B.asr.53",
+"speaker": "B",
+"start": 221.4,
+"end": 225.4,
+"text": "Because at the detail design, part two,"
+},
+{
+"id": "TS3007a.C.asr.47",
+"speaker": "C",
+"start": 221.63,
+"end": 224.63,
+"text": "Just at the tail design."
+},
+{
+"id": "TS3007a.D.asr.58",
+"speaker": "D",
+"start": 221.68,
+"end": 225.68,
+"text": "Because at the detail design, how part two,"
+},
+{
+"id": "TS3007a.C.asr.48",
+"speaker": "C",
+"start": 224.63,
+"end": 225.63,
+"text": "Part two."
+},
+{
+"id": "TS3007a.B.asr.54",
+"speaker": "B",
+"start": 225.4,
+"end": 234.91,
+"text": "we go to dig in really about how the technology is possible."
+},
+{
+"id": "TS3007a.C.asr.49",
+"speaker": "C",
+"start": 225.63,
+"end": 230.63,
+"text": "We go dig in really about how the technology works."
+},
+{
+"id": "TS3007a.D.asr.59",
+"speaker": "D",
+"start": 225.68,
+"end": 230.68,
+"text": "we go to dig in really about how the technical..."
+},
+{
+"id": "TS3007a.A.asr.32",
+"speaker": "A",
+"start": 229.07,
+"end": 232.99,
+"text": "technical of if it's a possible technical wise"
+},
+{
+"id": "TS3007a.C.asr.50",
+"speaker": "C",
+"start": 230.63,
+"end": 234.37,
+"text": "It's possible."
+},
+{
+"id": "TS3007a.D.asr.60",
+"speaker": "D",
+"start": 230.68,
+"end": 234.71,
+"text": "It's possible."
+},
+{
+"id": "TS3007a.C.asr.51",
+"speaker": "C",
+"start": 234.37,
+"end": 242.69,
+"text": "Each stage is broken up into two stages."
+},
+{
+"id": "TS3007a.A.asr.33",
+"speaker": "A",
+"start": 234.67,
+"end": 236.67,
+"text": "each stage is"
+},
+{
+"id": "TS3007a.D.asr.61",
+"speaker": "D",
+"start": 234.71,
+"end": 242.26,
+"text": "Each stage is broken up into two stages."
+},
+{
+"id": "TS3007a.B.asr.55",
+"speaker": "B",
+"start": 234.91,
+"end": 242.23,
+"text": "Each stage is broken up into two stages."
+},
+{
+"id": "TS3007a.A.asr.34",
+"speaker": "A",
+"start": 238.66,
+"end": 240.66,
+"text": "Is broken up into"
+},
+{
+"id": "TS3007a.A.asr.35",
+"speaker": "A",
+"start": 241.06,
+"end": 242.86,
+"text": "Two stages"
+},
+{
+"id": "TS3007a.B.asr.56",
+"speaker": "B",
+"start": 242.23,
+"end": 244.23,
+"text": "Individual work and meeting."
+},
+{
+"id": "TS3007a.D.asr.62",
+"speaker": "D",
+"start": 242.26,
+"end": 244.26,
+"text": "Individual work and meeting."
+},
+{
+"id": "TS3007a.C.asr.52",
+"speaker": "C",
+"start": 242.69,
+"end": 244.69,
+"text": "Individual work and meeting."
+},
+{
+"id": "TS3007a.A.asr.36",
+"speaker": "A",
+"start": 242.86,
+"end": 246.5,
+"text": "Individual work and a meeting so it's it's very straightforward"
+},
+{
+"id": "TS3007a.B.asr.57",
+"speaker": "B",
+"start": 244.23,
+"end": 247.23,
+"text": "So it's very straightforward."
+},
+{
+"id": "TS3007a.D.asr.63",
+"speaker": "D",
+"start": 244.26,
+"end": 247.26,
+"text": "That's very straightforward."
+},
+{
+"id": "TS3007a.C.asr.53",
+"speaker": "C",
+"start": 244.69,
+"end": 248.62,
+"text": "That's where we take forward."
+},
+{
+"id": "TS3007a.B.asr.58",
+"speaker": "B",
+"start": 247.23,
+"end": 250.16,
+"text": "Okay, the tool training."
+},
+{
+"id": "TS3007a.D.asr.64",
+"speaker": "D",
+"start": 247.26,
+"end": 250.28,
+"text": "Okay, the tool training."
+},
+{
+"id": "TS3007a.A.asr.37",
+"speaker": "A",
+"start": 248.46,
+"end": 250.9,
+"text": "Okay, the tool training we have two smart boards"
+},
+{
+"id": "TS3007a.C.asr.54",
+"speaker": "C",
+"start": 248.62,
+"end": 249.62,
+"text": "Okay, the tool brain."
+},
+{
+"id": "TS3007a.C.asr.55",
+"speaker": "C",
+"start": 249.62,
+"end": 251.94,
+"text": "We have two smart boards."
+},
+{
+"id": "TS3007a.B.asr.59",
+"speaker": "B",
+"start": 250.16,
+"end": 252.45,
+"text": "We have two smart boards."
+},
+{
+"id": "TS3007a.D.asr.65",
+"speaker": "D",
+"start": 250.28,
+"end": 252.28,
+"text": "We have two smart boards."
+},
+{
+"id": "TS3007a.A.asr.38",
+"speaker": "A",
+"start": 251.87,
+"end": 257.99,
+"text": "This one is for the presentations the PowerPoint presentations or word presentation of whatever you"
+},
+{
+"id": "TS3007a.C.asr.56",
+"speaker": "C",
+"start": 251.94,
+"end": 253.94,
+"text": "This one is for presentations."
+},
+{
+"id": "TS3007a.D.asr.66",
+"speaker": "D",
+"start": 252.28,
+"end": 254.28,
+"text": "This one is for the presentations."
+},
+{
+"id": "TS3007a.B.asr.60",
+"speaker": "B",
+"start": 252.45,
+"end": 254.45,
+"text": "This one is for the presentations."
+},
+{
+"id": "TS3007a.C.asr.57",
+"speaker": "C",
+"start": 253.94,
+"end": 256.94,
+"text": "Powerful presentations or work presentations."
+},
+{
+"id": "TS3007a.D.asr.67",
+"speaker": "D",
+"start": 254.28,
+"end": 257.28,
+"text": "Powerful presentations or reward presentations."
+},
+{
+"id": "TS3007a.B.asr.61",
+"speaker": "B",
+"start": 254.45,
+"end": 257.45,
+"text": "Power from presentations or word presentation."
+},
+{
+"id": "TS3007a.C.asr.58",
+"speaker": "C",
+"start": 256.94,
+"end": 259.94,
+"text": "And then we do that."
+},
+{
+"id": "TS3007a.D.asr.68",
+"speaker": "D",
+"start": 257.28,
+"end": 260.28,
+"text": "Whatever you have."
+},
+{
+"id": "TS3007a.B.asr.62",
+"speaker": "B",
+"start": 257.45,
+"end": 260.45,
+"text": "Whatever you have."
+},
+{
+"id": "TS3007a.A.asr.39",
+"speaker": "A",
+"start": 258.75,
+"end": 263.55,
+"text": "You had and this is only for drawing"
+},
+{
+"id": "TS3007a.C.asr.59",
+"speaker": "C",
+"start": 259.94,
+"end": 263.94,
+"text": "And this is only for drawing."
+},
+{
+"id": "TS3007a.D.asr.69",
+"speaker": "D",
+"start": 260.28,
+"end": 264.28,
+"text": "And this is only for drawing."
+},
+{
+"id": "TS3007a.B.asr.63",
+"speaker": "B",
+"start": 260.45,
+"end": 264.45,
+"text": "And this is only for drawing."
+},
+{
+"id": "TS3007a.C.asr.60",
+"speaker": "C",
+"start": 263.94,
+"end": 268.94,
+"text": "So we've not let it stand from this program."
+},
+{
+"id": "TS3007a.A.asr.40",
+"speaker": "A",
+"start": 263.99,
+"end": 267.35,
+"text": "So we must let it stand on this"
+},
+{
+"id": "TS3007a.D.asr.70",
+"speaker": "D",
+"start": 264.28,
+"end": 269.28,
+"text": "So we must let it stand on this program."
+},
+{
+"id": "TS3007a.B.asr.64",
+"speaker": "B",
+"start": 264.45,
+"end": 269.45,
+"text": "So we must let it stand on this program."
+},
+{
+"id": "TS3007a.A.asr.41",
+"speaker": "A",
+"start": 267.99,
+"end": 269.51,
+"text": "This program"
+},
+{
+"id": "TS3007a.C.asr.61",
+"speaker": "C",
+"start": 268.94,
+"end": 271.94,
+"text": "This is from a smart board."
+},
+{
+"id": "TS3007a.D.asr.71",
+"speaker": "D",
+"start": 269.28,
+"end": 272.86,
+"text": "This is called a smart board."
+},
+{
+"id": "TS3007a.B.asr.65",
+"speaker": "B",
+"start": 269.45,
+"end": 273.06,
+"text": "This is called a smart board."
+},
+{
+"id": "TS3007a.A.asr.42",
+"speaker": "A",
+"start": 269.51,
+"end": 271.51,
+"text": "This is called a smart board"
+},
+{
+"id": "TS3007a.C.asr.62",
+"speaker": "C",
+"start": 271.94,
+"end": 279.74,
+"text": "And as you may have heard,"
+},
+{
+"id": "TS3007a.A.asr.43",
+"speaker": "A",
+"start": 272.75,
+"end": 274.11,
+"text": "thing"
+},
+{
+"id": "TS3007a.D.asr.72",
+"speaker": "D",
+"start": 272.86,
+"end": 275.86,
+"text": "It speaks for itself."
+},
+{
+"id": "TS3007a.B.asr.66",
+"speaker": "B",
+"start": 273.06,
+"end": 275.06,
+"text": "Speaking for itself."
+},
+{
+"id": "TS3007a.A.asr.44",
+"speaker": "A",
+"start": 274.11,
+"end": 276.11,
+"text": "Yeah, it speaks for itself"
+},
+{
+"id": "TS3007a.B.asr.67",
+"speaker": "B",
+"start": 275.06,
+"end": 277.31,
+"text": "Speaking for itself."
+},
+{
+"id": "TS3007a.D.asr.73",
+"speaker": "D",
+"start": 275.86,
+"end": 279.18,
+"text": "And as you may have heard,"
+},
+{
+"id": "TS3007a.A.asr.45",
+"speaker": "A",
+"start": 277.23,
+"end": 283.67,
+"text": "And as you may have heard the documents in the shared folder can be showed on this screen"
+},
+{
+"id": "TS3007a.B.asr.68",
+"speaker": "B",
+"start": 277.31,
+"end": 279.31,
+"text": "And as you may have heard,"
+},
+{
+"id": "TS3007a.D.asr.74",
+"speaker": "D",
+"start": 279.18,
+"end": 281.18,
+"text": "the documents in the share folder"
+},
+{
+"id": "TS3007a.B.asr.69",
+"speaker": "B",
+"start": 279.31,
+"end": 281.31,
+"text": "the darkness in the shared folder"
+},
+{
+"id": "TS3007a.C.asr.63",
+"speaker": "C",
+"start": 279.74,
+"end": 283.74,
+"text": "the document in the share form can be showed on this screen."
+},
+{
+"id": "TS3007a.D.asr.75",
+"speaker": "D",
+"start": 281.18,
+"end": 284.18,
+"text": "can be showed on this screen."
+},
+{
+"id": "TS3007a.B.asr.70",
+"speaker": "B",
+"start": 281.31,
+"end": 284.31,
+"text": "can be showed on this screen."
+},
+{
+"id": "TS3007a.A.asr.46",
+"speaker": "A",
+"start": 283.67,
+"end": 288.35,
+"text": "Not in either than my document. So if you want to show something put it in the shared folder"
+},
+{
+"id": "TS3007a.C.asr.64",
+"speaker": "C",
+"start": 283.74,
+"end": 288.74,
+"text": "If you want to show something, put it in the share form."
+},
+{
+"id": "TS3007a.D.asr.76",
+"speaker": "D",
+"start": 284.18,
+"end": 286.18,
+"text": "Not in the main document."
+},
+{
+"id": "TS3007a.B.asr.71",
+"speaker": "B",
+"start": 285.31,
+"end": 287.31,
+"text": "So if you want to show something,"
+},
+{
+"id": "TS3007a.D.asr.77",
+"speaker": "D",
+"start": 286.18,
+"end": 290.98,
+"text": "So if you want to show something, put it in the share folder."
+},
+{
+"id": "TS3007a.B.asr.72",
+"speaker": "B",
+"start": 287.31,
+"end": 291.14,
+"text": "put it in the shared folder."
+},
+{
+"id": "TS3007a.C.asr.65",
+"speaker": "C",
+"start": 288.74,
+"end": 297.24,
+"text": "This is so very straightforward and safe."
+},
+{
+"id": "TS3007a.D.asr.78",
+"speaker": "D",
+"start": 290.98,
+"end": 295.78,
+"text": "This is also very straight forward to the side."
+},
+{
+"id": "TS3007a.B.asr.73",
+"speaker": "B",
+"start": 291.14,
+"end": 294.88,
+"text": "This is so very straightforward"
+},
+{
+"id": "TS3007a.A.asr.47",
+"speaker": "A",
+"start": 292.13,
+"end": 297.53,
+"text": "This is also very straight forward with the save to print the undo the blank to select the pen"
+},
+{
+"id": "TS3007a.B.asr.74",
+"speaker": "B",
+"start": 294.88,
+"end": 297.88,
+"text": "with the same print line to select."
+},
+{
+"id": "TS3007a.D.asr.79",
+"speaker": "D",
+"start": 295.78,
+"end": 297.78,
+"text": "You can use the blank to select."
+},
+{
+"id": "TS3007a.C.asr.66",
+"speaker": "C",
+"start": 297.24,
+"end": 303.24,
+"text": "Well, I can't explain it all because I think you know how it works."
+},
+{
+"id": "TS3007a.A.asr.48",
+"speaker": "A",
+"start": 297.65,
+"end": 299.53,
+"text": "Well, I don't"
+},
+{
+"id": "TS3007a.D.asr.80",
+"speaker": "D",
+"start": 297.78,
+"end": 300.78,
+"text": "Well, I can't explain it."
+},
+{
+"id": "TS3007a.B.asr.75",
+"speaker": "B",
+"start": 297.88,
+"end": 300.88,
+"text": "Well, I don't explain it all"
+},
+{
+"id": "TS3007a.A.asr.49",
+"speaker": "A",
+"start": 299.53,
+"end": 302.77,
+"text": "Gonna explain it all because I think you know how it works"
+},
+{
+"id": "TS3007a.D.asr.81",
+"speaker": "D",
+"start": 300.78,
+"end": 303.87,
+"text": "I think you know how it works."
+},
+{
+"id": "TS3007a.B.asr.76",
+"speaker": "B",
+"start": 300.88,
+"end": 305.04,
+"text": "because I think you know how it works."
+},
+{
+"id": "TS3007a.C.asr.67",
+"speaker": "C",
+"start": 303.24,
+"end": 306.3,
+"text": "We must not forget."
+},
+{
+"id": "TS3007a.D.asr.82",
+"speaker": "D",
+"start": 303.87,
+"end": 305.87,
+"text": "We must not forget."
+},
+{
+"id": "TS3007a.A.asr.50",
+"speaker": "A",
+"start": 304.94,
+"end": 307.9,
+"text": "We must not forget everything we draw on here"
+},
+{
+"id": "TS3007a.B.asr.77",
+"speaker": "B",
+"start": 305.04,
+"end": 309.04,
+"text": "We must not forget everything we draw on here"
+},
+{
+"id": "TS3007a.D.asr.83",
+"speaker": "D",
+"start": 305.87,
+"end": 308.87,
+"text": "Everything we draw on here,"
+},
+{
+"id": "TS3007a.C.asr.68",
+"speaker": "C",
+"start": 306.3,
+"end": 311.5,
+"text": "Everything drawn on here, all must be safe."
+},
+{
+"id": "TS3007a.D.asr.84",
+"speaker": "D",
+"start": 308.87,
+"end": 310.87,
+"text": "all must be saved."
+},
+{
+"id": "TS3007a.B.asr.78",
+"speaker": "B",
+"start": 309.04,
+"end": 311.2,
+"text": "almost be saved."
+},
+{
+"id": "TS3007a.A.asr.51",
+"speaker": "A",
+"start": 309.42,
+"end": 310.9,
+"text": "Almost be saved"
+},
+{
+"id": "TS3007a.D.asr.85",
+"speaker": "D",
+"start": 310.87,
+"end": 313.16,
+"text": "We may not delete anything."
+},
+{
+"id": "TS3007a.A.asr.52",
+"speaker": "A",
+"start": 310.9,
+"end": 319.12,
+"text": "We may not delete anything. So if you have drawn something save it never delete it. That's a very important thing"
+},
+{
+"id": "TS3007a.B.asr.79",
+"speaker": "B",
+"start": 311.2,
+"end": 313.2,
+"text": "We may not delete anything."
+},
+{
+"id": "TS3007a.C.asr.69",
+"speaker": "C",
+"start": 311.5,
+"end": 313.5,
+"text": "We may not delete anything."
+},
+{
+"id": "TS3007a.D.asr.86",
+"speaker": "D",
+"start": 313.16,
+"end": 316.16,
+"text": "So if you have drawn something, save it."
+},
+{
+"id": "TS3007a.B.asr.80",
+"speaker": "B",
+"start": 313.2,
+"end": 316.2,
+"text": "So if you have drawn something, save it."
+},
+{
+"id": "TS3007a.C.asr.70",
+"speaker": "C",
+"start": 313.5,
+"end": 316.5,
+"text": "So if you have drawn something, save it."
+},
+{
+"id": "TS3007a.D.asr.87",
+"speaker": "D",
+"start": 316.16,
+"end": 318.16,
+"text": "Never delete it."
+},
+{
+"id": "TS3007a.B.asr.81",
+"speaker": "B",
+"start": 316.2,
+"end": 318.2,
+"text": "Never delete it."
+},
+{
+"id": "TS3007a.C.asr.71",
+"speaker": "C",
+"start": 316.5,
+"end": 321.62,
+"text": "That would be very important."
+},
+{
+"id": "TS3007a.D.asr.88",
+"speaker": "D",
+"start": 318.16,
+"end": 320.35,
+"text": "That's very important."
+},
+{
+"id": "TS3007a.B.asr.82",
+"speaker": "B",
+"start": 318.2,
+"end": 321.39,
+"text": "That's very important."
+},
+{
+"id": "TS3007a.D.asr.89",
+"speaker": "D",
+"start": 320.35,
+"end": 323.06,
+"text": "Okay."
+},
+{
+"id": "TS3007a.A.asr.53",
+"speaker": "A",
+"start": 321.28,
+"end": 323.28,
+"text": "Okay"
+},
+{
+"id": "TS3007a.B.asr.83",
+"speaker": "B",
+"start": 321.39,
+"end": 323.39,
+"text": "Okay."
+},
+{
+"id": "TS3007a.C.asr.72",
+"speaker": "C",
+"start": 321.62,
+"end": 323.62,
+"text": "Okay."
+},
+{
+"id": "TS3007a.D.asr.90",
+"speaker": "D",
+"start": 323.06,
+"end": 329.06,
+"text": "A little kind of exercise to know each other."
+},
+{
+"id": "TS3007a.B.asr.84",
+"speaker": "B",
+"start": 323.39,
+"end": 329.52,
+"text": "A little kind of exercise to know that."
+},
+{
+"id": "TS3007a.C.asr.73",
+"speaker": "C",
+"start": 323.62,
+"end": 330.62,
+"text": "A little kind of exercise to know each other."
+},
+{
+"id": "TS3007a.A.asr.54",
+"speaker": "A",
+"start": 323.64,
+"end": 327.2,
+"text": "Little little kind of exercise to know each other"
+},
+{
+"id": "TS3007a.A.asr.55",
+"speaker": "A",
+"start": 328.9,
+"end": 337.24,
+"text": "At the whiteboard on the left every every one of us must draw our favorite animal and"
+},
+{
+"id": "TS3007a.D.asr.91",
+"speaker": "D",
+"start": 329.06,
+"end": 332.06,
+"text": "At the white bar on the left."
+},
+{
+"id": "TS3007a.B.asr.85",
+"speaker": "B",
+"start": 329.52,
+"end": 333.03,
+"text": "Add the whiteboard on the left."
+},
+{
+"id": "TS3007a.C.asr.74",
+"speaker": "C",
+"start": 330.62,
+"end": 333.68,
+"text": "The whiteboard."
+},
+{
+"id": "TS3007a.D.asr.92",
+"speaker": "D",
+"start": 332.06,
+"end": 337.57,
+"text": "Every one of us must draw a paper animal."
+},
+{
+"id": "TS3007a.B.asr.86",
+"speaker": "B",
+"start": 333.03,
+"end": 337.03,
+"text": "Every one of us must draw our favorite animal"
+},
+{
+"id": "TS3007a.C.asr.75",
+"speaker": "C",
+"start": 333.68,
+"end": 338.68,
+"text": "Every one of us must draw a papered animal."
+},
+{
+"id": "TS3007a.B.asr.87",
+"speaker": "B",
+"start": 337.03,
+"end": 343.29,
+"text": "and tell us why we have chosen that animal."
+},
+{
+"id": "TS3007a.D.asr.93",
+"speaker": "D",
+"start": 337.57,
+"end": 343.86,
+"text": "And tell us why we had chosen that animal."
+},
+{
+"id": "TS3007a.C.asr.76",
+"speaker": "C",
+"start": 338.68,
+"end": 344.94,
+"text": "And tell us why we have chosen the animal."
+},
+{
+"id": "TS3007a.A.asr.56",
+"speaker": "A",
+"start": 339.44,
+"end": 343.4,
+"text": "Tell tell us why we had chosen that animal"
+},
+{
+"id": "TS3007a.D.asr.94",
+"speaker": "D",
+"start": 343.86,
+"end": 348.14,
+"text": "Important is that we use different colors"
+},
+{
+"id": "TS3007a.B.asr.88",
+"speaker": "B",
+"start": 344.48,
+"end": 347.48,
+"text": "Important is that we use different colors"
+},
+{
+"id": "TS3007a.C.asr.77",
+"speaker": "C",
+"start": 344.94,
+"end": 348.26,
+"text": "The important thing is that we use different colors."
+},
+{
+"id": "TS3007a.A.asr.57",
+"speaker": "A",
+"start": 345.14,
+"end": 347.42,
+"text": "Important is that we use different colors and"
+},
+{
+"id": "TS3007a.B.asr.89",
+"speaker": "B",
+"start": 347.48,
+"end": 350.7,
+"text": "and different bandwidths."
+},
+{
+"id": "TS3007a.D.asr.95",
+"speaker": "D",
+"start": 348.14,
+"end": 351.14,
+"text": "and a different language."
+},
+{
+"id": "TS3007a.C.asr.78",
+"speaker": "C",
+"start": 348.26,
+"end": 351.26,
+"text": "And different language."
+},
+{
+"id": "TS3007a.A.asr.58",
+"speaker": "A",
+"start": 348.92,
+"end": 350.92,
+"text": "different pen widths"
+},
+{
+"id": "TS3007a.B.asr.90",
+"speaker": "B",
+"start": 350.7,
+"end": 351.77,
+"text": "What?"
+},
+{
+"id": "TS3007a.D.asr.96",
+"speaker": "D",
+"start": 351.14,
+"end": 353.14,
+"text": "I have a question."
+},
+{
+"id": "TS3007a.C.asr.79",
+"speaker": "C",
+"start": 351.26,
+"end": 353.29,
+"text": "I have a question."
+},
+{
+"id": "TS3007a.B.asr.91",
+"speaker": "B",
+"start": 351.77,
+"end": 352.77,
+"text": "I have a question."
+},
+{
+"id": "TS3007a.A.asr.59",
+"speaker": "A",
+"start": 352.31,
+"end": 362.9,
+"text": "Yes, yeah, no, no, no, it's it's"
+},
+{
+"id": "TS3007a.B.asr.92",
+"speaker": "B",
+"start": 352.77,
+"end": 353.77,
+"text": "Yes."
+},
+{
+"id": "TS3007a.D.asr.97",
+"speaker": "D",
+"start": 353.14,
+"end": 356.14,
+"text": "This exercise."
+},
+{
+"id": "TS3007a.C.asr.80",
+"speaker": "C",
+"start": 353.29,
+"end": 355.29,
+"text": "Yes."
+},
+{
+"id": "TS3007a.B.asr.93",
+"speaker": "B",
+"start": 353.77,
+"end": 355.77,
+"text": "This exercise."
+},
+{
+"id": "TS3007a.C.asr.81",
+"speaker": "C",
+"start": 355.29,
+"end": 357.29,
+"text": "Exercise."
+},
+{
+"id": "TS3007a.B.asr.94",
+"speaker": "B",
+"start": 355.77,
+"end": 358.77,
+"text": "Did the company board tell you to do it"
+},
+{
+"id": "TS3007a.D.asr.98",
+"speaker": "D",
+"start": 356.14,
+"end": 359.14,
+"text": "Did the company board tell you to do it?"
+},
+{
+"id": "TS3007a.C.asr.82",
+"speaker": "C",
+"start": 357.29,
+"end": 359.29,
+"text": "Yeah."
+},
+{
+"id": "TS3007a.B.asr.95",
+"speaker": "B",
+"start": 358.77,
+"end": 360.77,
+"text": "or did you just make it up?"
+},
+{
+"id": "TS3007a.D.asr.99",
+"speaker": "D",
+"start": 359.14,
+"end": 361.14,
+"text": "Or did you just make it up yourself?"
+},
+{
+"id": "TS3007a.C.asr.83",
+"speaker": "C",
+"start": 359.29,
+"end": 362.29,
+"text": "The company board tells you to do that."
+},
+{
+"id": "TS3007a.B.asr.96",
+"speaker": "B",
+"start": 360.77,
+"end": 362.77,
+"text": "No, no, no."
+},
+{
+"id": "TS3007a.D.asr.100",
+"speaker": "D",
+"start": 361.14,
+"end": 364.68,
+"text": "No, no, no."
+},
+{
+"id": "TS3007a.C.asr.84",
+"speaker": "C",
+"start": 362.29,
+"end": 364.48,
+"text": "No, no, no."
+},
+{
+"id": "TS3007a.B.asr.97",
+"speaker": "B",
+"start": 362.77,
+"end": 364.77,
+"text": "It's a..."
+},
+{
+"id": "TS3007a.A.asr.60",
+"speaker": "A",
+"start": 364.06,
+"end": 366.15,
+"text": "I must do it. Yeah"
+},
+{
+"id": "TS3007a.C.asr.85",
+"speaker": "C",
+"start": 364.48,
+"end": 366.48,
+"text": "It's a hard one."
+},
+{
+"id": "TS3007a.D.asr.101",
+"speaker": "D",
+"start": 364.68,
+"end": 366.68,
+"text": "It's part of the introduction."
+},
+{
+"id": "TS3007a.B.asr.98",
+"speaker": "B",
+"start": 364.77,
+"end": 366.77,
+"text": "Yeah, yeah, yeah."
+},
+{
+"id": "TS3007a.A.asr.61",
+"speaker": "A",
+"start": 366.35,
+"end": 369.83,
+"text": "because we really don't know each other and it's kind of new so"
+},
+{
+"id": "TS3007a.C.asr.86",
+"speaker": "C",
+"start": 366.48,
+"end": 368.48,
+"text": "Yeah, yeah, yeah."
+},
+{
+"id": "TS3007a.D.asr.102",
+"speaker": "D",
+"start": 366.68,
+"end": 374.16,
+"text": "Getting used to each other."
+},
+{
+"id": "TS3007a.B.asr.99",
+"speaker": "B",
+"start": 366.77,
+"end": 368.77,
+"text": "Because we really don't know each other"
+},
+{
+"id": "TS3007a.C.asr.87",
+"speaker": "C",
+"start": 368.48,
+"end": 370.48,
+"text": "Because we really don't know each other."
+},
+{
+"id": "TS3007a.B.asr.100",
+"speaker": "B",
+"start": 368.77,
+"end": 369.77,
+"text": "and it's kind of new."
+},
+{
+"id": "TS3007a.B.asr.101",
+"speaker": "B",
+"start": 369.77,
+"end": 371.77,
+"text": "So getting used to each other,"
+},
+{
+"id": "TS3007a.A.asr.62",
+"speaker": "A",
+"start": 370.31,
+"end": 375.63,
+"text": "Getting used to each other we can have a little fun and before we dig in really to the hard stuff"
+},
+{
+"id": "TS3007a.C.asr.88",
+"speaker": "C",
+"start": 370.48,
+"end": 372.48,
+"text": "And depending on your zone."
+},
+{
+"id": "TS3007a.B.asr.102",
+"speaker": "B",
+"start": 371.77,
+"end": 373.77,
+"text": "we can have a little fun"
+},
+{
+"id": "TS3007a.C.asr.89",
+"speaker": "C",
+"start": 372.48,
+"end": 376.48,
+"text": "And a little fun before we get digging really through the hard time."
+},
+{
+"id": "TS3007a.B.asr.103",
+"speaker": "B",
+"start": 373.77,
+"end": 376.77,
+"text": "before we dig in really to the heart's content."
+},
+{
+"id": "TS3007a.D.asr.103",
+"speaker": "D",
+"start": 374.16,
+"end": 376.16,
+"text": "Okay."
+},
+{
+"id": "TS3007a.A.asr.63",
+"speaker": "A",
+"start": 375.99,
+"end": 379.79,
+"text": "That kind of thing. Would you start with drawing your favorite animal?"
+},
+{
+"id": "TS3007a.D.asr.104",
+"speaker": "D",
+"start": 376.16,
+"end": 380.25,
+"text": "Would you start with drawing your own?"
+},
+{
+"id": "TS3007a.C.asr.90",
+"speaker": "C",
+"start": 376.48,
+"end": 378.48,
+"text": "That kind of thing."
+},
+{
+"id": "TS3007a.B.asr.104",
+"speaker": "B",
+"start": 376.77,
+"end": 377.77,
+"text": "Definitely."
+},
+{
+"id": "TS3007a.B.asr.105",
+"speaker": "B",
+"start": 377.77,
+"end": 381.02,
+"text": "Would you start with drawing your favorite animal?"
+},
+{
+"id": "TS3007a.C.asr.91",
+"speaker": "C",
+"start": 378.48,
+"end": 381.64,
+"text": "Would you start with drawing your favorite animal?"
+},
+{
+"id": "TS3007a.D.asr.105",
+"speaker": "D",
+"start": 380.25,
+"end": 383.41,
+"text": "I don't know really how it works."
+},
+{
+"id": "TS3007a.B.asr.106",
+"speaker": "B",
+"start": 381.02,
+"end": 384.02,
+"text": "Yeah, I don't know already how it works."
+},
+{
+"id": "TS3007a.C.asr.92",
+"speaker": "C",
+"start": 381.64,
+"end": 383.64,
+"text": "Yeah, I don't know really how to do it."
+},
+{
+"id": "TS3007a.D.asr.106",
+"speaker": "D",
+"start": 383.41,
+"end": 389.41,
+"text": "Maybe you can show us first."
+},
+{
+"id": "TS3007a.A.asr.64",
+"speaker": "A",
+"start": 383.46,
+"end": 385.46,
+"text": "Okay, okay. Yeah, okay"
+},
+{
+"id": "TS3007a.C.asr.93",
+"speaker": "C",
+"start": 383.64,
+"end": 385.64,
+"text": "Okay."
+},
+{
+"id": "TS3007a.B.asr.107",
+"speaker": "B",
+"start": 384.02,
+"end": 386.82,
+"text": "Okay."
+},
+{
+"id": "TS3007a.C.asr.94",
+"speaker": "C",
+"start": 385.64,
+"end": 389.54,
+"text": "Drawing it with this thing."
+},
+{
+"id": "TS3007a.A.asr.65",
+"speaker": "A",
+"start": 386.74,
+"end": 388.74,
+"text": "Drawing goes with this thing"
+},
+{
+"id": "TS3007a.B.asr.108",
+"speaker": "B",
+"start": 386.82,
+"end": 389.92,
+"text": "Drawing goes with this thing."
+},
+{
+"id": "TS3007a.A.asr.66",
+"speaker": "A",
+"start": 389.02,
+"end": 395.87,
+"text": "Do not touch your hand on this little thing is here. That's important. So all it's like this"
+},
+{
+"id": "TS3007a.D.asr.107",
+"speaker": "D",
+"start": 389.41,
+"end": 396.06,
+"text": "Do not touch your hand like this."
+},
+{
+"id": "TS3007a.C.asr.95",
+"speaker": "C",
+"start": 389.54,
+"end": 394.54,
+"text": "Do not touch your hand on this little thingy here."
+},
+{
+"id": "TS3007a.B.asr.109",
+"speaker": "B",
+"start": 389.92,
+"end": 392.92,
+"text": "Do not touch your hand on this little thingy here."
+},
+{
+"id": "TS3007a.B.asr.110",
+"speaker": "B",
+"start": 392.92,
+"end": 394.92,
+"text": "That's important."
+},
+{
+"id": "TS3007a.C.asr.96",
+"speaker": "C",
+"start": 394.54,
+"end": 397.54,
+"text": "Well, it's like this."
+},
+{
+"id": "TS3007a.B.asr.111",
+"speaker": "B",
+"start": 394.92,
+"end": 396.92,
+"text": "Like this."
+},
+{
+"id": "TS3007a.D.asr.108",
+"speaker": "D",
+"start": 396.06,
+"end": 398.06,
+"text": "You get electrocuted?"
+},
+{
+"id": "TS3007a.B.asr.112",
+"speaker": "B",
+"start": 396.92,
+"end": 401.05,
+"text": "Yeah, kind of."
+},
+{
+"id": "TS3007a.C.asr.97",
+"speaker": "C",
+"start": 397.54,
+"end": 400.54,
+"text": "Yeah, kind of."
+},
+{
+"id": "TS3007a.A.asr.67",
+"speaker": "A",
+"start": 397.66,
+"end": 399.66,
+"text": "Yeah, kind of"
+},
+{
+"id": "TS3007a.D.asr.109",
+"speaker": "D",
+"start": 398.06,
+"end": 408.02,
+"text": "Yeah, kind of."
+},
+{
+"id": "TS3007a.A.asr.68",
+"speaker": "A",
+"start": 400.28,
+"end": 402.7,
+"text": "So"
+},
+{
+"id": "TS3007a.C.asr.98",
+"speaker": "C",
+"start": 400.54,
+"end": 402.89,
+"text": "So."
+},
+{
+"id": "TS3007a.B.asr.113",
+"speaker": "B",
+"start": 402.4,
+"end": 406.91,
+"text": "You must push a little more."
+},
+{
+"id": "TS3007a.C.asr.99",
+"speaker": "C",
+"start": 402.89,
+"end": 407.4,
+"text": "You must push a little."
+},
+{
+"id": "TS3007a.A.asr.69",
+"speaker": "A",
+"start": 403.18,
+"end": 405.08,
+"text": "You must"
+},
+{
+"id": "TS3007a.A.asr.70",
+"speaker": "A",
+"start": 405.08,
+"end": 409.76,
+"text": "Push a little good because and wait a wait a few seconds. It's not"
+},
+{
+"id": "TS3007a.B.asr.114",
+"speaker": "B",
+"start": 406.91,
+"end": 409.91,
+"text": "And wait a few seconds."
+},
+{
+"id": "TS3007a.C.asr.100",
+"speaker": "C",
+"start": 407.4,
+"end": 409.4,
+"text": "And wait a few seconds."
+},
+{
+"id": "TS3007a.D.asr.110",
+"speaker": "D",
+"start": 408.02,
+"end": 410.02,
+"text": "Wait a few seconds."
+},
+{
+"id": "TS3007a.C.asr.101",
+"speaker": "C",
+"start": 409.4,
+"end": 413.4,
+"text": "It's not a fully real time."
+},
+{
+"id": "TS3007a.B.asr.115",
+"speaker": "B",
+"start": 409.91,
+"end": 412.91,
+"text": "It's not fully real-time."
+},
+{
+"id": "TS3007a.D.asr.111",
+"speaker": "D",
+"start": 410.02,
+"end": 413.02,
+"text": "It's not fully real-time."
+},
+{
+"id": "TS3007a.A.asr.71",
+"speaker": "A",
+"start": 410.68,
+"end": 412.48,
+"text": "fully real time so"
+},
+{
+"id": "TS3007a.A.asr.72",
+"speaker": "A",
+"start": 412.48,
+"end": 425.54,
+"text": "Watch it. Well, I'm gonna paint in red. Oh"
+},
+{
+"id": "TS3007a.B.asr.116",
+"speaker": "B",
+"start": 412.91,
+"end": 425.9,
+"text": "I'm gonna paint and wrap."
+},
+{
+"id": "TS3007a.D.asr.112",
+"speaker": "D",
+"start": 413.02,
+"end": 429.14,
+"text": "I'm gonna faint."
+},
+{
+"id": "TS3007a.C.asr.102",
+"speaker": "C",
+"start": 413.4,
+"end": 425.33,
+"text": "I'm going to paint."
+},
+{
+"id": "TS3007a.C.asr.103",
+"speaker": "C",
+"start": 425.33,
+"end": 427.68,
+"text": "Oh."
+},
+{
+"id": "TS3007a.B.asr.117",
+"speaker": "B",
+"start": 425.9,
+"end": 429.32,
+"text": "Oh, that's the background color."
+},
+{
+"id": "TS3007a.A.asr.73",
+"speaker": "A",
+"start": 427.04,
+"end": 429.04,
+"text": "That's the background color"
+},
+{
+"id": "TS3007a.C.asr.104",
+"speaker": "C",
+"start": 427.68,
+"end": 429.68,
+"text": "Background."
+},
+{
+"id": "TS3007a.D.asr.113",
+"speaker": "D",
+"start": 429.14,
+"end": 477.58,
+"text": "I faint again."
+},
+{
+"id": "TS3007a.A.asr.74",
+"speaker": "A",
+"start": 429.88,
+"end": 449.99,
+"text": "Well undo one minute, please"
+},
+{
+"id": "TS3007a.C.asr.105",
+"speaker": "C",
+"start": 431.68,
+"end": 476.27,
+"text": "I'll do it."
+},
+{
+"id": "TS3007a.B.asr.118",
+"speaker": "B",
+"start": 432.32,
+"end": 477.81,
+"text": "My favorite animal."
+},
+{
+"id": "TS3007a.A.asr.75",
+"speaker": "A",
+"start": 469.69,
+"end": 481.78,
+"text": "Okay, my favorite animal, yeah, you can guess what it is"
+},
+{
+"id": "TS3007a.C.asr.106",
+"speaker": "C",
+"start": 476.27,
+"end": 480.58,
+"text": "Paint it."
+},
+{
+"id": "TS3007a.D.asr.114",
+"speaker": "D",
+"start": 477.58,
+"end": 481.18,
+"text": "It's like a dictionary."
+},
+{
+"id": "TS3007a.B.asr.119",
+"speaker": "B",
+"start": 477.81,
+"end": 480.51,
+"text": "Like a picture."
+},
+{
+"id": "TS3007a.B.asr.120",
+"speaker": "B",
+"start": 480.51,
+"end": 482.51,
+"text": "Yeah, you can guess what it is."
+},
+{
+"id": "TS3007a.C.asr.107",
+"speaker": "C",
+"start": 480.58,
+"end": 487.34,
+"text": "Yeah, you can get what it is."
+},
+{
+"id": "TS3007a.D.asr.115",
+"speaker": "D",
+"start": 481.18,
+"end": 485.18,
+"text": "The one who says it first gets a raise."
+},
+{
+"id": "TS3007a.B.asr.121",
+"speaker": "B",
+"start": 482.51,
+"end": 485.02,
+"text": "The one who says first gets a raise."
+},
+{
+"id": "TS3007a.B.asr.122",
+"speaker": "B",
+"start": 485.02,
+"end": 488.6,
+"text": "May I paint next?"
+},
+{
+"id": "TS3007a.D.asr.116",
+"speaker": "D",
+"start": 485.18,
+"end": 503.02,
+"text": "It's a pork."
+},
+{
+"id": "TS3007a.A.asr.76",
+"speaker": "A",
+"start": 486.43,
+"end": 496.18,
+"text": "May paint next"
+},
+{
+"id": "TS3007a.C.asr.108",
+"speaker": "C",
+"start": 487.34,
+"end": 496.67,
+"text": "Paint it."
+},
+{
+"id": "TS3007a.B.asr.123",
+"speaker": "B",
+"start": 488.6,
+"end": 497.48,
+"text": "No, it's not at all."
+},
+{
+"id": "TS3007a.C.asr.109",
+"speaker": "C",
+"start": 496.67,
+"end": 520.38,
+"text": "We have a cat in the house and he's called Simla."
+},
+{
+"id": "TS3007a.A.asr.77",
+"speaker": "A",
+"start": 496.7,
+"end": 498.7,
+"text": "No, it's not an orc"
+},
+{
+"id": "TS3007a.B.asr.124",
+"speaker": "B",
+"start": 497.48,
+"end": 507.51,
+"text": "You don't see it today?"
+},
+{
+"id": "TS3007a.A.asr.78",
+"speaker": "A",
+"start": 498.98,
+"end": 512.83,
+"text": "You don't see it at the years you have an orc at home. Thank you. So it's a cat"
+},
+{
+"id": "TS3007a.D.asr.117",
+"speaker": "D",
+"start": 503.02,
+"end": 514.84,
+"text": "I have it at home."
+},
+{
+"id": "TS3007a.B.asr.125",
+"speaker": "B",
+"start": 507.51,
+"end": 508.51,
+"text": "Very artistic."
+},
+{
+"id": "TS3007a.B.asr.126",
+"speaker": "B",
+"start": 508.51,
+"end": 509.9,
+"text": "Thank you."
+},
+{
+"id": "TS3007a.B.asr.127",
+"speaker": "B",
+"start": 509.9,
+"end": 512.91,
+"text": "It's a cat."
+},
+{
+"id": "TS3007a.B.asr.128",
+"speaker": "B",
+"start": 512.91,
+"end": 515.42,
+"text": "It's a bull."
+},
+{
+"id": "TS3007a.D.asr.118",
+"speaker": "D",
+"start": 514.84,
+"end": 516.97,
+"text": "What's it called?"
+},
+{
+"id": "TS3007a.B.asr.129",
+"speaker": "B",
+"start": 515.42,
+"end": 516.48,
+"text": "Simba."
+},
+{
+"id": "TS3007a.A.asr.79",
+"speaker": "A",
+"start": 516.09,
+"end": 521.1,
+"text": "Simba because we have a cat at home and he's called Simba because he looks like the"
+},
+{
+"id": "TS3007a.B.asr.130",
+"speaker": "B",
+"start": 516.48,
+"end": 518.48,
+"text": "Because we have a cat at home"
+},
+{
+"id": "TS3007a.D.asr.119",
+"speaker": "D",
+"start": 516.97,
+"end": 525.27,
+"text": "Minus two."
+},
+{
+"id": "TS3007a.B.asr.131",
+"speaker": "B",
+"start": 518.48,
+"end": 520.48,
+"text": "and he's called Simba."
+},
+{
+"id": "TS3007a.C.asr.110",
+"speaker": "C",
+"start": 520.38,
+"end": 523.66,
+"text": "It's like the line from the line thing."
+},
+{
+"id": "TS3007a.B.asr.132",
+"speaker": "B",
+"start": 520.48,
+"end": 523.48,
+"text": "He's like the lion from the lion thing."
+},
+{
+"id": "TS3007a.A.asr.80",
+"speaker": "A",
+"start": 521.66,
+"end": 528.18,
+"text": "The lion from the Lion King so we found kind of cool to name it after a lion"
+},
+{
+"id": "TS3007a.B.asr.133",
+"speaker": "B",
+"start": 523.48,
+"end": 527.86,
+"text": "I'm kind of cool to name it after a lion."
+},
+{
+"id": "TS3007a.C.asr.111",
+"speaker": "C",
+"start": 523.66,
+"end": 528.58,
+"text": "That's kind of cool to name it as a line."
+},
+{
+"id": "TS3007a.D.asr.120",
+"speaker": "D",
+"start": 525.27,
+"end": 528.68,
+"text": "It's your size."
+},
+{
+"id": "TS3007a.B.asr.134",
+"speaker": "B",
+"start": 527.86,
+"end": 540.9,
+"text": "He's happy with us."
+},
+{
+"id": "TS3007a.C.asr.112",
+"speaker": "C",
+"start": 528.58,
+"end": 545.59,
+"text": "He's happy with that."
+},
+{
+"id": "TS3007a.D.asr.121",
+"speaker": "D",
+"start": 528.68,
+"end": 549.34,
+"text": "Okay."
+},
+{
+"id": "TS3007a.A.asr.81",
+"speaker": "A",
+"start": 528.86,
+"end": 541.46,
+"text": "He's happy with us. So"
+},
+{
+"id": "TS3007a.B.asr.135",
+"speaker": "B",
+"start": 540.9,
+"end": 543.18,
+"text": "He's smiling."
+},
+{
+"id": "TS3007a.A.asr.82",
+"speaker": "A",
+"start": 541.5,
+"end": 551.85,
+"text": "He's smiling now only the face because we have we have twenty five minutes. So we"
+},
+{
+"id": "TS3007a.B.asr.136",
+"speaker": "B",
+"start": 543.18,
+"end": 544.18,
+"text": "Wow."
+},
+{
+"id": "TS3007a.B.asr.137",
+"speaker": "B",
+"start": 544.18,
+"end": 546.72,
+"text": "He does have body."
+},
+{
+"id": "TS3007a.C.asr.113",
+"speaker": "C",
+"start": 545.59,
+"end": 547.94,
+"text": "You don't paint the body."
+},
+{
+"id": "TS3007a.B.asr.138",
+"speaker": "B",
+"start": 546.72,
+"end": 549.01,
+"text": "Now only the face."
+},
+{
+"id": "TS3007a.C.asr.114",
+"speaker": "C",
+"start": 547.94,
+"end": 550.94,
+"text": "No, only the face because we have 25 minutes."
+},
+{
+"id": "TS3007a.B.asr.139",
+"speaker": "B",
+"start": 549.01,
+"end": 551.01,
+"text": "We have 25 minutes."
+},
+{
+"id": "TS3007a.D.asr.122",
+"speaker": "D",
+"start": 549.34,
+"end": 551.34,
+"text": "We have 25 minutes."
+},
+{
+"id": "TS3007a.C.asr.115",
+"speaker": "C",
+"start": 550.94,
+"end": 552.94,
+"text": "Are we?"
+},
+{
+"id": "TS3007a.B.asr.140",
+"speaker": "B",
+"start": 551.01,
+"end": 553.01,
+"text": "We have to speed up."
+},
+{
+"id": "TS3007a.D.asr.123",
+"speaker": "D",
+"start": 551.34,
+"end": 552.34,
+"text": "Okay."
+},
+{
+"id": "TS3007a.D.asr.124",
+"speaker": "D",
+"start": 552.34,
+"end": 556.22,
+"text": "You have to speed up."
+},
+{
+"id": "TS3007a.C.asr.116",
+"speaker": "C",
+"start": 552.94,
+"end": 556.64,
+"text": "Yeah."
+},
+{
+"id": "TS3007a.B.asr.141",
+"speaker": "B",
+"start": 553.01,
+"end": 554.01,
+"text": "Yeah."
+},
+{
+"id": "TS3007a.A.asr.83",
+"speaker": "A",
+"start": 553.06,
+"end": 560.73,
+"text": "Yeah, yeah"
+},
+{
+"id": "TS3007a.B.asr.142",
+"speaker": "B",
+"start": 554.01,
+"end": 558.42,
+"text": "Remember you use a different color"
+},
+{
+"id": "TS3007a.D.asr.125",
+"speaker": "D",
+"start": 556.22,
+"end": 558.22,
+"text": "Remember you use different colors"
+},
+{
+"id": "TS3007a.C.asr.117",
+"speaker": "C",
+"start": 556.64,
+"end": 558.74,
+"text": "Remember you use different colors."
+},
+{
+"id": "TS3007a.D.asr.126",
+"speaker": "D",
+"start": 558.22,
+"end": 560.22,
+"text": "and different pen widths."
+},
+{
+"id": "TS3007a.B.asr.143",
+"speaker": "B",
+"start": 558.42,
+"end": 560.45,
+"text": "in different penways."
+},
+{
+"id": "TS3007a.C.asr.118",
+"speaker": "C",
+"start": 558.74,
+"end": 560.74,
+"text": "Different colors."
+},
+{
+"id": "TS3007a.D.asr.127",
+"speaker": "D",
+"start": 560.22,
+"end": 571.25,
+"text": "Yeah."
+},
+{
+"id": "TS3007a.B.asr.144",
+"speaker": "B",
+"start": 560.45,
+"end": 561.93,
+"text": "Yeah."
+},
+{
+"id": "TS3007a.C.asr.119",
+"speaker": "C",
+"start": 560.74,
+"end": 566.22,
+"text": "Okay."
+},
+{
+"id": "TS3007a.A.asr.84",
+"speaker": "A",
+"start": 560.77,
+"end": 570.95,
+"text": "Okay, who wants to go next? Yeah, so choose a color choose a pen with and draw"
+},
+{
+"id": "TS3007a.B.asr.145",
+"speaker": "B",
+"start": 561.93,
+"end": 566.87,
+"text": "Who wants to go next?"
+},
+{
+"id": "TS3007a.C.asr.120",
+"speaker": "C",
+"start": 566.22,
+"end": 568.9,
+"text": "So choose your color."
+},
+{
+"id": "TS3007a.B.asr.146",
+"speaker": "B",
+"start": 566.87,
+"end": 568.87,
+"text": "So choose a color."
+},
+{
+"id": "TS3007a.B.asr.147",
+"speaker": "B",
+"start": 568.87,
+"end": 570.9,
+"text": "Choose a penway."
+},
+{
+"id": "TS3007a.C.asr.121",
+"speaker": "C",
+"start": 569.9,
+"end": 572.93,
+"text": "And you don't have to change the color."
+},
+{
+"id": "TS3007a.B.asr.148",
+"speaker": "B",
+"start": 570.9,
+"end": 572.9,
+"text": "You don't have to change the color in the pen"
+},
+{
+"id": "TS3007a.B.asr.149",
+"speaker": "B",
+"start": 572.9,
+"end": 574.9,
+"text": "during the drawing."
+},
+{
+"id": "TS3007a.D.asr.128",
+"speaker": "D",
+"start": 573.28,
+"end": 575.5,
+"text": "Save it."
+},
+{
+"id": "TS3007a.B.asr.150",
+"speaker": "B",
+"start": 574.9,
+"end": 592.58,
+"text": "You have to push hard on the pen?"
+},
+{
+"id": "TS3007a.D.asr.129",
+"speaker": "D",
+"start": 575.5,
+"end": 577.85,
+"text": "You have to save it."
+},
+{
+"id": "TS3007a.A.asr.85",
+"speaker": "A",
+"start": 576.58,
+"end": 591.54,
+"text": "Save it, okay"
+},
+{
+"id": "TS3007a.D.asr.130",
+"speaker": "D",
+"start": 577.85,
+"end": 579.85,
+"text": "I've done it."
+},
+{
+"id": "TS3007a.D.asr.131",
+"speaker": "D",
+"start": 579.85,
+"end": 583.98,
+"text": "No."
+},
+{
+"id": "TS3007a.D.asr.132",
+"speaker": "D",
+"start": 583.98,
+"end": 594.82,
+"text": "Okay."
+},
+{
+"id": "TS3007a.B.asr.151",
+"speaker": "B",
+"start": 592.58,
+"end": 599.85,
+"text": "No."
+},
+{
+"id": "TS3007a.D.asr.133",
+"speaker": "D",
+"start": 594.82,
+"end": 597.14,
+"text": "Not really."
+},
+{
+"id": "TS3007a.A.asr.86",
+"speaker": "A",
+"start": 595.96,
+"end": 605.35,
+"text": "Kind of firm touch"
+},
+{
+"id": "TS3007a.D.asr.134",
+"speaker": "D",
+"start": 597.14,
+"end": 609.54,
+"text": "Open that one."
+},
+{
+"id": "TS3007a.B.asr.152",
+"speaker": "B",
+"start": 599.85,
+"end": 603.22,
+"text": "Oh, yeah."
+},
+{
+"id": "TS3007a.B.asr.153",
+"speaker": "B",
+"start": 603.22,
+"end": 611.91,
+"text": "Can you continue on the page?"
+},
+{
+"id": "TS3007a.D.asr.135",
+"speaker": "D",
+"start": 609.54,
+"end": 613.32,
+"text": "Yeah."
+},
+{
+"id": "TS3007a.B.asr.154",
+"speaker": "B",
+"start": 611.91,
+"end": 625.58,
+"text": "No."
+},
+{
+"id": "TS3007a.D.asr.136",
+"speaker": "D",
+"start": 613.32,
+"end": 617.49,
+"text": "Okay."
+},
+{
+"id": "TS3007a.D.asr.137",
+"speaker": "D",
+"start": 617.49,
+"end": 618.49,
+"text": "Open."
+},
+{
+"id": "TS3007a.D.asr.138",
+"speaker": "D",
+"start": 618.49,
+"end": 625.64,
+"text": "Which one is it?"
+},
+{
+"id": "TS3007a.B.asr.155",
+"speaker": "B",
+"start": 625.58,
+"end": 658.7,
+"text": "It's a very bloody cat."
+},
+{
+"id": "TS3007a.D.asr.139",
+"speaker": "D",
+"start": 625.64,
+"end": 626.7,
+"text": "Smartboard?"
+},
+{
+"id": "TS3007a.D.asr.140",
+"speaker": "D",
+"start": 626.7,
+"end": 627.86,
+"text": "Okay."
+},
+{
+"id": "TS3007a.D.asr.141",
+"speaker": "D",
+"start": 627.86,
+"end": 628.86,
+"text": "And now?"
+},
+{
+"id": "TS3007a.D.asr.142",
+"speaker": "D",
+"start": 628.86,
+"end": 640.07,
+"text": "Okay."
+},
+{
+"id": "TS3007a.D.asr.143",
+"speaker": "D",
+"start": 640.07,
+"end": 644.05,
+"text": "Thanks."
+},
+{
+"id": "TS3007a.D.asr.144",
+"speaker": "D",
+"start": 644.05,
+"end": 645.05,
+"text": "Okay."
+},
+{
+"id": "TS3007a.C.asr.122",
+"speaker": "C",
+"start": 644.87,
+"end": 652.38,
+"text": "By the way, why was your cat red?"
+},
+{
+"id": "TS3007a.D.asr.145",
+"speaker": "D",
+"start": 645.05,
+"end": 646.98,
+"text": "I have to speed up."
+},
+{
+"id": "TS3007a.D.asr.146",
+"speaker": "D",
+"start": 646.98,
+"end": 647.98,
+"text": "It's fine."
+},
+{
+"id": "TS3007a.D.asr.147",
+"speaker": "D",
+"start": 647.98,
+"end": 668.62,
+"text": "It's not an apple."
+},
+{
+"id": "TS3007a.C.asr.123",
+"speaker": "C",
+"start": 652.38,
+"end": 654.38,
+"text": "Because my cat is red."
+},
+{
+"id": "TS3007a.A.asr.87",
+"speaker": "A",
+"start": 652.81,
+"end": 656.69,
+"text": "Because my cat is red at home and I've red hair so"
+},
+{
+"id": "TS3007a.C.asr.124",
+"speaker": "C",
+"start": 654.38,
+"end": 656.38,
+"text": "Oh, okay."
+},
+{
+"id": "TS3007a.C.asr.125",
+"speaker": "C",
+"start": 656.38,
+"end": 658.38,
+"text": "And I have red hair."
+},
+{
+"id": "TS3007a.A.asr.88",
+"speaker": "A",
+"start": 657.61,
+"end": 670.17,
+"text": "Must be red"
+},
+{
+"id": "TS3007a.C.asr.126",
+"speaker": "C",
+"start": 658.38,
+"end": 661.34,
+"text": "It must be red."
+},
+{
+"id": "TS3007a.B.asr.156",
+"speaker": "B",
+"start": 658.7,
+"end": 660.77,
+"text": "It's a frog."
+},
+{
+"id": "TS3007a.B.asr.157",
+"speaker": "B",
+"start": 660.77,
+"end": 665.97,
+"text": "It's an apple."
+},
+{
+"id": "TS3007a.C.asr.127",
+"speaker": "C",
+"start": 661.34,
+"end": 666.03,
+"text": "That's a turtle."
+},
+{
+"id": "TS3007a.B.asr.158",
+"speaker": "B",
+"start": 665.97,
+"end": 671.36,
+"text": "It must be a dog."
+},
+{
+"id": "TS3007a.C.asr.128",
+"speaker": "C",
+"start": 666.03,
+"end": 672.19,
+"text": "It must be a dog."
+},
+{
+"id": "TS3007a.B.asr.159",
+"speaker": "B",
+"start": 671.36,
+"end": 673.36,
+"text": "A dog."
+},
+{
+"id": "TS3007a.C.asr.129",
+"speaker": "C",
+"start": 672.19,
+"end": 696.0,
+"text": "Why a turtle or a tin?"
+},
+{
+"id": "TS3007a.B.asr.160",
+"speaker": "B",
+"start": 673.36,
+"end": 691.71,
+"text": "Oh, it is a turtle."
+},
+{
+"id": "TS3007a.D.asr.148",
+"speaker": "D",
+"start": 681.42,
+"end": 696.36,
+"text": "Something like this."
+},
+{
+"id": "TS3007a.A.asr.89",
+"speaker": "A",
+"start": 691.63,
+"end": 694.27,
+"text": "It is a turtle why a turtle Tim"
+},
+{
+"id": "TS3007a.B.asr.161",
+"speaker": "B",
+"start": 691.71,
+"end": 694.0,
+"text": "It's a turtle."
+},
+{
+"id": "TS3007a.B.asr.162",
+"speaker": "B",
+"start": 694.0,
+"end": 696.8,
+"text": "Why a turtle?"
+},
+{
+"id": "TS3007a.C.asr.130",
+"speaker": "C",
+"start": 696.0,
+"end": 699.45,
+"text": "Because we like to be naked."
+},
+{
+"id": "TS3007a.D.asr.149",
+"speaker": "D",
+"start": 696.36,
+"end": 702.57,
+"text": "Do you like the Teenage Mutant Hero Turtles?"
+},
+{
+"id": "TS3007a.B.asr.163",
+"speaker": "B",
+"start": 696.8,
+"end": 699.8,
+"text": "I would like to teach you how to do it."
+},
+{
+"id": "TS3007a.C.asr.131",
+"speaker": "C",
+"start": 699.45,
+"end": 701.77,
+"text": "We watch the love."
+},
+{
+"id": "TS3007a.B.asr.164",
+"speaker": "B",
+"start": 699.8,
+"end": 701.99,
+"text": "You watch the vlog?"
+},
+{
+"id": "TS3007a.A.asr.90",
+"speaker": "A",
+"start": 700.63,
+"end": 709.47,
+"text": "You watched it a lot you watched it a lot. It's a scared turtle"
+},
+{
+"id": "TS3007a.C.asr.132",
+"speaker": "C",
+"start": 701.77,
+"end": 704.15,
+"text": "We watch the love."
+},
+{
+"id": "TS3007a.B.asr.165",
+"speaker": "B",
+"start": 701.99,
+"end": 702.99,
+"text": "Huh?"
+},
+{
+"id": "TS3007a.D.asr.150",
+"speaker": "D",
+"start": 702.57,
+"end": 706.93,
+"text": "Huh?"
+},
+{
+"id": "TS3007a.B.asr.166",
+"speaker": "B",
+"start": 702.99,
+"end": 703.99,
+"text": "You watch the vlog?"
+},
+{
+"id": "TS3007a.B.asr.167",
+"speaker": "B",
+"start": 703.99,
+"end": 705.99,
+"text": "It's inside the shell."
+},
+{
+"id": "TS3007a.C.asr.133",
+"speaker": "C",
+"start": 704.15,
+"end": 709.53,
+"text": "It's his character."
+},
+{
+"id": "TS3007a.B.asr.168",
+"speaker": "B",
+"start": 705.99,
+"end": 707.99,
+"text": "You'll be finished soon."
+},
+{
+"id": "TS3007a.D.asr.151",
+"speaker": "D",
+"start": 706.93,
+"end": 707.93,
+"text": "No."
+},
+{
+"id": "TS3007a.D.asr.152",
+"speaker": "D",
+"start": 707.93,
+"end": 732.3,
+"text": "It's coming out."
+},
+{
+"id": "TS3007a.B.asr.169",
+"speaker": "B",
+"start": 707.99,
+"end": 710.86,
+"text": "It's a skeleton."
+},
+{
+"id": "TS3007a.C.asr.134",
+"speaker": "C",
+"start": 709.53,
+"end": 712.26,
+"text": "No, no, no."
+},
+{
+"id": "TS3007a.B.asr.170",
+"speaker": "B",
+"start": 710.86,
+"end": 712.08,
+"text": "No."
+},
+{
+"id": "TS3007a.B.asr.171",
+"speaker": "B",
+"start": 712.08,
+"end": 732.44,
+"text": "Okay."
+},
+{
+"id": "TS3007a.C.asr.135",
+"speaker": "C",
+"start": 712.26,
+"end": 730.07,
+"text": "It's coming out."
+},
+{
+"id": "TS3007a.C.asr.136",
+"speaker": "C",
+"start": 730.07,
+"end": 733.42,
+"text": "Okay, thank you."
+},
+{
+"id": "TS3007a.A.asr.91",
+"speaker": "A",
+"start": 732.21,
+"end": 734.21,
+"text": "Okay, Tim. Thank you"
+},
+{
+"id": "TS3007a.D.asr.153",
+"speaker": "D",
+"start": 732.3,
+"end": 733.3,
+"text": "Something like this."
+},
+{
+"id": "TS3007a.B.asr.172",
+"speaker": "B",
+"start": 732.44,
+"end": 734.44,
+"text": "Thank you."
+},
+{
+"id": "TS3007a.D.asr.154",
+"speaker": "D",
+"start": 733.3,
+"end": 734.3,
+"text": "Okay."
+},
+{
+"id": "TS3007a.C.asr.137",
+"speaker": "C",
+"start": 733.42,
+"end": 735.42,
+"text": "Okay."
+},
+{
+"id": "TS3007a.D.asr.155",
+"speaker": "D",
+"start": 734.3,
+"end": 735.62,
+"text": "You know."
+},
+{
+"id": "TS3007a.B.asr.173",
+"speaker": "B",
+"start": 734.44,
+"end": 736.44,
+"text": "Very artistic."
+},
+{
+"id": "TS3007a.C.asr.138",
+"speaker": "C",
+"start": 735.42,
+"end": 738.86,
+"text": "You want to go next?"
+},
+{
+"id": "TS3007a.D.asr.156",
+"speaker": "D",
+"start": 735.62,
+"end": 738.2,
+"text": "I'm very artistic."
+},
+{
+"id": "TS3007a.B.asr.174",
+"speaker": "B",
+"start": 736.44,
+"end": 738.44,
+"text": "You want to go next?"
+},
+{
+"id": "TS3007a.A.asr.92",
+"speaker": "A",
+"start": 736.91,
+"end": 755.26,
+"text": "You want to go next"
+},
+{
+"id": "TS3007a.D.asr.157",
+"speaker": "D",
+"start": 738.2,
+"end": 741.63,
+"text": "Yeah."
+},
+{
+"id": "TS3007a.B.asr.175",
+"speaker": "B",
+"start": 738.44,
+"end": 739.44,
+"text": "Yeah."
+},
+{
+"id": "TS3007a.C.asr.139",
+"speaker": "C",
+"start": 738.86,
+"end": 757.53,
+"text": "Yes."
+},
+{
+"id": "TS3007a.B.asr.176",
+"speaker": "B",
+"start": 739.44,
+"end": 740.44,
+"text": "It's good."
+},
+{
+"id": "TS3007a.B.asr.177",
+"speaker": "B",
+"start": 740.44,
+"end": 741.44,
+"text": "Okay."
+},
+{
+"id": "TS3007a.B.asr.178",
+"speaker": "B",
+"start": 741.44,
+"end": 742.44,
+"text": "Thank you."
+},
+{
+"id": "TS3007a.D.asr.158",
+"speaker": "D",
+"start": 741.63,
+"end": 759.66,
+"text": "There you go."
+},
+{
+"id": "TS3007a.B.asr.179",
+"speaker": "B",
+"start": 742.44,
+"end": 746.42,
+"text": "Yeah."
+},
+{
+"id": "TS3007a.B.asr.180",
+"speaker": "B",
+"start": 746.42,
+"end": 754.72,
+"text": "How did it work?"
+},
+{
+"id": "TS3007a.B.asr.181",
+"speaker": "B",
+"start": 754.72,
+"end": 756.14,
+"text": "Formant."
+},
+{
+"id": "TS3007a.A.asr.93",
+"speaker": "A",
+"start": 755.46,
+"end": 759.67,
+"text": "Form it and then you have the the current color you can change"
+},
+{
+"id": "TS3007a.B.asr.182",
+"speaker": "B",
+"start": 756.14,
+"end": 757.17,
+"text": "Formant?"
+},
+{
+"id": "TS3007a.B.asr.183",
+"speaker": "B",
+"start": 757.17,
+"end": 759.17,
+"text": "You have the current color."
+},
+{
+"id": "TS3007a.C.asr.140",
+"speaker": "C",
+"start": 757.53,
+"end": 759.53,
+"text": "Then you have the current color."
+},
+{
+"id": "TS3007a.B.asr.184",
+"speaker": "B",
+"start": 759.17,
+"end": 760.17,
+"text": "You can change."
+},
+{
+"id": "TS3007a.C.asr.141",
+"speaker": "C",
+"start": 759.53,
+"end": 763.42,
+"text": "You can change."
+},
+{
+"id": "TS3007a.D.asr.159",
+"speaker": "D",
+"start": 759.66,
+"end": 762.17,
+"text": "You can change."
+},
+{
+"id": "TS3007a.B.asr.185",
+"speaker": "B",
+"start": 760.17,
+"end": 763.12,
+"text": "Probably red or green."
+},
+{
+"id": "TS3007a.A.asr.94",
+"speaker": "A",
+"start": 761.5,
+"end": 763.5,
+"text": "so no red or green and"
+},
+{
+"id": "TS3007a.D.asr.160",
+"speaker": "D",
+"start": 762.17,
+"end": 765.67,
+"text": "I don't know red or green."
+},
+{
+"id": "TS3007a.B.asr.186",
+"speaker": "B",
+"start": 763.12,
+"end": 764.12,
+"text": "And the pen?"
+},
+{
+"id": "TS3007a.A.asr.95",
+"speaker": "A",
+"start": 763.54,
+"end": 768.87,
+"text": "And line there with I had five Tim at"
+},
+{
+"id": "TS3007a.B.asr.187",
+"speaker": "B",
+"start": 764.12,
+"end": 768.94,
+"text": "I have five."
+},
+{
+"id": "TS3007a.D.asr.161",
+"speaker": "D",
+"start": 765.67,
+"end": 769.82,
+"text": "And the line width."
+},
+{
+"id": "TS3007a.B.asr.188",
+"speaker": "B",
+"start": 768.94,
+"end": 774.48,
+"text": "The big ones were like nine."
+},
+{
+"id": "TS3007a.A.asr.96",
+"speaker": "A",
+"start": 769.51,
+"end": 771.75,
+"text": "Tim what kind of line with"
+},
+{
+"id": "TS3007a.D.asr.162",
+"speaker": "D",
+"start": 769.82,
+"end": 777.12,
+"text": "The big lines were like nine."
+},
+{
+"id": "TS3007a.C.asr.142",
+"speaker": "C",
+"start": 771.46,
+"end": 775.46,
+"text": "The big lines were like mine."
+},
+{
+"id": "TS3007a.B.asr.189",
+"speaker": "B",
+"start": 774.48,
+"end": 778.02,
+"text": "It's a dog."
+},
+{
+"id": "TS3007a.C.asr.143",
+"speaker": "C",
+"start": 775.46,
+"end": 778.55,
+"text": "It's a dog."
+},
+{
+"id": "TS3007a.A.asr.97",
+"speaker": "A",
+"start": 775.49,
+"end": 778.96,
+"text": "Okay, it's a dog"
+},
+{
+"id": "TS3007a.D.asr.163",
+"speaker": "D",
+"start": 777.12,
+"end": 779.73,
+"text": "It's a dog."
+},
+{
+"id": "TS3007a.B.asr.190",
+"speaker": "B",
+"start": 778.02,
+"end": 780.02,
+"text": "Well, very good."
+},
+{
+"id": "TS3007a.C.asr.144",
+"speaker": "C",
+"start": 778.55,
+"end": 780.55,
+"text": "Why a dog?"
+},
+{
+"id": "TS3007a.A.asr.98",
+"speaker": "A",
+"start": 779.6,
+"end": 795.98,
+"text": "Why a dog you have a dog at home had a dog. Yeah, we have an artistic"
+},
+{
+"id": "TS3007a.D.asr.164",
+"speaker": "D",
+"start": 779.73,
+"end": 783.54,
+"text": "Why a dog?"
+},
+{
+"id": "TS3007a.B.asr.191",
+"speaker": "B",
+"start": 780.02,
+"end": 783.02,
+"text": "I just thought I'd pick the easiest one."
+},
+{
+"id": "TS3007a.C.asr.145",
+"speaker": "C",
+"start": 780.55,
+"end": 784.31,
+"text": "Do you have a dog at home?"
+},
+{
+"id": "TS3007a.B.asr.192",
+"speaker": "B",
+"start": 783.02,
+"end": 784.27,
+"text": "Why a dog?"
+},
+{
+"id": "TS3007a.D.asr.165",
+"speaker": "D",
+"start": 783.54,
+"end": 786.25,
+"text": "Well, we had a dog."
+},
+{
+"id": "TS3007a.B.asr.193",
+"speaker": "B",
+"start": 784.27,
+"end": 787.27,
+"text": "Well, we had a dog a few years ago."
+},
+{
+"id": "TS3007a.C.asr.146",
+"speaker": "C",
+"start": 784.31,
+"end": 786.31,
+"text": "Well, I had a dog."
+},
+{
+"id": "TS3007a.D.asr.166",
+"speaker": "D",
+"start": 786.25,
+"end": 787.25,
+"text": "10 years ago."
+},
+{
+"id": "TS3007a.C.asr.147",
+"speaker": "C",
+"start": 786.31,
+"end": 788.31,
+"text": "I had a dog."
+},
+{
+"id": "TS3007a.D.asr.167",
+"speaker": "D",
+"start": 787.25,
+"end": 795.23,
+"text": "It's pretty good."
+},
+{
+"id": "TS3007a.B.asr.194",
+"speaker": "B",
+"start": 787.27,
+"end": 792.27,
+"text": "And when it died, we didn't get a new one or something."
+},
+{
+"id": "TS3007a.C.asr.148",
+"speaker": "C",
+"start": 788.31,
+"end": 824.87,
+"text": "So I think you can see it's a really easy program to use."
+},
+{
+"id": "TS3007a.B.asr.195",
+"speaker": "B",
+"start": 792.27,
+"end": 804.62,
+"text": "But a graphical user designer."
+},
+{
+"id": "TS3007a.D.asr.168",
+"speaker": "D",
+"start": 795.23,
+"end": 796.23,
+"text": "Artistic."
+},
+{
+"id": "TS3007a.D.asr.169",
+"speaker": "D",
+"start": 796.23,
+"end": 800.14,
+"text": "Artist."
+},
+{
+"id": "TS3007a.A.asr.99",
+"speaker": "A",
+"start": 796.66,
+"end": 803.81,
+"text": "in our middle"
+},
+{
+"id": "TS3007a.D.asr.170",
+"speaker": "D",
+"start": 800.14,
+"end": 806.71,
+"text": "Thank you."
+},
+{
+"id": "TS3007a.A.asr.100",
+"speaker": "A",
+"start": 804.21,
+"end": 834.16,
+"text": "So I think you can see it's really easy program to use not difficult at all. Okay. Thank you"
+},
+{
+"id": "TS3007a.B.asr.196",
+"speaker": "B",
+"start": 804.62,
+"end": 816.42,
+"text": "Oh, it worked."
+},
+{
+"id": "TS3007a.D.asr.171",
+"speaker": "D",
+"start": 806.71,
+"end": 810.29,
+"text": "You picked the wrong function."
+},
+{
+"id": "TS3007a.D.asr.172",
+"speaker": "D",
+"start": 810.29,
+"end": 811.29,
+"text": "Wrong job."
+},
+{
+"id": "TS3007a.D.asr.173",
+"speaker": "D",
+"start": 811.29,
+"end": 825.73,
+"text": "So I think you can see it's a really easy problem to use."
+},
+{
+"id": "TS3007a.B.asr.197",
+"speaker": "B",
+"start": 816.42,
+"end": 835.82,
+"text": "Color."
+},
+{
+"id": "TS3007a.C.asr.149",
+"speaker": "C",
+"start": 824.87,
+"end": 826.87,
+"text": "No, difficult at all."
+},
+{
+"id": "TS3007a.D.asr.174",
+"speaker": "D",
+"start": 825.73,
+"end": 827.73,
+"text": "Not difficult at all."
+},
+{
+"id": "TS3007a.C.asr.150",
+"speaker": "C",
+"start": 826.87,
+"end": 834.02,
+"text": "Okay."
+},
+{
+"id": "TS3007a.D.asr.175",
+"speaker": "D",
+"start": 827.73,
+"end": 834.39,
+"text": "Okay."
+},
+{
+"id": "TS3007a.C.asr.151",
+"speaker": "C",
+"start": 834.02,
+"end": 836.02,
+"text": "Thank you."
+},
+{
+"id": "TS3007a.D.asr.176",
+"speaker": "D",
+"start": 834.39,
+"end": 835.39,
+"text": "Thank you."
+},
+{
+"id": "TS3007a.D.asr.177",
+"speaker": "D",
+"start": 835.39,
+"end": 836.42,
+"text": "That's enough."
+},
+{
+"id": "TS3007a.B.asr.198",
+"speaker": "B",
+"start": 835.82,
+"end": 853.53,
+"text": "Turtle on a dog."
+},
+{
+"id": "TS3007a.C.asr.152",
+"speaker": "C",
+"start": 836.02,
+"end": 838.02,
+"text": "That's enough."
+},
+{
+"id": "TS3007a.D.asr.178",
+"speaker": "D",
+"start": 836.42,
+"end": 837.42,
+"text": "Thanks."
+},
+{
+"id": "TS3007a.A.asr.101",
+"speaker": "A",
+"start": 836.48,
+"end": 852.94,
+"text": "Yeah, yeah, the last one. Yeah after a cat turtle and a dog. I think he's gonna draw an elephant"
+},
+{
+"id": "TS3007a.D.asr.179",
+"speaker": "D",
+"start": 837.42,
+"end": 838.9,
+"text": "The last one?"
+},
+{
+"id": "TS3007a.C.asr.153",
+"speaker": "C",
+"start": 838.02,
+"end": 847.93,
+"text": "Yeah, sure."
+},
+{
+"id": "TS3007a.D.asr.180",
+"speaker": "D",
+"start": 838.9,
+"end": 849.74,
+"text": "I wonder."
+},
+{
+"id": "TS3007a.C.asr.154",
+"speaker": "C",
+"start": 847.93,
+"end": 850.18,
+"text": "Thanks."
+},
+{
+"id": "TS3007a.D.asr.181",
+"speaker": "D",
+"start": 849.74,
+"end": 881.95,
+"text": "I'm kind of a designer remote control animal."
+},
+{
+"id": "TS3007a.C.asr.155",
+"speaker": "C",
+"start": 850.18,
+"end": 855.93,
+"text": "I figure I should do something like that."
+},
+{
+"id": "TS3007a.B.asr.199",
+"speaker": "B",
+"start": 853.53,
+"end": 860.71,
+"text": "Uh oh."
+},
+{
+"id": "TS3007a.C.asr.156",
+"speaker": "C",
+"start": 855.93,
+"end": 868.38,
+"text": "But I'm going to do something much more difficult."
+},
+{
+"id": "TS3007a.B.asr.200",
+"speaker": "B",
+"start": 860.71,
+"end": 866.88,
+"text": "He is the artistic designer."
+},
+{
+"id": "TS3007a.B.asr.201",
+"speaker": "B",
+"start": 866.88,
+"end": 868.88,
+"text": "A remote control animal."
+},
+{
+"id": "TS3007a.C.asr.157",
+"speaker": "C",
+"start": 868.38,
+"end": 870.95,
+"text": "Exactly."
+},
+{
+"id": "TS3007a.B.asr.202",
+"speaker": "B",
+"start": 868.88,
+"end": 881.62,
+"text": "With the interface, it might be easier to draw here"
+},
+{
+"id": "TS3007a.C.asr.158",
+"speaker": "C",
+"start": 870.95,
+"end": 887.93,
+"text": "That might be easier."
+},
+{
+"id": "TS3007a.B.asr.203",
+"speaker": "B",
+"start": 881.62,
+"end": 887.87,
+"text": "and display it there."
+},
+{
+"id": "TS3007a.D.asr.182",
+"speaker": "D",
+"start": 881.95,
+"end": 887.34,
+"text": "Yeah."
+},
+{
+"id": "TS3007a.D.asr.183",
+"speaker": "D",
+"start": 887.34,
+"end": 889.59,
+"text": "That might be easier."
+},
+{
+"id": "TS3007a.B.asr.204",
+"speaker": "B",
+"start": 887.87,
+"end": 890.26,
+"text": "That might be easier."
+},
+{
+"id": "TS3007a.C.asr.159",
+"speaker": "C",
+"start": 887.93,
+"end": 896.71,
+"text": "But at the other hand, a fan like that is easy to do."
+},
+{
+"id": "TS3007a.D.asr.184",
+"speaker": "D",
+"start": 889.59,
+"end": 894.59,
+"text": "At the other hand, a pen like that is easy to hold in your hand."
+},
+{
+"id": "TS3007a.B.asr.205",
+"speaker": "B",
+"start": 890.26,
+"end": 896.76,
+"text": "But on the other hand, a pen like that is easier to draw."
+},
+{
+"id": "TS3007a.D.asr.185",
+"speaker": "D",
+"start": 894.59,
+"end": 903.58,
+"text": "And I think it's easier to draw with a pen than with a mouse."
+},
+{
+"id": "TS3007a.C.asr.160",
+"speaker": "C",
+"start": 896.71,
+"end": 898.71,
+"text": "I think it's easier to do."
+},
+{
+"id": "TS3007a.B.asr.206",
+"speaker": "B",
+"start": 896.76,
+"end": 898.76,
+"text": "I think it's easier to draw."
+},
+{
+"id": "TS3007a.A.asr.102",
+"speaker": "A",
+"start": 897.54,
+"end": 899.54,
+"text": "Better to draw with"
+},
+{
+"id": "TS3007a.C.asr.161",
+"speaker": "C",
+"start": 898.71,
+"end": 900.71,
+"text": "Go over there and put a fan down."
+},
+{
+"id": "TS3007a.B.asr.207",
+"speaker": "B",
+"start": 898.76,
+"end": 900.76,
+"text": "Better to draw with a pen."
+},
+{
+"id": "TS3007a.C.asr.162",
+"speaker": "C",
+"start": 900.71,
+"end": 902.71,
+"text": "Put them up."
+},
+{
+"id": "TS3007a.B.asr.208",
+"speaker": "B",
+"start": 900.76,
+"end": 904.76,
+"text": "Yeah, I mean like on here, drawing."
+},
+{
+"id": "TS3007a.C.asr.163",
+"speaker": "C",
+"start": 902.71,
+"end": 904.71,
+"text": "Put them up here."
+},
+{
+"id": "TS3007a.D.asr.186",
+"speaker": "D",
+"start": 903.58,
+"end": 906.28,
+"text": "Oh, okay."
+},
+{
+"id": "TS3007a.C.asr.164",
+"speaker": "C",
+"start": 904.71,
+"end": 906.71,
+"text": "Oh, okay."
+},
+{
+"id": "TS3007a.B.asr.209",
+"speaker": "B",
+"start": 904.76,
+"end": 905.76,
+"text": "Oh, okay."
+},
+{
+"id": "TS3007a.B.asr.210",
+"speaker": "B",
+"start": 905.76,
+"end": 907.76,
+"text": "And then displaying it on screen."
+},
+{
+"id": "TS3007a.A.asr.103",
+"speaker": "A",
+"start": 905.86,
+"end": 909.44,
+"text": "But what is he"
+},
+{
+"id": "TS3007a.D.asr.187",
+"speaker": "D",
+"start": 906.28,
+"end": 907.44,
+"text": "Yeah."
+},
+{
+"id": "TS3007a.C.asr.165",
+"speaker": "C",
+"start": 906.71,
+"end": 909.06,
+"text": "With this face."
+},
+{
+"id": "TS3007a.D.asr.188",
+"speaker": "D",
+"start": 907.44,
+"end": 915.03,
+"text": "But this paper is too expensive."
+},
+{
+"id": "TS3007a.B.asr.211",
+"speaker": "B",
+"start": 907.76,
+"end": 909.76,
+"text": "But it was too expensive."
+},
+{
+"id": "TS3007a.C.asr.166",
+"speaker": "C",
+"start": 909.06,
+"end": 911.06,
+"text": "Face is a rabbit."
+},
+{
+"id": "TS3007a.A.asr.104",
+"speaker": "A",
+"start": 909.44,
+"end": 911.0,
+"text": "Is it a rabbit?"
+},
+{
+"id": "TS3007a.B.asr.212",
+"speaker": "B",
+"start": 909.76,
+"end": 911.76,
+"text": "Too expensive, yeah."
+},
+{
+"id": "TS3007a.A.asr.105",
+"speaker": "A",
+"start": 911.0,
+"end": 920.9,
+"text": "Do you have a rabbit at home? Is it the white rabbit? It's the white rabbit from the Matrix"
+},
+{
+"id": "TS3007a.C.asr.167",
+"speaker": "C",
+"start": 911.06,
+"end": 913.06,
+"text": "Yes."
+},
+{
+"id": "TS3007a.B.asr.213",
+"speaker": "B",
+"start": 911.76,
+"end": 912.76,
+"text": "Yes."
+},
+{
+"id": "TS3007a.B.asr.214",
+"speaker": "B",
+"start": 912.76,
+"end": 914.76,
+"text": "Do you have a rabbit at home?"
+},
+{
+"id": "TS3007a.C.asr.168",
+"speaker": "C",
+"start": 913.06,
+"end": 915.29,
+"text": "No."
+},
+{
+"id": "TS3007a.B.asr.215",
+"speaker": "B",
+"start": 914.76,
+"end": 915.76,
+"text": "No."
+},
+{
+"id": "TS3007a.D.asr.189",
+"speaker": "D",
+"start": 915.03,
+"end": 935.06,
+"text": "Is a rabbit with broken legs?"
+},
+{
+"id": "TS3007a.C.asr.169",
+"speaker": "C",
+"start": 915.29,
+"end": 917.29,
+"text": "With broken legs."
+},
+{
+"id": "TS3007a.B.asr.216",
+"speaker": "B",
+"start": 916.76,
+"end": 919.34,
+"text": "It's the white rabbit."
+},
+{
+"id": "TS3007a.C.asr.170",
+"speaker": "C",
+"start": 917.29,
+"end": 919.29,
+"text": "No."
+},
+{
+"id": "TS3007a.C.asr.171",
+"speaker": "C",
+"start": 919.29,
+"end": 921.61,
+"text": "Yeah, exactly."
+},
+{
+"id": "TS3007a.B.asr.217",
+"speaker": "B",
+"start": 919.34,
+"end": 921.34,
+"text": "It's the white rabbit from the Matrix."
+},
+{
+"id": "TS3007a.B.asr.218",
+"speaker": "B",
+"start": 921.34,
+"end": 922.34,
+"text": "Yeah, exactly."
+},
+{
+"id": "TS3007a.A.asr.106",
+"speaker": "A",
+"start": 921.95,
+"end": 952.18,
+"text": "Okay, thank you. Okay finishing touch and then we going further. Yeah. Yeah a little"
+},
+{
+"id": "TS3007a.B.asr.219",
+"speaker": "B",
+"start": 922.34,
+"end": 923.34,
+"text": "Okay."
+},
+{
+"id": "TS3007a.B.asr.220",
+"speaker": "B",
+"start": 923.34,
+"end": 926.65,
+"text": "The white queen rabbit."
+},
+{
+"id": "TS3007a.B.asr.221",
+"speaker": "B",
+"start": 926.65,
+"end": 930.35,
+"text": "He's a little bit stoned there."
+},
+{
+"id": "TS3007a.B.asr.222",
+"speaker": "B",
+"start": 930.35,
+"end": 939.62,
+"text": "Good impression of a rabbit."
+},
+{
+"id": "TS3007a.C.asr.172",
+"speaker": "C",
+"start": 930.54,
+"end": 935.08,
+"text": "I think this is a pretty good impression of a rabbit."
+},
+{
+"id": "TS3007a.D.asr.190",
+"speaker": "D",
+"start": 935.06,
+"end": 936.51,
+"text": "Yeah."
+},
+{
+"id": "TS3007a.C.asr.173",
+"speaker": "C",
+"start": 935.08,
+"end": 947.74,
+"text": "With this pingo."
+},
+{
+"id": "TS3007a.D.asr.191",
+"speaker": "D",
+"start": 936.51,
+"end": 940.34,
+"text": "It will do."
+},
+{
+"id": "TS3007a.B.asr.223",
+"speaker": "B",
+"start": 939.62,
+"end": 942.97,
+"text": "Finishing back, so then we go on further."
+},
+{
+"id": "TS3007a.D.asr.192",
+"speaker": "D",
+"start": 940.34,
+"end": 946.82,
+"text": "Project manager?"
+},
+{
+"id": "TS3007a.B.asr.224",
+"speaker": "B",
+"start": 942.97,
+"end": 945.93,
+"text": "Where's your manager?"
+},
+{
+"id": "TS3007a.B.asr.225",
+"speaker": "B",
+"start": 945.93,
+"end": 946.93,
+"text": "Yeah."
+},
+{
+"id": "TS3007a.D.asr.193",
+"speaker": "D",
+"start": 946.82,
+"end": 950.78,
+"text": "Have you been counting the time?"
+},
+{
+"id": "TS3007a.B.asr.226",
+"speaker": "B",
+"start": 946.93,
+"end": 948.93,
+"text": "With a spindle, just to..."
+},
+{
+"id": "TS3007a.C.asr.174",
+"speaker": "C",
+"start": 947.74,
+"end": 966.33,
+"text": "I figure a rabbit was actually the most impressive."
+},
+{
+"id": "TS3007a.B.asr.227",
+"speaker": "B",
+"start": 948.93,
+"end": 951.02,
+"text": "Counting the time?"
+},
+{
+"id": "TS3007a.D.asr.194",
+"speaker": "D",
+"start": 950.78,
+"end": 952.54,
+"text": "Okay."
+},
+{
+"id": "TS3007a.B.asr.228",
+"speaker": "B",
+"start": 951.02,
+"end": 953.02,
+"text": "Yeah, I do."
+},
+{
+"id": "TS3007a.D.asr.195",
+"speaker": "D",
+"start": 952.54,
+"end": 957.87,
+"text": "Let's go on then."
+},
+{
+"id": "TS3007a.B.asr.229",
+"speaker": "B",
+"start": 953.02,
+"end": 962.16,
+"text": "Not the moment."
+},
+{
+"id": "TS3007a.A.asr.107",
+"speaker": "A",
+"start": 953.54,
+"end": 962.99,
+"text": "Well, I think the dog is the most"
+},
+{
+"id": "TS3007a.D.asr.196",
+"speaker": "D",
+"start": 957.87,
+"end": 972.96,
+"text": "It's pretty abstract."
+},
+{
+"id": "TS3007a.B.asr.230",
+"speaker": "B",
+"start": 962.16,
+"end": 964.16,
+"text": "The dog is the most thing."
+},
+{
+"id": "TS3007a.B.asr.231",
+"speaker": "B",
+"start": 964.16,
+"end": 967.16,
+"text": "I figured a rabbit was actually the dog's thing."
+},
+{
+"id": "TS3007a.A.asr.108",
+"speaker": "A",
+"start": 964.42,
+"end": 973.62,
+"text": "Artistic don't use for yourself. That's selfish. Okay. Now we're gonna dig into the to the serious stuff"
+},
+{
+"id": "TS3007a.C.asr.175",
+"speaker": "C",
+"start": 966.33,
+"end": 969.77,
+"text": "Oh, sorry."
+},
+{
+"id": "TS3007a.B.asr.232",
+"speaker": "B",
+"start": 967.16,
+"end": 969.35,
+"text": "Don't use what you said."
+},
+{
+"id": "TS3007a.B.asr.233",
+"speaker": "B",
+"start": 969.35,
+"end": 975.58,
+"text": "Okay, now we're going to dig into the serious stuff."
+},
+{
+"id": "TS3007a.C.asr.176",
+"speaker": "C",
+"start": 969.77,
+"end": 1005.82,
+"text": "25 euro."
+},
+{
+"id": "TS3007a.D.asr.197",
+"speaker": "D",
+"start": 972.96,
+"end": 989.38,
+"text": "The selling price for the remote will be production costs."
+},
+{
+"id": "TS3007a.B.asr.234",
+"speaker": "B",
+"start": 975.58,
+"end": 979.77,
+"text": "The selling price for the remote will be 25 euro"
+},
+{
+"id": "TS3007a.A.asr.109",
+"speaker": "A",
+"start": 975.92,
+"end": 982.96,
+"text": "The selling price for the remote will be 25 euro and the production cost may not be more than"
+},
+{
+"id": "TS3007a.B.asr.235",
+"speaker": "B",
+"start": 979.77,
+"end": 985.77,
+"text": "and the production cost may not be more than 20 and a half euro."
+},
+{
+"id": "TS3007a.A.asr.110",
+"speaker": "A",
+"start": 983.84,
+"end": 986.04,
+"text": "20 and a half euro so"
+},
+{
+"id": "TS3007a.B.asr.236",
+"speaker": "B",
+"start": 985.77,
+"end": 989.77,
+"text": "So from my point of view, I don't think it's going to be"
+},
+{
+"id": "TS3007a.A.asr.111",
+"speaker": "A",
+"start": 987.04,
+"end": 993.24,
+"text": "From my point of view, I don't think it's gonna be a very very high-tech high definition"
+},
+{
+"id": "TS3007a.D.asr.198",
+"speaker": "D",
+"start": 989.38,
+"end": 1001.05,
+"text": "It's going to be a very, very high-tech, high-definition, ultra-modern kind of remote for 12,000 euros."
+},
+{
+"id": "TS3007a.B.asr.237",
+"speaker": "B",
+"start": 989.77,
+"end": 996.77,
+"text": "a very, very high-tech, high-definition, ultra-modern kind of remote"
+},
+{
+"id": "TS3007a.A.asr.112",
+"speaker": "A",
+"start": 993.8,
+"end": 995.56,
+"text": "ultra-modern"
+},
+{
+"id": "TS3007a.A.asr.113",
+"speaker": "A",
+"start": 995.56,
+"end": 997.56,
+"text": "kind of remote for"
+},
+{
+"id": "TS3007a.B.asr.238",
+"speaker": "B",
+"start": 996.77,
+"end": 1000.93,
+"text": "for 12 and a half euro."
+},
+{
+"id": "TS3007a.A.asr.114",
+"speaker": "A",
+"start": 998.44,
+"end": 1000.88,
+"text": "12 and a half euro"
+},
+{
+"id": "TS3007a.B.asr.239",
+"speaker": "B",
+"start": 1000.93,
+"end": 1009.28,
+"text": "The profit we must make with the new remote is 50 million euro."
+},
+{
+"id": "TS3007a.D.asr.199",
+"speaker": "D",
+"start": 1001.05,
+"end": 1009.53,
+"text": "The profit we must make with the new remote is 50 million euros."
+},
+{
+"id": "TS3007a.A.asr.115",
+"speaker": "A",
+"start": 1001.44,
+"end": 1007.0,
+"text": "The profit we must make with the the new remote is 50 million"
+},
+{
+"id": "TS3007a.C.asr.177",
+"speaker": "C",
+"start": 1005.82,
+"end": 1014.12,
+"text": "50."
+},
+{
+"id": "TS3007a.A.asr.116",
+"speaker": "A",
+"start": 1008.08,
+"end": 1011.12,
+"text": "Euro, so that's a lot. We have to sell a lot of"
+},
+{
+"id": "TS3007a.B.asr.240",
+"speaker": "B",
+"start": 1009.28,
+"end": 1011.28,
+"text": "So that's a lot."
+},
+{
+"id": "TS3007a.D.asr.200",
+"speaker": "D",
+"start": 1009.53,
+"end": 1012.59,
+"text": "So that's a lot."
+},
+{
+"id": "TS3007a.B.asr.241",
+"speaker": "B",
+"start": 1011.28,
+"end": 1013.28,
+"text": "Yeah, how much is it?"
+},
+{
+"id": "TS3007a.D.asr.201",
+"speaker": "D",
+"start": 1012.59,
+"end": 1014.62,
+"text": "Like how much?"
+},
+{
+"id": "TS3007a.B.asr.242",
+"speaker": "B",
+"start": 1013.28,
+"end": 1015.28,
+"text": "100 million remotes or something?"
+},
+{
+"id": "TS3007a.A.asr.117",
+"speaker": "A",
+"start": 1014.24,
+"end": 1017.72,
+"text": "I think when the selling price 25"
+},
+{
+"id": "TS3007a.D.asr.202",
+"speaker": "D",
+"start": 1014.62,
+"end": 1022.89,
+"text": "I think when the selling price is 25."
+},
+{
+"id": "TS3007a.B.asr.243",
+"speaker": "B",
+"start": 1015.28,
+"end": 1018.28,
+"text": "I think when the selling price is 25."
+},
+{
+"id": "TS3007a.C.asr.178",
+"speaker": "C",
+"start": 1018.12,
+"end": 1021.27,
+"text": "20 million."
+},
+{
+"id": "TS3007a.B.asr.244",
+"speaker": "B",
+"start": 1019.28,
+"end": 1021.28,
+"text": "Two million?"
+},
+{
+"id": "TS3007a.A.asr.118",
+"speaker": "A",
+"start": 1019.44,
+"end": 1024.04,
+"text": "You got 2 million 2 million remotes, but our marketing range is"
+},
+{
+"id": "TS3007a.C.asr.179",
+"speaker": "C",
+"start": 1021.27,
+"end": 1023.27,
+"text": "Yeah."
+},
+{
+"id": "TS3007a.B.asr.245",
+"speaker": "B",
+"start": 1021.28,
+"end": 1023.28,
+"text": "Two million remotes."
+},
+{
+"id": "TS3007a.D.asr.203",
+"speaker": "D",
+"start": 1022.89,
+"end": 1025.89,
+"text": "Our marketing rate is internationally."
+},
+{
+"id": "TS3007a.C.asr.180",
+"speaker": "C",
+"start": 1023.27,
+"end": 1025.27,
+"text": "Our marketing rate is market rate is international."
+},
+{
+"id": "TS3007a.B.asr.246",
+"speaker": "B",
+"start": 1023.28,
+"end": 1026.28,
+"text": "But our marketing rate is international,"
+},
+{
+"id": "TS3007a.A.asr.119",
+"speaker": "A",
+"start": 1024.52,
+"end": 1029.14,
+"text": "Market rate is international. So we have virtually the whole world we can sell"
+},
+{
+"id": "TS3007a.C.asr.181",
+"speaker": "C",
+"start": 1025.27,
+"end": 1027.27,
+"text": "So we have virtually the whole world."
+},
+{
+"id": "TS3007a.D.asr.204",
+"speaker": "D",
+"start": 1025.89,
+"end": 1032.75,
+"text": "So we have virtually the whole world we can sell the remote to."
+},
+{
+"id": "TS3007a.B.asr.247",
+"speaker": "B",
+"start": 1026.28,
+"end": 1032.73,
+"text": "so we have virtually the whole world we can sell our remotes to."
+},
+{
+"id": "TS3007a.C.asr.182",
+"speaker": "C",
+"start": 1027.27,
+"end": 1029.27,
+"text": "We can sell."
+},
+{
+"id": "TS3007a.C.asr.183",
+"speaker": "C",
+"start": 1029.27,
+"end": 1032.2,
+"text": "We can sell the remote too."
+},
+{
+"id": "TS3007a.A.asr.120",
+"speaker": "A",
+"start": 1030.04,
+"end": 1033.8,
+"text": "We can sell our remotes to at least that"
+},
+{
+"id": "TS3007a.C.asr.184",
+"speaker": "C",
+"start": 1032.2,
+"end": 1034.23,
+"text": "At least that."
+},
+{
+"id": "TS3007a.B.asr.248",
+"speaker": "B",
+"start": 1032.73,
+"end": 1040.49,
+"text": "At least that countries which have a television."
+},
+{
+"id": "TS3007a.D.asr.205",
+"speaker": "D",
+"start": 1032.75,
+"end": 1042.28,
+"text": "At least that countries would have a television."
+},
+{
+"id": "TS3007a.C.asr.185",
+"speaker": "C",
+"start": 1034.23,
+"end": 1046.44,
+"text": "So now it's time for us to go and discuss a little things."
+},
+{
+"id": "TS3007a.A.asr.121",
+"speaker": "A",
+"start": 1034.4,
+"end": 1036.4,
+"text": "countries which have a"
+},
+{
+"id": "TS3007a.A.asr.122",
+"speaker": "A",
+"start": 1037.56,
+"end": 1041.06,
+"text": "television"
+},
+{
+"id": "TS3007a.B.asr.249",
+"speaker": "B",
+"start": 1040.49,
+"end": 1046.65,
+"text": "So now it's time for us to discuss a little things."
+},
+{
+"id": "TS3007a.A.asr.123",
+"speaker": "A",
+"start": 1041.42,
+"end": 1046.4,
+"text": "So now it's time for us to go to discuss a little things"
+},
+{
+"id": "TS3007a.D.asr.206",
+"speaker": "D",
+"start": 1042.28,
+"end": 1047.28,
+"text": "So now it's time for us to discuss a little things."
+},
+{
+"id": "TS3007a.C.asr.186",
+"speaker": "C",
+"start": 1046.44,
+"end": 1050.44,
+"text": "We can think about the experience of the remote control itself."
+},
+{
+"id": "TS3007a.A.asr.124",
+"speaker": "A",
+"start": 1046.64,
+"end": 1048.44,
+"text": "You can think about"
+},
+{
+"id": "TS3007a.B.asr.250",
+"speaker": "B",
+"start": 1046.65,
+"end": 1051.9,
+"text": "What do you think about the experience with remote control yourself?"
+},
+{
+"id": "TS3007a.D.asr.207",
+"speaker": "D",
+"start": 1047.28,
+"end": 1052.28,
+"text": "You can think about experience with remote control yourself."
+},
+{
+"id": "TS3007a.A.asr.125",
+"speaker": "A",
+"start": 1048.44,
+"end": 1050.44,
+"text": "experience with a remote control"
+},
+{
+"id": "TS3007a.C.asr.187",
+"speaker": "C",
+"start": 1050.44,
+"end": 1052.44,
+"text": "I know."
+},
+{
+"id": "TS3007a.A.asr.126",
+"speaker": "A",
+"start": 1050.68,
+"end": 1055.64,
+"text": "Yourself at home, but you think might be a useful new future"
+},
+{
+"id": "TS3007a.B.asr.251",
+"speaker": "B",
+"start": 1051.9,
+"end": 1056.9,
+"text": "Do you think it might be a useful new future?"
+},
+{
+"id": "TS3007a.D.asr.208",
+"speaker": "D",
+"start": 1052.28,
+"end": 1057.28,
+"text": "What do you think might be useful in the future?"
+},
+{
+"id": "TS3007a.C.asr.188",
+"speaker": "C",
+"start": 1052.44,
+"end": 1056.44,
+"text": "You think it might be a useful new future."
+},
+{
+"id": "TS3007a.A.asr.127",
+"speaker": "A",
+"start": 1056.28,
+"end": 1061.36,
+"text": "What what can distinguish our new trendy remote control from all the others?"
+},
+{
+"id": "TS3007a.C.asr.189",
+"speaker": "C",
+"start": 1056.44,
+"end": 1062.92,
+"text": "What can distinguish our new trend of remote control from all the others."
+},
+{
+"id": "TS3007a.B.asr.252",
+"speaker": "B",
+"start": 1056.9,
+"end": 1063.32,
+"text": "What can distinguish our new trend of remote control from all the others?"
+},
+{
+"id": "TS3007a.D.asr.209",
+"speaker": "D",
+"start": 1057.28,
+"end": 1063.73,
+"text": "What can distinguish our new trend of remote control from all the others?"
+},
+{
+"id": "TS3007a.C.asr.190",
+"speaker": "C",
+"start": 1062.92,
+"end": 1069.18,
+"text": "So let's discuss a little."
+},
+{
+"id": "TS3007a.B.asr.253",
+"speaker": "B",
+"start": 1063.32,
+"end": 1072.3,
+"text": "So let's discuss a little."
+},
+{
+"id": "TS3007a.D.asr.210",
+"speaker": "D",
+"start": 1063.73,
+"end": 1072.58,
+"text": "So let's discuss a little."
+},
+{
+"id": "TS3007a.A.asr.128",
+"speaker": "A",
+"start": 1063.94,
+"end": 1065.94,
+"text": "So let's"
+},
+{
+"id": "TS3007a.A.asr.129",
+"speaker": "A",
+"start": 1065.94,
+"end": 1073.66,
+"text": "Let's discuss a little I'm gonna join you at the table. Well, what what's the most?"
+},
+{
+"id": "TS3007a.C.asr.191",
+"speaker": "C",
+"start": 1069.18,
+"end": 1077.83,
+"text": "Well, what's the most important thing at remote control?"
+},
+{
+"id": "TS3007a.B.asr.254",
+"speaker": "B",
+"start": 1072.3,
+"end": 1078.3,
+"text": "Well, what's the most important thing at remote control?"
+},
+{
+"id": "TS3007a.D.asr.211",
+"speaker": "D",
+"start": 1072.58,
+"end": 1077.58,
+"text": "Well, what's the most important thing at remote control?"
+},
+{
+"id": "TS3007a.A.asr.130",
+"speaker": "A",
+"start": 1074.94,
+"end": 1076.94,
+"text": "Important thing at a remote control"
+},
+{
+"id": "TS3007a.A.asr.131",
+"speaker": "A",
+"start": 1077.5,
+"end": 1089.7,
+"text": "Okay, so another another remote control who?"
+},
+{
+"id": "TS3007a.D.asr.212",
+"speaker": "D",
+"start": 1077.58,
+"end": 1083.58,
+"text": "Well, I think the most important thing of remote control is that you can switch channels."
+},
+{
+"id": "TS3007a.C.asr.192",
+"speaker": "C",
+"start": 1077.83,
+"end": 1083.83,
+"text": "Well, I think the most important thing on remote control is that you can switch channels."
+},
+{
+"id": "TS3007a.B.asr.255",
+"speaker": "B",
+"start": 1078.3,
+"end": 1083.3,
+"text": "I think the most important thing of remote control is that you can switch channels."
+},
+{
+"id": "TS3007a.B.asr.256",
+"speaker": "B",
+"start": 1083.3,
+"end": 1088.3,
+"text": "And my opinion is you should keep it as basic as possible."
+},
+{
+"id": "TS3007a.D.asr.213",
+"speaker": "D",
+"start": 1083.58,
+"end": 1087.58,
+"text": "In my opinion, you should keep it as basic as possible."
+},
+{
+"id": "TS3007a.C.asr.193",
+"speaker": "C",
+"start": 1083.83,
+"end": 1087.83,
+"text": "And my opinion is you should keep it as basic as possible."
+},
+{
+"id": "TS3007a.D.asr.214",
+"speaker": "D",
+"start": 1087.58,
+"end": 1096.58,
+"text": "So another remote control which can be used for television and DVD and radio."
+},
+{
+"id": "TS3007a.C.asr.194",
+"speaker": "C",
+"start": 1087.83,
+"end": 1095.83,
+"text": "Another remote control which can be used for television and DVD and radio."
+},
+{
+"id": "TS3007a.B.asr.257",
+"speaker": "B",
+"start": 1088.3,
+"end": 1098.3,
+"text": "So another remote control which can be used for television and DVD and radio and just only?"
+},
+{
+"id": "TS3007a.A.asr.132",
+"speaker": "A",
+"start": 1090.62,
+"end": 1092.3,
+"text": "which can"
+},
+{
+"id": "TS3007a.A.asr.133",
+"speaker": "A",
+"start": 1092.3,
+"end": 1097.3,
+"text": "Can be used for television and DVD and radio and or just only"
+},
+{
+"id": "TS3007a.C.asr.195",
+"speaker": "C",
+"start": 1095.83,
+"end": 1097.83,
+"text": "Or just only..."
+},
+{
+"id": "TS3007a.D.asr.215",
+"speaker": "D",
+"start": 1096.58,
+"end": 1102.58,
+"text": "I think so. But I have some points. Can I show them on the big screen?"
+},
+{
+"id": "TS3007a.C.asr.196",
+"speaker": "C",
+"start": 1097.83,
+"end": 1099.83,
+"text": "I think so."
+},
+{
+"id": "TS3007a.B.asr.258",
+"speaker": "B",
+"start": 1098.3,
+"end": 1100.3,
+"text": "I think so, but I have some points."
+},
+{
+"id": "TS3007a.C.asr.197",
+"speaker": "C",
+"start": 1099.83,
+"end": 1101.83,
+"text": "But I have some points."
+},
+{
+"id": "TS3007a.B.asr.259",
+"speaker": "B",
+"start": 1100.3,
+"end": 1103.3,
+"text": "Can I show them a little in the big screen?"
+},
+{
+"id": "TS3007a.A.asr.134",
+"speaker": "A",
+"start": 1100.72,
+"end": 1104.37,
+"text": "If you have them on I can"
+},
+{
+"id": "TS3007a.C.asr.198",
+"speaker": "C",
+"start": 1101.83,
+"end": 1103.83,
+"text": "If you had them online."
+},
+{
+"id": "TS3007a.D.asr.216",
+"speaker": "D",
+"start": 1102.58,
+"end": 1105.58,
+"text": "If you want them on the big screen."
+},
+{
+"id": "TS3007a.C.asr.199",
+"speaker": "C",
+"start": 1103.83,
+"end": 1105.86,
+"text": "Yeah."
+},
+{
+"id": "TS3007a.B.asr.260",
+"speaker": "B",
+"start": 1104.3,
+"end": 1119.01,
+"text": "Yeah, I can."
+},
+{
+"id": "TS3007a.D.asr.217",
+"speaker": "D",
+"start": 1105.58,
+"end": 1119.48,
+"text": "Yeah, I can."
+},
+{
+"id": "TS3007a.C.asr.200",
+"speaker": "C",
+"start": 1105.86,
+"end": 1119.35,
+"text": "Okay."
+},
+{
+"id": "TS3007a.A.asr.135",
+"speaker": "A",
+"start": 1105.92,
+"end": 1123.29,
+"text": "Okay, oh in case you wanted this is a dead kind of fly between the"
+},
+{
+"id": "TS3007a.B.asr.261",
+"speaker": "B",
+"start": 1119.01,
+"end": 1121.74,
+"text": "In case you want to."
+},
+{
+"id": "TS3007a.C.asr.201",
+"speaker": "C",
+"start": 1119.35,
+"end": 1122.09,
+"text": "Okay, if you want it."
+},
+{
+"id": "TS3007a.D.asr.218",
+"speaker": "D",
+"start": 1119.48,
+"end": 1125.28,
+"text": "This is a depth kind of fly between the..."
+},
+{
+"id": "TS3007a.B.asr.262",
+"speaker": "B",
+"start": 1121.74,
+"end": 1125.84,
+"text": "This is that kind of fly in between the..."
+},
+{
+"id": "TS3007a.C.asr.202",
+"speaker": "C",
+"start": 1122.09,
+"end": 1126.18,
+"text": "This is a death-packed fly between the..."
+},
+{
+"id": "TS3007a.A.asr.136",
+"speaker": "A",
+"start": 1124.69,
+"end": 1127.36,
+"text": "Yeah"
+},
+{
+"id": "TS3007a.D.asr.219",
+"speaker": "D",
+"start": 1125.28,
+"end": 1127.28,
+"text": "The screen?"
+},
+{
+"id": "TS3007a.C.asr.203",
+"speaker": "C",
+"start": 1126.18,
+"end": 1128.18,
+"text": "Yeah."
+},
+{
+"id": "TS3007a.D.asr.220",
+"speaker": "D",
+"start": 1127.28,
+"end": 1130.28,
+"text": "Yeah, the screen is possible."
+},
+{
+"id": "TS3007a.C.asr.204",
+"speaker": "C",
+"start": 1128.18,
+"end": 1132.25,
+"text": "Is it possible to open pen drawings in this..."
+},
+{
+"id": "TS3007a.A.asr.137",
+"speaker": "A",
+"start": 1128.48,
+"end": 1131.72,
+"text": "The screens"
+},
+{
+"id": "TS3007a.B.asr.263",
+"speaker": "B",
+"start": 1128.9,
+"end": 1132.9,
+"text": "Is it possible to open pen drawings in this?"
+},
+{
+"id": "TS3007a.D.asr.221",
+"speaker": "D",
+"start": 1130.28,
+"end": 1134.73,
+"text": "No, no, no. All the drawings go there."
+},
+{
+"id": "TS3007a.A.asr.138",
+"speaker": "A",
+"start": 1131.72,
+"end": 1135.68,
+"text": "No, no, no only all the drawings go there at the left"
+},
+{
+"id": "TS3007a.C.asr.205",
+"speaker": "C",
+"start": 1132.25,
+"end": 1136.25,
+"text": "No, no, no. Only all the drawings go there at the left."
+},
+{
+"id": "TS3007a.B.asr.264",
+"speaker": "B",
+"start": 1132.9,
+"end": 1136.9,
+"text": "No, only all the drawings go there."
+},
+{
+"id": "TS3007a.D.asr.222",
+"speaker": "D",
+"start": 1134.73,
+"end": 1136.73,
+"text": "At the left."
+},
+{
+"id": "TS3007a.C.asr.206",
+"speaker": "C",
+"start": 1136.25,
+"end": 1140.38,
+"text": "Yeah, but which ones remain on there?"
+},
+{
+"id": "TS3007a.D.asr.223",
+"speaker": "D",
+"start": 1136.73,
+"end": 1141.76,
+"text": "Oh, depth kind of drawings."
+},
+{
+"id": "TS3007a.B.asr.265",
+"speaker": "B",
+"start": 1136.9,
+"end": 1140.9,
+"text": "Which ones we made on the..."
+},
+{
+"id": "TS3007a.A.asr.139",
+"speaker": "A",
+"start": 1137.07,
+"end": 1144.02,
+"text": "What oh that pen drawings? No, I think when it is"
+},
+{
+"id": "TS3007a.C.asr.207",
+"speaker": "C",
+"start": 1140.38,
+"end": 1142.38,
+"text": "Oh, death-packed drawings."
+},
+{
+"id": "TS3007a.B.asr.266",
+"speaker": "B",
+"start": 1140.9,
+"end": 1142.9,
+"text": "Oh, that pen drawings."
+},
+{
+"id": "TS3007a.D.asr.224",
+"speaker": "D",
+"start": 1141.76,
+"end": 1146.76,
+"text": "No, I think when it is in Word and you will save it in shared documents."
+},
+{
+"id": "TS3007a.C.asr.208",
+"speaker": "C",
+"start": 1142.38,
+"end": 1148.38,
+"text": "No, I think when it is in Word and you have saved it in shared documents."
+},
+{
+"id": "TS3007a.B.asr.267",
+"speaker": "B",
+"start": 1142.9,
+"end": 1147.9,
+"text": "I think when it is in Word and you have saved it in shared documents,"
+},
+{
+"id": "TS3007a.A.asr.140",
+"speaker": "A",
+"start": 1144.34,
+"end": 1149.56,
+"text": "In word and you have saved it in the shared documents folder. You can show it there. Yeah"
+},
+{
+"id": "TS3007a.D.asr.225",
+"speaker": "D",
+"start": 1147.76,
+"end": 1152.76,
+"text": "Okay, I have some points from marketing point of view."
+},
+{
+"id": "TS3007a.B.asr.268",
+"speaker": "B",
+"start": 1147.9,
+"end": 1148.9,
+"text": "you can show them."
+},
+{
+"id": "TS3007a.C.asr.209",
+"speaker": "C",
+"start": 1148.38,
+"end": 1150.38,
+"text": "You can show that online."
+},
+{
+"id": "TS3007a.B.asr.269",
+"speaker": "B",
+"start": 1148.9,
+"end": 1150.9,
+"text": "Only in Word, okay."
+},
+{
+"id": "TS3007a.A.asr.141",
+"speaker": "A",
+"start": 1150.0,
+"end": 1174.12,
+"text": "Yeah, okay"
+},
+{
+"id": "TS3007a.C.asr.210",
+"speaker": "C",
+"start": 1150.38,
+"end": 1154.38,
+"text": "Okay, I have some points on marketing for you."
+},
+{
+"id": "TS3007a.B.asr.270",
+"speaker": "B",
+"start": 1150.9,
+"end": 1153.9,
+"text": "I have some points on marketing point of view."
+},
+{
+"id": "TS3007a.D.asr.226",
+"speaker": "D",
+"start": 1152.76,
+"end": 1159.76,
+"text": "Just a standard thing. Things like intuitive, small, fairly cheap."
+},
+{
+"id": "TS3007a.B.asr.271",
+"speaker": "B",
+"start": 1153.9,
+"end": 1160.9,
+"text": "Just a standard thing, things like intuitive, small, pretty cheap,"
+},
+{
+"id": "TS3007a.C.asr.211",
+"speaker": "C",
+"start": 1154.38,
+"end": 1156.38,
+"text": "Just a standard thing."
+},
+{
+"id": "TS3007a.C.asr.212",
+"speaker": "C",
+"start": 1156.38,
+"end": 1160.38,
+"text": "Things like intuitive, small, fairly cheap."
+},
+{
+"id": "TS3007a.D.asr.227",
+"speaker": "D",
+"start": 1159.76,
+"end": 1162.76,
+"text": "It's pretty cheap, 25 euros."
+},
+{
+"id": "TS3007a.C.asr.213",
+"speaker": "C",
+"start": 1160.38,
+"end": 1162.38,
+"text": "It's pretty cheap in part."
+},
+{
+"id": "TS3007a.B.asr.272",
+"speaker": "B",
+"start": 1160.9,
+"end": 1163.9,
+"text": "well, it's pretty cheap, 25 euros."
+},
+{
+"id": "TS3007a.C.asr.214",
+"speaker": "C",
+"start": 1162.38,
+"end": 1166.38,
+"text": "Brand independent, I think."
+},
+{
+"id": "TS3007a.D.asr.228",
+"speaker": "D",
+"start": 1162.76,
+"end": 1165.76,
+"text": "Brand independent, I think."
+},
+{
+"id": "TS3007a.B.asr.273",
+"speaker": "B",
+"start": 1163.9,
+"end": 1167.13,
+"text": "Brand independent, I think."
+},
+{
+"id": "TS3007a.D.asr.229",
+"speaker": "D",
+"start": 1165.76,
+"end": 1171.95,
+"text": "It doesn't have to matter which brand your TV or other thing is."
+},
+{
+"id": "TS3007a.C.asr.215",
+"speaker": "C",
+"start": 1166.38,
+"end": 1170.76,
+"text": "It doesn't matter which radio or TV you're on."
+},
+{
+"id": "TS3007a.B.asr.274",
+"speaker": "B",
+"start": 1167.13,
+"end": 1171.13,
+"text": "It doesn't have to matter which brand you are, TV or..."
+},
+{
+"id": "TS3007a.C.asr.216",
+"speaker": "C",
+"start": 1170.76,
+"end": 1172.79,
+"text": "Okay."
+},
+{
+"id": "TS3007a.B.asr.275",
+"speaker": "B",
+"start": 1171.13,
+"end": 1175.19,
+"text": "Okay, five minutes."
+},
+{
+"id": "TS3007a.D.asr.230",
+"speaker": "D",
+"start": 1171.95,
+"end": 1178.0,
+"text": "Five minutes? Okay, I'll wrap it up quickly."
+},
+{
+"id": "TS3007a.C.asr.217",
+"speaker": "C",
+"start": 1172.79,
+"end": 1174.89,
+"text": "Okay, five minutes."
+},
+{
+"id": "TS3007a.A.asr.142",
+"speaker": "A",
+"start": 1174.16,
+"end": 1176.38,
+"text": "Five minutes. Yeah"
+},
+{
+"id": "TS3007a.C.asr.218",
+"speaker": "C",
+"start": 1174.89,
+"end": 1176.89,
+"text": "Five minutes."
+},
+{
+"id": "TS3007a.B.asr.276",
+"speaker": "B",
+"start": 1175.19,
+"end": 1176.19,
+"text": "Five minutes?"
+},
+{
+"id": "TS3007a.B.asr.277",
+"speaker": "B",
+"start": 1176.19,
+"end": 1178.19,
+"text": "Okay, I'll wrap it up quickly."
+},
+{
+"id": "TS3007a.A.asr.143",
+"speaker": "A",
+"start": 1176.82,
+"end": 1215.76,
+"text": "Yeah, okay, okay"
+},
+{
+"id": "TS3007a.C.asr.219",
+"speaker": "C",
+"start": 1176.89,
+"end": 1178.89,
+"text": "Okay, yeah."
+},
+{
+"id": "TS3007a.D.asr.231",
+"speaker": "D",
+"start": 1178.0,
+"end": 1182.0,
+"text": "I personally think it has to be multi-purpose."
+},
+{
+"id": "TS3007a.B.asr.278",
+"speaker": "B",
+"start": 1178.19,
+"end": 1182.19,
+"text": "I personally think it has to be multipurpose."
+},
+{
+"id": "TS3007a.C.asr.220",
+"speaker": "C",
+"start": 1178.89,
+"end": 1182.89,
+"text": "I personally think it has been on purpose."
+},
+{
+"id": "TS3007a.D.asr.232",
+"speaker": "D",
+"start": 1182.0,
+"end": 1187.0,
+"text": "Most of the remote controls are just for one purpose."
+},
+{
+"id": "TS3007a.B.asr.279",
+"speaker": "B",
+"start": 1182.19,
+"end": 1187.19,
+"text": "Most of the remote controls are just for one purpose."
+},
+{
+"id": "TS3007a.C.asr.221",
+"speaker": "C",
+"start": 1182.89,
+"end": 1186.89,
+"text": "Some of the remote controls are just for one purpose."
+},
+{
+"id": "TS3007a.C.asr.222",
+"speaker": "C",
+"start": 1186.89,
+"end": 1188.89,
+"text": "Yeah."
+},
+{
+"id": "TS3007a.D.asr.233",
+"speaker": "D",
+"start": 1187.0,
+"end": 1194.22,
+"text": "And by making it multi-purpose it adds a new feature to the market"
+},
+{
+"id": "TS3007a.B.asr.280",
+"speaker": "B",
+"start": 1187.19,
+"end": 1194.35,
+"text": "And by making it multipurpose, it adds a new feature to the market"
+},
+{
+"id": "TS3007a.C.asr.223",
+"speaker": "C",
+"start": 1188.89,
+"end": 1191.21,
+"text": "And by making it on purpose,"
+},
+{
+"id": "TS3007a.C.asr.224",
+"speaker": "C",
+"start": 1191.21,
+"end": 1195.21,
+"text": "it adds a new feature to the market"
+},
+{
+"id": "TS3007a.D.asr.234",
+"speaker": "D",
+"start": 1194.22,
+"end": 1198.22,
+"text": "and distinguish from current products."
+},
+{
+"id": "TS3007a.B.asr.281",
+"speaker": "B",
+"start": 1194.35,
+"end": 1198.35,
+"text": "and distinguish from current products."
+},
+{
+"id": "TS3007a.C.asr.225",
+"speaker": "C",
+"start": 1195.21,
+"end": 1197.21,
+"text": "and distinguish from current products."
+},
+{
+"id": "TS3007a.C.asr.226",
+"speaker": "C",
+"start": 1197.21,
+"end": 1199.21,
+"text": "Mm-hmm."
+},
+{
+"id": "TS3007a.D.asr.235",
+"speaker": "D",
+"start": 1198.22,
+"end": 1202.22,
+"text": "Maybe some other technology than infrared."
+},
+{
+"id": "TS3007a.B.asr.282",
+"speaker": "B",
+"start": 1198.35,
+"end": 1202.35,
+"text": "Maybe some other technology than infrared."
+},
+{
+"id": "TS3007a.C.asr.227",
+"speaker": "C",
+"start": 1199.21,
+"end": 1203.21,
+"text": "Maybe some other technology than infrared."
+},
+{
+"id": "TS3007a.D.asr.236",
+"speaker": "D",
+"start": 1202.22,
+"end": 1205.22,
+"text": "I rather find it very annoying."
+},
+{
+"id": "TS3007a.B.asr.283",
+"speaker": "B",
+"start": 1202.35,
+"end": 1205.45,
+"text": "I rather find it very annoying."
+},
+{
+"id": "TS3007a.C.asr.228",
+"speaker": "C",
+"start": 1203.21,
+"end": 1205.46,
+"text": "I rather find it very annoying"
+},
+{
+"id": "TS3007a.D.asr.237",
+"speaker": "D",
+"start": 1205.22,
+"end": 1210.26,
+"text": "Like when someone is standing in front of the TV that you can switch it."
+},
+{
+"id": "TS3007a.B.asr.284",
+"speaker": "B",
+"start": 1205.45,
+"end": 1210.45,
+"text": "Like when someone is standing in front of the TV, they can switch it."
+},
+{
+"id": "TS3007a.C.asr.229",
+"speaker": "C",
+"start": 1205.46,
+"end": 1207.46,
+"text": "when someone is standing in front of the TV"
+},
+{
+"id": "TS3007a.C.asr.230",
+"speaker": "C",
+"start": 1207.46,
+"end": 1209.46,
+"text": "that he has switched it."
+},
+{
+"id": "TS3007a.C.asr.231",
+"speaker": "C",
+"start": 1209.46,
+"end": 1213.69,
+"text": "I think about some of the other radio waves"
+},
+{
+"id": "TS3007a.D.asr.238",
+"speaker": "D",
+"start": 1210.26,
+"end": 1215.99,
+"text": "Think about sending it over to radio waves or Bluetooth."
+},
+{
+"id": "TS3007a.B.asr.285",
+"speaker": "B",
+"start": 1210.74,
+"end": 1215.86,
+"text": "Think about sending it over radio waves or Bluetooth."
+},
+{
+"id": "TS3007a.C.asr.232",
+"speaker": "C",
+"start": 1213.69,
+"end": 1218.9,
+"text": "that might be presented."
+},
+{
+"id": "TS3007a.B.asr.286",
+"speaker": "B",
+"start": 1215.86,
+"end": 1219.86,
+"text": "That might be a little bit expensive."
+},
+{
+"id": "TS3007a.D.asr.239",
+"speaker": "D",
+"start": 1215.99,
+"end": 1219.99,
+"text": "That might be a little bit expensive."
+},
+{
+"id": "TS3007a.C.asr.233",
+"speaker": "C",
+"start": 1218.9,
+"end": 1226.38,
+"text": "And something like an LCD screen for workbooks."
+},
+{
+"id": "TS3007a.B.asr.287",
+"speaker": "B",
+"start": 1219.86,
+"end": 1223.98,
+"text": "And something like an LCD screen."
+},
+{
+"id": "TS3007a.D.asr.240",
+"speaker": "D",
+"start": 1219.99,
+"end": 1226.58,
+"text": "And something like an LCD screen."
+},
+{
+"id": "TS3007a.B.asr.288",
+"speaker": "B",
+"start": 1223.98,
+"end": 1226.27,
+"text": "For what purpose?"
+},
+{
+"id": "TS3007a.B.asr.289",
+"speaker": "B",
+"start": 1226.27,
+"end": 1231.59,
+"text": "Like I said here, maybe it's easy."
+},
+{
+"id": "TS3007a.C.asr.234",
+"speaker": "C",
+"start": 1226.38,
+"end": 1230.7,
+"text": "Like I said here, maybe it's easy."
+},
+{
+"id": "TS3007a.D.asr.241",
+"speaker": "D",
+"start": 1226.58,
+"end": 1230.84,
+"text": "Like I said here, maybe it's easy."
+},
+{
+"id": "TS3007a.A.asr.144",
+"speaker": "A",
+"start": 1229.84,
+"end": 1231.88,
+"text": "It's nice"
+},
+{
+"id": "TS3007a.C.asr.235",
+"speaker": "C",
+"start": 1230.7,
+"end": 1234.7,
+"text": "It's nice as a matter of future feature"
+},
+{
+"id": "TS3007a.D.asr.242",
+"speaker": "D",
+"start": 1230.84,
+"end": 1237.13,
+"text": "It's nice as an added feature that when you're on a certain channel"
+},
+{
+"id": "TS3007a.B.asr.290",
+"speaker": "B",
+"start": 1231.59,
+"end": 1237.88,
+"text": "It's nice as an added feature that when you're on a certain channel,"
+},
+{
+"id": "TS3007a.C.asr.236",
+"speaker": "C",
+"start": 1234.7,
+"end": 1237.05,
+"text": "that may run on a certain channel."
+},
+{
+"id": "TS3007a.C.asr.237",
+"speaker": "C",
+"start": 1237.05,
+"end": 1239.08,
+"text": "You can see it on the LCD screen."
+},
+{
+"id": "TS3007a.D.asr.243",
+"speaker": "D",
+"start": 1237.13,
+"end": 1241.13,
+"text": "you can see on the LCD screen what programs are coming up."
+},
+{
+"id": "TS3007a.B.asr.291",
+"speaker": "B",
+"start": 1237.88,
+"end": 1241.88,
+"text": "you can see on the LCD screen what programs are coming out for."
+},
+{
+"id": "TS3007a.C.asr.238",
+"speaker": "C",
+"start": 1239.08,
+"end": 1241.08,
+"text": "I don't know enough of it."
+},
+{
+"id": "TS3007a.A.asr.145",
+"speaker": "A",
+"start": 1240.35,
+"end": 1243.88,
+"text": "Okay, so it'd be a multi-purpose"
+},
+{
+"id": "TS3007a.C.asr.239",
+"speaker": "C",
+"start": 1241.08,
+"end": 1245.75,
+"text": "So it will be on a multi-purpose,"
+},
+{
+"id": "TS3007a.D.asr.244",
+"speaker": "D",
+"start": 1241.13,
+"end": 1255.33,
+"text": "From my point of view, yeah."
+},
+{
+"id": "TS3007a.B.asr.292",
+"speaker": "B",
+"start": 1241.88,
+"end": 1249.22,
+"text": "So if we are multipurpose, very technically..."
+},
+{
+"id": "TS3007a.A.asr.146",
+"speaker": "A",
+"start": 1245.6,
+"end": 1248.12,
+"text": "Very technically high"
+},
+{
+"id": "TS3007a.C.asr.240",
+"speaker": "C",
+"start": 1245.75,
+"end": 1247.75,
+"text": "very technically,"
+},
+{
+"id": "TS3007a.C.asr.241",
+"speaker": "C",
+"start": 1247.75,
+"end": 1249.75,
+"text": "my..."
+},
+{
+"id": "TS3007a.B.asr.293",
+"speaker": "B",
+"start": 1249.22,
+"end": 1251.22,
+"text": "From my point of view, yeah."
+},
+{
+"id": "TS3007a.C.asr.242",
+"speaker": "C",
+"start": 1249.75,
+"end": 1251.75,
+"text": "Yeah."
+},
+{
+"id": "TS3007a.A.asr.147",
+"speaker": "A",
+"start": 1249.77,
+"end": 1254.93,
+"text": "Remote. Yeah, it must be really innovative technical wise"
+},
+{
+"id": "TS3007a.B.asr.294",
+"speaker": "B",
+"start": 1251.22,
+"end": 1255.22,
+"text": "Yeah, it must be really innovative, technical-wise."
+},
+{
+"id": "TS3007a.C.asr.243",
+"speaker": "C",
+"start": 1251.75,
+"end": 1253.75,
+"text": "It must be really innovative,"
+},
+{
+"id": "TS3007a.C.asr.244",
+"speaker": "C",
+"start": 1253.75,
+"end": 1255.75,
+"text": "technical wise."
+},
+{
+"id": "TS3007a.B.asr.295",
+"speaker": "B",
+"start": 1255.22,
+"end": 1257.22,
+"text": "Yeah, that's to be..."
+},
+{
+"id": "TS3007a.D.asr.245",
+"speaker": "D",
+"start": 1255.33,
+"end": 1267.46,
+"text": "Our company is very good at making new, enough-diff things."
+},
+{
+"id": "TS3007a.C.asr.245",
+"speaker": "C",
+"start": 1255.75,
+"end": 1258.84,
+"text": "Yeah, that's to be..."
+},
+{
+"id": "TS3007a.B.asr.296",
+"speaker": "B",
+"start": 1257.22,
+"end": 1267.91,
+"text": "Yeah, our company is very good at making new, innovative things."
+},
+{
+"id": "TS3007a.C.asr.246",
+"speaker": "C",
+"start": 1258.84,
+"end": 1260.84,
+"text": "Yeah, our company is very good"
+},
+{
+"id": "TS3007a.A.asr.148",
+"speaker": "A",
+"start": 1259.14,
+"end": 1263.44,
+"text": "Is very good"
+},
+{
+"id": "TS3007a.C.asr.247",
+"speaker": "C",
+"start": 1260.84,
+"end": 1264.73,
+"text": "in making new,"
+},
+{
+"id": "TS3007a.C.asr.248",
+"speaker": "C",
+"start": 1264.73,
+"end": 1266.73,
+"text": "innovative things."
+},
+{
+"id": "TS3007a.A.asr.149",
+"speaker": "A",
+"start": 1265.08,
+"end": 1267.15,
+"text": "Yeah"
+},
+{
+"id": "TS3007a.C.asr.249",
+"speaker": "C",
+"start": 1266.73,
+"end": 1268.73,
+"text": "Yeah, I agree with you."
+},
+{
+"id": "TS3007a.D.asr.246",
+"speaker": "D",
+"start": 1267.46,
+"end": 1276.09,
+"text": "So we must focus on adding something to the current market."
+},
+{
+"id": "TS3007a.A.asr.150",
+"speaker": "A",
+"start": 1267.71,
+"end": 1271.99,
+"text": "So, yeah, I agree with you. So we must focus on things who are really"
+},
+{
+"id": "TS3007a.B.asr.297",
+"speaker": "B",
+"start": 1267.91,
+"end": 1275.91,
+"text": "Yeah, so we must focus on things that are really, really add something to the current market."
+},
+{
+"id": "TS3007a.C.asr.250",
+"speaker": "C",
+"start": 1268.73,
+"end": 1270.73,
+"text": "So we must focus on things"
+},
+{
+"id": "TS3007a.C.asr.251",
+"speaker": "C",
+"start": 1270.73,
+"end": 1274.73,
+"text": "that are really, really add something"
+},
+{
+"id": "TS3007a.A.asr.151",
+"speaker": "A",
+"start": 1272.95,
+"end": 1274.95,
+"text": "Really add something to"
+},
+{
+"id": "TS3007a.C.asr.252",
+"speaker": "C",
+"start": 1274.73,
+"end": 1276.73,
+"text": "to the current market."
+},
+{
+"id": "TS3007a.A.asr.152",
+"speaker": "A",
+"start": 1275.83,
+"end": 1279.33,
+"text": "Yeah"
+},
+{
+"id": "TS3007a.B.asr.298",
+"speaker": "B",
+"start": 1275.91,
+"end": 1276.91,
+"text": "Yeah."
+},
+{
+"id": "TS3007a.D.asr.247",
+"speaker": "D",
+"start": 1276.09,
+"end": 1280.57,
+"text": "Look, you've got some cheap remote controls there."
+},
+{
+"id": "TS3007a.C.asr.253",
+"speaker": "C",
+"start": 1276.73,
+"end": 1278.95,
+"text": "Yeah."
+},
+{
+"id": "TS3007a.B.asr.299",
+"speaker": "B",
+"start": 1276.91,
+"end": 1280.91,
+"text": "Look, you've got some cheap remote controls."
+},
+{
+"id": "TS3007a.C.asr.254",
+"speaker": "C",
+"start": 1278.95,
+"end": 1280.95,
+"text": "Look, you've got some cheap remote controls."
+},
+{
+"id": "TS3007a.B.asr.300",
+"speaker": "B",
+"start": 1280.91,
+"end": 1283.42,
+"text": "They just..."
+},
+{
+"id": "TS3007a.C.asr.255",
+"speaker": "C",
+"start": 1280.95,
+"end": 1284.58,
+"text": "They just..."
+},
+{
+"id": "TS3007a.D.asr.248",
+"speaker": "D",
+"start": 1282.08,
+"end": 1285.91,
+"text": "You've got a dozen of them."
+},
+{
+"id": "TS3007a.B.asr.301",
+"speaker": "B",
+"start": 1283.42,
+"end": 1287.22,
+"text": "You've got a dozen of them."
+},
+{
+"id": "TS3007a.C.asr.256",
+"speaker": "C",
+"start": 1284.58,
+"end": 1286.58,
+"text": "Yeah, you've got a dozen of them."
+},
+{
+"id": "TS3007a.D.asr.249",
+"speaker": "D",
+"start": 1285.91,
+"end": 1290.39,
+"text": "But when you enter a new market with remote control"
+},
+{
+"id": "TS3007a.C.asr.257",
+"speaker": "C",
+"start": 1286.58,
+"end": 1288.68,
+"text": "No."
+},
+{
+"id": "TS3007a.B.asr.302",
+"speaker": "B",
+"start": 1287.22,
+"end": 1295.83,
+"text": "When you enter a new market with remote control and want to gain market share,"
+},
+{
+"id": "TS3007a.C.asr.258",
+"speaker": "C",
+"start": 1288.68,
+"end": 1290.68,
+"text": "But when you enter a new market with remote control..."
+},
+{
+"id": "TS3007a.D.asr.250",
+"speaker": "D",
+"start": 1290.39,
+"end": 1298.29,
+"text": "and want to gain market share, you have to do something special, I think."
+},
+{
+"id": "TS3007a.C.asr.259",
+"speaker": "C",
+"start": 1290.68,
+"end": 1293.45,
+"text": "Mm-hmm."
+},
+{
+"id": "TS3007a.C.asr.260",
+"speaker": "C",
+"start": 1293.45,
+"end": 1295.45,
+"text": "And when a game market share..."
+},
+{
+"id": "TS3007a.C.asr.261",
+"speaker": "C",
+"start": 1295.45,
+"end": 1297.45,
+"text": "Yeah."
+},
+{
+"id": "TS3007a.B.asr.303",
+"speaker": "B",
+"start": 1295.83,
+"end": 1298.83,
+"text": "you have to do something special, I think."
+},
+{
+"id": "TS3007a.C.asr.262",
+"speaker": "C",
+"start": 1297.45,
+"end": 1299.45,
+"text": "You have to do something special, I think."
+},
+{
+"id": "TS3007a.D.asr.251",
+"speaker": "D",
+"start": 1298.29,
+"end": 1307.0,
+"text": "At the beginning of such a project it's very cool to talk about"
+},
+{
+"id": "TS3007a.A.asr.153",
+"speaker": "A",
+"start": 1298.47,
+"end": 1301.01,
+"text": "But we have to keep an eye that"
+},
+{
+"id": "TS3007a.B.asr.304",
+"speaker": "B",
+"start": 1298.83,
+"end": 1301.83,
+"text": "But we have to keep an eye on it."
+},
+{
+"id": "TS3007a.C.asr.263",
+"speaker": "C",
+"start": 1299.45,
+"end": 1301.45,
+"text": "But we have to keep an eye on it."
+},
+{
+"id": "TS3007a.A.asr.154",
+"speaker": "A",
+"start": 1301.09,
+"end": 1302.29,
+"text": "It's"
+},
+{
+"id": "TS3007a.C.asr.264",
+"speaker": "C",
+"start": 1301.45,
+"end": 1303.45,
+"text": "It's..."
+},
+{
+"id": "TS3007a.B.asr.305",
+"speaker": "B",
+"start": 1301.83,
+"end": 1307.83,
+"text": "At the beginning of such a project, it's very cool to talk about..."
+},
+{
+"id": "TS3007a.A.asr.155",
+"speaker": "A",
+"start": 1302.29,
+"end": 1309.01,
+"text": "At the beginning of such a project. It's it's it's very cool to talk about well, this would be cool that we cool"
+},
+{
+"id": "TS3007a.C.asr.265",
+"speaker": "C",
+"start": 1303.45,
+"end": 1305.45,
+"text": "At the beginning of such a project,"
+},
+{
+"id": "TS3007a.C.asr.266",
+"speaker": "C",
+"start": 1305.45,
+"end": 1307.45,
+"text": "it's very cool to talk about..."
+},
+{
+"id": "TS3007a.D.asr.252",
+"speaker": "D",
+"start": 1307.0,
+"end": 1310.0,
+"text": "this would be cool, that would be cool."
+},
+{
+"id": "TS3007a.C.asr.267",
+"speaker": "C",
+"start": 1307.45,
+"end": 1309.45,
+"text": "This would be cool, that would be cool."
+},
+{
+"id": "TS3007a.B.asr.306",
+"speaker": "B",
+"start": 1307.83,
+"end": 1309.83,
+"text": "This would be cool, that would be cool."
+},
+{
+"id": "TS3007a.C.asr.268",
+"speaker": "C",
+"start": 1309.45,
+"end": 1311.45,
+"text": "Yeah."
+},
+{
+"id": "TS3007a.B.asr.307",
+"speaker": "B",
+"start": 1309.83,
+"end": 1316.83,
+"text": "But we must not lose sight of the user, friendly."
+},
+{
+"id": "TS3007a.D.asr.253",
+"speaker": "D",
+"start": 1310.0,
+"end": 1316.0,
+"text": "But we must not lose sight of the user friendly."
+},
+{
+"id": "TS3007a.A.asr.156",
+"speaker": "A",
+"start": 1310.05,
+"end": 1313.93,
+"text": "But we must not lose sight of the user"
+},
+{
+"id": "TS3007a.C.asr.269",
+"speaker": "C",
+"start": 1311.45,
+"end": 1313.45,
+"text": "But we must not lose"
+},
+{
+"id": "TS3007a.C.asr.270",
+"speaker": "C",
+"start": 1313.45,
+"end": 1315.45,
+"text": "a side of the user"
+},
+{
+"id": "TS3007a.A.asr.157",
+"speaker": "A",
+"start": 1315.25,
+"end": 1317.25,
+"text": "Friendly"
+},
+{
+"id": "TS3007a.C.asr.271",
+"speaker": "C",
+"start": 1315.45,
+"end": 1317.45,
+"text": "friendly..."
+},
+{
+"id": "TS3007a.D.asr.254",
+"speaker": "D",
+"start": 1316.0,
+"end": 1318.0,
+"text": "Yeah, of course."
+},
+{
+"id": "TS3007a.B.asr.308",
+"speaker": "B",
+"start": 1316.83,
+"end": 1317.83,
+"text": "Yeah, of course."
+},
+{
+"id": "TS3007a.A.asr.158",
+"speaker": "A",
+"start": 1317.41,
+"end": 1322.36,
+"text": "Yeah, okay. Yeah"
+},
+{
+"id": "TS3007a.C.asr.272",
+"speaker": "C",
+"start": 1317.45,
+"end": 1319.45,
+"text": "Yeah, of course."
+},
+{
+"id": "TS3007a.B.asr.309",
+"speaker": "B",
+"start": 1317.83,
+"end": 1318.83,
+"text": "And then the price."
+},
+{
+"id": "TS3007a.D.asr.255",
+"speaker": "D",
+"start": 1318.0,
+"end": 1322.32,
+"text": "But this is just from marketing aspect."
+},
+{
+"id": "TS3007a.B.asr.310",
+"speaker": "B",
+"start": 1318.83,
+"end": 1320.83,
+"text": "But this is just from marketing, right?"
+},
+{
+"id": "TS3007a.C.asr.273",
+"speaker": "C",
+"start": 1319.45,
+"end": 1321.45,
+"text": "But this is just from marketing."
+},
+{
+"id": "TS3007a.B.asr.311",
+"speaker": "B",
+"start": 1320.83,
+"end": 1321.83,
+"text": "Yeah."
+},
+{
+"id": "TS3007a.C.asr.274",
+"speaker": "C",
+"start": 1321.45,
+"end": 1323.45,
+"text": "Yeah, okay."
+},
+{
+"id": "TS3007a.B.asr.312",
+"speaker": "B",
+"start": 1321.83,
+"end": 1324.83,
+"text": "I don't know anything about the user."
+},
+{
+"id": "TS3007a.D.asr.256",
+"speaker": "D",
+"start": 1322.32,
+"end": 1326.9,
+"text": "I don't know anything about user interface or design."
+},
+{
+"id": "TS3007a.C.asr.275",
+"speaker": "C",
+"start": 1323.45,
+"end": 1325.45,
+"text": "I don't know anything about you."
+},
+{
+"id": "TS3007a.B.asr.313",
+"speaker": "B",
+"start": 1324.83,
+"end": 1326.06,
+"text": "Okay."
+},
+{
+"id": "TS3007a.C.asr.276",
+"speaker": "C",
+"start": 1325.45,
+"end": 1327.83,
+"text": "No, yeah."
+},
+{
+"id": "TS3007a.A.asr.159",
+"speaker": "A",
+"start": 1326.04,
+"end": 1328.04,
+"text": "No, and that's because we have him"
+},
+{
+"id": "TS3007a.B.asr.314",
+"speaker": "B",
+"start": 1326.06,
+"end": 1329.06,
+"text": "No, and that's because we have it."
+},
+{
+"id": "TS3007a.D.asr.257",
+"speaker": "D",
+"start": 1326.9,
+"end": 1330.28,
+"text": "And that's because we have him."
+},
+{
+"id": "TS3007a.C.asr.277",
+"speaker": "C",
+"start": 1327.83,
+"end": 1329.83,
+"text": "And that's because we have him."
+},
+{
+"id": "TS3007a.B.asr.315",
+"speaker": "B",
+"start": 1329.06,
+"end": 1332.54,
+"text": "I don't know."
+},
+{
+"id": "TS3007a.C.asr.278",
+"speaker": "C",
+"start": 1329.83,
+"end": 1332.63,
+"text": "Yeah."
+},
+{
+"id": "TS3007a.D.asr.258",
+"speaker": "D",
+"start": 1330.28,
+"end": 1336.17,
+"text": "Okay, next meeting, we're starting in 30 minutes."
+},
+{
+"id": "TS3007a.B.asr.316",
+"speaker": "B",
+"start": 1332.54,
+"end": 1334.54,
+"text": "Okay, next meeting."
+},
+{
+"id": "TS3007a.C.asr.279",
+"speaker": "C",
+"start": 1332.63,
+"end": 1334.63,
+"text": "Okay, next meeting."
+},
+{
+"id": "TS3007a.A.asr.160",
+"speaker": "A",
+"start": 1332.68,
+"end": 1336.08,
+"text": "Okay next meeting we'll start in 30 minutes, so"
+},
+{
+"id": "TS3007a.B.asr.317",
+"speaker": "B",
+"start": 1334.54,
+"end": 1336.54,
+"text": "We're all starting in 30 minutes."
+},
+{
+"id": "TS3007a.C.asr.280",
+"speaker": "C",
+"start": 1334.63,
+"end": 1336.63,
+"text": "We'll start in 30 minutes."
+},
+{
+"id": "TS3007a.D.asr.259",
+"speaker": "D",
+"start": 1336.17,
+"end": 1353.37,
+"text": "So the designer has to look at the work in design."
+},
+{
+"id": "TS3007a.B.asr.318",
+"speaker": "B",
+"start": 1336.54,
+"end": 1346.54,
+"text": "So you will have individual actions where I assume there will be some feedback via email."
+},
+{
+"id": "TS3007a.A.asr.161",
+"speaker": "A",
+"start": 1336.56,
+"end": 1342.8,
+"text": "You will have individual actions where I presume will be some feedback"
+},
+{
+"id": "TS3007a.C.asr.281",
+"speaker": "C",
+"start": 1336.63,
+"end": 1340.01,
+"text": "So you will..."
+},
+{
+"id": "TS3007a.C.asr.282",
+"speaker": "C",
+"start": 1340.01,
+"end": 1346.14,
+"text": "You will actually..."
+},
+{
+"id": "TS3007a.A.asr.162",
+"speaker": "A",
+"start": 1343.4,
+"end": 1345.4,
+"text": "via the mail"
+},
+{
+"id": "TS3007a.C.asr.283",
+"speaker": "C",
+"start": 1346.14,
+"end": 1349.1,
+"text": "The..."
+},
+{
+"id": "TS3007a.B.asr.319",
+"speaker": "B",
+"start": 1347.57,
+"end": 1356.08,
+"text": "The initial designer has to look at the working design."
+},
+{
+"id": "TS3007a.A.asr.163",
+"speaker": "A",
+"start": 1347.67,
+"end": 1349.67,
+"text": "The"
+},
+{
+"id": "TS3007a.C.asr.284",
+"speaker": "C",
+"start": 1349.1,
+"end": 1351.1,
+"text": "The industrial designer"
+},
+{
+"id": "TS3007a.A.asr.164",
+"speaker": "A",
+"start": 1349.75,
+"end": 1353.27,
+"text": "Industrial designer has to look at the working design"
+},
+{
+"id": "TS3007a.C.asr.285",
+"speaker": "C",
+"start": 1351.1,
+"end": 1353.1,
+"text": "has to look at the working design."
+},
+{
+"id": "TS3007a.C.asr.286",
+"speaker": "C",
+"start": 1353.1,
+"end": 1355.61,
+"text": "The user"
+},
+{
+"id": "TS3007a.D.asr.260",
+"speaker": "D",
+"start": 1353.37,
+"end": 1360.57,
+"text": "The employee designer has to look at the technical functions."
+},
+{
+"id": "TS3007a.C.asr.287",
+"speaker": "C",
+"start": 1355.61,
+"end": 1357.61,
+"text": "in the design"
+},
+{
+"id": "TS3007a.A.asr.165",
+"speaker": "A",
+"start": 1355.77,
+"end": 1362.01,
+"text": "The user interface designer has to look at the technical functions, so that's the thing we discussed"
+},
+{
+"id": "TS3007a.B.asr.320",
+"speaker": "B",
+"start": 1356.08,
+"end": 1360.08,
+"text": "The user-inferred designer has to look at the technical functions."
+},
+{
+"id": "TS3007a.C.asr.288",
+"speaker": "C",
+"start": 1357.61,
+"end": 1359.61,
+"text": "has to look at the technical parameters."
+},
+{
+"id": "TS3007a.C.asr.289",
+"speaker": "C",
+"start": 1359.61,
+"end": 1361.61,
+"text": "So..."
+},
+{
+"id": "TS3007a.B.asr.321",
+"speaker": "B",
+"start": 1360.08,
+"end": 1362.08,
+"text": "Yeah."
+},
+{
+"id": "TS3007a.D.asr.261",
+"speaker": "D",
+"start": 1361.57,
+"end": 1367.57,
+"text": "One thing, we must first agree on what they're going to make the work."
+},
+{
+"id": "TS3007a.C.asr.290",
+"speaker": "C",
+"start": 1361.61,
+"end": 1363.61,
+"text": "We must first agree"
+},
+{
+"id": "TS3007a.B.asr.322",
+"speaker": "B",
+"start": 1362.08,
+"end": 1367.08,
+"text": "One thing, we must first agree on what we're going to make."
+},
+{
+"id": "TS3007a.A.asr.166",
+"speaker": "A",
+"start": 1362.49,
+"end": 1374.12,
+"text": "Yeah, okay"
+},
+{
+"id": "TS3007a.C.asr.291",
+"speaker": "C",
+"start": 1363.61,
+"end": 1365.61,
+"text": "on what they're going to"
+},
+{
+"id": "TS3007a.C.asr.292",
+"speaker": "C",
+"start": 1365.61,
+"end": 1367.61,
+"text": "come into the idea."
+},
+{
+"id": "TS3007a.B.asr.323",
+"speaker": "B",
+"start": 1367.08,
+"end": 1371.08,
+"text": "Are we going to use it for multiple systems?"
+},
+{
+"id": "TS3007a.D.asr.262",
+"speaker": "D",
+"start": 1367.57,
+"end": 1370.57,
+"text": "We're going to use it, but not for systems."
+},
+{
+"id": "TS3007a.C.asr.293",
+"speaker": "C",
+"start": 1367.61,
+"end": 1369.61,
+"text": "What we're going to use"
+},
+{
+"id": "TS3007a.C.asr.294",
+"speaker": "C",
+"start": 1369.61,
+"end": 1371.61,
+"text": "for systems"
+},
+{
+"id": "TS3007a.D.asr.263",
+"speaker": "D",
+"start": 1370.57,
+"end": 1373.72,
+"text": "We should have some agreement on that."
+},
+{
+"id": "TS3007a.B.asr.324",
+"speaker": "B",
+"start": 1371.08,
+"end": 1374.08,
+"text": "Or we should have some agreement on that before..."
+},
+{
+"id": "TS3007a.C.asr.295",
+"speaker": "C",
+"start": 1371.61,
+"end": 1373.61,
+"text": "or to have some agreement on that."
+},
+{
+"id": "TS3007a.C.asr.296",
+"speaker": "C",
+"start": 1373.61,
+"end": 1375.64,
+"text": "Okay."
+},
+{
+"id": "TS3007a.B.asr.325",
+"speaker": "B",
+"start": 1374.08,
+"end": 1380.55,
+"text": "Wow, I don't think we have to agree on that."
+},
+{
+"id": "TS3007a.A.asr.167",
+"speaker": "A",
+"start": 1374.36,
+"end": 1375.65,
+"text": "Um"
+},
+{
+"id": "TS3007a.C.asr.297",
+"speaker": "C",
+"start": 1375.64,
+"end": 1377.64,
+"text": "Well, I don't think"
+},
+{
+"id": "TS3007a.A.asr.168",
+"speaker": "A",
+"start": 1375.65,
+"end": 1409.53,
+"text": "Well, yeah, but maybe because you are working on the user requirements. You are working on the technical functions"
+},
+{
+"id": "TS3007a.D.asr.264",
+"speaker": "D",
+"start": 1375.72,
+"end": 1380.72,
+"text": "I don't think we have to agree on that."
+},
+{
+"id": "TS3007a.C.asr.298",
+"speaker": "C",
+"start": 1377.64,
+"end": 1379.64,
+"text": "we have to be..."
+},
+{
+"id": "TS3007a.C.asr.299",
+"speaker": "C",
+"start": 1379.64,
+"end": 1383.02,
+"text": "We have to agree on that."
+},
+{
+"id": "TS3007a.B.asr.326",
+"speaker": "B",
+"start": 1380.55,
+"end": 1384.06,
+"text": "I think that's our thing."
+},
+{
+"id": "TS3007a.D.asr.265",
+"speaker": "D",
+"start": 1380.72,
+"end": 1387.54,
+"text": "I think that's a face further."
+},
+{
+"id": "TS3007a.C.asr.300",
+"speaker": "C",
+"start": 1383.02,
+"end": 1385.02,
+"text": "I figure we could get back to it"
+},
+{
+"id": "TS3007a.B.asr.327",
+"speaker": "B",
+"start": 1384.06,
+"end": 1385.06,
+"text": "Next meeting, actually."
+},
+{
+"id": "TS3007a.C.asr.301",
+"speaker": "C",
+"start": 1385.02,
+"end": 1387.02,
+"text": "on the next meeting, actually."
+},
+{
+"id": "TS3007a.B.asr.328",
+"speaker": "B",
+"start": 1385.06,
+"end": 1386.06,
+"text": "Yeah."
+},
+{
+"id": "TS3007a.B.asr.329",
+"speaker": "B",
+"start": 1386.06,
+"end": 1387.06,
+"text": "That's a big order."
+},
+{
+"id": "TS3007a.C.asr.302",
+"speaker": "C",
+"start": 1387.02,
+"end": 1390.84,
+"text": "Yeah."
+},
+{
+"id": "TS3007a.B.asr.330",
+"speaker": "B",
+"start": 1387.06,
+"end": 1388.06,
+"text": "Yeah."
+},
+{
+"id": "TS3007a.D.asr.266",
+"speaker": "D",
+"start": 1387.54,
+"end": 1394.9,
+"text": "Just make some mock-ups, some general ideas."
+},
+{
+"id": "TS3007a.B.asr.331",
+"speaker": "B",
+"start": 1388.06,
+"end": 1394.44,
+"text": "Just make some mock-ups, some general ideas."
+},
+{
+"id": "TS3007a.C.asr.303",
+"speaker": "C",
+"start": 1390.84,
+"end": 1392.84,
+"text": "Just make some mock-ups"
+},
+{
+"id": "TS3007a.C.asr.304",
+"speaker": "C",
+"start": 1392.84,
+"end": 1394.84,
+"text": "on general ideas,"
+},
+{
+"id": "TS3007a.B.asr.332",
+"speaker": "B",
+"start": 1394.44,
+"end": 1395.44,
+"text": "Okay."
+},
+{
+"id": "TS3007a.C.asr.305",
+"speaker": "C",
+"start": 1394.84,
+"end": 1396.84,
+"text": "and then we can plan."
+},
+{
+"id": "TS3007a.D.asr.267",
+"speaker": "D",
+"start": 1394.9,
+"end": 1402.55,
+"text": "And then we can plan further, I think."
+},
+{
+"id": "TS3007a.B.asr.333",
+"speaker": "B",
+"start": 1395.44,
+"end": 1396.44,
+"text": "Then we can plan."
+},
+{
+"id": "TS3007a.B.asr.334",
+"speaker": "B",
+"start": 1396.44,
+"end": 1398.91,
+"text": "Yeah."
+},
+{
+"id": "TS3007a.C.asr.306",
+"speaker": "C",
+"start": 1396.84,
+"end": 1406.07,
+"text": "But maybe, because"
+},
+{
+"id": "TS3007a.B.asr.335",
+"speaker": "B",
+"start": 1398.91,
+"end": 1400.71,
+"text": "Yeah."
+},
+{
+"id": "TS3007a.B.asr.336",
+"speaker": "B",
+"start": 1400.71,
+"end": 1402.71,
+"text": "We can plan for anything."
+},
+{
+"id": "TS3007a.D.asr.268",
+"speaker": "D",
+"start": 1402.55,
+"end": 1429.11,
+"text": "Use requirements that don't fit the technical functions at all."
+},
+{
+"id": "TS3007a.B.asr.337",
+"speaker": "B",
+"start": 1402.71,
+"end": 1409.48,
+"text": "But maybe because you are working on user requirements, you are working on technical functions,"
+},
+{
+"id": "TS3007a.C.asr.307",
+"speaker": "C",
+"start": 1406.07,
+"end": 1408.07,
+"text": "you are working on user requirements,"
+},
+{
+"id": "TS3007a.C.asr.308",
+"speaker": "C",
+"start": 1408.07,
+"end": 1410.07,
+"text": "you are working on technical functions,"
+},
+{
+"id": "TS3007a.B.asr.338",
+"speaker": "B",
+"start": 1409.48,
+"end": 1414.48,
+"text": "we must have a little or kind of..."
+},
+{
+"id": "TS3007a.A.asr.169",
+"speaker": "A",
+"start": 1409.53,
+"end": 1412.25,
+"text": "We must have a little or kind of"
+},
+{
+"id": "TS3007a.C.asr.309",
+"speaker": "C",
+"start": 1410.07,
+"end": 1412.07,
+"text": "we must have a little"
+},
+{
+"id": "TS3007a.C.asr.310",
+"speaker": "C",
+"start": 1412.07,
+"end": 1420.02,
+"text": "kind of..."
+},
+{
+"id": "TS3007a.B.asr.339",
+"speaker": "B",
+"start": 1414.48,
+"end": 1422.39,
+"text": "A little plan on what we're going to do."
+},
+{
+"id": "TS3007a.A.asr.170",
+"speaker": "A",
+"start": 1418.89,
+"end": 1423.16,
+"text": "A little plan on what we're going to do so you don't"
+},
+{
+"id": "TS3007a.C.asr.311",
+"speaker": "C",
+"start": 1420.02,
+"end": 1422.02,
+"text": "A little plan on what we're going to do."
+},
+{
+"id": "TS3007a.C.asr.312",
+"speaker": "C",
+"start": 1422.02,
+"end": 1424.02,
+"text": "So you don't"
+},
+{
+"id": "TS3007a.B.asr.340",
+"speaker": "B",
+"start": 1422.39,
+"end": 1426.39,
+"text": "So you don't come over the user requirements."
+},
+{
+"id": "TS3007a.C.asr.313",
+"speaker": "C",
+"start": 1424.02,
+"end": 1426.02,
+"text": "come over to the user requirements,"
+},
+{
+"id": "TS3007a.A.asr.171",
+"speaker": "A",
+"start": 1424.64,
+"end": 1429.32,
+"text": "Come over the user requirements who don't fit the the technical functions at all"
+},
+{
+"id": "TS3007a.C.asr.314",
+"speaker": "C",
+"start": 1426.02,
+"end": 1430.89,
+"text": "we don't fit the technical functions at all."
+},
+{
+"id": "TS3007a.B.asr.341",
+"speaker": "B",
+"start": 1426.39,
+"end": 1431.22,
+"text": "We don't fit the technical functions at all."
+},
+{
+"id": "TS3007a.D.asr.269",
+"speaker": "D",
+"start": 1429.11,
+"end": 1434.68,
+"text": "Some basic things we want to go into do."
+},
+{
+"id": "TS3007a.A.asr.172",
+"speaker": "A",
+"start": 1429.8,
+"end": 1435.35,
+"text": "Some basic things we got we want to go and to do I think that's well"
+},
+{
+"id": "TS3007a.C.asr.315",
+"speaker": "C",
+"start": 1430.89,
+"end": 1432.89,
+"text": "Some basic things we want"
+},
+{
+"id": "TS3007a.B.asr.342",
+"speaker": "B",
+"start": 1431.22,
+"end": 1434.22,
+"text": "Some basic things we want to go and to do."
+},
+{
+"id": "TS3007a.C.asr.316",
+"speaker": "C",
+"start": 1432.89,
+"end": 1434.89,
+"text": "to go into do."
+},
+{
+"id": "TS3007a.B.asr.343",
+"speaker": "B",
+"start": 1434.22,
+"end": 1443.14,
+"text": "I think that's well..."
+},
+{
+"id": "TS3007a.D.asr.270",
+"speaker": "D",
+"start": 1434.68,
+"end": 1445.88,
+"text": "I don't know, you decide, you're the project manager."
+},
+{
+"id": "TS3007a.C.asr.317",
+"speaker": "C",
+"start": 1434.89,
+"end": 1444.66,
+"text": "I think that's one..."
+},
+{
+"id": "TS3007a.A.asr.173",
+"speaker": "A",
+"start": 1435.79,
+"end": 1438.68,
+"text": "Yeah, we'll come in handy"
+},
+{
+"id": "TS3007a.B.asr.344",
+"speaker": "B",
+"start": 1443.14,
+"end": 1447.14,
+"text": "I don't know if you decide."
+},
+{
+"id": "TS3007a.A.asr.174",
+"speaker": "A",
+"start": 1444.31,
+"end": 1446.77,
+"text": "Okay"
+},
+{
+"id": "TS3007a.C.asr.318",
+"speaker": "C",
+"start": 1444.66,
+"end": 1446.82,
+"text": "You decide."
+},
+{
+"id": "TS3007a.D.asr.271",
+"speaker": "D",
+"start": 1445.88,
+"end": 1464.94,
+"text": "That's really a step, if you say one way or..."
+},
+{
+"id": "TS3007a.A.asr.175",
+"speaker": "A",
+"start": 1446.77,
+"end": 1451.86,
+"text": "He says"
+},
+{
+"id": "TS3007a.C.asr.319",
+"speaker": "C",
+"start": 1446.82,
+"end": 1448.82,
+"text": "Well, yeah, the technical functions"
+},
+{
+"id": "TS3007a.B.asr.345",
+"speaker": "B",
+"start": 1447.14,
+"end": 1448.14,
+"text": "Well, yeah."
+},
+{
+"id": "TS3007a.B.asr.346",
+"speaker": "B",
+"start": 1448.14,
+"end": 1452.14,
+"text": "If the technical functions have to be designed, I've got to know for what kind of machines"
+},
+{
+"id": "TS3007a.C.asr.320",
+"speaker": "C",
+"start": 1448.82,
+"end": 1450.82,
+"text": "have to be designed"
+},
+{
+"id": "TS3007a.C.asr.321",
+"speaker": "C",
+"start": 1450.82,
+"end": 1452.82,
+"text": "for what kind of user"
+},
+{
+"id": "TS3007a.A.asr.176",
+"speaker": "A",
+"start": 1451.86,
+"end": 1457.66,
+"text": "Yeah"
+},
+{
+"id": "TS3007a.B.asr.347",
+"speaker": "B",
+"start": 1452.14,
+"end": 1455.14,
+"text": "it will be, or do we use it at a tech screen?"
+},
+{
+"id": "TS3007a.C.asr.322",
+"speaker": "C",
+"start": 1452.82,
+"end": 1454.82,
+"text": "will be, or will be used,"
+},
+{
+"id": "TS3007a.C.asr.323",
+"speaker": "C",
+"start": 1454.82,
+"end": 1456.82,
+"text": "or what will be with"
+},
+{
+"id": "TS3007a.B.asr.348",
+"speaker": "B",
+"start": 1455.14,
+"end": 1458.14,
+"text": "Or will it be with Bluetooth?"
+},
+{
+"id": "TS3007a.C.asr.324",
+"speaker": "C",
+"start": 1456.82,
+"end": 1458.82,
+"text": "what will be..."
+},
+{
+"id": "TS3007a.A.asr.177",
+"speaker": "A",
+"start": 1457.66,
+"end": 1461.26,
+"text": "Well, that's that's really a step further, but if you say"
+},
+{
+"id": "TS3007a.B.asr.349",
+"speaker": "B",
+"start": 1458.14,
+"end": 1460.14,
+"text": "Well, that's really a step forward."
+},
+{
+"id": "TS3007a.C.asr.325",
+"speaker": "C",
+"start": 1458.82,
+"end": 1460.82,
+"text": "Well, that really is that program."
+},
+{
+"id": "TS3007a.B.asr.350",
+"speaker": "B",
+"start": 1460.14,
+"end": 1461.14,
+"text": "Okay."
+},
+{
+"id": "TS3007a.C.asr.326",
+"speaker": "C",
+"start": 1460.82,
+"end": 1462.82,
+"text": "If you say,"
+},
+{
+"id": "TS3007a.B.asr.351",
+"speaker": "B",
+"start": 1461.14,
+"end": 1468.14,
+"text": "But if you say, is it one way or multi-purpose, that's the same step."
+},
+{
+"id": "TS3007a.A.asr.178",
+"speaker": "A",
+"start": 1462.02,
+"end": 1463.78,
+"text": "Is it?"
+},
+{
+"id": "TS3007a.C.asr.327",
+"speaker": "C",
+"start": 1462.82,
+"end": 1464.82,
+"text": "is it one way or no"
+},
+{
+"id": "TS3007a.A.asr.179",
+"speaker": "A",
+"start": 1463.78,
+"end": 1465.78,
+"text": "One way or multi-purpose?"
+},
+{
+"id": "TS3007a.C.asr.328",
+"speaker": "C",
+"start": 1464.82,
+"end": 1466.82,
+"text": "the purpose,"
+},
+{
+"id": "TS3007a.D.asr.272",
+"speaker": "D",
+"start": 1464.94,
+"end": 1469.66,
+"text": "That's the same step further."
+},
+{
+"id": "TS3007a.A.asr.180",
+"speaker": "A",
+"start": 1465.9,
+"end": 1469.24,
+"text": "That's why"
+},
+{
+"id": "TS3007a.C.asr.329",
+"speaker": "C",
+"start": 1466.82,
+"end": 1468.82,
+"text": "that's the same stuff."
+},
+{
+"id": "TS3007a.B.asr.352",
+"speaker": "B",
+"start": 1468.14,
+"end": 1469.14,
+"text": "Yeah."
+},
+{
+"id": "TS3007a.C.asr.330",
+"speaker": "C",
+"start": 1468.82,
+"end": 1470.92,
+"text": "Yeah, actually it is."
+},
+{
+"id": "TS3007a.B.asr.353",
+"speaker": "B",
+"start": 1469.14,
+"end": 1470.14,
+"text": "Why?"
+},
+{
+"id": "TS3007a.A.asr.181",
+"speaker": "A",
+"start": 1469.56,
+"end": 1471.51,
+"text": "Why?"
+},
+{
+"id": "TS3007a.D.asr.273",
+"speaker": "D",
+"start": 1469.66,
+"end": 1482.61,
+"text": "We all have a list of things that have to be in it or how it has to be like."
+},
+{
+"id": "TS3007a.B.asr.354",
+"speaker": "B",
+"start": 1470.14,
+"end": 1471.26,
+"text": "Yeah."
+},
+{
+"id": "TS3007a.C.asr.331",
+"speaker": "C",
+"start": 1470.92,
+"end": 1472.92,
+"text": "They're looking at individual components."
+},
+{
+"id": "TS3007a.B.asr.355",
+"speaker": "B",
+"start": 1471.26,
+"end": 1472.26,
+"text": "Why?"
+},
+{
+"id": "TS3007a.A.asr.182",
+"speaker": "A",
+"start": 1471.51,
+"end": 1475.12,
+"text": "Yeah"
+},
+{
+"id": "TS3007a.B.asr.356",
+"speaker": "B",
+"start": 1472.26,
+"end": 1473.26,
+"text": "We're looking at individual components."
+},
+{
+"id": "TS3007a.C.asr.332",
+"speaker": "C",
+"start": 1472.92,
+"end": 1474.92,
+"text": "So that's actually a step further."
+},
+{
+"id": "TS3007a.B.asr.357",
+"speaker": "B",
+"start": 1473.26,
+"end": 1474.26,
+"text": "Yeah."
+},
+{
+"id": "TS3007a.B.asr.358",
+"speaker": "B",
+"start": 1474.26,
+"end": 1475.26,
+"text": "That's actually a step forward."
+},
+{
+"id": "TS3007a.C.asr.333",
+"speaker": "C",
+"start": 1474.92,
+"end": 1476.92,
+"text": "Like, we all have a list of"
+},
+{
+"id": "TS3007a.A.asr.183",
+"speaker": "A",
+"start": 1475.12,
+"end": 1488.44,
+"text": "Yeah, okay"
+},
+{
+"id": "TS3007a.B.asr.359",
+"speaker": "B",
+"start": 1475.26,
+"end": 1482.26,
+"text": "Like, we all have a list of things that have to be in it, or how it has to be like."
+},
+{
+"id": "TS3007a.C.asr.334",
+"speaker": "C",
+"start": 1476.92,
+"end": 1478.92,
+"text": "things that have to be"
+},
+{
+"id": "TS3007a.C.asr.335",
+"speaker": "C",
+"start": 1478.92,
+"end": 1480.92,
+"text": "in it, or"
+},
+{
+"id": "TS3007a.C.asr.336",
+"speaker": "C",
+"start": 1480.92,
+"end": 1482.92,
+"text": "how else we like."
+},
+{
+"id": "TS3007a.B.asr.360",
+"speaker": "B",
+"start": 1482.26,
+"end": 1487.58,
+"text": "And then in the next meeting, we decide what it's going to be."
+},
+{
+"id": "TS3007a.D.asr.274",
+"speaker": "D",
+"start": 1482.61,
+"end": 1488.73,
+"text": "And then in the next meeting, we decide what it's going to be."
+},
+{
+"id": "TS3007a.C.asr.337",
+"speaker": "C",
+"start": 1482.92,
+"end": 1484.92,
+"text": "And then in the next meeting,"
+},
+{
+"id": "TS3007a.C.asr.338",
+"speaker": "C",
+"start": 1484.92,
+"end": 1487.43,
+"text": "we decide."
+},
+{
+"id": "TS3007a.C.asr.339",
+"speaker": "C",
+"start": 1487.43,
+"end": 1489.43,
+"text": "Yeah, we can take it from there."
+},
+{
+"id": "TS3007a.B.asr.361",
+"speaker": "B",
+"start": 1487.58,
+"end": 1488.58,
+"text": "I agree."
+},
+{
+"id": "TS3007a.B.asr.362",
+"speaker": "B",
+"start": 1488.58,
+"end": 1489.58,
+"text": "We can take it from there."
+},
+{
+"id": "TS3007a.A.asr.184",
+"speaker": "A",
+"start": 1488.72,
+"end": 1495.45,
+"text": "Okay"
+},
+{
+"id": "TS3007a.D.asr.275",
+"speaker": "D",
+"start": 1488.73,
+"end": 1497.04,
+"text": "And then you can delete the obsolete details, I think."
+},
+{
+"id": "TS3007a.C.asr.340",
+"speaker": "C",
+"start": 1489.43,
+"end": 1491.43,
+"text": "Yeah, I agree. We can take it from there."
+},
+{
+"id": "TS3007a.B.asr.363",
+"speaker": "B",
+"start": 1489.58,
+"end": 1494.94,
+"text": "And then you can delete the absolute details."
+},
+{
+"id": "TS3007a.C.asr.341",
+"speaker": "C",
+"start": 1491.43,
+"end": 1500.76,
+"text": "Or edit."
+},
+{
+"id": "TS3007a.B.asr.364",
+"speaker": "B",
+"start": 1494.94,
+"end": 1496.03,
+"text": "Okay."
+},
+{
+"id": "TS3007a.A.asr.185",
+"speaker": "A",
+"start": 1495.49,
+"end": 1501.84,
+"text": "So each individual individually must think on what's at"
+},
+{
+"id": "TS3007a.B.asr.365",
+"speaker": "B",
+"start": 1496.03,
+"end": 1504.03,
+"text": "So each individual individually must think on what's at his point of view is the most"
+},
+{
+"id": "TS3007a.D.asr.276",
+"speaker": "D",
+"start": 1497.04,
+"end": 1544.26,
+"text": "Yeah, success."
+},
+{
+"id": "TS3007a.C.asr.342",
+"speaker": "C",
+"start": 1500.76,
+"end": 1502.76,
+"text": "I think at this point"
+},
+{
+"id": "TS3007a.A.asr.186",
+"speaker": "A",
+"start": 1502.4,
+"end": 1504.96,
+"text": "his point of view is the most important and"
+},
+{
+"id": "TS3007a.C.asr.343",
+"speaker": "C",
+"start": 1502.76,
+"end": 1504.76,
+"text": "it's the most important."
+},
+{
+"id": "TS3007a.B.asr.366",
+"speaker": "B",
+"start": 1504.03,
+"end": 1505.03,
+"text": "important."
+},
+{
+"id": "TS3007a.C.asr.344",
+"speaker": "C",
+"start": 1504.76,
+"end": 1506.76,
+"text": "Yeah."
+},
+{
+"id": "TS3007a.B.asr.367",
+"speaker": "B",
+"start": 1505.03,
+"end": 1506.03,
+"text": "Yeah."
+},
+{
+"id": "TS3007a.A.asr.187",
+"speaker": "A",
+"start": 1506.0,
+"end": 1508.16,
+"text": "Then are we going to fit?"
+},
+{
+"id": "TS3007a.B.asr.368",
+"speaker": "B",
+"start": 1506.03,
+"end": 1511.03,
+"text": "And then we're going to fit all the pieces together in the next meeting."
+},
+{
+"id": "TS3007a.C.asr.345",
+"speaker": "C",
+"start": 1506.76,
+"end": 1508.76,
+"text": "And then we go into"
+},
+{
+"id": "TS3007a.A.asr.188",
+"speaker": "A",
+"start": 1508.68,
+"end": 1513.44,
+"text": "All the pieces together the next meeting. I must finish up now, so it's over you"
+},
+{
+"id": "TS3007a.C.asr.346",
+"speaker": "C",
+"start": 1508.76,
+"end": 1510.76,
+"text": "fit on the entities"
+},
+{
+"id": "TS3007a.C.asr.347",
+"speaker": "C",
+"start": 1510.76,
+"end": 1512.76,
+"text": "I'm just finished up now, so it's over."
+},
+{
+"id": "TS3007a.B.asr.369",
+"speaker": "B",
+"start": 1511.03,
+"end": 1512.03,
+"text": "Yeah."
+},
+{
+"id": "TS3007a.B.asr.370",
+"speaker": "B",
+"start": 1512.03,
+"end": 1514.03,
+"text": "I'm just finished off now, so it's over."
+},
+{
+"id": "TS3007a.C.asr.348",
+"speaker": "C",
+"start": 1512.76,
+"end": 1514.76,
+"text": "You will receive"
+},
+{
+"id": "TS3007a.A.asr.189",
+"speaker": "A",
+"start": 1513.92,
+"end": 1535.48,
+"text": "Will receive specific instructions by your personal coach and I see you in 30 minutes. Thank you. Be careful"
+},
+{
+"id": "TS3007a.B.asr.371",
+"speaker": "B",
+"start": 1514.03,
+"end": 1518.03,
+"text": "You will receive specific instructions by your personal coach."
+},
+{
+"id": "TS3007a.C.asr.349",
+"speaker": "C",
+"start": 1514.76,
+"end": 1516.76,
+"text": "specific instructions"
+},
+{
+"id": "TS3007a.C.asr.350",
+"speaker": "C",
+"start": 1516.76,
+"end": 1518.76,
+"text": "on my personal code."
+},
+{
+"id": "TS3007a.B.asr.372",
+"speaker": "B",
+"start": 1518.03,
+"end": 1520.03,
+"text": "And I'll see you in 30 minutes."
+},
+{
+"id": "TS3007a.C.asr.351",
+"speaker": "C",
+"start": 1518.76,
+"end": 1520.76,
+"text": "And I'll see you in the next meeting."
+},
+{
+"id": "TS3007a.B.asr.373",
+"speaker": "B",
+"start": 1520.03,
+"end": 1521.03,
+"text": "Okay."
+},
+{
+"id": "TS3007a.C.asr.352",
+"speaker": "C",
+"start": 1520.76,
+"end": 1522.76,
+"text": "Okay, cheers."
+},
+{
+"id": "TS3007a.B.asr.374",
+"speaker": "B",
+"start": 1521.03,
+"end": 1543.73,
+"text": "Thank you."
+},
+{
+"id": "TS3007a.B.asr.375",
+"speaker": "B",
+"start": 1543.73,
+"end": 1544.73,
+"text": "Success?"
+},
+{
+"id": "TS3007a.B.asr.376",
+"speaker": "B",
+"start": 1544.73,
+"end": 1563.87,
+"text": "Yeah."
+},
+{
+"id": "TS3007a.B.asr.377",
+"speaker": "B",
+"start": 1563.87,
+"end": 1569.74,
+"text": "No."
+},
+{
+"id": "TS3007a.B.asr.378",
+"speaker": "B",
+"start": 1569.74,
+"end": 1570.74,
+"text": "Come on."
+}
+]

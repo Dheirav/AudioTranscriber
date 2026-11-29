@@ -1,0 +1,164 @@
+{
+ "meeting": "TS3004c",
+ "decisions": [
+  {
+   "statement": "The remote control should have a modern look similar to the M_P_ three player.",
+   "status": "agreed",
+   "evidence": [
+    "d289",
+    "d413"
+   ],
+   "id": "TS3004c.1",
+   "evidence_acts": [
+    "TS3004c.B.dialog-act.vkaraisk.86",
+    "TS3004c.B.dialog-act.vkaraisk.157"
+   ],
+   "time": "11:34"
+  },
+  {
+   "statement": "The remote control should have a transparent case with different fronts that can be replaced.",
+   "status": "agreed",
+   "evidence": [
+    "d510",
+    "d511",
+    "d512",
+    "d516",
+    "d599",
+    "d600",
+    "d602",
+    "d613",
+    "d614",
+    "d617"
+   ],
+   "id": "TS3004c.2",
+   "evidence_acts": [
+    "TS3004c.C.dialog-act.vkaraisk.116",
+    "TS3004c.C.dialog-act.vkaraisk.117",
+    "TS3004c.C.dialog-act.vkaraisk.118",
+    "TS3004c.B.dialog-act.vkaraisk.192",
+    "TS3004c.C.dialog-act.vkaraisk.151",
+    "TS3004c.C.dialog-act.vkaraisk.152",
+    "TS3004c.A.dialog-act.vkaraisk.128",
+    "TS3004c.B.dialog-act.vkaraisk.221",
+    "TS3004c.B.dialog-act.vkaraisk.222",
+    "TS3004c.C.dialog-act.vkaraisk.159"
+   ],
+   "time": "18:43"
+  },
+  {
+   "statement": "The buttons will be hard plastic.",
+   "status": "agreed",
+   "evidence": [
+    "d548",
+    "d559",
+    "d560",
+    "d562",
+    "d563",
+    "d571"
+   ],
+   "id": "TS3004c.3",
+   "evidence_acts": [
+    "TS3004c.D.dialog-act.vkaraisk.114",
+    "TS3004c.D.dialog-act.vkaraisk.120",
+    "TS3004c.B.dialog-act.vkaraisk.207",
+    "TS3004c.C.dialog-act.vkaraisk.133",
+    "TS3004c.C.dialog-act.vkaraisk.134",
+    "TS3004c.B.dialog-act.vkaraisk.211"
+   ],
+   "time": "19:27"
+  },
+  {
+   "statement": "The back lights will be green, blue or red.",
+   "status": "agreed",
+   "evidence": [
+    "d620",
+    "d621",
+    "d624",
+    "d628",
+    "d635",
+    "d647",
+    "d836",
+    "d838",
+    "d840",
+    "d841"
+   ],
+   "id": "TS3004c.4",
+   "evidence_acts": [
+    "TS3004c.C.dialog-act.vkaraisk.162",
+    "TS3004c.B.dialog-act.vkaraisk.224",
+    "TS3004c.B.dialog-act.vkaraisk.225",
+    "TS3004c.A.dialog-act.vkaraisk.133",
+    "TS3004c.C.dialog-act.vkaraisk.166",
+    "TS3004c.A.dialog-act.vkaraisk.139",
+    "TS3004c.B.dialog-act.vkaraisk.273",
+    "TS3004c.A.dialog-act.vkaraisk.198",
+    "TS3004c.B.dialog-act.vkaraisk.275",
+    "TS3004c.A.dialog-act.vkaraisk.199"
+   ],
+   "time": "21:08"
+  },
+  {
+   "statement": "The case will be made of plastic and include a scroll wheel.",
+   "status": "agreed",
+   "evidence": [
+    "d842",
+    "d850"
+   ],
+   "id": "TS3004c.5",
+   "evidence_acts": [
+    "TS3004c.A.dialog-act.vkaraisk.200",
+    "TS3004c.B.dialog-act.vkaraisk.276"
+   ],
+   "time": "26:17"
+  },
+  {
+   "statement": "The channel switch buttons should be placed on top of each other, with the up button above the numbers and the down button below.",
+   "status": "agreed",
+   "evidence": [
+    "d936",
+    "d949",
+    "d950",
+    "d952",
+    "d953"
+   ],
+   "id": "TS3004c.6",
+   "evidence_acts": [
+    "TS3004c.C.dialog-act.vkaraisk.276",
+    "TS3004c.A.dialog-act.vkaraisk.257",
+    "TS3004c.A.dialog-act.vkaraisk.258",
+    "TS3004c.B.dialog-act.vkaraisk.303",
+    "TS3004c.C.dialog-act.vkaraisk.279"
+   ],
+   "time": "29:00"
+  },
+  {
+   "statement": "Speech recognition technology will not be placed on top of the remote control.",
+   "status": "agreed",
+   "evidence": [
+    "d426",
+    "d427",
+    "d1221",
+    "d1259",
+    "d1279",
+    "d1366",
+    "d1367",
+    "d1380"
+   ],
+   "id": "TS3004c.7",
+   "evidence_acts": [
+    "TS3004c.B.dialog-act.vkaraisk.166",
+    "TS3004c.B.dialog-act.vkaraisk.167",
+    "TS3004c.A.dialog-act.vkaraisk.330",
+    "TS3004c.B.dialog-act.vkaraisk.409",
+    "TS3004c.A.dialog-act.vkaraisk.353",
+    "TS3004c.D.dialog-act.vkaraisk.221",
+    "TS3004c.C.dialog-act.vkaraisk.371",
+    "TS3004c.B.dialog-act.vkaraisk.456"
+   ],
+   "time": "15:48"
+  }
+ ],
+ "dropped_unsupported": 0,
+ "raw_count": 12,
+ "seconds": 46.2
+}

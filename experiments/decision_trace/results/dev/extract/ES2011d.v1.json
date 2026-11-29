@@ -1,0 +1,22 @@
+{
+ "meeting": "ES2011d",
+ "decisions": [
+  {
+   "statement": "The batteries will be inserted in the back of the remote.",
+   "status": "agreed",
+   "evidence": [
+    "d498",
+    "d501"
+   ],
+   "id": "ES2011d.1",
+   "evidence_acts": [
+    "ES2011d.D.dialog-act.dharshi.161",
+    "ES2011d.B.dialog-act.dharshi.111"
+   ],
+   "time": "22:20"
+  }
+ ],
+ "dropped_unsupported": 0,
+ "raw_count": 1,
+ "seconds": 11.7
+}

@@ -1,0 +1,239 @@
+{
+ "meeting": "TS3007d",
+ "decisions": [
+  {
+   "statement": "The product will be called a weemote.",
+   "status": "agreed",
+   "evidence": [
+    "d123",
+    "d124",
+    "d125",
+    "d126"
+   ],
+   "id": "TS3007d.1",
+   "evidence_acts": [
+    "TS3007d.C.dialog-act.dharshi.49",
+    "TS3007d.D.dialog-act.dharshi.23",
+    "TS3007d.C.dialog-act.dharshi.50",
+    "TS3007d.A.dialog-act.dharshi.38"
+   ],
+   "time": "06:54"
+  },
+  {
+   "statement": "The target users are younger people, with flashy fruity colours as the standard cover.",
+   "status": "agreed",
+   "evidence": [
+    "d168",
+    "d173",
+    "d193",
+    "d206",
+    "d258",
+    "d263",
+    "d264",
+    "d270",
+    "d274",
+    "d279",
+    "d289"
+   ],
+   "id": "TS3007d.2",
+   "evidence_acts": [
+    "TS3007d.A.dialog-act.dharshi.47",
+    "TS3007d.D.dialog-act.dharshi.32",
+    "TS3007d.A.dialog-act.dharshi.55",
+    "TS3007d.A.dialog-act.dharshi.59",
+    "TS3007d.D.dialog-act.dharshi.72",
+    "TS3007d.A.dialog-act.dharshi.76",
+    "TS3007d.B.dialog-act.dharshi.80",
+    "TS3007d.B.dialog-act.dharshi.82",
+    "TS3007d.C.dialog-act.dharshi.82",
+    "TS3007d.C.dialog-act.dharshi.86",
+    "TS3007d.D.dialog-act.dharshi.83"
+   ],
+   "time": "08:53"
+  },
+  {
+   "statement": "The remote control looks fancy.",
+   "status": "agreed",
+   "evidence": [
+    "d307",
+    "d313",
+    "d416",
+    "d427",
+    "d455",
+    "d463",
+    "d491",
+    "d496",
+    "d508",
+    "d512",
+    "d761",
+    "d849"
+   ],
+   "id": "TS3007d.3",
+   "evidence_acts": [
+    "TS3007d.D.dialog-act.dharshi.90",
+    "TS3007d.B.dialog-act.dharshi.96",
+    "TS3007d.C.dialog-act.dharshi.120",
+    "TS3007d.B.dialog-act.dharshi.132",
+    "TS3007d.D.dialog-act.dharshi.145",
+    "TS3007d.B.dialog-act.dharshi.143",
+    "TS3007d.C.dialog-act.dharshi.136",
+    "TS3007d.A.dialog-act.dharshi.120",
+    "TS3007d.B.dialog-act.dharshi.160",
+    "TS3007d.D.dialog-act.dharshi.163",
+    "TS3007d.A.dialog-act.dharshi.219",
+    "TS3007d.D.dialog-act.dharshi.245"
+   ],
+   "time": "12:48"
+  },
+  {
+   "statement": "The prototype will be evaluated according to past user requirements and trends analysis using a seven-point scale.",
+   "status": "agreed",
+   "evidence": [
+    "d232",
+    "d245",
+    "d251",
+    "d266",
+    "d330",
+    "d339"
+   ],
+   "id": "TS3007d.4",
+   "evidence_acts": [
+    "TS3007d.D.dialog-act.dharshi.53",
+    "TS3007d.D.dialog-act.dharshi.64",
+    "TS3007d.D.dialog-act.dharshi.69",
+    "TS3007d.D.dialog-act.dharshi.75",
+    "TS3007d.A.dialog-act.dharshi.87",
+    "TS3007d.C.dialog-act.dharshi.99"
+   ],
+   "time": "10:49"
+  },
+  {
+   "statement": "The production cost must be under twelve and a half Euro for the project to proceed.",
+   "status": "agreed",
+   "evidence": [
+    "d570",
+    "d585",
+    "d790",
+    "d830"
+   ],
+   "id": "TS3007d.5",
+   "evidence_acts": [
+    "TS3007d.A.dialog-act.dharshi.153",
+    "TS3007d.A.dialog-act.dharshi.159",
+    "TS3007d.A.dialog-act.dharshi.231",
+    "TS3007d.C.dialog-act.dharshi.200"
+   ],
+   "time": "19:47"
+  },
+  {
+   "statement": "A battery will be used as the power source.",
+   "status": "agreed",
+   "evidence": [
+    "d574",
+    "d612",
+    "d1360",
+    "d1382"
+   ],
+   "id": "TS3007d.6",
+   "evidence_acts": [
+    "TS3007d.C.dialog-act.dharshi.149",
+    "TS3007d.B.dialog-act.dharshi.185",
+    "TS3007d.D.dialog-act.dharshi.390",
+    "TS3007d.B.dialog-act.dharshi.395"
+   ],
+   "time": "19:51"
+  },
+  {
+   "statement": "The remote control will have a single-curved design.",
+   "status": "agreed",
+   "evidence": [
+    "d703",
+    "d729",
+    "d752",
+    "d830"
+   ],
+   "id": "TS3007d.7",
+   "evidence_acts": [
+    "TS3007d.A.dialog-act.dharshi.199",
+    "TS3007d.D.dialog-act.dharshi.205",
+    "TS3007d.C.dialog-act.dharshi.185",
+    "TS3007d.C.dialog-act.dharshi.200"
+   ],
+   "time": "22:03"
+  },
+  {
+   "statement": "The remote control has big, clear channel switching buttons.",
+   "status": "agreed",
+   "evidence": [
+    "d318",
+    "d346"
+   ],
+   "id": "TS3007d.8",
+   "evidence_acts": [
+    "TS3007d.D.dialog-act.dharshi.95",
+    "TS3007d.B.dialog-act.dharshi.107"
+   ],
+   "time": "12:57"
+  },
+  {
+   "statement": "The product will not include a kinetic feature due to cost and marketing considerations.",
+   "status": "agreed",
+   "evidence": [
+    "d825",
+    "d836"
+   ],
+   "id": "TS3007d.9",
+   "evidence_acts": [
+    "TS3007d.D.dialog-act.dharshi.233",
+    "TS3007d.A.dialog-act.dharshi.239"
+   ],
+   "time": "25:02"
+  },
+  {
+   "statement": "The digital pen will not be used.",
+   "status": "agreed",
+   "evidence": [
+    "d1026",
+    "d1035"
+   ],
+   "id": "TS3007d.10",
+   "evidence_acts": [
+    "TS3007d.C.dialog-act.dharshi.236",
+    "TS3007d.A.dialog-act.dharshi.321"
+   ],
+   "time": "31:00"
+  },
+  {
+   "statement": "The buttons will be on the top and the menu on the bottom.",
+   "status": "agreed",
+   "evidence": [
+    "d1276",
+    "d1440"
+   ],
+   "id": "TS3007d.11",
+   "evidence_acts": [
+    "TS3007d.A.dialog-act.dharshi.409",
+    "TS3007d.A.dialog-act.dharshi.496"
+   ],
+   "time": "39:02"
+  },
+  {
+   "statement": "A touch-screen will be included in the product.",
+   "status": "agreed",
+   "evidence": [
+    "d1383",
+    "d1443"
+   ],
+   "id": "TS3007d.12",
+   "evidence_acts": [
+    "TS3007d.B.dialog-act.dharshi.396",
+    "TS3007d.B.dialog-act.dharshi.410"
+   ],
+   "time": "42:21"
+  }
+ ],
+ "dropped_unsupported": 0,
+ "raw_count": 23,
+ "split_retries": 0,
+ "seconds": 70.0
+}

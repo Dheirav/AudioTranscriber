@@ -1,0 +1,155 @@
+{
+ "meeting": "TS3006c",
+ "decisions": [
+  {
+   "statement": "The remote control should have a fancy look-and-feel.",
+   "status": "agreed",
+   "evidence": [
+    "d95",
+    "d101",
+    "d486",
+    "d497",
+    "d502"
+   ],
+   "id": "TS3006c.1",
+   "evidence_acts": [
+    "TS3006c.C.dialog-act.dharshi.21",
+    "TS3006c.D.dialog-act.dharshi.58",
+    "TS3006c.A.dialog-act.dharshi.131",
+    "TS3006c.C.dialog-act.dharshi.153",
+    "TS3006c.C.dialog-act.dharshi.154"
+   ],
+   "time": "05:06"
+  },
+  {
+   "statement": "The case will be double curved.",
+   "status": "agreed",
+   "evidence": [
+    "d245",
+    "d331",
+    "d332",
+    "d333",
+    "d334",
+    "d335",
+    "d561",
+    "d632",
+    "d649",
+    "d654",
+    "d738",
+    "d750",
+    "d836",
+    "d840",
+    "d927",
+    "d928",
+    "d1175",
+    "d1186",
+    "d1193",
+    "d1204",
+    "d1214",
+    "d1226"
+   ],
+   "id": "TS3006c.2",
+   "evidence_acts": [
+    "TS3006c.D.dialog-act.dharshi.95",
+    "TS3006c.A.dialog-act.dharshi.81",
+    "TS3006c.D.dialog-act.dharshi.103",
+    "TS3006c.A.dialog-act.dharshi.82",
+    "TS3006c.D.dialog-act.dharshi.104",
+    "TS3006c.C.dialog-act.dharshi.99",
+    "TS3006c.A.dialog-act.dharshi.152",
+    "TS3006c.A.dialog-act.dharshi.176",
+    "TS3006c.C.dialog-act.dharshi.210",
+    "TS3006c.A.dialog-act.dharshi.183",
+    "TS3006c.C.dialog-act.dharshi.238",
+    "TS3006c.D.dialog-act.dharshi.217",
+    "TS3006c.B.dialog-act.dharshi.167",
+    "TS3006c.D.dialog-act.dharshi.251",
+    "TS3006c.D.dialog-act.dharshi.285",
+    "TS3006c.C.dialog-act.dharshi.273",
+    "TS3006c.D.dialog-act.dharshi.344",
+    "TS3006c.B.dialog-act.dharshi.236",
+    "TS3006c.D.dialog-act.dharshi.348",
+    "TS3006c.D.dialog-act.dharshi.351",
+    "TS3006c.B.dialog-act.dharshi.250",
+    "TS3006c.C.dialog-act.dharshi.367"
+   ],
+   "time": "11:31"
+  },
+  {
+   "statement": "The interface type for the remote control will include a menu with an arrow to indicate submenus.",
+   "status": "agreed",
+   "evidence": [
+    "d392",
+    "d398",
+    "d401",
+    "d405",
+    "d489",
+    "d507"
+   ],
+   "id": "TS3006c.3",
+   "evidence_acts": [
+    "TS3006c.D.dialog-act.dharshi.122",
+    "TS3006c.C.dialog-act.dharshi.117",
+    "TS3006c.B.dialog-act.dharshi.89",
+    "TS3006c.D.dialog-act.dharshi.125",
+    "TS3006c.D.dialog-act.dharshi.140",
+    "TS3006c.C.dialog-act.dharshi.157"
+   ],
+   "time": "16:59"
+  },
+  {
+   "statement": "The product will not have a flipping mechanism.",
+   "status": "agreed",
+   "evidence": [
+    "d1195",
+    "d1206",
+    "d1217",
+    "d1228",
+    "d1236",
+    "d1248"
+   ],
+   "id": "TS3006c.4",
+   "evidence_acts": [
+    "TS3006c.B.dialog-act.dharshi.238",
+    "TS3006c.B.dialog-act.dharshi.244",
+    "TS3006c.D.dialog-act.dharshi.356",
+    "TS3006c.B.dialog-act.dharshi.254",
+    "TS3006c.B.dialog-act.dharshi.258",
+    "TS3006c.A.dialog-act.dharshi.339"
+   ],
+   "time": "39:54"
+  },
+  {
+   "statement": "The target group is people not sixteen years old and responsible enough to have a mobile phone.",
+   "status": "agreed",
+   "evidence": [
+    "d1247",
+    "d1251"
+   ],
+   "id": "TS3006c.5",
+   "evidence_acts": [
+    "TS3006c.A.dialog-act.dharshi.338",
+    "TS3006c.B.dialog-act.dharshi.261"
+   ],
+   "time": "41:19"
+  },
+  {
+   "statement": "The product will be named 'The Real Remote'.",
+   "status": "agreed",
+   "evidence": [
+    "d1263",
+    "d1270"
+   ],
+   "id": "TS3006c.6",
+   "evidence_acts": [
+    "TS3006c.C.dialog-act.dharshi.377",
+    "TS3006c.C.dialog-act.dharshi.379"
+   ],
+   "time": "41:44"
+  }
+ ],
+ "dropped_unsupported": 2,
+ "raw_count": 17,
+ "split_retries": 0,
+ "seconds": 60.5
+}

@@ -1,0 +1,265 @@
+{
+ "meeting": "TS3003d",
+ "decisions": [
+  {
+   "statement": "The remote control will have an on-off button, volume and channel selectors, a mute button (which could be replaced by pressing the volume-down button twice), a help button, zero to one to zero buttons, a teletext button, a subtitles button, and a company logo.",
+   "status": "agreed",
+   "evidence": [
+    "d42",
+    "d80",
+    "d86",
+    "d113"
+   ],
+   "id": "TS3003d.1",
+   "evidence_acts": [
+    "TS3003d.C.dialog-act.vkaraisk.5",
+    "TS3003d.B.dialog-act.vkaraisk.15",
+    "TS3003d.C.dialog-act.vkaraisk.25",
+    "TS3003d.D.dialog-act.vkaraisk.14"
+   ],
+   "time": "02:37"
+  },
+  {
+   "statement": "The buttons will be equal-sized, round, with a little logo on it for the volume and channel selectors.",
+   "status": "agreed",
+   "evidence": [
+    "d125",
+    "d142",
+    "d143",
+    "d147"
+   ],
+   "id": "TS3003d.2",
+   "evidence_acts": [
+    "TS3003d.C.dialog-act.vkaraisk.35",
+    "TS3003d.C.dialog-act.vkaraisk.38",
+    "TS3003d.B.dialog-act.vkaraisk.39",
+    "TS3003d.C.dialog-act.vkaraisk.40"
+   ],
+   "time": "06:27"
+  },
+  {
+   "statement": "The remote control will have a single curved design, which is good for design and also for the display to have a prominent place on the remote control.",
+   "status": "agreed",
+   "evidence": [
+    "d176",
+    "d180",
+    "d182",
+    "d498",
+    "d510",
+    "d526",
+    "d537",
+    "d546",
+    "d553",
+    "d578"
+   ],
+   "id": "TS3003d.3",
+   "evidence_acts": [
+    "TS3003d.C.dialog-act.vkaraisk.42",
+    "TS3003d.A.dialog-act.vkaraisk.85",
+    "TS3003d.A.dialog-act.vkaraisk.87",
+    "TS3003d.A.dialog-act.vkaraisk.238",
+    "TS3003d.A.dialog-act.vkaraisk.243",
+    "TS3003d.A.dialog-act.vkaraisk.252",
+    "TS3003d.D.dialog-act.vkaraisk.86",
+    "TS3003d.D.dialog-act.vkaraisk.90",
+    "TS3003d.A.dialog-act.vkaraisk.264",
+    "TS3003d.A.dialog-act.vkaraisk.278"
+   ],
+   "time": "08:25"
+  },
+  {
+   "statement": "The case material will be plastic, which is the cheapest option available.",
+   "status": "agreed",
+   "evidence": [
+    "d183",
+    "d194"
+   ],
+   "id": "TS3003d.4",
+   "evidence_acts": [
+    "TS3003d.A.dialog-act.vkaraisk.88",
+    "TS3003d.A.dialog-act.vkaraisk.96"
+   ],
+   "time": "08:38"
+  },
+  {
+   "statement": "The remote control will have five buttons.",
+   "status": "agreed",
+   "evidence": [
+    "d467",
+    "d470"
+   ],
+   "id": "TS3003d.5",
+   "evidence_acts": [
+    "TS3003d.B.dialog-act.vkaraisk.112",
+    "TS3003d.D.dialog-act.vkaraisk.72"
+   ],
+   "time": "21:23"
+  },
+  {
+   "statement": "The remote control will include a scroll wheel for channel and volume control.",
+   "status": "agreed",
+   "evidence": [
+    "d453",
+    "d469",
+    "d498",
+    "d501",
+    "d513",
+    "d514"
+   ],
+   "id": "TS3003d.6",
+   "evidence_acts": [
+    "TS3003d.C.dialog-act.vkaraisk.80",
+    "TS3003d.C.dialog-act.vkaraisk.86",
+    "TS3003d.A.dialog-act.vkaraisk.238",
+    "TS3003d.D.dialog-act.vkaraisk.76",
+    "TS3003d.D.dialog-act.vkaraisk.79",
+    "TS3003d.A.dialog-act.vkaraisk.245"
+   ],
+   "time": "20:31"
+  },
+  {
+   "statement": "The design will include a scroll button and help function.",
+   "status": "agreed",
+   "evidence": [
+    "d526",
+    "d527"
+   ],
+   "id": "TS3003d.7",
+   "evidence_acts": [
+    "TS3003d.A.dialog-act.vkaraisk.252",
+    "TS3003d.A.dialog-act.vkaraisk.253"
+   ],
+   "time": "23:27"
+  },
+  {
+   "statement": "The product evaluation criteria are: fancy, innovative, easy to use, functional, cost, target group, recognizability.",
+   "status": "agreed",
+   "evidence": [
+    "d611",
+    "d613",
+    "d615",
+    "d617",
+    "d619",
+    "d620",
+    "d643",
+    "d645",
+    "d648",
+    "d650",
+    "d652",
+    "d653",
+    "d662",
+    "d663",
+    "d667",
+    "d669",
+    "d685",
+    "d686",
+    "d687",
+    "d688",
+    "d693",
+    "d704",
+    "d705",
+    "d707",
+    "d710",
+    "d713",
+    "d728",
+    "d735",
+    "d740",
+    "d741"
+   ],
+   "id": "TS3003d.8",
+   "evidence_acts": [
+    "TS3003d.D.dialog-act.vkaraisk.107",
+    "TS3003d.D.dialog-act.vkaraisk.109",
+    "TS3003d.D.dialog-act.vkaraisk.111",
+    "TS3003d.D.dialog-act.vkaraisk.113",
+    "TS3003d.D.dialog-act.vkaraisk.115",
+    "TS3003d.D.dialog-act.vkaraisk.116",
+    "TS3003d.D.dialog-act.vkaraisk.127",
+    "TS3003d.D.dialog-act.vkaraisk.129",
+    "TS3003d.D.dialog-act.vkaraisk.130",
+    "TS3003d.A.dialog-act.vkaraisk.309",
+    "TS3003d.C.dialog-act.vkaraisk.103",
+    "TS3003d.A.dialog-act.vkaraisk.311",
+    "TS3003d.B.dialog-act.vkaraisk.146",
+    "TS3003d.A.dialog-act.vkaraisk.317",
+    "TS3003d.B.dialog-act.vkaraisk.147",
+    "TS3003d.C.dialog-act.vkaraisk.105",
+    "TS3003d.B.dialog-act.vkaraisk.153",
+    "TS3003d.D.dialog-act.vkaraisk.143",
+    "TS3003d.D.dialog-act.vkaraisk.144",
+    "TS3003d.A.dialog-act.vkaraisk.323",
+    "TS3003d.C.dialog-act.vkaraisk.109",
+    "TS3003d.C.dialog-act.vkaraisk.112",
+    "TS3003d.B.dialog-act.vkaraisk.156",
+    "TS3003d.A.dialog-act.vkaraisk.328",
+    "TS3003d.B.dialog-act.vkaraisk.157",
+    "TS3003d.B.dialog-act.vkaraisk.159",
+    "TS3003d.D.dialog-act.vkaraisk.161",
+    "TS3003d.A.dialog-act.vkaraisk.337",
+    "TS3003d.A.dialog-act.vkaraisk.340",
+    "TS3003d.D.dialog-act.vkaraisk.166"
+   ],
+   "time": "26:53"
+  },
+  {
+   "statement": "The project process should have had the finance thingy a lot earlier in the design phase.",
+   "status": "agreed",
+   "evidence": [
+    "d784",
+    "d790"
+   ],
+   "id": "TS3003d.9",
+   "evidence_acts": [
+    "TS3003d.D.dialog-act.vkaraisk.186",
+    "TS3003d.B.dialog-act.vkaraisk.170"
+   ],
+   "time": "33:06"
+  },
+  {
+   "statement": "Internet access is restricted for the product.",
+   "status": "agreed",
+   "evidence": [
+    "d793",
+    "d795"
+   ],
+   "id": "TS3003d.10",
+   "evidence_acts": [
+    "TS3003d.A.dialog-act.vkaraisk.363",
+    "TS3003d.D.dialog-act.vkaraisk.188"
+   ],
+   "time": "33:31"
+  },
+  {
+   "statement": "The project evaluation will be conducted after production.",
+   "status": "agreed",
+   "evidence": [
+    "d728",
+    "d806"
+   ],
+   "id": "TS3003d.11",
+   "evidence_acts": [
+    "TS3003d.D.dialog-act.vkaraisk.161",
+    "TS3003d.B.dialog-act.vkaraisk.174"
+   ],
+   "time": "30:43"
+  },
+  {
+   "statement": "Flip-over or a more precise digitizer is preferred over the smart-board for sharing information.",
+   "status": "agreed",
+   "evidence": [
+    "d849",
+    "d853"
+   ],
+   "id": "TS3003d.12",
+   "evidence_acts": [
+    "TS3003d.A.dialog-act.vkaraisk.382",
+    "TS3003d.B.dialog-act.vkaraisk.189"
+   ],
+   "time": "35:42"
+  }
+ ],
+ "dropped_unsupported": 0,
+ "raw_count": 22,
+ "split_retries": 0,
+ "seconds": 69.5
+}

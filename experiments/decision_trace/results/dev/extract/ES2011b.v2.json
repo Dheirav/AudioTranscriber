@@ -1,0 +1,135 @@
+{
+ "meeting": "ES2011b",
+ "decisions": [
+  {
+   "statement": "Teletext is off the list.",
+   "status": "agreed",
+   "evidence": [
+    "d192",
+    "d193"
+   ],
+   "id": "ES2011b.1",
+   "evidence_acts": [
+    "ES2011b.A.dialog-act.dharshi.46",
+    "ES2011b.A.dialog-act.dharshi.47"
+   ],
+   "time": "13:23"
+  },
+  {
+   "statement": "The remote should be used only for television, no extra internet features.",
+   "status": "agreed",
+   "evidence": [
+    "d190",
+    "d191",
+    "d239",
+    "d241",
+    "d250",
+    "d252",
+    "d253"
+   ],
+   "id": "ES2011b.2",
+   "evidence_acts": [
+    "ES2011b.A.dialog-act.dharshi.44",
+    "ES2011b.A.dialog-act.dharshi.45",
+    "ES2011b.B.dialog-act.dharshi.56",
+    "ES2011b.A.dialog-act.dharshi.66",
+    "ES2011b.A.dialog-act.dharshi.68",
+    "ES2011b.D.dialog-act.dharshi.82",
+    "ES2011b.A.dialog-act.dharshi.69"
+   ],
+   "time": "13:12"
+  },
+  {
+   "statement": "Incorporate the corporate image of silver and yellow colors into the design.",
+   "status": "agreed",
+   "evidence": [
+    "d196",
+    "d197"
+   ],
+   "id": "ES2011b.3",
+   "evidence_acts": [
+    "ES2011b.A.dialog-act.dharshi.50",
+    "ES2011b.A.dialog-act.dharshi.51"
+   ],
+   "time": "13:43"
+  },
+  {
+   "statement": "The target group is people aged 19 to 35, including teenagers and young professionals.",
+   "status": "agreed",
+   "evidence": [
+    "d225",
+    "d226",
+    "d290",
+    "d294"
+   ],
+   "id": "ES2011b.4",
+   "evidence_acts": [
+    "ES2011b.C.dialog-act.dharshi.56",
+    "ES2011b.A.dialog-act.dharshi.63",
+    "ES2011b.B.dialog-act.dharshi.73",
+    "ES2011b.D.dialog-act.dharshi.92"
+   ],
+   "time": "14:54"
+  },
+  {
+   "statement": "The location function will use a separate sender on the TV or wall, and a buzzer on the remote.",
+   "status": "agreed",
+   "evidence": [
+    "d261",
+    "d268",
+    "d269",
+    "d270",
+    "d273",
+    "d275",
+    "d280",
+    "d283",
+    "d318",
+    "d325",
+    "d409",
+    "d437",
+    "d451",
+    "d482",
+    "d598",
+    "d601"
+   ],
+   "id": "ES2011b.5",
+   "evidence_acts": [
+    "ES2011b.C.dialog-act.dharshi.65",
+    "ES2011b.D.dialog-act.dharshi.86",
+    "ES2011b.C.dialog-act.dharshi.68",
+    "ES2011b.A.dialog-act.dharshi.72",
+    "ES2011b.A.dialog-act.dharshi.74",
+    "ES2011b.A.dialog-act.dharshi.73",
+    "ES2011b.D.dialog-act.dharshi.88",
+    "ES2011b.B.dialog-act.dharshi.71",
+    "ES2011b.D.dialog-act.dharshi.105",
+    "ES2011b.D.dialog-act.dharshi.107",
+    "ES2011b.D.dialog-act.dharshi.130",
+    "ES2011b.A.dialog-act.dharshi.121",
+    "ES2011b.A.dialog-act.dharshi.125",
+    "ES2011b.C.dialog-act.dharshi.144",
+    "ES2011b.A.dialog-act.dharshi.164",
+    "ES2011b.A.dialog-act.dharshi.165"
+   ],
+   "time": "15:49"
+  },
+  {
+   "statement": "the remote control will have a button on the TV or another place with power to send out a signal.",
+   "status": "agreed",
+   "evidence": [
+    "d261",
+    "d273"
+   ],
+   "id": "ES2011b.6",
+   "evidence_acts": [
+    "ES2011b.C.dialog-act.dharshi.65",
+    "ES2011b.A.dialog-act.dharshi.74"
+   ],
+   "time": "15:49"
+  }
+ ],
+ "dropped_unsupported": 0,
+ "raw_count": 15,
+ "split_retries": 0,
+ "seconds": 49.0
+}

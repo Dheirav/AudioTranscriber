@@ -1,0 +1,101 @@
+{
+ "meeting": "TS3003b",
+ "decisions": [
+  {
+   "statement": "Large, simple buttons will be used for selecting devices.",
+   "status": "agreed",
+   "evidence": [
+    "d186",
+    "d204",
+    "d207",
+    "d214",
+    "d300",
+    "d306",
+    "d311",
+    "d502",
+    "d517"
+   ],
+   "id": "TS3003b.1",
+   "evidence_acts": [
+    "TS3003b.B.dialog-act.vkaraisk.41",
+    "TS3003b.A.dialog-act.vkaraisk.64",
+    "TS3003b.B.dialog-act.vkaraisk.60",
+    "TS3003b.B.dialog-act.vkaraisk.67",
+    "TS3003b.A.dialog-act.vkaraisk.91",
+    "TS3003b.A.dialog-act.vkaraisk.95",
+    "TS3003b.A.dialog-act.vkaraisk.100",
+    "TS3003b.A.dialog-act.vkaraisk.190",
+    "TS3003b.A.dialog-act.vkaraisk.196"
+   ],
+   "time": "11:47"
+  },
+  {
+   "statement": "The on-off button should be red and kept as is.",
+   "status": "agreed",
+   "evidence": [
+    "d181",
+    "d183"
+   ],
+   "id": "TS3003b.2",
+   "evidence_acts": [
+    "TS3003b.B.dialog-act.vkaraisk.36",
+    "TS3003b.B.dialog-act.vkaraisk.38"
+   ],
+   "time": "11:23"
+  },
+  {
+   "statement": "We will use default materials, simple plastics.",
+   "status": "agreed",
+   "evidence": [
+    "d280",
+    "d281",
+    "d282"
+   ],
+   "id": "TS3003b.3",
+   "evidence_acts": [
+    "TS3003b.C.dialog-act.vkaraisk.33",
+    "TS3003b.C.dialog-act.vkaraisk.34",
+    "TS3003b.C.dialog-act.vkaraisk.35"
+   ],
+   "time": "16:26"
+  },
+  {
+   "statement": "Teletext feature will be included in the remote control.",
+   "status": "agreed",
+   "evidence": [
+    "d427",
+    "d430",
+    "d431",
+    "d609",
+    "d621"
+   ],
+   "id": "TS3003b.4",
+   "evidence_acts": [
+    "TS3003b.A.dialog-act.vkaraisk.160",
+    "TS3003b.A.dialog-act.vkaraisk.162",
+    "TS3003b.A.dialog-act.vkaraisk.163",
+    "TS3003b.D.dialog-act.vkaraisk.205",
+    "TS3003b.A.dialog-act.vkaraisk.240"
+   ],
+   "time": "24:30"
+  },
+  {
+   "statement": "The target users are elderly people above sixty years old.",
+   "status": "agreed",
+   "evidence": [
+    "d643",
+    "d658"
+   ],
+   "id": "TS3003b.5",
+   "evidence_acts": [
+    "TS3003b.A.dialog-act.vkaraisk.255",
+    "TS3003b.A.dialog-act.vkaraisk.263"
+   ],
+   "time": "33:13"
+  }
+ ],
+ "dropped_unsupported": 0,
+ "raw_count": 9,
+ "split_retries": 0,
+ "seconds": 28.3
+}

@@ -1,0 +1,157 @@
+{
+ "meeting": "IS1009d",
+ "decisions": [
+  {
+   "statement": "The remote control will include a speech recognition feature.",
+   "status": "agreed",
+   "evidence": [
+    "d46",
+    "d47",
+    "d278",
+    "d304"
+   ],
+   "id": "IS1009d.1",
+   "evidence_acts": [
+    "IS1009d.A.dialog-act.dharshi.38",
+    "IS1009d.A.dialog-act.dharshi.39",
+    "IS1009d.D.dialog-act.dharshi.86",
+    "IS1009d.A.dialog-act.dharshi.83"
+   ],
+   "time": "05:12"
+  },
+  {
+   "statement": "The remote control should be battery-operated and have an integrated circuit board.",
+   "status": "agreed",
+   "evidence": [
+    "d30",
+    "d35",
+    "d343",
+    "d356"
+   ],
+   "id": "IS1009d.2",
+   "evidence_acts": [
+    "IS1009d.A.dialog-act.dharshi.24",
+    "IS1009d.A.dialog-act.dharshi.27",
+    "IS1009d.A.dialog-act.dharshi.111",
+    "IS1009d.C.dialog-act.dharshi.75"
+   ],
+   "time": "03:09"
+  },
+  {
+   "statement": "The design will be compact, strong, and trendy with push buttons.",
+   "status": "agreed",
+   "evidence": [
+    "d42",
+    "d48",
+    "d69",
+    "d73",
+    "d80",
+    "d82",
+    "d247",
+    "d250",
+    "d253",
+    "d256",
+    "d263",
+    "d570",
+    "d583",
+    "d584",
+    "d586",
+    "d602",
+    "d604",
+    "d610",
+    "d619",
+    "d628",
+    "d634",
+    "d637",
+    "d639",
+    "d640",
+    "d651",
+    "d672"
+   ],
+   "id": "IS1009d.3",
+   "evidence_acts": [
+    "IS1009d.A.dialog-act.dharshi.34",
+    "IS1009d.A.dialog-act.dharshi.40",
+    "IS1009d.C.dialog-act.dharshi.12",
+    "IS1009d.D.dialog-act.dharshi.12",
+    "IS1009d.C.dialog-act.dharshi.19",
+    "IS1009d.C.dialog-act.dharshi.21",
+    "IS1009d.B.dialog-act.dharshi.65",
+    "IS1009d.B.dialog-act.dharshi.66",
+    "IS1009d.B.dialog-act.dharshi.67",
+    "IS1009d.C.dialog-act.dharshi.55",
+    "IS1009d.B.dialog-act.dharshi.70",
+    "IS1009d.D.dialog-act.dharshi.201",
+    "IS1009d.D.dialog-act.dharshi.210",
+    "IS1009d.D.dialog-act.dharshi.211",
+    "IS1009d.D.dialog-act.dharshi.213",
+    "IS1009d.A.dialog-act.dharshi.190",
+    "IS1009d.A.dialog-act.dharshi.191",
+    "IS1009d.D.dialog-act.dharshi.225",
+    "IS1009d.C.dialog-act.dharshi.122",
+    "IS1009d.A.dialog-act.dharshi.196",
+    "IS1009d.D.dialog-act.dharshi.239",
+    "IS1009d.D.dialog-act.dharshi.241",
+    "IS1009d.D.dialog-act.dharshi.243",
+    "IS1009d.C.dialog-act.dharshi.126",
+    "IS1009d.C.dialog-act.dharshi.129",
+    "IS1009d.C.dialog-act.dharshi.139"
+   ],
+   "time": "04:52"
+  },
+  {
+   "statement": "The remote control will include a menu button to adjust screen settings like color, sharpness, and brightness.",
+   "status": "agreed",
+   "evidence": [
+    "d106",
+    "d112",
+    "d117",
+    "d126",
+    "d129",
+    "d130",
+    "d138",
+    "d145",
+    "d371",
+    "d380",
+    "d418",
+    "d426"
+   ],
+   "id": "IS1009d.4",
+   "evidence_acts": [
+    "IS1009d.B.dialog-act.dharshi.13",
+    "IS1009d.B.dialog-act.dharshi.16",
+    "IS1009d.B.dialog-act.dharshi.19",
+    "IS1009d.B.dialog-act.dharshi.23",
+    "IS1009d.B.dialog-act.dharshi.25",
+    "IS1009d.D.dialog-act.dharshi.31",
+    "IS1009d.B.dialog-act.dharshi.32",
+    "IS1009d.B.dialog-act.dharshi.35",
+    "IS1009d.A.dialog-act.dharshi.125",
+    "IS1009d.A.dialog-act.dharshi.129",
+    "IS1009d.A.dialog-act.dharshi.146",
+    "IS1009d.D.dialog-act.dharshi.123"
+   ],
+   "time": "07:45"
+  },
+  {
+   "statement": "The product will not have a voice recognizer.",
+   "status": "agreed",
+   "evidence": [
+    "d511",
+    "d532",
+    "d537"
+   ],
+   "id": "IS1009d.5",
+   "evidence_acts": [
+    "IS1009d.A.dialog-act.dharshi.167",
+    "IS1009d.D.dialog-act.dharshi.183",
+    "IS1009d.D.dialog-act.dharshi.184"
+   ],
+   "time": "21:57"
+  }
+ ],
+ "dropped_unsupported": 0,
+ "raw_count": 19,
+ "split_retries": 0,
+ "seconds": 58.0
+}

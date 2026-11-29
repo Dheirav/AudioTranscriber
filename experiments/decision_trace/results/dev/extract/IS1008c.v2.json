@@ -1,0 +1,83 @@
+{
+ "meeting": "IS1008c",
+ "decisions": [
+  {
+   "statement": "The remote control will be made of wood, specifically mahogany red.",
+   "status": "agreed",
+   "evidence": [
+    "d79",
+    "d83",
+    "d146",
+    "d415",
+    "d417",
+    "d419",
+    "d420",
+    "d421"
+   ],
+   "id": "IS1008c.1",
+   "evidence_acts": [
+    "IS1008c.C.dialog-act.s9553330.60",
+    "IS1008c.C.dialog-act.s9553330.64",
+    "IS1008c.D.dialog-act.s9553330.30",
+    "IS1008c.C.dialog-act.s9553330.182",
+    "IS1008c.C.dialog-act.s9553330.183",
+    "IS1008c.B.dialog-act.s9553330.138",
+    "IS1008c.C.dialog-act.s9553330.185",
+    "IS1008c.A.dialog-act.s9553330.95"
+   ],
+   "time": "05:38"
+  },
+  {
+   "statement": "The remote control will have a simple design.",
+   "status": "proposed",
+   "evidence": [
+    "d250",
+    "d286"
+   ],
+   "id": "IS1008c.2",
+   "evidence_acts": [
+    "IS1008c.A.dialog-act.s9553330.52",
+    "IS1008c.D.dialog-act.s9553330.79"
+   ],
+   "time": "15:04"
+  },
+  {
+   "statement": "The buttons will be made of rubber, not wood.",
+   "status": "agreed",
+   "evidence": [
+    "d422",
+    "d423",
+    "d424"
+   ],
+   "id": "IS1008c.3",
+   "evidence_acts": [
+    "IS1008c.C.dialog-act.s9553330.186",
+    "IS1008c.A.dialog-act.s9553330.96",
+    "IS1008c.A.dialog-act.s9553330.97"
+   ],
+   "time": "23:31"
+  },
+  {
+   "statement": "The design will remain simple until the cost of adding a display is determined.",
+   "status": "agreed",
+   "evidence": [
+    "d418",
+    "d425",
+    "d429",
+    "d430"
+   ],
+   "id": "IS1008c.4",
+   "evidence_acts": [
+    "IS1008c.D.dialog-act.s9553330.123",
+    "IS1008c.C.dialog-act.s9553330.187",
+    "IS1008c.A.dialog-act.s9553330.101",
+    "IS1008c.B.dialog-act.s9553330.139"
+   ],
+   "time": "23:22"
+  }
+ ],
+ "dropped_unsupported": 0,
+ "raw_count": 5,
+ "split_retries": 0,
+ "seconds": 20.6
+}

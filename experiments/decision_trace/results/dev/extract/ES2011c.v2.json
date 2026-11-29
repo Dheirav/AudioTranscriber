@@ -1,0 +1,149 @@
+{
+ "meeting": "ES2011c",
+ "decisions": [
+  {
+   "statement": "The remote control will have a wheel for navigation.",
+   "status": "agreed",
+   "evidence": [
+    "d137",
+    "d142"
+   ],
+   "id": "ES2011c.1",
+   "evidence_acts": [
+    "ES2011c.C.dialog-act.dharshi.39",
+    "ES2011c.C.dialog-act.dharshi.44"
+   ],
+   "time": "09:45"
+  },
+  {
+   "statement": "The remote control will not have a screen display on the device itself.",
+   "status": "agreed",
+   "evidence": [
+    "d159",
+    "d186",
+    "d291",
+    "d304",
+    "d315",
+    "d326"
+   ],
+   "id": "ES2011c.2",
+   "evidence_acts": [
+    "ES2011c.C.dialog-act.dharshi.56",
+    "ES2011c.C.dialog-act.dharshi.71",
+    "ES2011c.A.dialog-act.dharshi.81",
+    "ES2011c.C.dialog-act.dharshi.128",
+    "ES2011c.B.dialog-act.dharshi.64",
+    "ES2011c.A.dialog-act.dharshi.94"
+   ],
+   "time": "10:17"
+  },
+  {
+   "statement": "The remote control will be small and circular in shape, with a cover for buttons that are not frequently used.",
+   "status": "agreed",
+   "evidence": [
+    "d308",
+    "d310",
+    "d311",
+    "d324"
+   ],
+   "id": "ES2011c.3",
+   "evidence_acts": [
+    "ES2011c.A.dialog-act.dharshi.86",
+    "ES2011c.A.dialog-act.dharshi.88",
+    "ES2011c.A.dialog-act.dharshi.89",
+    "ES2011c.C.dialog-act.dharshi.137"
+   ],
+   "time": "14:52"
+  },
+  {
+   "statement": "The remote control will have a touch-based graphical interface instead of buttons for menu access.",
+   "status": "agreed",
+   "evidence": [
+    "d375",
+    "d386",
+    "d390",
+    "d391",
+    "d426",
+    "d430",
+    "d438",
+    "d459",
+    "d461",
+    "d473",
+    "d480",
+    "d492",
+    "d497",
+    "d503",
+    "d528",
+    "d531",
+    "d536"
+   ],
+   "id": "ES2011c.4",
+   "evidence_acts": [
+    "ES2011c.C.dialog-act.dharshi.165",
+    "ES2011c.A.dialog-act.dharshi.106",
+    "ES2011c.C.dialog-act.dharshi.170",
+    "ES2011c.D.dialog-act.dharshi.75",
+    "ES2011c.A.dialog-act.dharshi.117",
+    "ES2011c.D.dialog-act.dharshi.86",
+    "ES2011c.C.dialog-act.dharshi.188",
+    "ES2011c.A.dialog-act.dharshi.128",
+    "ES2011c.C.dialog-act.dharshi.197",
+    "ES2011c.A.dialog-act.dharshi.135",
+    "ES2011c.C.dialog-act.dharshi.203",
+    "ES2011c.D.dialog-act.dharshi.104",
+    "ES2011c.D.dialog-act.dharshi.108",
+    "ES2011c.D.dialog-act.dharshi.112",
+    "ES2011c.A.dialog-act.dharshi.157",
+    "ES2011c.C.dialog-act.dharshi.214",
+    "ES2011c.C.dialog-act.dharshi.215"
+   ],
+   "time": "16:34"
+  },
+  {
+   "statement": "The product will use batteries.",
+   "status": "agreed",
+   "evidence": [
+    "d635",
+    "d637",
+    "d640",
+    "d648",
+    "d652",
+    "d661"
+   ],
+   "id": "ES2011c.5",
+   "evidence_acts": [
+    "ES2011c.A.dialog-act.dharshi.194",
+    "ES2011c.B.dialog-act.dharshi.133",
+    "ES2011c.B.dialog-act.dharshi.135",
+    "ES2011c.B.dialog-act.dharshi.140",
+    "ES2011c.D.dialog-act.dharshi.157",
+    "ES2011c.B.dialog-act.dharshi.142"
+   ],
+   "time": "24:02"
+  },
+  {
+   "statement": "The product will have a logo on it.",
+   "status": "proposed",
+   "evidence": [
+    "d594",
+    "d597",
+    "d599",
+    "d602",
+    "d606"
+   ],
+   "id": "ES2011c.6",
+   "evidence_acts": [
+    "ES2011c.A.dialog-act.dharshi.178",
+    "ES2011c.C.dialog-act.dharshi.237",
+    "ES2011c.D.dialog-act.dharshi.144",
+    "ES2011c.A.dialog-act.dharshi.181",
+    "ES2011c.A.dialog-act.dharshi.185"
+   ],
+   "time": "22:52"
+  }
+ ],
+ "dropped_unsupported": 0,
+ "raw_count": 10,
+ "split_retries": 0,
+ "seconds": 36.7
+}

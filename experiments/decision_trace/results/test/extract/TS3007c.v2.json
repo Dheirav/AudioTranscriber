@@ -1,0 +1,225 @@
+{
+ "meeting": "TS3007c",
+ "decisions": [
+  {
+   "statement": "The remote control will use kinetic energy as the primary source with a battery as backup.",
+   "status": "agreed",
+   "evidence": [
+    "d96",
+    "d103",
+    "d125",
+    "d148",
+    "d235",
+    "d247",
+    "d254",
+    "d260"
+   ],
+   "id": "TS3007c.1",
+   "evidence_acts": [
+    "TS3007c.A.dialog-act.dharshi.43",
+    "TS3007c.C.dialog-act.dharshi.48",
+    "TS3007c.B.dialog-act.dharshi.21",
+    "TS3007c.C.dialog-act.dharshi.73",
+    "TS3007c.B.dialog-act.dharshi.32",
+    "TS3007c.B.dialog-act.dharshi.34",
+    "TS3007c.C.dialog-act.dharshi.139",
+    "TS3007c.C.dialog-act.dharshi.142"
+   ],
+   "time": "04:40"
+  },
+  {
+   "statement": "The remote control will be made of rubber.",
+   "status": "agreed",
+   "evidence": [
+    "d275",
+    "d276",
+    "d284",
+    "d315",
+    "d316",
+    "d317",
+    "d320"
+   ],
+   "id": "TS3007c.2",
+   "evidence_acts": [
+    "TS3007c.D.dialog-act.dharshi.62",
+    "TS3007c.A.dialog-act.dharshi.69",
+    "TS3007c.C.dialog-act.dharshi.156",
+    "TS3007c.C.dialog-act.dharshi.169",
+    "TS3007c.D.dialog-act.dharshi.72",
+    "TS3007c.A.dialog-act.dharshi.72",
+    "TS3007c.A.dialog-act.dharshi.73"
+   ],
+   "time": "11:15"
+  },
+  {
+   "statement": "The target audience is people below forty years old, who prefer fresh and bright colors.",
+   "status": "agreed",
+   "evidence": [
+    "d397",
+    "d398",
+    "d408"
+   ],
+   "id": "TS3007c.3",
+   "evidence_acts": [
+    "TS3007c.D.dialog-act.dharshi.115",
+    "TS3007c.A.dialog-act.dharshi.93",
+    "TS3007c.D.dialog-act.dharshi.126"
+   ],
+   "time": "15:47"
+  },
+  {
+   "statement": "The product will use a touch-screen interface with removable covers for customization.",
+   "status": "agreed",
+   "evidence": [
+    "d412",
+    "d415",
+    "d417",
+    "d421",
+    "d473",
+    "d475",
+    "d476",
+    "d481",
+    "d482",
+    "d483",
+    "d495",
+    "d502",
+    "d795",
+    "d803"
+   ],
+   "id": "TS3007c.4",
+   "evidence_acts": [
+    "TS3007c.D.dialog-act.dharshi.128",
+    "TS3007c.A.dialog-act.dharshi.99",
+    "TS3007c.D.dialog-act.dharshi.130",
+    "TS3007c.D.dialog-act.dharshi.134",
+    "TS3007c.B.dialog-act.dharshi.78",
+    "TS3007c.B.dialog-act.dharshi.80",
+    "TS3007c.B.dialog-act.dharshi.81",
+    "TS3007c.B.dialog-act.dharshi.86",
+    "TS3007c.B.dialog-act.dharshi.87",
+    "TS3007c.B.dialog-act.dharshi.88",
+    "TS3007c.B.dialog-act.dharshi.101",
+    "TS3007c.B.dialog-act.dharshi.108",
+    "TS3007c.A.dialog-act.dharshi.196",
+    "TS3007c.A.dialog-act.dharshi.202"
+   ],
+   "time": "16:31"
+  },
+  {
+   "statement": "The product will have a hard rubber casing to ensure safety when dropped.",
+   "status": "agreed",
+   "evidence": [
+    "d420",
+    "d423",
+    "d426",
+    "d427",
+    "d429",
+    "d465",
+    "d467",
+    "d468",
+    "d470",
+    "d810",
+    "d826"
+   ],
+   "id": "TS3007c.5",
+   "evidence_acts": [
+    "TS3007c.D.dialog-act.dharshi.133",
+    "TS3007c.D.dialog-act.dharshi.136",
+    "TS3007c.B.dialog-act.dharshi.67",
+    "TS3007c.A.dialog-act.dharshi.102",
+    "TS3007c.B.dialog-act.dharshi.68",
+    "TS3007c.D.dialog-act.dharshi.160",
+    "TS3007c.C.dialog-act.dharshi.201",
+    "TS3007c.D.dialog-act.dharshi.161",
+    "TS3007c.B.dialog-act.dharshi.74",
+    "TS3007c.D.dialog-act.dharshi.254",
+    "TS3007c.C.dialog-act.dharshi.260"
+   ],
+   "time": "16:57"
+  },
+  {
+   "statement": "The product will include speech recognition functionality, despite the high cost.",
+   "status": "agreed",
+   "evidence": [
+    "d435",
+    "d438",
+    "d441",
+    "d446",
+    "d449"
+   ],
+   "id": "TS3007c.6",
+   "evidence_acts": [
+    "TS3007c.A.dialog-act.dharshi.105",
+    "TS3007c.A.dialog-act.dharshi.106",
+    "TS3007c.B.dialog-act.dharshi.70",
+    "TS3007c.A.dialog-act.dharshi.109",
+    "TS3007c.D.dialog-act.dharshi.150"
+   ],
+   "time": "17:44"
+  },
+  {
+   "statement": "The back-and-forth button will be put in the menu structure, not on the main remote.",
+   "status": "agreed",
+   "evidence": [
+    "d538",
+    "d541"
+   ],
+   "id": "TS3007c.7",
+   "evidence_acts": [
+    "TS3007c.B.dialog-act.dharshi.133",
+    "TS3007c.A.dialog-act.dharshi.122"
+   ],
+   "time": "23:45"
+  },
+  {
+   "statement": "Parental control is an optional feature that can be installed through a profile option.",
+   "status": "agreed",
+   "evidence": [
+    "d609",
+    "d620",
+    "d786",
+    "d803"
+   ],
+   "id": "TS3007c.8",
+   "evidence_acts": [
+    "TS3007c.D.dialog-act.dharshi.197",
+    "TS3007c.D.dialog-act.dharshi.202",
+    "TS3007c.D.dialog-act.dharshi.245",
+    "TS3007c.A.dialog-act.dharshi.202"
+   ],
+   "time": "26:37"
+  },
+  {
+   "statement": "Games will be included as a secondary feature, but not voice recognition.",
+   "status": "agreed",
+   "evidence": [
+    "d704",
+    "d718"
+   ],
+   "id": "TS3007c.9",
+   "evidence_acts": [
+    "TS3007c.A.dialog-act.dharshi.176",
+    "TS3007c.A.dialog-act.dharshi.182"
+   ],
+   "time": "31:04"
+  },
+  {
+   "statement": "The games are included in the product.",
+   "status": "agreed",
+   "evidence": [
+    "d798",
+    "d803"
+   ],
+   "id": "TS3007c.10",
+   "evidence_acts": [
+    "TS3007c.A.dialog-act.dharshi.199",
+    "TS3007c.A.dialog-act.dharshi.202"
+   ],
+   "time": "34:42"
+  }
+ ],
+ "dropped_unsupported": 0,
+ "raw_count": 17,
+ "split_retries": 0,
+ "seconds": 55.8
+}

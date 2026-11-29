@@ -1,0 +1,55 @@
+{
+ "meeting": "IS1009a",
+ "decisions": [
+  {
+   "statement": "The project will be a new remote control.",
+   "status": "agreed",
+   "evidence": [
+    "d46",
+    "d50"
+   ],
+   "id": "IS1009a.1",
+   "evidence_acts": [
+    "IS1009a.A.dialog-act.dharshi.26",
+    "IS1009a.D.dialog-act.dharshi.13"
+   ],
+   "time": "02:31"
+  },
+  {
+   "statement": "Remote controls should be smaller and multi-functional, controlling multiple household devices.",
+   "status": "agreed",
+   "evidence": [
+    "d138",
+    "d142",
+    "d147",
+    "d149",
+    "d175",
+    "d178",
+    "d180",
+    "d206",
+    "d213",
+    "d225",
+    "d227"
+   ],
+   "id": "IS1009a.2",
+   "evidence_acts": [
+    "IS1009a.A.dialog-act.dharshi.82",
+    "IS1009a.B.dialog-act.dharshi.21",
+    "IS1009a.A.dialog-act.dharshi.85",
+    "IS1009a.B.dialog-act.dharshi.24",
+    "IS1009a.C.dialog-act.dharshi.32",
+    "IS1009a.A.dialog-act.dharshi.92",
+    "IS1009a.C.dialog-act.dharshi.33",
+    "IS1009a.A.dialog-act.dharshi.102",
+    "IS1009a.D.dialog-act.dharshi.56",
+    "IS1009a.D.dialog-act.dharshi.60",
+    "IS1009a.C.dialog-act.dharshi.47"
+   ],
+   "time": "07:45"
+  }
+ ],
+ "dropped_unsupported": 0,
+ "raw_count": 4,
+ "split_retries": 0,
+ "seconds": 15.5
+}

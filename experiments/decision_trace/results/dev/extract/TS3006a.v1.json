@@ -1,0 +1,67 @@
+{
+ "meeting": "TS3006a",
+ "decisions": [
+  {
+   "statement": "The Industrial Designer should produce a working design.",
+   "status": "agreed",
+   "evidence": [
+    "d338",
+    "d346",
+    "d486"
+   ],
+   "id": "TS3006a.1",
+   "evidence_acts": [
+    "TS3006a.A.dialog-act.vkaraisk.147",
+    "TS3006a.A.dialog-act.vkaraisk.152",
+    "TS3006a.A.dialog-act.vkaraisk.199"
+   ],
+   "time": "11:14"
+  },
+  {
+   "statement": "The User Interface Designer should specify the technical functions.",
+   "status": "agreed",
+   "evidence": [
+    "d342",
+    "d350"
+   ],
+   "id": "TS3006a.2",
+   "evidence_acts": [
+    "TS3006a.A.dialog-act.vkaraisk.150",
+    "TS3006a.C.dialog-act.vkaraisk.80"
+   ],
+   "time": "11:24"
+  },
+  {
+   "statement": "The Marketing Expert should come up with user requirements.",
+   "status": "agreed",
+   "evidence": [
+    "d346",
+    "d417"
+   ],
+   "id": "TS3006a.3",
+   "evidence_acts": [
+    "TS3006a.A.dialog-act.vkaraisk.152",
+    "TS3006a.A.dialog-act.vkaraisk.171"
+   ],
+   "time": "11:34"
+  },
+  {
+   "statement": "The group will do some internet search to find out what functions current remote controls support and features of current and future televisions.",
+   "status": "agreed",
+   "evidence": [
+    "d420",
+    "d438"
+   ],
+   "id": "TS3006a.4",
+   "evidence_acts": [
+    "TS3006a.A.dialog-act.vkaraisk.173",
+    "TS3006a.A.dialog-act.vkaraisk.182"
+   ],
+   "time": "14:08"
+  }
+ ],
+ "dropped_unsupported": 0,
+ "raw_count": 5,
+ "split_retries": 0,
+ "seconds": 18.5
+}

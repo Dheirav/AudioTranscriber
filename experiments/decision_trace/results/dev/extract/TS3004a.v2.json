@@ -1,0 +1,111 @@
+{
+ "meeting": "TS3004a",
+ "decisions": [
+  {
+   "statement": "We are going to make a remote control.",
+   "status": "agreed",
+   "evidence": [
+    "d46",
+    "d72"
+   ],
+   "id": "TS3004a.1",
+   "evidence_acts": [
+    "TS3004a.A.dialog-act.vkaraisk.17",
+    "TS3004a.A.dialog-act.vkaraisk.33"
+   ],
+   "time": "01:46"
+  },
+  {
+   "statement": "The remote control will be a universal remote control.",
+   "status": "agreed",
+   "evidence": [
+    "d353",
+    "d367"
+   ],
+   "id": "TS3004a.2",
+   "evidence_acts": [
+    "TS3004a.A.dialog-act.vkaraisk.212",
+    "TS3004a.B.dialog-act.vkaraisk.65"
+   ],
+   "time": "13:36"
+  },
+  {
+   "statement": "The remote control should have buttons for TV, VCR, and DVD player.",
+   "status": "agreed",
+   "evidence": [
+    "d357",
+    "d381"
+   ],
+   "id": "TS3004a.3",
+   "evidence_acts": [
+    "TS3004a.C.dialog-act.vkaraisk.39",
+    "TS3004a.D.dialog-act.vkaraisk.85"
+   ],
+   "time": "13:41"
+  },
+  {
+   "statement": "The remote control will be foldable to show more options when opened.",
+   "status": "agreed",
+   "evidence": [
+    "d426",
+    "d430"
+   ],
+   "id": "TS3004a.4",
+   "evidence_acts": [
+    "TS3004a.B.dialog-act.vkaraisk.86",
+    "TS3004a.A.dialog-act.vkaraisk.236"
+   ],
+   "time": "15:55"
+  },
+  {
+   "statement": "The remote control should have a battery recharger as an optional feature.",
+   "status": "agreed",
+   "evidence": [
+    "d479",
+    "d501"
+   ],
+   "id": "TS3004a.5",
+   "evidence_acts": [
+    "TS3004a.B.dialog-act.vkaraisk.97",
+    "TS3004a.D.dialog-act.vkaraisk.122"
+   ],
+   "time": "17:12"
+  },
+  {
+   "statement": "The remote control will have a basic on/off button and TV channels one to four as a block, with volume controls on top.",
+   "status": "agreed",
+   "evidence": [
+    "d556",
+    "d567",
+    "d580"
+   ],
+   "id": "TS3004a.6",
+   "evidence_acts": [
+    "TS3004a.B.dialog-act.vkaraisk.118",
+    "TS3004a.C.dialog-act.vkaraisk.86",
+    "TS3004a.A.dialog-act.vkaraisk.273"
+   ],
+   "time": "19:32"
+  },
+  {
+   "statement": "The remote control will not be designed to fold open and close like a typical remote control.",
+   "status": "agreed",
+   "evidence": [
+    "d580",
+    "d583",
+    "d586"
+   ],
+   "id": "TS3004a.7",
+   "evidence_acts": [
+    "TS3004a.A.dialog-act.vkaraisk.273",
+    "TS3004a.C.dialog-act.vkaraisk.89",
+    "TS3004a.C.dialog-act.vkaraisk.90"
+   ],
+   "time": "20:14"
+  }
+ ],
+ "dropped_unsupported": 0,
+ "raw_count": 7,
+ "split_retries": 0,
+ "seconds": 25.0
+}

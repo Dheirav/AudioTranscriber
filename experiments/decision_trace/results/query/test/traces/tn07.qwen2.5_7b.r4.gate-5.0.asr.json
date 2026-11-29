@@ -1,0 +1,11 @@
+{
+ "events": [],
+ "dropped": 0,
+ "retrieved_acts": [],
+ "not_found": true,
+ "gated": true,
+ "gate_score": -5.2461,
+ "question": "What was decided about the subtitles button?",
+ "series": "ES2004",
+ "seconds": 0.0
+}

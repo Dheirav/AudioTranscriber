@@ -1,0 +1,92 @@
+{
+ "meeting": "ES2011b",
+ "decisions": [
+  {
+   "statement": "The remote should be used only for television and not have extra internet features.",
+   "status": "agreed",
+   "evidence": [
+    "d195"
+   ],
+   "id": "ES2011b.1",
+   "evidence_acts": [
+    "ES2011b.A.dialog-act.dharshi.49"
+   ],
+   "time": "13:40"
+  },
+  {
+   "statement": "the remote control will have a button and possibly a radio signal, but no light.",
+   "status": "agreed",
+   "evidence": [
+    "d327",
+    "d335"
+   ],
+   "id": "ES2011b.2",
+   "evidence_acts": [
+    "ES2011b.C.dialog-act.dharshi.79",
+    "ES2011b.A.dialog-act.dharshi.90"
+   ],
+   "time": "17:39"
+  },
+  {
+   "statement": "the remote control should not include VCR capabilities.",
+   "status": "agreed",
+   "evidence": [
+    "d341",
+    "d358",
+    "d407",
+    "d429"
+   ],
+   "id": "ES2011b.3",
+   "evidence_acts": [
+    "ES2011b.A.dialog-act.dharshi.94",
+    "ES2011b.C.dialog-act.dharshi.87",
+    "ES2011b.A.dialog-act.dharshi.116",
+    "ES2011b.C.dialog-act.dharshi.117"
+   ],
+   "time": "18:09"
+  },
+  {
+   "statement": "Speech recognition will not be included in the remote control due to budget constraints.",
+   "status": "agreed",
+   "evidence": [
+    "d250",
+    "d252"
+   ],
+   "id": "ES2011b.4",
+   "evidence_acts": [
+    "ES2011b.A.dialog-act.dharshi.68",
+    "ES2011b.D.dialog-act.dharshi.82"
+   ],
+   "time": "15:25"
+  },
+  {
+   "statement": "the remote control will have a button that sends out a signal to the TV, and the TV will hear the signal and beep.",
+   "status": "agreed",
+   "evidence": [
+    "d269",
+    "d274",
+    "d280",
+    "d293",
+    "d295",
+    "d306",
+    "d314",
+    "d318"
+   ],
+   "id": "ES2011b.5",
+   "evidence_acts": [
+    "ES2011b.C.dialog-act.dharshi.68",
+    "ES2011b.B.dialog-act.dharshi.68",
+    "ES2011b.D.dialog-act.dharshi.88",
+    "ES2011b.A.dialog-act.dharshi.78",
+    "ES2011b.D.dialog-act.dharshi.93",
+    "ES2011b.D.dialog-act.dharshi.97",
+    "ES2011b.D.dialog-act.dharshi.103",
+    "ES2011b.D.dialog-act.dharshi.105"
+   ],
+   "time": "16:03"
+  }
+ ],
+ "dropped_unsupported": 1,
+ "raw_count": 10,
+ "seconds": 34.9
+}

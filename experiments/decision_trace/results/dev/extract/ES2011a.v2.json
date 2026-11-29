@@ -1,0 +1,87 @@
+{
+ "meeting": "ES2011a",
+ "decisions": [
+  {
+   "statement": "The remote control should be water resistant, strong and furry.",
+   "status": "proposed",
+   "evidence": [
+    "d117",
+    "d120"
+   ],
+   "id": "ES2011a.1",
+   "evidence_acts": [
+    "ES2011a.A.dialog-act.dharshi.61",
+    "ES2011a.A.dialog-act.dharshi.63"
+   ],
+   "time": "08:16"
+  },
+  {
+   "statement": "The selling price goal is twenty-five Euro.",
+   "status": "agreed",
+   "evidence": [
+    "d131",
+    "d135"
+   ],
+   "id": "ES2011a.2",
+   "evidence_acts": [
+    "ES2011a.A.dialog-act.dharshi.72",
+    "ES2011a.C.dialog-act.dharshi.43"
+   ],
+   "time": "08:50"
+  },
+  {
+   "statement": "The remote control should have a call button and possibly a light or vibrating feature to help locate it.",
+   "status": "agreed",
+   "evidence": [
+    "d167",
+    "d180",
+    "d204"
+   ],
+   "id": "ES2011a.3",
+   "evidence_acts": [
+    "ES2011a.C.dialog-act.dharshi.51",
+    "ES2011a.C.dialog-act.dharshi.55",
+    "ES2011a.C.dialog-act.dharshi.66"
+   ],
+   "time": "11:12"
+  },
+  {
+   "statement": "The remote control should be hand-held sized, not too big or small.",
+   "status": "agreed",
+   "evidence": [
+    "d215",
+    "d219"
+   ],
+   "id": "ES2011a.4",
+   "evidence_acts": [
+    "ES2011a.D.dialog-act.dharshi.62",
+    "ES2011a.C.dialog-act.dharshi.70"
+   ],
+   "time": "12:51"
+  },
+  {
+   "statement": "The remote control will have a screen to reduce the number of buttons.",
+   "status": "agreed",
+   "evidence": [
+    "d254",
+    "d256",
+    "d260",
+    "d269",
+    "d307"
+   ],
+   "id": "ES2011a.5",
+   "evidence_acts": [
+    "ES2011a.A.dialog-act.dharshi.114",
+    "ES2011a.C.dialog-act.dharshi.84",
+    "ES2011a.C.dialog-act.dharshi.86",
+    "ES2011a.A.dialog-act.dharshi.117",
+    "ES2011a.C.dialog-act.dharshi.102"
+   ],
+   "time": "13:52"
+  }
+ ],
+ "dropped_unsupported": 0,
+ "raw_count": 6,
+ "split_retries": 0,
+ "seconds": 21.0
+}

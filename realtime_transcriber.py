@@ -1,36 +1,36 @@
 """
-Real-time audio transcription module.
+Real-time audio transcription engine.
 
-Captures system audio (or microphone) and transcribes in near real-time
-using Whisper with a sliding window approach.
+Capture (audio_sources) -> pause-based chunking (chunker) -> Whisper. Each
+stretch of audio is transcribed exactly once, straight from memory; the old
+temp-WAV round trip per chunk was unnecessary because faster-whisper accepts
+numpy arrays.
 
-Supports two capture methods:
-1. PulseAudio (parec) - for capturing system audio via virtual sinks
-2. sounddevice - for microphone input
+The CLI here, transcribe_system.py, windows_transcriber.py and app_live.py
+are all thin front ends over RealtimeTranscriber.
 """
 
-import numpy as np
-import threading
 import queue
+import threading
 import time
-import subprocess
-import shutil
-from pathlib import Path
+import traceback
 from dataclasses import dataclass
 from typing import Callable, Optional
-import wave
-import tempfile
 
-try:
-    import sounddevice as sd
-    SOUNDDEVICE_AVAILABLE = True
-except ImportError:
-    SOUNDDEVICE_AVAILABLE = False
-
-# Check if parec (PulseAudio) is available
-PAREC_AVAILABLE = shutil.which('parec') is not None
-
+from audio_sources import (
+    PAREC_AVAILABLE,
+    SOUNDDEVICE_AVAILABLE,
+    ParecSource,
+    SoundDeviceSource,
+    list_input_devices,
+    list_pulseaudio_sources,
+)
+from chunker import Chunk, SpeechChunker
 from transcriber import load_model
+
+# Enough previous text to carry names and topic across chunk boundaries,
+# short enough not to crowd Whisper's 224-token prompt window.
+PROMPT_CHARS = 200
 
 
 @dataclass
@@ -43,283 +43,157 @@ class TranscriptionSegment:
 
 
 class RealtimeTranscriber:
-    """
-    Real-time audio transcription using Whisper.
-    
-    Captures audio in chunks and transcribes with minimal delay.
-    """
-    
+    """Real-time transcription using Whisper, fed by any audio source."""
+
     def __init__(
         self,
         model_size: str = "tiny",
-        device: str = "cuda",
-        compute_type: str = "float16",
-        chunk_duration: float = 3.0,
-        sample_rate: int = 16000,
+        device: str = "auto",
+        compute_type: Optional[str] = None,
+        max_chunk_duration: float = 6.0,
+        language: Optional[str] = None,
         on_transcription: Optional[Callable[[TranscriptionSegment], None]] = None,
     ):
         """
-        Initialize the real-time transcriber.
-        
         Args:
-            model_size: Whisper model size (tiny recommended for real-time)
-            device: cuda or cpu
-            compute_type: float16 or int8
-            chunk_duration: Duration of each audio chunk in seconds (3-5 recommended)
-            sample_rate: Audio sample rate (16000 for Whisper)
-            on_transcription: Callback function called with each transcription
+            model_size: Whisper model size (tiny/base recommended for real-time)
+            device: auto, cuda or cpu
+            compute_type: None picks one to suit the device
+            max_chunk_duration: Longest stretch of continuous speech held
+                before transcribing; this bounds latency when nobody pauses.
+            language: ISO code such as "en". Worth setting, because language
+                detection on a few seconds of audio is unreliable.
+            on_transcription: Called from the worker thread with each segment.
         """
         self.model_size = model_size
         self.device = device
         self.compute_type = compute_type
-        self.chunk_duration = chunk_duration
-        self.sample_rate = sample_rate
+        self.max_chunk_duration = max_chunk_duration
+        self.language = language
         self.on_transcription = on_transcription
-        
-        # Audio buffer
-        self.audio_queue = queue.Queue()
+
         self.is_running = False
-        self.start_time = 0
-        
-        # Threads
-        self._capture_thread = None
-        self._transcribe_thread = None
-        
-        # Model (lazy loaded)
-        self._model = None
-        
-        # Transcript history
+        self.error: Optional[str] = None
+        self.source_description = ""
         self.transcript_history = []
-    
+
+        self._chunks: "queue.Queue[Optional[Chunk]]" = queue.Queue()
+        self._chunker = None
+        self._source = None
+        self._worker = None
+        self._model = None
+
     def _load_model(self):
-        """Load Whisper model if not already loaded."""
         if self._model is None:
             print(f"Loading {self.model_size} model for real-time transcription...")
             self._model = load_model(self.model_size, self.device, self.compute_type)
         return self._model
-    
-    def list_audio_devices(self):
-        """List available audio input devices."""
-        if not SOUNDDEVICE_AVAILABLE:
-            return []
-        
-        devices = []
-        for i, dev in enumerate(sd.query_devices()):
-            if dev['max_input_channels'] > 0:
-                devices.append({
-                    'index': i,
-                    'name': dev['name'],
-                    'channels': dev['max_input_channels'],
-                    'sample_rate': dev['default_samplerate']
-                })
-        return devices
-    
-    def _audio_callback(self, indata, frames, time_info, status):
-        """Callback for audio capture."""
-        if status:
-            print(f"Audio status: {status}")
-        # Add audio data to queue
-        self.audio_queue.put(indata.copy())
-    
-    def _capture_loop(self, device_index: Optional[int] = None):
-        """Main audio capture loop."""
-        chunk_samples = int(self.chunk_duration * self.sample_rate)
-        
-        try:
-            with sd.InputStream(
-                device=device_index,
-                channels=1,
-                samplerate=self.sample_rate,
-                blocksize=chunk_samples,
-                dtype=np.float32,
-                callback=self._audio_callback
-            ):
-                while self.is_running:
-                    time.sleep(0.1)
-        except Exception as e:
-            print(f"Audio capture error: {e}")
-            self.is_running = False
-    
-    def _capture_loop_parec(self, source: str = "VirtualSink.monitor"):
-        """
-        Audio capture loop using PulseAudio's parec.
-        This is more reliable for capturing system audio.
-        """
-        chunk_samples = int(self.chunk_duration * self.sample_rate)
-        bytes_per_chunk = chunk_samples * 2  # 16-bit = 2 bytes per sample
-        
-        try:
-            # Start parec process
-            cmd = [
-                'parec',
-                '--device=' + source,
-                '--rate=' + str(self.sample_rate),
-                '--channels=1',
-                '--format=s16le',
-                '--raw'
-            ]
-            
-            process = subprocess.Popen(
-                cmd,
-                stdout=subprocess.PIPE,
-                stderr=subprocess.PIPE
-            )
-            
-            print(f"Capturing from: {source}")
-            
-            while self.is_running:
-                # Read a chunk of audio data
-                data = process.stdout.read(bytes_per_chunk)
-                if not data:
-                    break
-                
-                # Convert to float32 array
-                audio = np.frombuffer(data, dtype=np.int16).astype(np.float32) / 32768.0
-                self.audio_queue.put(audio)
-            
-            process.terminate()
-            process.wait()
-            
-        except Exception as e:
-            print(f"PulseAudio capture error: {e}")
-            self.is_running = False
-    
-    def _transcribe_loop(self):
-        """Main transcription loop - processes audio chunks."""
-        model = self._load_model()
-        audio_buffer = np.array([], dtype=np.float32)
-        chunk_samples = int(self.chunk_duration * self.sample_rate)
-        chunk_count = 0
-        
-        while self.is_running or not self.audio_queue.empty():
-            try:
-                # Get audio data from queue (with timeout)
-                audio_data = self.audio_queue.get(timeout=0.5)
-                audio_buffer = np.concatenate([audio_buffer, audio_data.flatten()])
-                
-                # Process when we have enough audio
-                if len(audio_buffer) >= chunk_samples:
-                    # Extract chunk
-                    chunk = audio_buffer[:chunk_samples]
-                    audio_buffer = audio_buffer[chunk_samples // 2:]  # Overlap for continuity
-                    
-                    # Save to temp file (faster-whisper needs file path)
-                    with tempfile.NamedTemporaryFile(suffix=".wav", delete=False) as f:
-                        temp_path = f.name
-                        self._save_wav(temp_path, chunk)
-                    
-                    try:
-                        # Transcribe
-                        segments, info = model.transcribe(
-                            temp_path,
-                            beam_size=1,  # Greedy for speed
-                            vad_filter=True,
-                            vad_parameters=dict(min_silence_duration_ms=300),
-                        )
-                        
-                        # Process segments
-                        for seg in segments:
-                            # Calculate absolute time
-                            abs_start = chunk_count * (self.chunk_duration / 2) + seg.start
-                            abs_end = chunk_count * (self.chunk_duration / 2) + seg.end
-                            
-                            segment = TranscriptionSegment(
-                                text=seg.text.strip(),
-                                start_time=abs_start,
-                                end_time=abs_end,
-                                is_partial=False
-                            )
-                            
-                            if segment.text:
-                                self.transcript_history.append(segment)
-                                if self.on_transcription:
-                                    self.on_transcription(segment)
-                        
-                        chunk_count += 1
-                        
-                    finally:
-                        # Cleanup temp file
-                        Path(temp_path).unlink(missing_ok=True)
-                        
-            except queue.Empty:
+
+    # Capture side: runs on the source's thread, so keep it cheap. VAD on a
+    # few seconds of audio takes milliseconds; transcription happens elsewhere.
+    def _on_audio(self, block):
+        for chunk in self._chunker.feed(block):
+            self._chunks.put(chunk)
+
+    def _on_source_error(self, message: str):
+        self.error = message
+        print(message)
+        # The owner notices is_running go false and calls stop(), which
+        # still transcribes whatever was buffered before the failure.
+        self.is_running = False
+
+    def _transcribe_chunk(self, model, chunk: Chunk):
+        prompt = self.get_full_transcript()[-PROMPT_CHARS:] or None
+        segments, _ = model.transcribe(
+            chunk.audio,
+            beam_size=1,  # Greedy for speed
+            language=self.language,
+            initial_prompt=prompt,
+            condition_on_previous_text=False,
+            vad_filter=True,
+            vad_parameters=dict(min_silence_duration_ms=300),
+        )
+        for seg in segments:
+            text = seg.text.strip()
+            if not text:
                 continue
-            except Exception as e:
-                print(f"Transcription error: {e}")
-    
-    def _save_wav(self, path: str, audio: np.ndarray):
-        """Save audio array to WAV file."""
-        audio_int16 = (audio * 32767).astype(np.int16)
-        with wave.open(path, 'wb') as wf:
-            wf.setnchannels(1)
-            wf.setsampwidth(2)
-            wf.setframerate(self.sample_rate)
-            wf.writeframes(audio_int16.tobytes())
-    
-    def start(self, device_index: Optional[int] = None, use_parec: bool = False, 
+            segment = TranscriptionSegment(
+                text=text,
+                # Whisper's segment ends can overrun the audio it was given;
+                # clamp so consecutive chunks never appear to overlap.
+                start_time=min(chunk.start + seg.start, chunk.end),
+                end_time=min(chunk.start + seg.end, chunk.end),
+            )
+            self.transcript_history.append(segment)
+            if self.on_transcription:
+                try:
+                    self.on_transcription(segment)
+                except Exception:
+                    # A broken callback must not take the transcriber down
+                    # with it, but it must not be silent either: a swallowed
+                    # callback error is how the live UI showed nothing.
+                    traceback.print_exc()
+
+    def _worker_loop(self):
+        try:
+            model = self._load_model()
+        except Exception as e:
+            self._on_source_error(f"Model load failed: {e}")
+            if self._source is not None:
+                self._source.stop()
+            return
+        while True:
+            chunk = self._chunks.get()
+            if chunk is None:
+                break
+            try:
+                self._transcribe_chunk(model, chunk)
+            except Exception:
+                traceback.print_exc()
+
+    def start(self, device_index: Optional[int] = None, use_parec: bool = False,
               parec_source: str = "VirtualSink.monitor"):
         """
         Start real-time transcription.
-        
+
         Args:
-            device_index: Audio device index for sounddevice (None for default)
-            use_parec: If True, use PulseAudio parec for system audio capture
-            parec_source: PulseAudio source to capture from (default: VirtualSink.monitor)
+            device_index: sounddevice input index (None for default)
+            use_parec: If True, capture via PulseAudio parec (system audio)
+            parec_source: PulseAudio source for parec
         """
-        if use_parec:
-            if not PAREC_AVAILABLE:
-                raise RuntimeError("parec not found. Install PulseAudio: apt install pulseaudio-utils")
-        else:
-            if not SOUNDDEVICE_AVAILABLE:
-                raise RuntimeError("sounddevice not installed. Run: pip install sounddevice")
-        
         if self.is_running:
             print("Already running")
             return
-        
-        self.is_running = True
-        self.start_time = time.time()
+
+        self._source = ParecSource(parec_source) if use_parec else SoundDeviceSource(device_index)
+        self._chunker = SpeechChunker(max_chunk=self.max_chunk_duration)
+        self._chunks = queue.Queue()
         self.transcript_history = []
-        
-        # Clear queue
-        while not self.audio_queue.empty():
-            self.audio_queue.get()
-        
-        # Start capture thread (parec or sounddevice)
-        if use_parec:
-            self._capture_thread = threading.Thread(
-                target=self._capture_loop_parec,
-                args=(parec_source,),
-                daemon=True
-            )
-        else:
-            self._capture_thread = threading.Thread(
-                target=self._capture_loop,
-                args=(device_index,),
-                daemon=True
-            )
-        
-        self._transcribe_thread = threading.Thread(
-            target=self._transcribe_loop,
-            daemon=True
-        )
-        
-        self._capture_thread.start()
-        self._transcribe_thread.start()
-        
-        print("Real-time transcription started")
-    
-    def stop(self):
-        """Stop real-time transcription."""
+        self.error = None
+        self.is_running = True
+
+        self._worker = threading.Thread(target=self._worker_loop, daemon=True)
+        self._worker.start()
+        self._source.start(self._on_audio, self._on_source_error)
+        self.source_description = getattr(self._source, "description", "")
+        print(f"Real-time transcription started ({self.source_description})")
+
+    def stop(self, timeout: float = 30):
+        """Stop capture, transcribe what is still buffered, and return the history."""
         self.is_running = False
-        
-        if self._capture_thread:
-            self._capture_thread.join(timeout=2)
-        if self._transcribe_thread:
-            self._transcribe_thread.join(timeout=5)
-        
+        if self._source is not None:
+            self._source.stop()
+            self._source = None
+        if self._chunker is not None:
+            tail = self._chunker.flush()
+            if tail is not None:
+                self._chunks.put(tail)
+        self._chunks.put(None)
+        if self._worker is not None:
+            self._worker.join(timeout=timeout)
         print("Real-time transcription stopped")
         return self.transcript_history
-    
+
     def get_full_transcript(self) -> str:
         """Get the full transcript as a single string."""
         return " ".join(seg.text for seg in self.transcript_history)
@@ -330,46 +204,52 @@ def print_transcription(segment: TranscriptionSegment):
     print(f"[{segment.start_time:.1f}s] {segment.text}")
 
 
-def list_pulseaudio_sources():
-    """List available PulseAudio sources."""
+def run_cli(transcriber: RealtimeTranscriber, save_to=None, **start_kwargs):
+    """Run until Ctrl+C or a capture error, then print and optionally save."""
     try:
-        result = subprocess.run(
-            ['pactl', 'list', 'short', 'sources'],
-            capture_output=True, text=True
-        )
-        sources = []
-        for line in result.stdout.strip().split('\n'):
-            if line:
-                parts = line.split('\t')
-                if len(parts) >= 2:
-                    sources.append(parts[1])
-        return sources
-    except Exception:
-        return []
+        transcriber.start(**start_kwargs)
+        while transcriber.is_running:
+            time.sleep(0.1)
+    except KeyboardInterrupt:
+        pass
+    print("\n" + "-" * 50)
+    transcriber.stop()
+
+    if transcriber.transcript_history and save_to is not None:
+        save_to.parent.mkdir(parents=True, exist_ok=True)
+        save_to.write_text("\n".join(
+            f"[{s.start_time:.1f}s - {s.end_time:.1f}s] {s.text}"
+            for s in transcriber.transcript_history
+        ) + "\n")
+        print(f"Transcript saved to: {save_to}")
+    return transcriber.transcript_history
 
 
-# CLI for testing
 if __name__ == "__main__":
     import argparse
-    
+    from pathlib import Path
+
     parser = argparse.ArgumentParser(description="Real-time audio transcription")
     parser.add_argument("-m", "--model", default="tiny", help="Model size")
     parser.add_argument("-d", "--device", type=int, default=None, help="Audio device index (for sounddevice)")
+    parser.add_argument("-l", "--language", default=None, help="Language code, e.g. en (default: detect)")
+    parser.add_argument("--max-chunk", type=float, default=6.0,
+                        help="Longest continuous speech to buffer before transcribing, seconds")
     parser.add_argument("--list-devices", action="store_true", help="List audio devices")
     parser.add_argument("--cpu", action="store_true", help="Use CPU")
     parser.add_argument("--parec", action="store_true", help="Use PulseAudio parec for system audio capture")
     parser.add_argument("--source", default="VirtualSink.monitor", help="PulseAudio source (default: VirtualSink.monitor)")
+    parser.add_argument("-o", "--output", type=Path, default=None, help="Save the transcript here on exit")
     args = parser.parse_args()
-    
+
     if args.list_devices:
         print("\n=== sounddevice input devices ===\n")
         if SOUNDDEVICE_AVAILABLE:
-            for dev in sd.query_devices():
-                if dev['max_input_channels'] > 0:
-                    print(f"  [{dev['index']}] {dev['name']}")
+            for dev in list_input_devices():
+                print(f"  [{dev['index']}] {dev['name']}")
         else:
             print("  sounddevice not available")
-        
+
         print("\n=== PulseAudio sources (for --parec) ===\n")
         if PAREC_AVAILABLE:
             for src in list_pulseaudio_sources():
@@ -377,56 +257,32 @@ if __name__ == "__main__":
             print("\n  Tip: Use VirtualSink.monitor for system audio")
         else:
             print("  parec not available")
-        exit(0)
-    
-    # Validate requirements
-    if args.parec:
-        if not PAREC_AVAILABLE:
-            print("Error: parec not found")
-            print("Install PulseAudio: apt install pulseaudio-utils")
-            exit(1)
-    else:
-        if not SOUNDDEVICE_AVAILABLE:
-            print("Error: sounddevice not installed")
-            print("Run: pip install sounddevice")
-            exit(1)
-    
-    # Create transcriber
-    device = "cpu" if args.cpu else "cuda"
-    compute_type = "int8" if args.cpu else "float16"
-    
+        raise SystemExit(0)
+
     transcriber = RealtimeTranscriber(
         model_size=args.model,
-        device=device,
-        compute_type=compute_type,
-        chunk_duration=3.0,
-        on_transcription=print_transcription
+        device="cpu" if args.cpu else "auto",
+        max_chunk_duration=args.max_chunk,
+        language=args.language,
+        on_transcription=print_transcription,
     )
-    
+
     print("\n" + "=" * 50)
     print("  REAL-TIME TRANSCRIPTION")
     print("=" * 50)
     print(f"\nModel: {args.model}")
-    print(f"Device: {device}")
-    print(f"Capture: {'PulseAudio (parec)' if args.parec else 'sounddevice'}")
-    if args.parec:
-        print(f"Source: {args.source}")
-    print(f"Chunk duration: 3.0s")
+    print(f"Capture: {'PulseAudio (parec) ' + args.source if args.parec else 'sounddevice'}")
     print("\nPress Ctrl+C to stop\n")
     print("-" * 50)
-    
+
     try:
-        transcriber.start(
-            device_index=args.device,
-            use_parec=args.parec,
-            parec_source=args.source
-        )
-        while True:
-            time.sleep(0.1)
-    except KeyboardInterrupt:
-        print("\n" + "-" * 50)
-        transcriber.stop()
-        
-        print("\n\nFull transcript:")
-        print("-" * 50)
-        print(transcriber.get_full_transcript())
+        run_cli(transcriber, save_to=args.output, device_index=args.device,
+                use_parec=args.parec, parec_source=args.source)
+    except RuntimeError as e:
+        raise SystemExit(f"Error: {e}")
+
+    print("\nFull transcript:")
+    print("-" * 50)
+    print(transcriber.get_full_transcript())
+    if transcriber.error:
+        raise SystemExit(1)
