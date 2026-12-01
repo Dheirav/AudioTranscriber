@@ -1,17 +1,17 @@
 import argparse
 from pathlib import Path
 from audio_utils import prepared_audio
-from transcriber import FORMATTERS, cuda_available, load_model, transcribe_audio
+from transcriber import FORMATTERS, cuda_available, load_model, transcribe_audio, unused_path
 from hardware_utils import recommend_settings, print_hardware_summary, print_recommendation
 
 
 MODELS = [
-    ("tiny",     "Fastest, least accurate (~1GB VRAM)"),
-    ("base",     "Fast, basic accuracy (~1GB VRAM)"),
-    ("small",    "Balanced speed/accuracy (~2GB VRAM)"),
-    ("medium",   "Good accuracy, slower (~5GB VRAM)"),
-    ("large-v2", "High accuracy (~10GB VRAM)"),
-    ("large-v3", "Best accuracy, slowest (~10GB VRAM)"),
+    ("tiny",     "Fastest, least accurate (~0.5GB VRAM)"),
+    ("base",     "Fast, basic accuracy (~0.5GB VRAM)"),
+    ("small",    "Balanced speed/accuracy (~1GB VRAM)"),
+    ("medium",   "Good accuracy, slower (~2.5GB VRAM)"),
+    ("large-v2", "High accuracy (VRAM not measured)"),
+    ("large-v3", "Best accuracy, slowest (~5GB VRAM)"),
 ]
 
 
@@ -120,6 +120,8 @@ def parse_args():
                         help="Language code, e.g. en (default: detect)")
     parser.add_argument("--format", default="txt", choices=sorted(FORMATTERS),
                         help="Output format (default: txt)")
+    parser.add_argument("--overwrite", action="store_true",
+                        help="Replace an existing transcript instead of saving as name-2")
     parser.add_argument("file", nargs="?", help="Input file (optional, will prompt if not given)")
     return parser.parse_args()
 
@@ -221,6 +223,8 @@ def main():
 
     out_file = Path("output") / f"{media.stem}.{args.format}"
     out_file.parent.mkdir(parents=True, exist_ok=True)
+    if not args.overwrite:
+        out_file = unused_path(out_file)
     out_file.write_text(text + "\n")
 
     print(f"\n✓ Done. Transcript saved to {out_file}")

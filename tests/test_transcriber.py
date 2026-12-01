@@ -67,3 +67,14 @@ def test_srt_format():
 def test_vtt_format():
     out = transcriber.segments_to_vtt(SEGS)
     assert out.startswith("WEBVTT\n\n00:00:00.000 --> 00:00:02.500\nHello there.\n")
+
+
+def test_unused_path_never_overwrites(tmp_path):
+    first = tmp_path / "talk.txt"
+    assert transcriber.unused_path(first) == first
+    first.write_text("a")
+    second = transcriber.unused_path(first)
+    assert second == tmp_path / "talk-2.txt"
+    second.write_text("b")
+    assert transcriber.unused_path(first) == tmp_path / "talk-3.txt"
+    assert first.read_text() == "a"

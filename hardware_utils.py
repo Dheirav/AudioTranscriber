@@ -60,6 +60,18 @@ def get_ram_gb():
     return 8  # Default assumption
 
 
+# Smallest card each model is recommended on. Peak VRAM measured at float16
+# in benchmarks/RESULTS.md: large-v3 about 5.1 GB, medium 2.2 to 2.6, small 0.8
+# to 1.1, base about 0.5. The thresholds add roughly 2 GB of headroom for the
+# desktop and other apps (Windows was already using 1.9 GB on the benchmark
+# card), which is a judgement and not a measurement. The old figures (10, 6, 3)
+# were the original OpenAI Whisper's and sent an 8 GB card to medium.
+LARGE_V3_MIN_GB = 7
+MEDIUM_MIN_GB = 4.5
+SMALL_MIN_GB = 2.5
+BASE_MIN_GB = 1.5
+
+
 def recommend_settings():
     """
     Analyze hardware and recommend optimal transcription settings.
@@ -83,19 +95,19 @@ def recommend_settings():
         device = "cuda"
         compute_type = "float16"
         
-        if vram >= 10:
+        if vram >= LARGE_V3_MIN_GB:
             model = "large-v3"
             fast_mode = False
             reasons.append(f"GPU has {vram}GB VRAM - can run largest model")
-        elif vram >= 6:
+        elif vram >= MEDIUM_MIN_GB:
             model = "medium"
             fast_mode = False
             reasons.append(f"GPU has {vram}GB VRAM - medium model recommended")
-        elif vram >= 3:
+        elif vram >= SMALL_MIN_GB:
             model = "small"
             fast_mode = False
             reasons.append(f"GPU has {vram}GB VRAM - small model recommended")
-        elif vram >= 1.5:
+        elif vram >= BASE_MIN_GB:
             model = "base"
             fast_mode = False
             reasons.append(f"GPU has {vram}GB VRAM - base model recommended")

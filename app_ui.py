@@ -7,7 +7,7 @@ import time
 
 import hardware_utils
 from audio_utils import prepared_audio
-from transcriber import FORMATTERS, load_model, segments_to_text, transcribe_audio
+from transcriber import FORMATTERS, load_model, segments_to_text, transcribe_audio, unused_path
 
 # Hardware does not change between reruns; without caching, every widget
 # interaction ran nvidia-smi twice.
@@ -74,12 +74,12 @@ def display_hardware_info():
 def get_model_options():
     """Return model options with descriptions."""
     return {
-        "tiny": "⚡ Tiny - Fastest (~1GB VRAM)",
-        "base": "🚀 Base - Fast (~1GB VRAM)",
-        "small": "⚖️ Small - Balanced (~2GB VRAM)",
-        "medium": "📊 Medium - Good quality (~5GB VRAM)",
-        "large-v2": "🎯 Large v2 - High quality (~10GB VRAM)",
-        "large-v3": "🏆 Large v3 - Best quality (~10GB VRAM)",
+        "tiny": "⚡ Tiny - Fastest (~0.5GB VRAM)",
+        "base": "🚀 Base - Fast (~0.5GB VRAM)",
+        "small": "⚖️ Small - Balanced (~1GB VRAM)",
+        "medium": "📊 Medium - Good quality (~2.5GB VRAM)",
+        "large-v2": "🎯 Large v2 - High quality (VRAM not measured)",
+        "large-v3": "🏆 Large v3 - Best quality (~5GB VRAM)",
     }
 
 
@@ -269,7 +269,7 @@ def main():
             # Save to file
             output_dir = Path("output")
             output_dir.mkdir(exist_ok=True)
-            output_path = output_dir / f"{output_name}.txt"
+            output_path = unused_path(output_dir / f"{output_name}.txt")
             with open(output_path, "w") as f:
                 f.write(text)
             

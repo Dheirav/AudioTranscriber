@@ -1,6 +1,7 @@
 import ctypes
 import glob
 import os
+from pathlib import Path
 
 
 def _preload_cuda_libraries():
@@ -134,6 +135,21 @@ def transcribe_audio(model, audio, fast_mode=False, language=None, on_progress=N
         bar.update(round(bar.total - bar.n, 1))
         bar.close()
     return collected, info
+
+
+def unused_path(path):
+    """Return path, or path with -2, -3, ... before the suffix if it is taken.
+
+    Both front ends used to overwrite an earlier transcript of a file with
+    the same name without saying so. Numbering instead of asking keeps the
+    CLI scriptable and the UI from blocking, and nothing is ever lost.
+    """
+    path = Path(path)
+    candidate, n = path, 2
+    while candidate.exists():
+        candidate = path.with_name(f"{path.stem}-{n}{path.suffix}")
+        n += 1
+    return candidate
 
 
 def segments_to_text(segments):
