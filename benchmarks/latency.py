@@ -75,8 +75,8 @@ def scenarios(clip, reps):
 class Progress:
     """Same file shape as benchmarks/librispeech.py, so tools/bench_progress.py reads it."""
 
-    def __init__(self, stages):
-        self.path = RESULTS / "latency_progress.json"
+    def __init__(self, stages, filename="latency_progress.json"):
+        self.path = RESULTS / filename
         self.state = {"started": time.time(), "current": None, "stages": [
             {"name": n, "total": round(t, 1), "done": 0, "status": "pending", "unit": "audio-s"}
             for n, t in stages]}

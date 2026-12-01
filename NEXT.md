@@ -80,6 +80,13 @@ quotes the decision-trace numbers as they stood then, so check it against
 
 ## Open items
 
+- **Tiny loops on some real audio.** On one AMI headset channel tiny repeated itself thousands of
+  times in about 1 run in 4. Base did not in 8 slices. Cause unknown. Removing the prompt made it
+  worse, and a compression-ratio guard never fired. See `benchmarks/RESULTS.md`. Until it is
+  understood, do not recommend tiny for noisy or bled audio.
+- A real Teams call, which is the most useful missing test. AMI headsets stand in for it.
+- `--max-chunk` 4 costs 1.5 to 2 points of accuracy against 6 and halves the worst-case first-word
+  wait. The default stays at 6.
 - Latency for speech other than one speaker reading, for models above base, and on CPU. The
   `--max-chunk` cap sets how long a chunk's first word waits, and a smaller cap has not been
   tried against accuracy.

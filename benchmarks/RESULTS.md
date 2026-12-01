@@ -115,6 +115,73 @@ Larger models and CPU were not measured. Per-chunk timings are in `results/laten
 Reproduce: `venv/bin/python benchmarks/latency.py`, about 5 minutes, with
 `./tools/latency_progress.sh --watch` for progress.
 
+## Real-time path on real meeting speech, and the cost of a smaller cap
+
+Run on 1 December 2026 with `benchmarks/realtime_ami.py`. Everything above is clean read speech.
+Here the real chunker and worker run on AMI headset audio: people designing a remote control, with
+overlap, hesitations and bleed from the next seat. Each slice is a 5 minute stretch (from the
+1 minute mark) of the busiest speaker's headset channel, scored against that person's own words in
+the human transcript. Four meetings from AMI's dev split and four from its test split, 8 slices,
+one run per setting. The comparison was run at caps of 3, 4 and 6 s.
+
+Bleed affects how to read the table. A headset also hears its neighbours, so Whisper transcribes
+some of their speech, and against one person's own words that counts as insertions. Substitutions
+plus deletions are the cleaner measure of how well the wearer's own speech was transcribed, and
+every cap sees the same bleed, so differences between caps are comparable.
+
+Test split (4 slices, 1,859 reference words), percent of reference words:
+
+| Model | Cap | Sub + del | Insertions | WER | First word waited, median (95th pct) |
+|---|---|---|---|---|---|
+| tiny | 3 s | 16.9 | 16.8 | 33.7 | 2.2 s (3.1 s) |
+| tiny | 4 s | 17.7 | 17.2 | 34.9 | 2.7 s (4.2 s) |
+| tiny | 6 s | 15.5 | 17.0 | 32.5 | 3.4 s (6.0 s) |
+| base | 3 s | 13.0 | 14.7 | 27.7 | 2.2 s (3.1 s) |
+| base | 4 s | 12.6 | 16.5 | 29.2 | 2.6 s (4.2 s) |
+| base | 6 s | 11.0 | 13.2 | 24.2 | 3.4 s (5.9 s) |
+
+What this shows. A smaller cap costs accuracy: about 1.5 to 2 points of substitutions plus
+deletions for both models, and 3 to 5 points of full WER for base, because more speech is cut
+mid-phrase. In return it bounds the tail of the delay, since the 95th percentile of how long a
+chunk's first word waited tracks the cap almost exactly (3.1, 4.2 and 5.9 to 6.0 s). The median
+barely moves, because people pause often: median chunk length was only 2.0 to 3.2 s, so the cap
+only matters for the longest stretches. So a 4 s cap is a fair choice if a long wait matters more
+than 1.5 to 2 points of accuracy, and 6 s stays the default because accuracy is the main thing
+this tool is measured on. Each setting is one run, so differences under about a point are noise.
+
+Paced runs on the first dev slice (2 minutes at real-time pace, tiny) put the delay from the end
+of a chunk's audio to its text at a median of 0.59 s (cap 3), 0.72 s (cap 4) and 0.84 s (cap 6),
+close to the 0.7 to 0.8 s measured on the Harvard clip, so the earlier latency figures hold on
+real speech. Only 3 to 5 chunks per run, so this confirms the order of magnitude and not the
+decimals.
+
+### Tiny can run away on one channel
+
+The dev table is not shown because one dev slice, IS1008a (speaker D), makes tiny loop. It
+produced 440% and 603% WER in the full run at caps 3 and 6, from insertions alone ("nd nd nd"
+repeated thousands of times in the worst run). The same slice scored 109 to 174% extra words in
+other runs and 633% in another, so it is not deterministic: tiny ran away in 3 of 12 runs of
+this slice at the prompt-on setting that the engine uses. Base did not (47.8, 29.5 and 34.0
+percent insertions on dev, one run each), and the test split showed nothing like it.
+
+Two things were tried and are not kept:
+
+- **Removing the 200 character prompt** made the loops far worse (1,671, 321 and 691 percent
+  extra words, three runs), so the prompt is protecting, not causing. It stays.
+- **A repetition guard** that drops any segment whose text compresses above 2.4 (Whisper's own
+  criterion) never fired in four runs, including the one that ran away. The loop is not a few
+  highly compressible segments, so that test does not catch it. Reverted.
+
+The cause is not known. The loop seems tied to this channel's audio. Until something catches it,
+treat tiny as unreliable on noisy or bled headset audio and prefer base, which has not shown it
+in 8 slices. That is a small sample, and this is one headset in one meeting.
+
+Limits. One run per setting, 8 slices, one speaker per slice, scripted-scenario meetings from one
+corpus, European speakers, GPU only. This is not a Teams call, which has compressed audio and
+laptop microphones. A real call is still the most useful missing test. Per-run numbers are in
+`results/realtime_ami.json`. Reproduce with `venv/bin/python benchmarks/realtime_ami.py`, which
+took 35 minutes here, and `./tools/realtime_ami_progress.sh --watch` for progress.
+
 ## VRAM
 
 Peak memory is sampled from `nvidia-smi` every 0.5 s and taken relative to the level just
