@@ -32,6 +32,14 @@ from transcriber import load_model
 # short enough not to crowd Whisper's 224-token prompt window.
 PROMPT_CHARS = 200
 
+# Whisper's own test for a runaway repetition. faster-whisper retries a window
+# at higher temperatures when it fails, but accepts the last attempt whatever
+# it looks like, so on bled or noisy audio a loop ("nd we were nd we were ...",
+# one segment of hundreds of words) gets through. Dropping it loses that
+# chunk's speech but keeps the loop out of the transcript and out of the next
+# chunk's prompt, which is how it would otherwise feed itself.
+MAX_COMPRESSION_RATIO = 2.4
+
 
 @dataclass
 class TranscriptionSegment:
@@ -74,6 +82,7 @@ class RealtimeTranscriber:
 
         self.is_running = False
         self.error: Optional[str] = None
+        self.dropped_segments = 0
         self.source_description = ""
         self.transcript_history = []
 
@@ -116,6 +125,11 @@ class RealtimeTranscriber:
         for seg in segments:
             text = seg.text.strip()
             if not text:
+                continue
+            if getattr(seg, "compression_ratio", 0) > MAX_COMPRESSION_RATIO:
+                self.dropped_segments += 1
+                print(f"Dropped a repeating segment at {chunk.start:.1f}s "
+                      f"({len(text.split())} words)")
                 continue
             segment = TranscriptionSegment(
                 text=text,
@@ -170,6 +184,7 @@ class RealtimeTranscriber:
         self._chunks = queue.Queue()
         self.transcript_history = []
         self.error = None
+        self.dropped_segments = 0
         self.is_running = True
 
         self._worker = threading.Thread(target=self._worker_loop, daemon=True)

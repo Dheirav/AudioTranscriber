@@ -80,11 +80,19 @@ quotes the decision-trace numbers as they stood then, so check it against
 
 ## Open items
 
-- **Tiny loops on some real audio.** On one AMI headset channel tiny repeated itself thousands of
-  times in about 1 run in 4. Base did not in 8 slices. Cause unknown. Removing the prompt made it
-  worse, and a compression-ratio guard never fired. See `benchmarks/RESULTS.md`. Until it is
-  understood, do not recommend tiny for noisy or bled audio.
-- A real Teams call, which is the most useful missing test. AMI headsets stand in for it.
+- **Tiny loops on some real audio.** On one AMI headset channel tiny sometimes emits one
+  segment of hundreds of repeated words. `realtime_transcriber.py` now drops segments with a
+  compression ratio above 2.4, which removed the worst runs in a 12-run check on that slice. It
+  does not catch milder loops that stay under the threshold. Base did not loop in 8 slices. See
+  `benchmarks/RESULTS.md`. A word-rate limit per chunk is an untried second guard.
+- **A real Teams call** is the most useful missing test, and `tools/replay.py` is ready for it.
+  Record a few minutes with anything that captures the audio (OBS or Audacity set to the
+  Windows output device, or a recording of the call itself) and save it as wav, mp3 or mp4.
+  Then run `venv/bin/python tools/replay.py call.wav -m base -l en`. It prints each segment as it
+  would appear live, then chunk lengths, decode speed and a loop warning. For WER, type out what
+  was said in a short stretch into a text file and add `--reference that.txt`. `--paced` replays
+  at real-time pace to measure delay. Keep the audio on this machine if the call is confidential.
+  AMI headsets stand in for it until then.
 - `--max-chunk` 4 costs 1.5 to 2 points of accuracy against 6 and halves the worst-case first-word
   wait. The default stays at 6.
 - Latency for speech other than one speaker reading, for models above base, and on CPU. The

@@ -157,24 +157,41 @@ decimals.
 
 ### Tiny can run away on one channel
 
-The dev table is not shown because one dev slice, IS1008a (speaker D), makes tiny loop. It
-produced 440% and 603% WER in the full run at caps 3 and 6, from insertions alone ("nd nd nd"
-repeated thousands of times in the worst run). The same slice scored 109 to 174% extra words in
-other runs and 633% in another, so it is not deterministic: tiny ran away in 3 of 12 runs of
-this slice at the prompt-on setting that the engine uses. Base did not (47.8, 29.5 and 34.0
-percent insertions on dev, one run each), and the test split showed nothing like it.
+The dev table is not shown because one dev slice, IS1008a (speaker D), made tiny loop. It produced
+440% and 603% WER in the full run at caps 3 and 6, almost all of it insertions, and in other runs
+of the same slice the output ran to 2,180 and 5,273 words ("nd nd nd" repeated thousands of
+times) against 298 reference words. Base did not loop (one run per cap, 8 slices), and nothing
+like it appeared on the test split.
 
-Two things were tried and are not kept:
+Two things about this channel are easy to misread. First, headset D hears the whole room, so even
+a normal run has about 700 hypothesis words against 298 reference words (130 to 175% insertions).
+That is bleed, not a loop, and it is the baseline for this slice. Second, the loop is not a
+slow build-up. In a traced run it was one segment in one 4.75 s chunk: about 270 words of "nd we
+were nd we were ...", with a compression ratio of 8.3 and an average log-probability of -0.09
+(confident), at temperature 1.0. faster-whisper retries a failing window at higher temperatures
+but accepts the last attempt whatever it looks like. Stray "nd" fragments from bled speech sat in
+the prompt just before it, which fits a prompt-conditioned runaway.
 
-- **Removing the 200 character prompt** made the loops far worse (1,671, 321 and 691 percent
-  extra words, three runs), so the prompt is protecting, not causing. It stays.
-- **A repetition guard** that drops any segment whose text compresses above 2.4 (Whisper's own
-  criterion) never fired in four runs, including the one that ran away. The loop is not a few
-  highly compressible segments, so that test does not catch it. Reverted.
+What was tried:
 
-The cause is not known. The loop seems tied to this channel's audio. Until something catches it,
-treat tiny as unreliable on noisy or bled headset audio and prefer base, which has not shown it
-in 8 slices. That is a small sample, and this is one headset in one meeting.
+- **Removing the 200 character prompt** made it far worse (1,671, 321 and 691 percent extra
+  words, three runs), so the prompt stays.
+- **A guard on compression ratio.** `realtime_transcriber.py` now drops any segment whose
+  faster-whisper compression ratio is above 2.4, Whisper's own repetition threshold, and counts
+  them in `dropped_segments`. A first test of this idea appeared to show it never fired, but the
+  three guarded runs in that test happened not to loop, so it showed nothing either way. A
+  proper check, 12 runs of this slice with the guard: no run produced more than 753 words, where
+  runaway runs without it produced 2,180 to 5,273. It dropped 14 segments in 5 of the runs, every
+  one of 111 to 220 words, so none was real speech. This is 12 runs on one slice, so it suggests
+  the worst case is gone and does not prove it.
+- **What the guard does not catch.** 4 of those 12 runs still repeated one three-word run 11 to
+  41 times, in loops spread over segments that stay under the 2.4 limit. The same measure was not
+  taken without the guard, so it is not known whether the guard reduced that milder form. A chunk
+  whose loop is dropped also loses its real speech.
+
+The cause of the loop is still not known beyond the above. Prefer base on noisy or bled audio,
+which has not shown it in 8 slices. That is a small sample, and this is one headset in one
+meeting. The loop was also not seen on the paced runs.
 
 Limits. One run per setting, 8 slices, one speaker per slice, scripted-scenario meetings from one
 corpus, European speakers, GPU only. This is not a Teams call, which has compressed audio and

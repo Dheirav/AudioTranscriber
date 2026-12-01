@@ -53,3 +53,25 @@ def test_timestamps_are_monotonic_and_in_range(tiny_model, harvard_audio):
     assert all(0 <= s.start_time < s.end_time <= duration + 0.5 for s in rt.transcript_history)
     ends = [s.end_time for s in rt.transcript_history]
     assert all(b >= a for a, b in zip(ends, starts[1:])), "segments overlap"
+
+
+class FakeModel:
+    """Returns one looping segment and one normal one, as faster-whisper can."""
+
+    def transcribe(self, audio, **kwargs):
+        from types import SimpleNamespace
+        loop = SimpleNamespace(text=" nd we were" * 80, start=0.0, end=4.0, compression_ratio=8.3)
+        fine = SimpleNamespace(text="we start with the remote", start=4.0, end=5.0,
+                               compression_ratio=1.0)
+        return [loop, fine], None
+
+
+def test_runaway_repetition_is_dropped_and_does_not_reach_the_prompt():
+    import numpy as np
+
+    from chunker import Chunk
+
+    rt = RealtimeTranscriber("tiny", "cpu", "int8", language="en")
+    rt._transcribe_chunk(FakeModel(), Chunk(np.zeros(16000 * 5, np.float32), 10.0))
+    assert rt.get_full_transcript() == "we start with the remote"
+    assert rt.dropped_segments == 1

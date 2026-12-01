@@ -414,7 +414,7 @@ faster-whisper 1.2.1 and CTranslate2 4.6.2.
 
 ### Recommendations
 
-- **Real-time transcription**: Use `tiny` or `base` for minimal delay. Prefer `base` on noisy or bled audio: on one real meeting channel `tiny` looped, repeating itself thousands of times, in about 1 run in 4, and `base` did not ([details](benchmarks/RESULTS.md))
+- **Real-time transcription**: Use `tiny` or `base` for minimal delay. Prefer `base` on noisy or bled audio: on one real meeting channel `tiny` sometimes repeated itself for hundreds of words, which the engine now drops, though milder loops get through ([details](benchmarks/RESULTS.md))
 - **File transcription**: Use `small` for balance, `large-v3` for best quality
 - **Low VRAM (<4GB)**: Stick to `tiny` or `base`
 - **CPU mode**: Use `tiny` with fast mode for acceptable speed
