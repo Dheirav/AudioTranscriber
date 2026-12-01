@@ -10,7 +10,7 @@ This review was written against `c47b563` and the sections below it are kept as 
 of what was found at the time, so they still describe the old code. Read this block for the
 current state. `NEXT.md` has the wider picture.
 
-All of 1.1 to 1.5, 2.1, 2.3 and 2.5 are fixed on `master` and `main`, and the README items
+All of 1.1 to 1.5, 2.1, 2.3 and 2.5 are fixed on `main`, and the README items
 in section 4 are fixed too: the clone URL, the project structure, the faster-whisper link and
 the "~2-3 second delay" claim, which was replaced by a measured figure on 1 December 2026
 (`benchmarks/latency.py`, written up in `benchmarks/RESULTS.md`). The legacy `transcribe_system.py` and `windows_transcriber.py` are now thin

@@ -6,10 +6,10 @@ the findings below it describe the code as it was on 27 September).
 
 ## Branches
 
-`main` and `master` are kept at the same commit. GitHub's default branch is `main`, so a
-visitor sees whatever `main` has. Until 29 November `main` was frozen at `3198fc4` (15 August)
-while all the September work sat on `master`, which is why the README on GitHub still showed the
-old latency claims. Push both together and only as fast-forwards.
+There is one branch, `main`, which is also GitHub's default. Until 29 November 2026 there were
+two: `main` stayed frozen at `3198fc4` (15 August) while the September work went onto a local
+`master`, so visitors saw the old README with its latency claims. `master` was merged into
+`main` and then deleted on 1 December 2026. Do not recreate it.
 
 ## Two separate things live here
 
