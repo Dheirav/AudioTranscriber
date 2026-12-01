@@ -10,7 +10,7 @@ A powerful audio/video transcription tool powered by OpenAI's Whisper AI. Suppor
 ## ✨ Features
 
 - 🎬 **Video & Audio Support** - MP4, MKV, MOV, AVI, WebM, WAV, MP3, FLAC, AAC, OGG, M4A
-- 🎤 **Real-Time Transcription** - Live transcription that emits text when the speaker pauses (latency not yet measured)
+- 🎤 **Real-Time Transcription** - Live transcription that emits text when the speaker pauses, about 0.7 to 0.8 s after the end of a phrase on a laptop GPU, and a chunk is never held longer than the 6 s cap ([measured](benchmarks/RESULTS.md))
 - 🧠 **Multiple Whisper Models** - From tiny (fastest) to large-v3 (most accurate)
 - 🎮 **GPU Acceleration** - CUDA support for fast transcription
 - 🖥️ **Hardware Auto-Detection** - Automatically recommends optimal settings
@@ -380,6 +380,7 @@ Features:
 | `-i, --interactive` | Force interactive menus |
 | `-l, --language` | Language code such as `en` (default: auto-detect) |
 | `--format` | File output: `txt`, `srt` or `vtt` (file CLI only) |
+| `--overwrite` | Replace an existing transcript; by default a taken name is saved as `name-2` (file CLI only) |
 | `-d, --device` | Audio device index (real-time only) |
 | `--max-chunk` | Longest continuous speech buffered before transcribing, seconds (real-time only, default 6) |
 | `--parec`, `--source` | Capture a PulseAudio source such as `VirtualSink.monitor` (real-time only) |

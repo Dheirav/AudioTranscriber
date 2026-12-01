@@ -36,9 +36,13 @@ All of this is in `benchmarks/RESULTS.md`, from LibriSpeech `test-clean` (2,620 
 | Real-time | base | 7.3% |
 
 The full table, VRAM, speed and the loudnorm comparison are in that file. Two limits to keep in
-mind: LibriSpeech is clean read speech, so real meetings will be worse, and real-time latency
-has not been measured. The engine emits text at a pause, or after 6 s of unbroken speech
-(`chunker.py`), but how long after speech the text appears is unknown.
+mind: LibriSpeech is clean read speech, so real meetings will be worse.
+
+Real-time latency was measured on 1 December 2026 (`benchmarks/latency.py`, results in
+`benchmarks/RESULTS.md`). The engine emits text at a pause, or after 6 s of unbroken speech
+(`chunker.py`). On the benchmark GPU, text appears about 0.7 to 0.8 s after a phrase ends when
+the speaker pauses, and 1.3 s after a chunk ends in continuous speech. The first word of a
+chunk waits for the whole chunk, up to about 6.5 s at the cap. Only tiny and base, one speaker.
 
 ## What failed, and where it is written up
 
@@ -75,14 +79,14 @@ scope document and is committed.
 
 ## Open items
 
-- Measure real-time latency.
-- `hardware_utils.recommend_settings` sends 6 to 10 GB cards to `medium`, although large-v3
-  peaked at about 5.1 GB in the benchmark.
-- The stale note at the end of `benchmarks/RESULTS.md` says running with `venv/bin/python`
-  directly aborts on cuDNN. That was fixed on 29 September (`60304c5`), so the note should go.
-  The WER figures do not change.
-- True WASAPI loopback on Windows, and the silent overwrite of existing transcripts (`REVIEW.md`
-  items 2.2 and 1.6).
+- Latency for speech other than one speaker reading, for models above base, and on CPU. The
+  `--max-chunk` cap sets how long a chunk's first word waits, and a smaller cap has not been
+  tried against accuracy.
+- The new VRAM thresholds in `hardware_utils.py` add about 2 GB of headroom over the measured
+  peak. That is a judgement, and only the 8 GB benchmark card has been checked.
+- True WASAPI loopback on Windows (`REVIEW.md` item 2.2). Not tested here.
+- `test-other`, `large-v2` and CPU are still unbenchmarked, and `loudnorm` is only settled for
+  clean speech.
 - Run the decision-trace work on a bigger reader (the tests used a 7B model), and on audio that
   is not scripted AMI meetings. Nothing here has been tried on Indian English, Hindi or real
   Teams calls.

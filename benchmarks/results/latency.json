@@ -1,0 +1,535 @@
+{
+ "clip": "harvard_16k.wav",
+ "reps": 4,
+ "max_chunk_s": 6.0,
+ "block_s": 0.1,
+ "runs": {
+  "tiny/paused": {
+   "chunks": 15,
+   "chunk_length_s": {
+    "median": 2.89,
+    "p95": 5.58,
+    "max": 5.58
+   },
+   "detect_s": {
+    "median": 0.42,
+    "p95": 0.56,
+    "max": 0.56
+   },
+   "wait_s": {
+    "median": 0.0,
+    "p95": 0.0,
+    "max": 0.0
+   },
+   "decode_s": {
+    "median": 0.25,
+    "p95": 0.43,
+    "max": 0.43
+   },
+   "total_s": {
+    "median": 0.72,
+    "p95": 0.9,
+    "max": 0.9
+   },
+   "oldest_word_s": {
+    "median": 3.62,
+    "p95": 6.47,
+    "max": 6.47
+   },
+   "feed_fell_behind_s": 0.0,
+   "stream_s": 77.4,
+   "records": [
+    {
+     "audio_end": 6.54,
+     "length": 5.416,
+     "enqueued": 6.912,
+     "started": 6.912,
+     "done": 7.313
+    },
+    {
+     "audio_end": 56.548,
+     "length": 2.92,
+     "enqueued": 57.107,
+     "started": 57.107,
+     "done": 57.403
+    },
+    {
+     "audio_end": 14.66,
+     "length": 2.152,
+     "enqueued": 15.005,
+     "started": 15.005,
+     "done": 15.195
+    },
+    {
+     "audio_end": 17.82,
+     "length": 2.888,
+     "enqueued": 18.306,
+     "started": 18.306,
+     "done": 18.557
+    },
+    {
+     "audio_end": 23.36,
+     "length": 2.76,
+     "enqueued": 23.706,
+     "started": 23.706,
+     "done": 23.824
+    },
+    {
+     "audio_end": 25.92,
+     "length": 2.344,
+     "enqueued": 26.405,
+     "started": 26.405,
+     "done": 26.623
+    },
+    {
+     "audio_end": 31.784,
+     "length": 5.584,
+     "enqueued": 32.209,
+     "started": 32.209,
+     "done": 32.544
+    },
+    {
+     "audio_end": 37.192,
+     "length": 5.32,
+     "enqueued": 37.609,
+     "started": 37.609,
+     "done": 37.914
+    },
+    {
+     "audio_end": 48.388,
+     "length": 2.824,
+     "enqueued": 48.705,
+     "started": 48.705,
+     "done": 48.884
+    },
+    {
+     "audio_end": 51.044,
+     "length": 2.536,
+     "enqueued": 51.405,
+     "started": 51.405,
+     "done": 51.638
+    },
+    {
+     "audio_end": 53.38,
+     "length": 2.152,
+     "enqueued": 53.804,
+     "started": 53.804,
+     "done": 53.997
+    },
+    {
+     "audio_end": 64.756,
+     "length": 5.568,
+     "enqueued": 65.209,
+     "started": 65.209,
+     "done": 65.643
+    },
+    {
+     "audio_end": 70.5,
+     "length": 5.568,
+     "enqueued": 71.009,
+     "started": 71.009,
+     "done": 71.397
+    },
+    {
+     "audio_end": 72.74,
+     "length": 2.152,
+     "enqueued": 73.104,
+     "started": 73.105,
+     "done": 73.22
+    },
+    {
+     "audio_end": 75.876,
+     "length": 2.888,
+     "enqueued": 76.406,
+     "started": 76.406,
+     "done": 76.74
+    }
+   ]
+  },
+  "tiny/continuous": {
+   "chunks": 11,
+   "chunk_length_s": {
+    "median": 5.12,
+    "p95": 5.46,
+    "max": 5.46
+   },
+   "detect_s": {
+    "median": 0.97,
+    "p95": 1.1,
+    "max": 1.1
+   },
+   "wait_s": {
+    "median": 0.0,
+    "p95": 0.0,
+    "max": 0.0
+   },
+   "decode_s": {
+    "median": 0.33,
+    "p95": 0.44,
+    "max": 0.44
+   },
+   "total_s": {
+    "median": 1.32,
+    "p95": 1.43,
+    "max": 1.43
+   },
+   "oldest_word_s": {
+    "median": 6.41,
+    "p95": 6.51,
+    "max": 6.51
+   },
+   "feed_fell_behind_s": 0.0,
+   "stream_s": 62.0,
+   "records": [
+    {
+     "audio_end": 5.024,
+     "length": 5.024,
+     "enqueued": 6.009,
+     "started": 6.009,
+     "done": 6.452
+    },
+    {
+     "audio_end": 10.48,
+     "length": 5.456,
+     "enqueued": 11.11,
+     "started": 11.111,
+     "done": 11.428
+    },
+    {
+     "audio_end": 15.424,
+     "length": 4.944,
+     "enqueued": 16.51,
+     "started": 16.51,
+     "done": 16.793
+    },
+    {
+     "audio_end": 20.56,
+     "length": 5.136,
+     "enqueued": 21.509,
+     "started": 21.509,
+     "done": 21.935
+    },
+    {
+     "audio_end": 25.968,
+     "length": 5.408,
+     "enqueued": 26.609,
+     "started": 26.609,
+     "done": 27.052
+    },
+    {
+     "audio_end": 30.912,
+     "length": 4.944,
+     "enqueued": 32.01,
+     "started": 32.01,
+     "done": 32.323
+    },
+    {
+     "audio_end": 36.032,
+     "length": 5.12,
+     "enqueued": 37.01,
+     "started": 37.01,
+     "done": 37.356
+    },
+    {
+     "audio_end": 41.472,
+     "length": 5.44,
+     "enqueued": 42.115,
+     "started": 42.115,
+     "done": 42.54
+    },
+    {
+     "audio_end": 46.416,
+     "length": 4.944,
+     "enqueued": 47.511,
+     "started": 47.511,
+     "done": 47.837
+    },
+    {
+     "audio_end": 51.536,
+     "length": 5.12,
+     "enqueued": 52.509,
+     "started": 52.509,
+     "done": 52.825
+    },
+    {
+     "audio_end": 56.976,
+     "length": 5.44,
+     "enqueued": 57.609,
+     "started": 57.609,
+     "done": 57.931
+    }
+   ]
+  },
+  "base/paused": {
+   "chunks": 17,
+   "chunk_length_s": {
+    "median": 2.89,
+    "p95": 5.58,
+    "max": 5.58
+   },
+   "detect_s": {
+    "median": 0.43,
+    "p95": 0.56,
+    "max": 0.56
+   },
+   "wait_s": {
+    "median": 0.0,
+    "p95": 0.0,
+    "max": 0.0
+   },
+   "decode_s": {
+    "median": 0.36,
+    "p95": 0.52,
+    "max": 0.52
+   },
+   "total_s": {
+    "median": 0.82,
+    "p95": 0.94,
+    "max": 0.94
+   },
+   "oldest_word_s": {
+    "median": 3.73,
+    "p95": 6.53,
+    "max": 6.53
+   },
+   "feed_fell_behind_s": 0.0,
+   "stream_s": 77.4,
+   "records": [
+    {
+     "audio_end": 6.54,
+     "length": 5.416,
+     "enqueued": 6.909,
+     "started": 6.909,
+     "done": 7.398
+    },
+    {
+     "audio_end": 12.42,
+     "length": 5.568,
+     "enqueued": 12.909,
+     "started": 12.909,
+     "done": 13.362
+    },
+    {
+     "audio_end": 14.66,
+     "length": 2.152,
+     "enqueued": 15.004,
+     "started": 15.004,
+     "done": 15.142
+    },
+    {
+     "audio_end": 17.82,
+     "length": 2.888,
+     "enqueued": 18.305,
+     "started": 18.305,
+     "done": 18.714
+    },
+    {
+     "audio_end": 23.36,
+     "length": 2.76,
+     "enqueued": 23.705,
+     "started": 23.705,
+     "done": 24.001
+    },
+    {
+     "audio_end": 25.92,
+     "length": 2.344,
+     "enqueued": 26.405,
+     "started": 26.405,
+     "done": 26.679
+    },
+    {
+     "audio_end": 31.784,
+     "length": 5.584,
+     "enqueued": 32.209,
+     "started": 32.209,
+     "done": 32.729
+    },
+    {
+     "audio_end": 37.192,
+     "length": 5.32,
+     "enqueued": 37.609,
+     "started": 37.609,
+     "done": 38.096
+    },
+    {
+     "audio_end": 45.252,
+     "length": 5.352,
+     "enqueued": 45.709,
+     "started": 45.709,
+     "done": 46.068
+    },
+    {
+     "audio_end": 48.388,
+     "length": 2.824,
+     "enqueued": 48.705,
+     "started": 48.705,
+     "done": 48.986
+    },
+    {
+     "audio_end": 51.044,
+     "length": 2.536,
+     "enqueued": 51.405,
+     "started": 51.405,
+     "done": 51.814
+    },
+    {
+     "audio_end": 53.38,
+     "length": 2.152,
+     "enqueued": 53.805,
+     "started": 53.805,
+     "done": 53.938
+    },
+    {
+     "audio_end": 56.548,
+     "length": 2.92,
+     "enqueued": 57.106,
+     "started": 57.106,
+     "done": 57.351
+    },
+    {
+     "audio_end": 64.756,
+     "length": 5.568,
+     "enqueued": 65.21,
+     "started": 65.211,
+     "done": 65.648
+    },
+    {
+     "audio_end": 70.5,
+     "length": 5.568,
+     "enqueued": 71.009,
+     "started": 71.009,
+     "done": 71.377
+    },
+    {
+     "audio_end": 72.74,
+     "length": 2.152,
+     "enqueued": 73.105,
+     "started": 73.105,
+     "done": 73.249
+    },
+    {
+     "audio_end": 75.876,
+     "length": 2.888,
+     "enqueued": 76.406,
+     "started": 76.407,
+     "done": 76.716
+    }
+   ]
+  },
+  "base/continuous": {
+   "chunks": 11,
+   "chunk_length_s": {
+    "median": 5.12,
+    "p95": 5.46,
+    "max": 5.46
+   },
+   "detect_s": {
+    "median": 0.97,
+    "p95": 1.1,
+    "max": 1.1
+   },
+   "wait_s": {
+    "median": 0.0,
+    "p95": 0.0,
+    "max": 0.0
+   },
+   "decode_s": {
+    "median": 0.42,
+    "p95": 0.56,
+    "max": 0.56
+   },
+   "total_s": {
+    "median": 1.32,
+    "p95": 1.55,
+    "max": 1.55
+   },
+   "oldest_word_s": {
+    "median": 6.48,
+    "p95": 6.65,
+    "max": 6.65
+   },
+   "feed_fell_behind_s": 0.0,
+   "stream_s": 62.0,
+   "records": [
+    {
+     "audio_end": 5.024,
+     "length": 5.024,
+     "enqueued": 6.01,
+     "started": 6.01,
+     "done": 6.433
+    },
+    {
+     "audio_end": 10.48,
+     "length": 5.456,
+     "enqueued": 11.113,
+     "started": 11.113,
+     "done": 11.612
+    },
+    {
+     "audio_end": 15.424,
+     "length": 4.944,
+     "enqueued": 16.51,
+     "started": 16.51,
+     "done": 16.887
+    },
+    {
+     "audio_end": 20.56,
+     "length": 5.136,
+     "enqueued": 21.51,
+     "started": 21.51,
+     "done": 21.877
+    },
+    {
+     "audio_end": 25.968,
+     "length": 5.408,
+     "enqueued": 26.609,
+     "started": 26.609,
+     "done": 27.042
+    },
+    {
+     "audio_end": 30.912,
+     "length": 4.944,
+     "enqueued": 32.009,
+     "started": 32.009,
+     "done": 32.449
+    },
+    {
+     "audio_end": 36.032,
+     "length": 5.12,
+     "enqueued": 37.009,
+     "started": 37.009,
+     "done": 37.348
+    },
+    {
+     "audio_end": 41.472,
+     "length": 5.44,
+     "enqueued": 42.113,
+     "started": 42.114,
+     "done": 42.513
+    },
+    {
+     "audio_end": 46.416,
+     "length": 4.944,
+     "enqueued": 47.51,
+     "started": 47.51,
+     "done": 47.965
+    },
+    {
+     "audio_end": 51.536,
+     "length": 5.12,
+     "enqueued": 52.509,
+     "started": 52.509,
+     "done": 53.066
+    },
+    {
+     "audio_end": 56.976,
+     "length": 5.44,
+     "enqueued": 57.609,
+     "started": 57.609,
+     "done": 57.932
+    }
+   ]
+  }
+ },
+ "device": "cuda via auto (see benchmarks/RESULTS.md for the GPU)"
+}

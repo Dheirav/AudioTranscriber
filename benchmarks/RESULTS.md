@@ -75,6 +75,46 @@ while the file runs use beam size 5, so part of the gap is greedy decoding and p
 chunking. Running the file path in fast mode (`-f`) would separate the two, and it is the
 obvious next measurement if the real-time accuracy needs improving.
 
+## Real-time latency
+
+Measured on 1 December 2026 with `benchmarks/latency.py`, which feeds a clip to the real
+chunker and worker at exactly real-time pace (0.1 s of audio per 0.1 s of clock) and times each
+chunk. Same GPU as above, greedy decoding, `language="en"`, 6 s cap. Seconds, median with the
+worst chunk in brackets (11 to 17 chunks per run, so the worst chunk is also about the 95th
+percentile):
+
+| Stream | Model | Chunks | Audio end to text | Of which pause detection | Of which decoding | First word of the chunk waited |
+|---|---|---|---|---|---|---|
+| Paused (clip as recorded) | tiny | 15 | 0.72 (0.90) | 0.42 | 0.25 | 3.6 (6.5) |
+| Paused | base | 17 | 0.82 (0.94) | 0.43 | 0.36 | 3.7 (6.5) |
+| Continuous (pauses cut to 0.15 s) | tiny | 11 | 1.32 (1.43) | 0.97 | 0.33 | 6.4 (6.5) |
+| Continuous | base | 11 | 1.32 (1.55) | 0.97 | 0.42 | 6.5 (6.7) |
+
+Queueing behind an earlier chunk never happened (wait was 0.0 s in every run), and the feeder
+never fell behind real time.
+
+What this shows. Text for a stretch of speech appears about 0.7 to 0.8 s after it ends when the
+speaker pauses, and about 1.3 s after the end of a chunk when nobody pauses. Most of that is
+deciding the speaker has stopped (0.4 s of required silence plus the check cadence), not the
+model, which decodes a chunk in 0.25 to 0.55 s on this GPU.
+
+The last column matters more for reading a live transcript. A chunk is only sent when it ends,
+so its first word has waited for the whole chunk to be spoken: 3 to 4 s in the paused stream and
+about 6.5 s in continuous speech, where chunks end at the cap. That is the real ceiling on how
+live this feels, and it is set by `--max-chunk` (6 s by default), not by the model. A smaller cap
+would cut it at the cost of more mid-phrase cuts, which has not been measured here.
+
+Limits. The input is one speaker reading Harvard sentences, repeated, from `tests/fixtures`, so
+it says what the engine costs, not how it behaves on a noisy or overlapping meeting. It is the
+engine only: the live UI polls every 0.5 s, which is not included, and the chunk's own audio
+ends about 0.1 s after the last spoken sound because of the padding. The "paused" stream is the
+only one with the pauses a person actually makes, and its 1 s gaps are longer than most. Chunk
+counts differed by one or two between two runs of the same stream, so treat the tenths as noise.
+Larger models and CPU were not measured. Per-chunk timings are in `results/latency.json`.
+
+Reproduce: `venv/bin/python benchmarks/latency.py`, about 5 minutes, with
+`./tools/latency_progress.sh --watch` for progress.
+
 ## VRAM
 
 Peak memory is sampled from `nvidia-smi` every 0.5 s and taken relative to the level just
@@ -104,8 +144,8 @@ path, which has the same short-chunk shape.
 - `test-other`, the noisier split, which is the usual companion number.
 - `large-v2`, and anything on CPU.
 - Fast mode (greedy) on the file path, which is needed to split the real-time gap above.
-- Real-time latency. This measures accuracy and compute, not how long after speech the text
-  appears.
+- Real-time latency on speech other than one speaker reading, on CPU, or for models above
+  base. The latency section above covers tiny and base on the GPU only.
 
 ## Reproducing
 
@@ -116,5 +156,6 @@ venv/bin/pip install -r requirements-dev.txt
 ```
 
 `./run.sh bench --limit 20 --models tiny --realtime-models tiny` is a quick smoke test.
-Launch through `run.sh`: running the script with `venv/bin/python` directly aborted on this
-machine with a cuDNN load error, because only `run.sh` sets `LD_LIBRARY_PATH`.
+Running with `venv/bin/python` directly also works now: `transcriber.py` preloads the pip
+cuBLAS and cuDNN libraries (fixed on 29 September 2026). The runs above were made before that
+fix, through `run.sh`.

@@ -12,19 +12,22 @@ current state. `NEXT.md` has the wider picture.
 
 All of 1.1 to 1.5, 2.1, 2.3 and 2.5 are fixed on `master` and `main`, and the README items
 in section 4 are fixed too: the clone URL, the project structure, the faster-whisper link and
-the "~2-3 second delay" claim, which was replaced by a statement that latency is not
-measured. The legacy `transcribe_system.py` and `windows_transcriber.py` are now thin
+the "~2-3 second delay" claim, which was replaced by a measured figure on 1 December 2026
+(`benchmarks/latency.py`, written up in `benchmarks/RESULTS.md`). The legacy `transcribe_system.py` and `windows_transcriber.py` are now thin
 front ends over the shared engine in `realtime_transcriber.py`, so they use the same
 pause-based chunking with a 6 s cap and not fixed 3 s chunks.
 
 Still open:
 
-- **Latency is unmeasured.** Text arrives at a pause or after `--max-chunk` (6 s) of unbroken
-  speech. `benchmarks/RESULTS.md` measures accuracy and compute only.
-- **2.6, recommendation thresholds.** `hardware_utils.recommend_settings` still sends 6 to
-  10 GB cards to `medium`, although large-v3 peaked at about 5.1 GB in the benchmark.
-- **2.2, true WASAPI loopback** on Windows, and the silent overwrite of existing transcripts
-  (1.6).
+- **Latency was measured on 1 December 2026** for tiny and base on the GPU: about 0.7 to 0.8 s
+  from the end of a phrase to its text when the speaker pauses, 1.3 s when nobody does, and a
+  chunk's first word waits for the whole chunk (up to 6.5 s at the cap). Only one speaker
+  reading was tested.
+- **2.6, recommendation thresholds** were rebased on the measured peak VRAM on 1 December 2026
+  (large-v3 from 7 GB, medium from 4.5, small from 2.5). The headroom is a judgement, so a card
+  other than the 8 GB benchmark card has not been checked.
+- **2.2, true WASAPI loopback** on Windows. The silent overwrite in 1.6 is fixed: a taken
+  output name now becomes `name-2`, and `--overwrite` restores the old behaviour.
 - **2.4, loudnorm** is only settled for clean, well-levelled speech.
 
 The rest of this block is the log from 27 September 2026, kept for the figures it quotes.
