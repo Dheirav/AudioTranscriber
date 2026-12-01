@@ -70,12 +70,13 @@ the strongest missing step.
   percent on test, which is still wrong for one name in two, so the demo does not print names.
 - **Re-citing events to the exact line gave no gain** (`refine.py`).
 
-## Left uncommitted
+## Briefs
 
-`brief/meeting_memory_brief.html` and `.pdf` are a design-partner brief written on 30 September.
-I did not write them and do not know whether they were sent or are still being edited, so they
-are not committed. `brief/meeting_assistant_scope_summary.*` is a plain-language summary of the
-scope document and is committed.
+`brief/meeting_memory_brief.*` is the design-partner brief written on 30 September, and
+`brief/meeting_assistant_scope_summary.*` is a plain-language summary of the scope document.
+Each has its HTML source next to the PDF. Nothing is left uncommitted. The 30 September brief
+quotes the decision-trace numbers as they stood then, so check it against
+`experiments/decision_trace/RESULTS.md` before sending it again.
 
 ## Open items
 

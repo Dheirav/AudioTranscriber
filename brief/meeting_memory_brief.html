@@ -1,0 +1,220 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Meeting Memory Brief</title>
+<style>
+  :root {
+    --ink: #1c2330;
+    --muted: #5a6475;
+    --accent: #1f4e79;
+    --accent-soft: #e8eff7;
+    --line: #d5dbe3;
+    --good: #2e6b3a;
+    --warn: #8a5a00;
+    --paper: #ffffff;
+    --quote: #f5f6f8;
+  }
+  @page { size: A4; margin: 18mm 17mm 18mm 17mm; }
+  * { box-sizing: border-box; }
+  html { background: var(--paper); }
+  body {
+    margin: 0 auto; max-width: 780px; padding: 28px 16px 40px;
+    background: var(--paper); color: var(--ink);
+    font: 10.5pt/1.5 "Segoe UI", "Helvetica Neue", Arial, sans-serif;
+  }
+  @media print { body { padding: 0; max-width: none; } }
+  h1 { font-size: 22pt; margin: 0 0 2px; color: var(--accent); letter-spacing: -0.01em; }
+  .subtitle { font-size: 12pt; color: var(--muted); margin: 0 0 4px; }
+  .meta { font-size: 9.5pt; color: var(--muted); margin: 0 0 18px; padding-bottom: 12px; border-bottom: 2px solid var(--accent); }
+  h2 { font-size: 13.5pt; color: var(--accent); margin: 22px 0 8px; break-after: avoid; }
+  h3 { font-size: 11pt; margin: 14px 0 6px; break-after: avoid; }
+  p { margin: 0 0 9px; }
+  ul, ol { margin: 0 0 10px; padding-left: 20px; }
+  li { margin: 0 0 5px; }
+  strong { color: #111827; }
+  .summary { background: var(--accent-soft); border-left: 4px solid var(--accent); padding: 10px 14px; margin: 0 0 8px; break-inside: avoid; }
+  .summary p:last-child { margin: 0; }
+
+  .flow { display: grid; grid-template-columns: repeat(4, 1fr); gap: 10px; margin: 10px 0 12px; break-inside: avoid; }
+  .step { border: 1px solid var(--line); border-top: 4px solid var(--accent); border-radius: 4px; padding: 8px 10px; position: relative; font-size: 9.5pt; line-height: 1.4; }
+  .step .n { font-weight: 700; color: var(--accent); font-size: 10.5pt; display: block; margin-bottom: 3px; }
+  .step:not(:last-child)::after { content: "\25B6"; position: absolute; right: -10px; top: 38%; color: var(--accent); font-size: 9pt; }
+  .where { font-size: 8.5pt; color: var(--muted); margin-top: 5px; display: block; }
+  @media (max-width: 620px) {
+    .flow { grid-template-columns: 1fr 1fr; }
+    .step:not(:last-child)::after { display: none; }
+  }
+
+  table { border-collapse: collapse; width: 100%; margin: 6px 0 12px; font-size: 9.8pt; break-inside: avoid; }
+  th, td { border-bottom: 1px solid var(--line); padding: 5px 8px; text-align: left; vertical-align: top; }
+  th { background: var(--accent-soft); color: var(--accent); font-weight: 600; }
+  td.num { white-space: nowrap; font-weight: 600; }
+  .table-wrap { overflow-x: auto; }
+
+  .example { border: 1px solid var(--line); border-radius: 6px; padding: 10px 14px; margin: 8px 0 12px; }
+  .example .q { font-weight: 600; margin-bottom: 8px; }
+  .ev { border-top: 1px solid var(--line); padding: 7px 0 6px; break-inside: avoid; }
+  .example .q, .example > .small:first-of-type { break-after: avoid; }
+  .ev .head { font-size: 9pt; color: var(--muted); }
+  .badge { display: inline-block; font-size: 8pt; font-weight: 600; padding: 0 6px; border-radius: 8px; margin-left: 4px; vertical-align: 1px; }
+  .agreed { background: #e3f1e6; color: var(--good); }
+  .stated { background: #eceef1; color: var(--muted); }
+  .ev .stmt { margin: 2px 0 3px; }
+  .ev blockquote { margin: 0; padding: 4px 10px; background: var(--quote); border-left: 3px solid var(--line); font-size: 9.5pt; font-family: Consolas, "Courier New", monospace; }
+  .ev .ctx { color: var(--muted); }
+  .note { font-size: 9pt; color: var(--warn); margin-top: 3px; }
+
+  .two { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+  @media (max-width: 620px) { .two { grid-template-columns: 1fr; } }
+  .box { border: 1px solid var(--line); border-radius: 6px; padding: 8px 12px; break-inside: avoid; }
+  .box h3 { margin-top: 2px; }
+  .small { font-size: 9pt; color: var(--muted); }
+  .keep { break-inside: avoid; }
+  .pb { break-before: page; }
+</style>
+</head>
+<body>
+
+<h1>Meeting Memory</h1>
+<p class="subtitle">A private record of what was decided in meetings, and how it was decided</p>
+<p class="meta">A brief on how the system would work and what has been tested so far. Dheirav, 30 September 2026.</p>
+
+<div class="summary">
+<p><strong>In short.</strong> This is a system that turns meetings into a searchable text record on a server the company owns, so that months later someone can ask "how did we end up with this design?" and get the steps across meetings, each one pointing to the exact lines that were said. It works alongside Teams: meetings carry on as they are, but the transcript is made on the company's own server instead of Microsoft's. No audio is kept, nothing leaves the building, and people only see meetings they already have access to. A working prototype runs on my laptop. On a public set of recorded design meetings it finds the right moment for 70 percent of the steps in a decision's history, and it correctly says "this was not discussed" for 45 or more of 48 questions about topics that never came up. It still overstates some steps, which is why every answer shows its evidence. The next step is to test it on your own audio.</p>
+</div>
+
+<h2>1. Why I am working on this</h2>
+<p>You mentioned that the company wants to keep using Teams for meetings, but does not want Teams' built-in transcription, because that means everything said in a meeting is processed on Microsoft's servers rather than inside the organisation. That made me think about a wider problem. Engineering decisions are usually reached over several meetings, and a few months later it is hard to reconstruct how a choice was made, who raised the concern that changed it, and what the alternatives were. Minutes record the outcome but rarely the reasoning, while a recording is too long to search. So the reasoning mostly lives in people's memory, and it leaves when they move on.</p>
+<p>What I am building keeps that reasoning in a form that can be searched, without sending anything to an outside service. It is meant to sit alongside Teams rather than replace it. Meetings carry on in Teams exactly as they do now, Teams' own transcription is switched off, and the transcript is made and kept on the company's own server instead, with no cloud AI provider involved.</p>
+
+<h2>2. How it would work</h2>
+<div class="flow">
+  <div class="step"><span class="n">1. Capture</span>During a Teams call, a small app on each person's laptop records their own microphone and sends it to a server inside the company.<span class="where">Participants' laptops</span></div>
+  <div class="step"><span class="n">2. Transcribe</span>The server turns speech into text and marks who spoke. The audio is then deleted.<span class="where">Company server</span></div>
+  <div class="step"><span class="n">3. Store</span>The full transcript is kept, with a summary suited to the meeting type and a draft list of decisions for a person to approve.<span class="where">Company server</span></div>
+  <div class="step"><span class="n">4. Ask</span>Anyone can ask how a decision was reached, and gets the steps in date order, each with the exact lines behind it.<span class="where">Browser, inside the network</span></div>
+</div>
+<p><strong>Capture</strong> works alongside Teams rather than inside it. The app records on each person's own laptop, so Teams' cloud transcription can stay switched off and Microsoft never produces a transcript. Recording each person's own microphone is the best setup, because every voice then arrives on its own channel, which makes it clear who said what. It is also exactly the one microphone per person setup tested in section 4. If only the organiser runs the app, everyone else's voices arrive mixed together in the call audio and telling them apart is harder. The app shows clearly that it is recording, because Teams' own recording notice will not appear.</p>
+<p><strong>Transcription</strong> uses an open speech recognition model that runs on the company's own server. Once the audio is transcribed it is deleted, and no voiceprints are made, so what is kept is text rather than recordings of people's voices.</p>
+<p><strong>Storage</strong> keeps the full transcript, because a summary always leaves things out and the question someone asks later is rarely the one the summary was written for. On top of the transcript, the system writes a summary shaped to the kind of meeting (a design review lists the items reviewed, the issues raised and the actions, while a supplier call lists what each side committed to) and a draft list of decisions. A person approves or rejects the draft, and only approved items count as the record.</p>
+<p><strong>Asking</strong> is where most of the value is. Someone types a question such as "how did we settle on the hand dynamo?". The system first checks whether the meetings discuss the topic at all, and if they do not, it says so instead of guessing. If they do, it reads the relevant parts of each meeting in date order and returns the steps, each with the meeting, the time, the speaker and the exact lines. Every step is marked as unreviewed until someone approves it, because the quoted lines are the evidence and the AI's one-line description is only a pointer to them.</p>
+
+<h2>3. Privacy and control</h2>
+<ul>
+  <li><strong>Teams' own transcription is switched off,</strong> so no transcript of these meetings is made on Microsoft's servers.</li>
+  <li><strong>Everything runs on hardware the company owns,</strong> including the AI models, and it can run with no internet connection. Nothing is sent to an outside service at any stage.</li>
+  <li><strong>No audio and no voiceprints are kept.</strong> Audio is deleted as soon as it is transcribed.</li>
+  <li><strong>Access follows project membership.</strong> The search itself is filtered by what the person asking may see, so the AI never reads a meeting they could not open. Export-controlled programmes can be kept in physically separate storage, so a sharing mistake cannot expose them.</li>
+  <li><strong>Recording is switched on per meeting series,</strong> not company-wide. HR, legal, board and export-controlled meetings are excluded by default. Anyone can pause recording, and people can remove their own lines for a short time after the meeting.</li>
+  <li><strong>The company decides how long transcripts are kept.</strong> The default is that raw transcripts expire after a set period unless the decisions in them have been approved or a legal hold applies. Every search is logged for audit.</li>
+</ul>
+
+<h2>4. What has been tested so far</h2>
+<p>Everything below ran on my laptop, which has an 8 GB graphics card, using the AMI meeting corpus. AMI is a public research set of recorded design meetings in which teams of four design a TV remote control over four meetings, and it comes with human transcripts and marked decisions. It is the closest public data to an engineering design review. The settings were chosen on one group of meetings and then tested once on a separate group, so the numbers are not tuned to the test, and the main tests were repeated three times because the AI does not give identical answers every run.</p>
+
+<h3>Turning speech into text</h3>
+<div class="table-wrap">
+<table>
+  <tr><th>Test</th><th>Result</th><th>What it means</th></tr>
+  <tr><td>Clean speech (the standard audiobook test set, 5.4 hours)</td><td class="num">3 words in 100 wrong</td><td>About 15 times faster than real time on the laptop, so an hour of meeting takes about 4 minutes.</td></tr>
+  <tr><td>Real design meetings, one headset per person, 16 meetings</td><td class="num">29 words in 100 wrong</td><td>Mostly words dropped when two people talk at once. 76 percent of speech is credited to the right person.</td></tr>
+</table>
+</div>
+<p>The meeting figure is much worse than the clean one, and the reason matters for how you would set it up. Each headset also picks up the people sitting nearby, so at first most sentences appeared two to four times under different names, and the right speaker was named only 27 percent of the time. Keeping only the copy from the microphone where the speech is loudest fixed most of this and took the right speaker to 76 percent. So speech recognition itself is good, while separating overlapping speakers in a room is the hard part.</p>
+
+<h3>Answering questions across meetings</h3>
+<p>I tested three kinds of question: 21 about how a decision developed over the four meetings, 11 about a single decision, and 48 about topics that were never discussed in those meetings, which checks whether the system makes things up.</p>
+<div class="table-wrap">
+<table>
+  <tr><th>Measure (held-out meetings, average of 3 runs)</th><th>Human transcript</th><th>Our own transcript</th></tr>
+  <tr><td>Steps of a decision's history found (within a minute of the right moment)</td><td class="num">70%</td><td class="num">71%</td></tr>
+  <tr><td>Questions where every step of the history was found</td><td class="num">9 of 21</td><td class="num">9 of 21</td></tr>
+  <tr><td>Steps found for the single-decision questions</td><td class="num">62%</td><td class="num">62%</td></tr>
+  <tr><td>Never-discussed topics where it invented an answer</td><td class="num">2 of 48</td><td class="num">3 of 48</td></tr>
+  <tr><td>Real questions wrongly answered "not discussed"</td><td class="num">0</td><td class="num">0</td></tr>
+</table>
+</div>
+<p>Two things stand out. First, it works as well on our own automatic transcript as on the human one, which suggests the searching is robust to transcription errors. Second, the "not discussed" result depends on a separate check that runs before the AI reads anything. Without that check, the AI invented an answer for 42 of the 48 never-discussed questions, each time with a real but unrelated quote attached, which looks convincing and is exactly the failure that would make people stop trusting it. A question takes about 15 seconds to answer.</p>
+
+<h3>What is not good enough yet</h3>
+<ul>
+  <li><strong>About one step in three says more than its quoted lines show,</strong> most often "the team agreed" when one person had only proposed something. I tried three different ways of fixing the wording, and none helped overall, because each fix exposed a different small error the vaguer wording had been hiding.</li>
+  <li><strong>Detecting agreement is weak.</strong> Much agreement in meetings is a quick "yeah", and the same word is used just to show you are listening. A detector trained on the research annotations named the right people only about half the time, so the system shows whether others responded positively but does not print names next to "agreed".</li>
+</ul>
+<p>This is why every step shows the exact lines it rests on and is marked as unreviewed. The design assumes the AI will sometimes be wrong and makes it quick for a person to see when it is.</p>
+
+<div class="example">
+  <div class="q">Example, unedited output from the prototype: "How did the team settle on a hand dynamo as the power source?"</div>
+  <div class="small">From one AMI team's third and fourth meetings. Speakers are labelled A to D in the research data; in real use they would be names.</div>
+  <div class="ev">
+    <div class="head">Meeting 3, 08:07, speaker C <span class="badge agreed">others responded</span></div>
+    <div class="stmt">The team proposed using a hand dynamo as an energy source.</div>
+    <blockquote>C: Uh we have a hand dynamo, which we yeah we Dutch refer to it as the kneipgatt.</blockquote>
+    <div class="note">Overstated: in context, C was listing the four options, not proposing one. The quote makes that visible.</div>
+  </div>
+  <div class="ev">
+    <div class="head">Meeting 3, 10:40, speaker C <span class="badge agreed">others responded</span></div>
+    <div class="stmt">The team agreed that kinetic energy source would be more fun and long-lasting.</div>
+    <blockquote>C: I can imagine that the kinetic uh type energy source would be more expensive to make. But it is more longlasting, that the people don't have to ever buy batteries again.<br><span class="ctx">D: Yeah. And it's more fun.</span></blockquote>
+  </div>
+  <div class="ev">
+    <div class="head">Meeting 4, 01:20, speaker A <span class="badge stated">stated</span></div>
+    <div class="stmt">A proposed switching to a hand dynamo as the power source.</div>
+    <blockquote>A: Should we switch to a hand dynamo?</blockquote>
+  </div>
+  <div class="ev">
+    <div class="head">Meeting 4, 01:29, speaker D <span class="badge stated">stated</span></div>
+    <div class="stmt">D rejected the idea of using a hand dynamo, suggesting normal batteries instead.</div>
+    <blockquote>D: Yeah but young people like that. So just do normal battery.</blockquote>
+  </div>
+  <div class="ev">
+    <div class="head">Meeting 4, 14:24, speaker D <span class="badge stated">stated</span></div>
+    <div class="stmt">The team agreed to use a hand dynamo as the power source.</div>
+    <blockquote>D: Let's let's go for the hand dynamo then.<br><span class="ctx">A: Yeah hand dynamo?</span></blockquote>
+  </div>
+  <div class="small" style="margin-top:6px">The same answer also included one off-topic step from the first meeting, about the remote's range, which a reader would skip. The history itself is right: kinetic energy raised in meeting 3, a push back towards batteries early in meeting 4, and the hand dynamo chosen later in meeting 4.</div>
+</div>
+
+<h2>5. What has not been tested</h2>
+<ul>
+  <li><strong>Indian English, Hindi or mixed speech, and your technical vocabulary</strong> such as part numbers, drawing references and standards. The AMI speakers are mostly European. This is the first thing to measure on your own audio.</li>
+  <li><strong>Real Teams calls.</strong> The app can already record a laptop's microphone and its call audio, but it has not been tested on real Teams calls, where laptop microphones are noisier than AMI's headsets and the audio is compressed.</li>
+  <li><strong>Meeting rooms.</strong> When several people join from one conference room through one device, their voices arrive on one channel, which is harder, especially for telling speakers apart.</li>
+  <li><strong>A larger AI model.</strong> All the tests used a small model that fits on a laptop. The server version would use a larger one, and published research suggests that helps with some of the errors above but not all. This is the main open question, and it can be measured on the public data on a rented machine before anything is bought.</li>
+  <li><strong>How people behave when they know they are recorded,</strong> and whether the real deciding moves to the corridor.</li>
+  <li><strong>Your security requirements,</strong> including whether microphones are allowed in design review rooms at all.</li>
+</ul>
+
+<h2>6. What a pilot could look like</h2>
+<div class="two">
+  <div class="box">
+    <h3>Scope</h3>
+    <p>One team of 8 to 15 engineers, one programme that is not export controlled, and one type of meeting such as design reviews: 20 to 40 meetings over 6 to 8 weeks, on one server inside the company.</p>
+    <p class="small">Rough hardware cost: one workstation with a single large graphics card, about Rs 8 to 25 lakh before GST depending on the card. A department of about 300 people would need about Rs 45 to 70 lakh. These are estimates from September 2026 prices, not quotes.</p>
+  </div>
+  <div class="box">
+    <h3>How we would judge it</h3>
+    <ul>
+      <li>How many eligible meetings actually get recorded.</li>
+      <li>Whether approving draft minutes is faster than writing them.</li>
+      <li>Whether answers are right on 20 real questions, checked by someone who was in the room.</li>
+      <li>Whether people still use it by week 6.</li>
+    </ul>
+    <p class="small">It should stop if microphones are not allowed, if fewer than half of eligible meetings are recorded by week 4, or if answers are below about 70 percent correct with the larger model.</p>
+  </div>
+</div>
+
+<h2>7. What would help from your side</h2>
+<ol>
+  <li><strong>Five decisions from the last year</strong> that someone later had to reconstruct, and roughly how long that took. If nobody can name any, that is useful to know too, because it tells me whether this solves a real problem for you.</li>
+  <li><strong>Whether microphones and recording are allowed</strong> in design review rooms, and who decides that.</li>
+  <li><strong>Whether a small app on people's laptops would be allowed,</strong> and whether Teams' own transcription can be switched off for these meetings, since capture runs alongside Teams.</li>
+  <li><strong>A test on your own speech.</strong> I can bring the prototype on my laptop and run it on a short, non-sensitive technical discussion at your office, so the audio never leaves the building and nothing is kept afterwards.</li>
+  <li><strong>Who in IT or security</strong> would need to approve a pilot, so I can prepare what they will ask for.</li>
+</ol>
+<p>I am happy to walk anyone through the prototype, the code and the test results in detail.</p>
+
+</body>
+</html>
